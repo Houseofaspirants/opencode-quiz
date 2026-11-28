@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1888,
+  "nodes": 1889,
   "edges": 13633,
   "silos": 35,
-  "clusters": 231,
+  "clusters": 238,
   "pillars": 34
  },
  "nodes": [
@@ -24269,30 +24269,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-04-fundamental-rights-and-writs-part2.html",
-   "url": "/quiz-gk-04-fundamental-rights-and-writs-part2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-04-fundamental-rights-and-writs-part3.html",
-   "url": "/quiz-gk-04-fundamental-rights-and-writs-part3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1.html",
    "url": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1.html",
    "type": "quiz",
@@ -24725,6 +24701,78 @@
    "hub": ""
   },
   {
+   "id": "quiz-quant-06-problems-on-numbers-part-1.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-06-problems-on-numbers-part-2.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-06-problems-on-numbers-part-3.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-06-problems-on-numbers-part-4.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-4.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-06-problems-on-numbers-part-5.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-5.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-06-problems-on-numbers-part-6.html",
+   "url": "/quiz-quant-06-problems-on-numbers-part-6.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-reasoning-01-number-series-part-1.html",
    "url": "/quiz-reasoning-01-number-series-part-1.html",
    "type": "quiz",
@@ -24799,42 +24847,6 @@
   {
    "id": "quiz-reasoning-05-ranking-and-time-sequence-test-part-1.html",
    "url": "/quiz-reasoning-05-ranking-and-time-sequence-test-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-05-ranking-and-time-sequence-test-part-2.html",
-   "url": "/quiz-reasoning-05-ranking-and-time-sequence-test-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-05-ranking-and-time-sequence-test-part-3.html",
-   "url": "/quiz-reasoning-05-ranking-and-time-sequence-test-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-reasoning-05-ranking-and-time-sequence-test-part-4.html",
-   "url": "/quiz-reasoning-05-ranking-and-time-sequence-test-part-4.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -68223,18 +68235,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-fundamental-rights-and-writs-part2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-fundamental-rights-and-writs-part3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-05-dpsp-and-fundamental-duties-part1.html",
    "rel": "contextual",
    "weight": 1
@@ -68271,25 +68271,37 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-05-ranking-and-time-sequence-test-part-1.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-05-ranking-and-time-sequence-test-part-2.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-05-ranking-and-time-sequence-test-part-3.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-3.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-reasoning-05-ranking-and-time-sequence-test-part-4.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-4.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-5.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-6.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75033,7 +75045,7 @@
   },
   {
    "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
-   "to": "quiz-quant-02-hcf-and-lcm-of-numbers-part-1.html",
+   "to": "quiz-quant-06-problems-on-numbers-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108311,6 +108323,7 @@
     "category-quant-03-decimal-fractions.html",
     "category-quant-04-simplification.html",
     "category-quant-05-average.html",
+    "category-quant-06-problems-on-numbers.html",
     "topic-quant-01-number-system-part-1.html",
     "topic-quant-01-number-system-part-2.html",
     "topic-quant-01-number-system-part-3.html",
@@ -108338,7 +108351,13 @@
     "topic-quant-05-average-part-5.html",
     "topic-quant-05-average-part-6.html",
     "topic-quant-05-average-part-7.html",
-    "topic-quant-05-average-part-8.html"
+    "topic-quant-05-average-part-8.html",
+    "topic-quant-06-problems-on-numbers-part-1.html",
+    "topic-quant-06-problems-on-numbers-part-2.html",
+    "topic-quant-06-problems-on-numbers-part-3.html",
+    "topic-quant-06-problems-on-numbers-part-4.html",
+    "topic-quant-06-problems-on-numbers-part-5.html",
+    "topic-quant-06-problems-on-numbers-part-6.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
