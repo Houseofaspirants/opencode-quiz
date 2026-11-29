@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T03:09:49.255Z",
+  "generatedAt": "2026-11-29T08:25:40.118Z",
   "stats": {
     "subjects": 7,
     "categories": 57,
-    "topics": 170,
-    "quizzes": 170,
-    "questions": 4028,
+    "topics": 174,
+    "quizzes": 174,
+    "questions": 4128,
     "studentsPracticed": 12500
   },
   "site": {
@@ -7920,6 +7920,110 @@
           "landing": "/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-2"
         },
         {
+          "id": "05-ling-gender-mcq-part-1",
+          "name": "ਲਿੰਗ (Gender) MCQ – Part 1",
+          "description": "",
+          "file": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-1.pa.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1795940735812,
+          "category": "05-ling-gender",
+          "language": "pa",
+          "variants": {
+            "pa": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "pa"
+          ],
+          "titles": {
+            "pa": "ਲਿੰਗ (Gender) MCQ – Part 1"
+          },
+          "counts": {
+            "pa": 25
+          },
+          "landing": "/quiz-punjabi-05-ling-gender-mcq-part-1"
+        },
+        {
+          "id": "05-ling-gender-mcq-part-2",
+          "name": "ਲਿੰਗ (Gender) MCQ – Part 2",
+          "description": "",
+          "file": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-2.pa.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1795940735812,
+          "category": "05-ling-gender",
+          "language": "pa",
+          "variants": {
+            "pa": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "pa"
+          ],
+          "titles": {
+            "pa": "ਲਿੰਗ (Gender) MCQ – Part 2"
+          },
+          "counts": {
+            "pa": 25
+          },
+          "landing": "/quiz-punjabi-05-ling-gender-mcq-part-2"
+        },
+        {
+          "id": "06-vachan-number-mcq-part-1",
+          "name": "ਵਚਨ (Number) MCQ – Part 1",
+          "description": "",
+          "file": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-1.pa.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1795940735812,
+          "category": "06-vachan-number",
+          "language": "pa",
+          "variants": {
+            "pa": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "pa"
+          ],
+          "titles": {
+            "pa": "ਵਚਨ (Number) MCQ – Part 1"
+          },
+          "counts": {
+            "pa": 25
+          },
+          "landing": "/quiz-punjabi-06-vachan-number-mcq-part-1"
+        },
+        {
+          "id": "06-vachan-number-mcq-part-2",
+          "name": "ਵਚਨ (Number) MCQ – Part 2",
+          "description": "",
+          "file": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-2.pa.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1795940735812,
+          "category": "06-vachan-number",
+          "language": "pa",
+          "variants": {
+            "pa": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "pa"
+          ],
+          "titles": {
+            "pa": "ਵਚਨ (Number) MCQ – Part 2"
+          },
+          "counts": {
+            "pa": 25
+          },
+          "landing": "/quiz-punjabi-06-vachan-number-mcq-part-2"
+        },
+        {
           "id": "03-shabad-bodh-mcq-part-1",
           "name": "ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 1",
           "description": "",
@@ -8222,7 +8326,60 @@
           "name": "ਲਿੰਗ (Gender)",
           "folder": "05-ling-gender",
           "icon": "📁",
-          "topics": [],
+          "topics": [
+            {
+              "id": "05-ling-gender-mcq-part-1",
+              "name": "ਲਿੰਗ (Gender) MCQ – Part 1",
+              "description": "",
+              "file": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-1.pa.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1795940735812,
+              "category": "05-ling-gender",
+              "language": "pa",
+              "variants": {
+                "pa": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "pa"
+              ],
+              "titles": {
+                "pa": "ਲਿੰਗ (Gender) MCQ – Part 1"
+              },
+              "counts": {
+                "pa": 25
+              },
+              "landing": "/quiz-punjabi-05-ling-gender-mcq-part-1"
+            },
+            {
+              "id": "05-ling-gender-mcq-part-2",
+              "name": "ਲਿੰਗ (Gender) MCQ – Part 2",
+              "description": "",
+              "file": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-2.pa.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1795940735812,
+              "category": "05-ling-gender",
+              "language": "pa",
+              "variants": {
+                "pa": "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "pa"
+              ],
+              "titles": {
+                "pa": "ਲਿੰਗ (Gender) MCQ – Part 2"
+              },
+              "counts": {
+                "pa": 25
+              },
+              "landing": "/quiz-punjabi-05-ling-gender-mcq-part-2"
+            }
+          ],
           "landing": "/category-punjabi-05-ling-gender"
         },
         {
@@ -8230,7 +8387,60 @@
           "name": "ਵਚਨ (Number)",
           "folder": "06-vachan-number",
           "icon": "📁",
-          "topics": [],
+          "topics": [
+            {
+              "id": "06-vachan-number-mcq-part-1",
+              "name": "ਵਚਨ (Number) MCQ – Part 1",
+              "description": "",
+              "file": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-1.pa.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1795940735812,
+              "category": "06-vachan-number",
+              "language": "pa",
+              "variants": {
+                "pa": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "pa"
+              ],
+              "titles": {
+                "pa": "ਵਚਨ (Number) MCQ – Part 1"
+              },
+              "counts": {
+                "pa": 25
+              },
+              "landing": "/quiz-punjabi-06-vachan-number-mcq-part-1"
+            },
+            {
+              "id": "06-vachan-number-mcq-part-2",
+              "name": "ਵਚਨ (Number) MCQ – Part 2",
+              "description": "",
+              "file": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-2.pa.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1795940735812,
+              "category": "06-vachan-number",
+              "language": "pa",
+              "variants": {
+                "pa": "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "pa"
+              ],
+              "titles": {
+                "pa": "ਵਚਨ (Number) MCQ – Part 2"
+              },
+              "counts": {
+                "pa": 25
+              },
+              "landing": "/quiz-punjabi-06-vachan-number-mcq-part-2"
+            }
+          ],
           "landing": "/category-punjabi-06-vachan-number"
         },
         {
@@ -10851,6 +11061,22 @@
     "questions/punjabi/04-naanv-noun/04-naanv-noun-mcq-part-2.pa.json": [
       "4e8992112e581c82",
       1794754356775
+    ],
+    "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-1.pa.json": [
+      "b3feb14c111f748c",
+      1795940735812
+    ],
+    "questions/punjabi/05-ling-gender/05-ling-gender-mcq-part-2.pa.json": [
+      "01c2770b1cd2d0d1",
+      1795940735812
+    ],
+    "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-1.pa.json": [
+      "da5a922b50c109e1",
+      1795940735812
+    ],
+    "questions/punjabi/06-vachan-number/06-vachan-number-mcq-part-2.pa.json": [
+      "c288854702f37f54",
+      1795940735812
     ],
     "questions/quant/01 - Number System/01 - Number System - MCQ - EN - Part 1.json": [
       "c3eec0ac9f0fdfe2",
