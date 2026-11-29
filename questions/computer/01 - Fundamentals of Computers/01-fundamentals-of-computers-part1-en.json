@@ -4,7 +4,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Easy",
-    "question": "According to the chapter, a computer is a man-made ______ machine.",
+    "question": "A computer is a man-made ______ machine.",
     "options": [
       "Mechanical",
       "Hydraulic",
@@ -50,7 +50,7 @@
       "Output"
     ],
     "answer": 3,
-    "explanation": "In the chapter's example, \"5\" displayed on the screen is the Output stage.",
+    "explanation": "\"5\" displayed on the screen is the Output stage.",
     "tags": [
       "Fundamentals of Computers",
       "Basic Working"
@@ -126,7 +126,7 @@
       "Storage"
     ],
     "answer": 2,
-    "explanation": "The chapter states: Data + Processing = Information.",
+    "explanation": "Data + Processing = Information.",
     "tags": [
       "Fundamentals of Computers",
       "Information"
@@ -137,7 +137,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Hard",
-    "question": "In the chapter's example, the data 45, 78, 92 is converted into which information?",
+    "question": "A student's raw marks 45, 78 and 92 are processed by a computer. Which of the following is the resulting information?",
     "options": [
       "Average Marks = 78",
       "Average Marks = 71.67",
@@ -194,7 +194,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Medium",
-    "question": "Which of the following is an example of Output as given in the chapter?",
+    "question": "Which of the following is an example of output?",
     "options": [
       "Clicking with mouse",
       "Audio through speakers",
@@ -289,7 +289,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Medium",
-    "question": "Which of the following is given in the chapter as an example of a processor?",
+    "question": "Which of the following is an example of a processor?",
     "options": [
       "Solid State Drive",
       "AMD Ryzen",
@@ -365,7 +365,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Hard",
-    "question": "According to the chapter's quick revision, CPU = ?",
+    "question": "Which of the following correctly represents the components of a CPU?",
     "options": [
       "CU + ALU + Monitor",
       "CU + ALU + Memory Unit",
@@ -403,7 +403,7 @@
     "subject": "Computer",
     "topic": "Fundamentals of Computers - Part 1",
     "difficulty": "Medium",
-    "question": "Which of the following is given in the chapter as an example of Memory?",
+    "question": "Which of the following is an example of memory?",
     "options": [
       "Pen Drive",
       "CD/DVD",
@@ -411,7 +411,7 @@
       "Cache Memory"
     ],
     "answer": 3,
-    "explanation": "RAM and Cache Memory are the examples of memory given in the chapter.",
+    "explanation": "RAM and Cache Memory are the examples of memory given.",
     "tags": [
       "Fundamentals of Computers",
       "Memory"
