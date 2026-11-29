@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1889,
+  "nodes": 1892,
   "edges": 13633,
   "silos": 35,
-  "clusters": 238,
+  "clusters": 242,
   "pillars": 34
  },
  "nodes": [
@@ -24161,18 +24161,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "url": "/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "type": "quiz",
@@ -24607,6 +24595,54 @@
   {
    "id": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
    "url": "/quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-05-ling-gender-mcq-part-1.html",
+   "url": "/quiz-punjabi-05-ling-gender-mcq-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-05-ling-gender-mcq-part-2.html",
+   "url": "/quiz-punjabi-05-ling-gender-mcq-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-06-vachan-number-mcq-part-1.html",
+   "url": "/quiz-punjabi-06-vachan-number-mcq-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-06-vachan-number-mcq-part-2.html",
+   "url": "/quiz-punjabi-06-vachan-number-mcq-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -68199,18 +68235,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-computer-07-computer-system-part1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-computer-07-computer-system-part2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -68218,18 +68242,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-fundamental-rights-and-writs-part1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68266,6 +68278,30 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-government-administration-after-1857-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-punjabi-05-ling-gender-mcq-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-punjabi-05-ling-gender-mcq-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-punjabi-06-vachan-number-mcq-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-punjabi-06-vachan-number-mcq-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76695,13 +76731,13 @@
   },
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
-   "to": "study-material.html",
+   "to": "quiz-punjabi-05-ling-gender-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
-   "to": "subject-punjabi.html",
+   "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77817,13 +77853,13 @@
   },
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
-   "to": "study-material.html",
+   "to": "quiz-punjabi-06-vachan-number-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
-   "to": "subject-punjabi.html",
+   "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108254,7 +108290,11 @@
     "topic-punjabi-03-shabad-bodh-mcq-part-1.html",
     "topic-punjabi-03-shabad-bodh-mcq-part-2.html",
     "topic-punjabi-04-naanv-noun-mcq-part-1.html",
-    "topic-punjabi-04-naanv-noun-mcq-part-2.html"
+    "topic-punjabi-04-naanv-noun-mcq-part-2.html",
+    "topic-punjabi-05-ling-gender-mcq-part-1.html",
+    "topic-punjabi-05-ling-gender-mcq-part-2.html",
+    "topic-punjabi-06-vachan-number-mcq-part-1.html",
+    "topic-punjabi-06-vachan-number-mcq-part-2.html"
    ],
    "leaves": [
     "exams/psssb-anganwadi-supervisor.html",
