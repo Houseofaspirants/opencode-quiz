@@ -20,7 +20,7 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1889,
+  "nodes": 1888,
   "edges": 13633,
   "silos": 35,
   "clusters": 242,
@@ -24353,6 +24353,18 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-arrival-of-european-in-india-part-2.html",
+   "url": "/quiz-gk-arrival-of-european-in-india-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "url": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "type": "quiz",
@@ -24571,30 +24583,6 @@
   {
    "id": "quiz-gk-maharaja-ranjit-singh-part-1.html",
    "url": "/quiz-gk-maharaja-ranjit-singh-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-maharaja-ranjit-singh-part-2.html",
-   "url": "/quiz-gk-maharaja-ranjit-singh-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-maharaja-ranjit-singh-part-3.html",
-   "url": "/quiz-gk-maharaja-ranjit-singh-part-3.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -68241,6 +68229,12 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-gk-arrival-of-european-in-india-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -68278,6 +68272,12 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-expansion-of-english-east-india-company-in-india-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68326,18 +68326,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-maharaja-ranjit-singh-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-maharaja-ranjit-singh-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-maharaja-ranjit-singh-part-3.html",
    "rel": "contextual",
    "weight": 1
   },
