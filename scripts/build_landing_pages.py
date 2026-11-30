@@ -1477,14 +1477,18 @@ def build_topic(s, c, t):
     if not ex_list:
         ex_list = exams_for(subject_id=sid)
 
-    title = fit_title(f"{name}: Topic Guide and MCQ Practice",
-                      f"{name} MCQ Practice")
+    # The topic page is the question bank (every MCQ with its answer on the
+    # page); the quiz page owns "MCQs with Answers - Online Test". Distinct
+    # wording keeps the two titles from competing for the same search.
+    title = fit_title(first_fit(f"{name} MCQ Questions and Answers",
+                                f"{name} Questions and Answers"),
+                      f"{name} Q&A", trim_suffix=" Q&A")
     description = fit_desc(
         f"{name} ({s['name']}) - why it is asked, what to expect, and "
         f"{count} MCQs with instant answers and full explanations.")
     kw = keywords(name, f"{name} MCQs", f"{s['name']} test",
                   f"{cat_name} MCQs" if cat_name else "", "Punjab exam MCQs")
-    h1 = f"{name} - Topic Guide and MCQs"
+    h1 = f"{name} - MCQ Questions and Answers"
     lead = (f"Part of {s['name']}" + (f" > {cat_name}" if cat_name else "")
             + f" - {count} questions, about {est}, with an explanation after every answer.")
     answer = authored.get("answer") or (
@@ -2274,7 +2278,7 @@ def build_quiz(s, c, t):
         + (f" > {c['name']}" if c else "")
         + ". The subject page lists every lane, exam link and guide that goes with it.",
         [(f"{s['name']} page", subject_file(sid)),
-         ("Topic guide", topic_file(sid, tid)),
+         ("Questions with answers", topic_file(sid, tid)),
          ("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]),
         pad_top=False))
     link_record(filename, "quiz", subject_file(sid), "subject", s["name"])
@@ -4128,7 +4132,7 @@ def write_report(records):
     add("| --- | --- |")
     add("| Subject | `<Subject> MCQs Chapter Wise for Punjab Exams` |")
     add("| Category | `<Category> MCQs Chapter Wise for Punjab Exams` |")
-    add("| Topic | `<Topic>: Topic Guide and MCQ Practice` |")
+    add("| Topic | `<Topic> MCQ Questions and Answers` |")
     add("| Test | `<Topic> MCQs with Answers - Online Test` |")
     add("| Exam | `<Exam>: Preparation, Subjects and MCQs` |")
     add("| Cluster | `<Cluster>: Syllabus, Topics and MCQs` |")
