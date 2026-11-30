@@ -24,9 +24,9 @@
       <div class="empty-state">
         <div class="es-icon">🧾</div>
         <h2 style="font-size:clamp(1.1rem,2.2vw,1.35rem);margin-bottom:8px">${say("ਹਾਲੇ ਕੋਈ ਨਤੀਜਾ ਨਹੀਂ।", "No result to show yet.")}</h2>
-        <p>${say("ਕੋਈ ਕੁਇਜ਼ ਪੂਰਾ ਕਰੋ — ਨਤੀਜਾ ਅਤੇ ਹਰ ਉੱਤਰ ਦਾ ਰਿਵਿਊ ਇੱਥੇ ਦਿਸੇਗਾ।",
-          "Finish a quiz and your result — with a full answer review — will appear here.")}</p>
-        <p class="mt-2"><a class="btn btn-primary" href="./">${say("ਕੁਇਜ਼ ਸ਼ੁਰੂ ਕਰੋ", "Start a quiz")}</a></p>
+        <p>${say("ਕੋਈ ਟੈਸਟ ਪੂਰਾ ਕਰੋ — ਨਤੀਜਾ ਅਤੇ ਹਰ ਉੱਤਰ ਦਾ ਰਿਵਿਊ ਇੱਥੇ ਦਿਸੇਗਾ।",
+          "Finish a test and your result — with a full answer review — will appear here.")}</p>
+        <p class="mt-2"><a class="btn btn-primary" href="./">${say("ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ", "Start a test")}</a></p>
       </div>`;
     $("resultHero").classList.add("hidden");
     return;
@@ -70,7 +70,7 @@
   /* ---------------------------------------------------- 1. HERO SUMMARY - */
   document.title = say(`ਨਤੀਜਾ: ${r.title} - House of Aspirants`, `Result: ${r.title} - House of Aspirants`);
   $("resTitle").textContent = r.title;
-  $("resSub").textContent = `${r.subjectName || say("ਕੁਇਜ਼", "Quiz")}${
+  $("resSub").textContent = `${r.subjectName || say("ਟੈਸਟ", "Quiz")}${
     r.at ? " · " + new Date(r.at).toLocaleString(say("pa-IN", "en-IN")) : ""
   }`;
 

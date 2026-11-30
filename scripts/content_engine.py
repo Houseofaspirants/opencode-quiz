@@ -47,7 +47,7 @@ TEMPLATES = {
         "schema": "Article",
         "chaptered": True,
         "summary": "One subject, one idea, one read. Carries reading time, "
-                   "difficulty, exam tags, a table of contents and the quiz "
+                   "difficulty, exam tags, a table of contents and the test "
                    "that tests it.",
         "required": ["title", "description", "published", "subject"],
         "optional": ["difficulty", "exams", "tags", "quiz", "pdf", "updated"],
@@ -58,7 +58,7 @@ TEMPLATES = {
             "## Points to remember",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Test yourself on this", "limit": 3},
             {"src": "subject", "eyebrow": "Related subject",
              "title": "Keep going in this subject", "limit": 3},
@@ -79,7 +79,7 @@ TEMPLATES = {
         "collection": "current-affairs",
         "schema": "Article",
         "summary": "One development at a time, explained in Punjabi and "
-                   "English, linked to the quiz set and the monthly issue.",
+                   "English, linked to the MCQ set and the monthly issue.",
         "required": ["title", "description", "published"],
         "optional": ["category", "difficulty", "exam", "updated"],
         "outline": [
@@ -111,7 +111,7 @@ TEMPLATES = {
         "label": "Monthly Magazine",
         "collection": "magazine",
         "schema": "Article",
-        "summary": "One issue per month: cover, PDF, highlights and the quiz "
+        "summary": "One issue per month: cover, PDF, highlights and the test "
                    "built from the events that matter to Punjab exams.",
         "required": ["title", "description", "published", "month"],
         "optional": ["pdf", "quiz", "highlights", "cover", "expected_mcqs"],
@@ -146,7 +146,7 @@ TEMPLATES = {
             "## Common mistakes",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Put the method to work", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "Study notes to run the plan on", "limit": 3},
@@ -173,7 +173,7 @@ TEMPLATES = {
         "plan": [
             {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
              "title": "Turn the feeling into a plan", "limit": 3},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "The fastest way to feel progress", "limit": 3},
             {"src": "hub:sessions", "eyebrow": "Live session",
              "title": "Ask the doubts live", "limit": 1},
@@ -198,7 +198,7 @@ TEMPLATES = {
              "title": "What you can download here instead", "limit": 1},
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "The same ground, in note form", "limit": 3},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Check what stuck", "limit": 3},
         ],
     },
@@ -220,7 +220,7 @@ TEMPLATES = {
         "plan": [
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "Read what the session taught", "limit": 3},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Practise the same topic", "limit": 3},
             {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
              "title": "Make it part of the week", "limit": 3},
@@ -279,7 +279,7 @@ TEMPLATES = {
             "## What it changes for the next attempt",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Try the same difficulty", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "Close the gaps the paper exposed", "limit": 3},
@@ -304,7 +304,7 @@ TEMPLATES = {
             "## Why these are likely",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Drill the same area now", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "Study the concept first", "limit": 3},
@@ -328,7 +328,7 @@ TEMPLATES = {
             "## What it tells you about the exam",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Attempt the same topic", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Related notes",
              "title": "Revise before you attempt", "limit": 3},
@@ -353,7 +353,7 @@ TEMPLATES = {
             "## What to repeat next week",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Prove it on a set", "limit": 3},
             {"src": "subject", "eyebrow": "Related subject",
              "title": "Keep going in this subject", "limit": 3},
@@ -379,7 +379,7 @@ TEMPLATES = {
         "plan": [
             {"src": "subject", "eyebrow": "Subject hub",
              "title": "Everything for this subject", "limit": 1},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Drill the syllabus", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Study notes",
              "title": "Read the concept first", "limit": 3},
@@ -401,7 +401,7 @@ TEMPLATES = {
             "## Points to remember",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Test this topic now", "limit": 3},
             {"src": "subject", "eyebrow": "Related subject",
              "title": "The subject it belongs to", "limit": 1},
@@ -427,7 +427,7 @@ TEMPLATES = {
             "## Why these answers",
         ],
         "plan": [
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Attempt the set", "limit": 3},
             {"src": "coll:daily-practice", "eyebrow": "Yesterday's practice",
              "title": "Keep the streak going", "limit": 3},
@@ -455,7 +455,7 @@ TEMPLATES = {
              "title": "The method behind it", "limit": 3},
             {"src": "coll:notes", "eyebrow": "Study notes",
              "title": "Study the material they used", "limit": 3},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Start the same drill", "limit": 3},
         ],
     },
@@ -478,7 +478,7 @@ TEMPLATES = {
              "title": "The notes to read alongside it", "limit": 3},
             {"src": "hub:pdfs", "eyebrow": "PDFs",
              "title": "Sheets to practise from", "limit": 1},
-            {"src": "quiz", "eyebrow": "Practice quiz",
+            {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Test what you read", "limit": 3},
             {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
              "title": "Fit reading into the week", "limit": 3},
@@ -512,7 +512,7 @@ _DEFAULT_TEMPLATE = {
 # Collections with no dedicated template fall back to this generic plan, so
 # every published page still earns contextual links.
 GENERIC_PLAN = [
-    {"src": "quiz", "eyebrow": "Practice quiz", "title": "Practise this topic",
+    {"src": "quiz", "eyebrow": "MCQ test", "title": "Practise this topic",
      "limit": 3},
     {"src": "coll:notes", "eyebrow": "Related notes", "title": "Study notes",
      "limit": 3},

@@ -1091,8 +1091,8 @@
 
       // Overall time over → lock answers and submit
       if (S.overallLeft <= 0) {
-        lockAndSubmit(say("⏰ ਸਮਾਂ ਖ਼ਤਮ! ਤੁਹਾਡੇ ਉੱਤਰ ਲੌਕ ਕਰਕੇ ਕੁਇਜ਼ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤਾ ਗਿਆ।",
-          "⏰ Time over! Your answers were locked and the quiz was submitted."));
+        lockAndSubmit(say("⏰ ਸਮਾਂ ਖ਼ਤਮ! ਤੁਹਾਡੇ ਉੱਤਰ ਲੌਕ ਕਰਕੇ ਟੈਸਟ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤਾ ਗਿਆ।",
+          "⏰ Time over! Your answers were locked and the test was submitted."));
       }
 
       // Save once every 5 seconds (autosave)
@@ -1228,10 +1228,10 @@
         <div class="cc-icon" aria-hidden="true">🎉</div>
         <h2 id="ccTitle">${say("ਵਧਾਈਆਂ!", "Congratulations!")}</h2>
         <p class="cc-sub">${result.mode === "daily"
-          ? say("ਤੁਸੀਂ ਅੱਜ ਦਾ ਕੁਇਜ਼ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ।", "You have completed today&#39;s quiz.")
-          : say("ਤੁਸੀਂ ਇਹ ਕੁਇਜ਼ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ।", "You have completed this quiz.")}</p>
+          ? say("ਤੁਸੀਂ ਅੱਜ ਦਾ ਟੈਸਟ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ।", "You have completed today&#39;s test.")
+          : say("ਤੁਸੀਂ ਇਹ ਟੈਸਟ ਪੂਰਾ ਕਰ ਲਿਆ ਹੈ।", "You have completed this test.")}</p>
         <p class="cc-live"><span class="ann-dot" aria-hidden="true"></span> ${say(
-          "ਇਸ ਕੁਇਜ਼ ਬਾਰੇ ਕੋਈ ਸ਼ੰਕਾ? ਹਰ <b>ਐਤਵਾਰ ਰਾਤ 8 ਵਜੇ LIVE</b> ਟੈਲੀਗ੍ਰਾਮ ਉੱਤੇ ਪੁੱਛੋ।",
+          "ਇਸ ਟੈਸਟ ਬਾਰੇ ਕੋਈ ਸ਼ੰਕਾ? ਹਰ <b>ਐਤਵਾਰ ਰਾਤ 8 ਵਜੇ LIVE</b> ਟੈਲੀਗ੍ਰਾਮ ਉੱਤੇ ਪੁੱਛੋ।",
           "Got a doubt from this quiz? Ask me <b>LIVE every Sunday at 8 PM</b> on Telegram.")}</p>
         <p class="cc-lead">${say("ਆਪਣੀ ਤਿਆਰੀ ਜਾਰੀ ਰੱਖੋ", "Continue your preparation with")}</p>
         <ul class="cc-list">
@@ -1333,7 +1333,7 @@
     // The scroll position is stored first and restored after the reload, so
     // restarting never throws the reader back to a different spot.
     document.getElementById("resumeReset")?.addEventListener("click", () => {
-      if (!confirm(say("ਕੁਇਜ਼ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੀਏ? ਇਸ ਦੇ ਸੇਵ ਕੀਤੇ ਉੱਤਰ ਮਿਟ ਜਾਣਗੇ।",
+      if (!confirm(say("ਟੈਸਟ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੀਏ? ਇਸ ਦੇ ਸੇਵ ਕੀਤੇ ਉੱਤਰ ਮਿਟ ਜਾਣਗੇ।",
           "Restart this quiz? Your saved answers for it will be cleared."))) return;
       try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch { /* ignore */ }
       HOA.db.remove("session:" + QUIZ.key);
@@ -1387,7 +1387,7 @@
     ov.innerHTML = `
       <div class="lock-box">
         <div class="lk-icon">📤</div>
-        <h3>${say("ਕੁਇਜ਼ ਜਮ੍ਹਾਂ ਕਰੀਏ?", "Submit quiz?")}</h3>
+        <h3>${say("ਟੈਸਟ ਜਮ੍ਹਾਂ ਕਰੀਏ?", "Submit test?")}</h3>
         <p class="muted mt-1">${say(
           `${attempted()} ਹੱਲ ਕੀਤੇ${un ? `, <b>${un}</b> ਬਾਕੀ` : ""}। ਜਮ੍ਹਾਂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮੁੜ ਵੇਖ ਸਕਦੇ ਹੋ।`,
           `${attempted()} answered${un ? `, <b>${un}</b> not answered` : ""}. You can still review before submitting.`)}
@@ -1440,7 +1440,7 @@
   if (!QUIZ || !QUIZ.questions.length) {
     const hint =
       mode === "daily"
-        ? `The Daily Challenge builds itself from your quiz files. Add questions under <code>questions/</code> to activate it.`
+        ? `The Daily Challenge builds itself from your test files. Add questions under <code>questions/</code> to activate it.`
         : QUIZ && QUIZ.file
           ? `Open <code>${esc(QUIZ.file)}</code> and add questions to its <code>questions</code> array
              (start from <code>templates/topic-template.json</code>) — this page will load it instantly.`
@@ -1489,7 +1489,7 @@
     paintFeedback(!!box && !box.classList.contains("hidden"));
   });
 
-  // A seeded landing page keeps its static h1 (the Punjabi edition's says "ਕੁਇਜ਼").
+  // A seeded landing page keeps its static h1 (the Punjabi edition says "MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ").
   if (!SEED) els.title.textContent = QUIZ.title;
   els.sub.textContent = mode === "daily"
     ? "Daily Challenge"
@@ -1500,8 +1500,8 @@
      in static HTML - never overwrite them with the shared template values. */
   if (!SEED) {
     HOA.seo({
-      title: `${QUIZ.title} Quiz - House of Aspirants`,
-      ogTitle: `${QUIZ.title} Quiz - House of Aspirants`,
+      title: `${QUIZ.title} Test - House of Aspirants`,
+      ogTitle: `${QUIZ.title} Test - House of Aspirants`,
       ogDescription: `${QUIZ.subjectName ? QUIZ.subjectName + " · " : ""}${QUIZ.questions.length} MCQs with instant results & answer review.`,
       description: metaDescLd,
     });
@@ -1525,7 +1525,7 @@
           "@type": "WebPage",
           "@id": `${QUIZ.canonical}#webpage`,
           url: QUIZ.canonical,
-          name: `${QUIZ.title} Quiz - House of Aspirants`,
+          name: `${QUIZ.title} Test - House of Aspirants`,
           description: metaDescLd,
           isPartOf: { "@id": `${siteBase}/#website` },
           publisher: { "@id": `${siteBase}/#organization` },
@@ -1536,7 +1536,7 @@
           "@type": "Quiz",
           "@id": `${QUIZ.canonical}#quiz`,
           url: QUIZ.canonical,
-          name: `${QUIZ.title} Quiz`,
+          name: `${QUIZ.title} Test`,
           description: metaDescLd,
           about: { "@type": "Thing", name: QUIZ.title },
           isPartOf: { "@id": `${QUIZ.canonical}#webpage` },

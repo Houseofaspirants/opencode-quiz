@@ -523,24 +523,24 @@ HUBS = {
         "description": (
             "Subject-wise study notes for Punjab Police, PSSSB and PPSC "
             "aspirants - reading time, difficulty, exam tags, table of contents "
-            "and related quizzes."
+            "and related tests."
         ),
         "keywords": ("Study Notes Punjab, Punjab Police notes, PSSSB study notes, "
                      "PPSC notes, exam notes Punjabi English"),
         "lead": (
             "Every note is written by the House of Aspirants editorial team and "
             "organised the way you actually revise: one subject, one idea, one "
-            "read. Notes link straight into the quiz set that tests them."
+            "read. Notes link straight into the MCQ set that tests them."
         ),
         "answer": (
             "Study notes here are subject-wise pages that carry reading "
             "time, difficulty and exam tags, so you know what you are opening "
-            "before you start. Every note ends with related quizzes, so revising "
+            "before you start. Every note ends with related tests, so revising "
             "a concept and proving you remember it happens in one click."
         ),
         "empty_h3": "No notes published yet",
         "empty_p": ("The first set of notes is being written and reviewed now. "
-                    "Until it lands, the study guides and daily quizzes below are "
+                    "Until it lands, the study guides and daily MCQ tests below are "
                     "ready to use."),
         "empty_cta": ("articles.html", "Browse study guides"),
         "schema_hub": "Study Notes",
@@ -554,7 +554,7 @@ HUBS = {
         "title": "Punjab Current Affairs | House of Aspirants",
         "description": (
             "Current affairs for Punjab exam aspirants - explained in Punjabi "
-            "and English, linked to the quiz set that tests them and to the "
+            "and English, linked to the MCQ set that tests them and to the "
             "monthly magazine issue."
         ),
         "keywords": ("Punjab current affairs, current affairs Punjab Police, "
@@ -565,7 +565,7 @@ HUBS = {
         ),
         "answer": (
             "Current affairs pages explain one development at a time in Punjabi "
-            "and English, then link the quiz set and the monthly magazine issue "
+            "and English, then link the MCQ set and the monthly magazine issue "
             "that cover the same period, so reading, testing and revising the "
             "same event never means hunting for three different pages."
         ),
@@ -586,7 +586,7 @@ HUBS = {
         "title": "Current Affairs Monthly Magazine | House of Aspirants",
         "description": (
             "Monthly current affairs magazine for Punjab exam aspirants - cover, "
-            "PDF download, online reading, highlights, expected MCQs and a quiz "
+            "PDF download, online reading, highlights, expected MCQs and a test "
             "for every issue."
         ),
         "keywords": ("current affairs magazine PDF, monthly current affairs Punjab, "
@@ -594,18 +594,18 @@ HUBS = {
         "lead": (
             "One issue per month, built from the events that matter to Punjab "
             "exams: a cover, a downloadable PDF, the highlights worth revising "
-            "and the quiz that turns reading into marks."
+            "and the test that turns reading into marks."
         ),
         "answer": (
             "Each monthly issue ships a cover, a PDF download, an online reading "
-            "version, the month's important highlights and its own quiz, so one "
+            "version, the month's important highlights and its own test, so one "
             "issue covers reading, revision and recall. The archive below lists "
             "every issue that has actually been published - nothing is previewed "
             "before it exists."
         ),
         "empty_h3": "No issue published yet",
         "empty_p": ("The first monthly issue is being assembled from this month's "
-                    "current affairs sets. The current affairs quizzes are already "
+                    "current affairs sets. The current affairs tests are already "
                     "live if you want to start there."),
         "empty_cta": ("subject-current-affairs.html", "Practise current affairs"),
         "schema_hub": "Monthly Magazine",
@@ -838,9 +838,9 @@ HUBS = {
         "empty_h3": "No expected MCQ set published yet",
         "empty_p": ("Sets are drafted from the syllabus and the pattern of "
                     "each exam, then reviewed before publication. Until a set "
-                    "clears review, the daily quiz and the subject quizzes "
+                    "clears review, the daily MCQ test and the subject MCQ tests "
                     "below are live and tested."),
-        "empty_cta": ("quiz.html?mode=daily", "Open the daily quiz"),
+        "empty_cta": ("quiz.html?mode=daily", "Open the daily MCQ test"),
         "schema_hub": "Expected MCQs",
     },
     "previous-year-questions": {
@@ -872,7 +872,7 @@ HUBS = {
         "empty_h3": "No previous year paper published yet",
         "empty_p": ("Papers are added only when the official PDF exists to "
                     "link, with the exam and year named. Until then the topic "
-                    "quizzes below already practise the same syllabus."),
+                    "tests below already practise the same syllabus."),
         "empty_cta": ("punjab-exams.html", "See all Punjab exam guides"),
         "schema_hub": "Previous Year Questions",
     },
@@ -903,9 +903,9 @@ HUBS = {
         ),
         "empty_h3": "No PDF published yet",
         "empty_p": ("PDF sheets are being typeset from the notes and question "
-                    "sets. Until they land, every quiz works offline once you "
+                    "sets. Until they land, every test works offline once you "
                     "have visited the site."),
-        "empty_cta": ("quiz.html?mode=daily", "Open the daily quiz"),
+        "empty_cta": ("quiz.html?mode=daily", "Open the daily MCQ test"),
         "schema_hub": "PDFs",
     },
     # ---- Phase 4 collections -----------------------------------------------
@@ -935,7 +935,7 @@ HUBS = {
             "Personal notes here are short write-ups of a method that was "
             "really tried - a timetable, a revision loop, an error that cost "
             "marks - with the result described plainly. Each one links into "
-            "the subject and the quiz it came from, so you can copy the habit "
+            "the subject and the test it came from, so you can copy the habit "
             "and test it the same day."
         ),
         "empty_h3": "No personal note published yet",
@@ -962,20 +962,20 @@ HUBS = {
                      "PSSSB subject preparation, PPSC subject guide"),
         "lead": (
             "One guide per subject: what the syllabus asks for, the order that "
-            "actually works, the books and notes that cover it, and the quizzes "
+            "actually works, the books and notes that cover it, and the tests "
             "on this portal that prove you have learned it."
         ),
         "answer": (
             "A subject guide is a single page that maps one subject from the "
             "syllabus through to practice - scope, study order, common traps "
             "and the exact sets to attempt afterwards. It links into the "
-            "subject hub, the study notes and the quizzes, so one page becomes "
+            "subject hub, the study notes and the tests, so one page becomes "
             "the starting point for a whole subject."
         ),
         "empty_h3": "No subject guide published yet",
         "empty_p": ("Subject guides are being written one subject at a time so "
                     "each one covers the full syllabus rather than a slice of "
-                    "it. The subject hub and the daily quiz are ready now."),
+                    "it. The subject hub and the daily MCQ test are ready now."),
         "empty_cta": ("subject-gk.html", "Open a subject hub"),
         "schema_hub": "Subject Guides",
     },
@@ -1002,7 +1002,7 @@ HUBS = {
             "Topic guides sit between a study note and a subject guide - one "
             "chapter, fully explained, with the exam pattern for that chapter "
             "and the practice set attached to it. Each guide links to its "
-            "subject hub, the related notes and the quiz that tests it."
+            "subject hub, the related notes and the MCQ set for it."
         ),
         "empty_h3": "No topic guide published yet",
         "empty_p": ("Topic guides are being built out from the notes that are "
@@ -1034,14 +1034,14 @@ HUBS = {
         "answer": (
             "Every daily practice page records the set attempted that day with "
             "the reasoning behind each answer and a short revision list at the "
-            "end. It links straight to the quiz it came from, the notes behind "
+            "end. It links straight to the test it came from, the notes behind "
             "it and yesterday's set, so the streak stays intact."
         ),
         "empty_h3": "No daily practice set published yet",
-        "empty_p": ("Practice pages are published alongside the quiz, one set "
-                    "at a time. The daily quiz itself runs every day and keeps "
+        "empty_p": ("Practice pages are published alongside the test, one set "
+                    "at a time. The daily MCQ test itself runs every day and keeps "
                     "your streak, so start there."),
-        "empty_cta": ("quiz.html?mode=daily", "Open the daily quiz"),
+        "empty_cta": ("quiz.html?mode=daily", "Open the daily MCQ test"),
         "schema_hub": "Daily Practice",
     },
     "success-stories": {
@@ -1101,7 +1101,7 @@ HUBS = {
         "answer": (
             "A recommendation names the book and the subject it serves, says "
             "who will get value from it and who should pass, and maps its "
-            "chapters onto the notes and quizzes on this portal so you "
+            "chapters onto the notes and tests on this portal so you "
             "never buy twice."
         ),
         "empty_h3": "No book recommended yet",
@@ -1501,7 +1501,7 @@ def validate_meta(coll, slug, meta, where, required=None):
     if meta.get("pdf") and not (ROOT / str(meta["pdf"])).exists():
         err(f"{where}: pdf file not found at {meta['pdf']!r}")
     if meta.get("quiz") and not (ROOT / str(meta["quiz"])).exists():
-        err(f"{where}: quiz file not found at {meta['quiz']!r}")
+        err(f"{where}: test file not found at {meta['quiz']!r}")
     if meta.get("coverImage") and not meta.get("cover"):
         meta["cover"] = meta["coverImage"]     # coverImage is the friendly alias
     if meta.get("cover") and not (ROOT / str(meta["cover"])).exists():
@@ -3923,7 +3923,7 @@ def content_chain(record, quizzes):
     """
     steps = [(record["title"], record["file"], "current")]
     if record.get("quiz"):
-        steps.append(("The quiz that tests this", str(record["quiz"]), "link"))
+        steps.append(("The MCQ set for this", str(record["quiz"]), "link"))
     elif quizzes:
         steps.append((quizzes[0]["title"], quizzes[0]["href"], "link"))
     # Previous year papers and expected MCQs: linked the moment verified data
@@ -4010,7 +4010,7 @@ EXPLORE_COMMON = [
 EXPLORE_BY_COLL = {
     "notes": [
         ("articles.html", "Pillar guides", "Four long-form study guides"),
-        ("subject-gk.html", "Subject hub", "Punjab GK notes and quizzes"),
+        ("subject-gk.html", "Subject hub", "Punjab GK notes and tests"),
         ("current-affairs.html", "Current affairs", "This month, explained"),
     ],
     "current-affairs": [
@@ -4104,7 +4104,7 @@ EXPLORE_BY_COLL = {
         ("current-affairs.html", "Current affairs", "The topic in the news"),
     ],
     "daily-practice": [
-        ("quiz.html?mode=daily", "Daily quiz", "A fresh set every day"),
+        ("quiz.html?mode=daily", "Daily test", "A fresh set every day"),
         ("study-notes.html", "Study notes", "Read what you got wrong"),
         ("progress.html", "Progress", "Your streak and accuracy"),
     ],
@@ -4161,14 +4161,14 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
         if own:
             # The document names the set that tests it: that is the practice
             # link, not an unrelated set that happens to share a subject.
-            cards.append({"href": own, "eyebrow": "Practice quiz",
+            cards.append({"href": own, "eyebrow": "MCQ test",
                           "title": "The set that tests this", "sub": "",
-                          "meta": "Start the quiz →"})
+                          "meta": "Start the test →"})
             keep(own, "practice-quiz")
         for q in quizzes[:max(0, limit - len(cards))]:
             cards.append({"href": q["href"], "eyebrow": q["subject"] or "Practice",
                           "title": q["title"], "sub": "",
-                          "meta": "Start the quiz →"})
+                          "meta": "Start the test →"})
             keep(q["href"], "practice-quiz")
         if not cards:
             # No set matches this subject yet: the three practice routes that
@@ -4179,7 +4179,7 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
                 ("mock.html", "Full paper", "Take a mock test"),
             ):
                 cards.append({"href": href, "eyebrow": eyebrow, "title": title,
-                              "sub": "", "meta": "Start the quiz →"})
+                              "sub": "", "meta": "Start the test →"})
                 keep(href, "practice-quiz")
 
     elif src == "subject" or src.startswith("subject:"):
@@ -4189,7 +4189,7 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
             name = subject_name(ctx["index"], sid)
             href = hub_href(sid)
             cards.append({"href": href, "eyebrow": "Subject hub", "title": name,
-                          "sub": "Notes, quizzes and topics for this subject",
+                          "sub": "Notes, tests and topics for this subject",
                           "meta": "Open the subject →"})
             keep(href, "subject-hub")
 
@@ -5906,7 +5906,7 @@ PA_UI_FRAGMENTS = [
     (">Practise this topic</h3>", ">ਇਸ ਵਿਸ਼ੇ ਦਾ ਅਭਿਆਸ ਕਰੋ</h3>"),
     ('<span class="eyebrow">Daily</span>', '<span class="eyebrow">ਰੋਜ਼ਾਨਾ</span>'),
     ("<h3>Today&#x27;s Daily Challenge</h3>", "<h3>ਅੱਜ ਦੀ ਡੇਲੀ ਚੁਣੌਤੀ</h3>"),
-    ("Start the quiz →", "ਕਵਿਜ਼ ਸ਼ੁਰੂ ਕਰੋ →"),
+    ("Start the test →", "ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ →"),
     ('<span class="eyebrow">All subjects</span>', '<span class="eyebrow">ਸਾਰੇ ਵਿਸ਼ੇ</span>'),
     ("<h3>Pick a subject to drill</h3>", "<h3>ਅਭਿਆਸ ਲਈ ਵਿਸ਼ਾ ਚੁਣੋ</h3>"),
     ('<span class="eyebrow">Full paper</span>', '<span class="eyebrow">ਪੂਰਾ ਪੇਪਰ</span>'),
@@ -7899,7 +7899,7 @@ def home_engine_html(records, popularity, quiz_titles):
             else path + ".html"
         cards.append(
             f'<a class="card card-pad reveal" href="{esc(href)}">'
-            f'<span class="eyebrow">Trending quiz · {views} attempts</span>'
+            f'<span class="eyebrow">Trending MCQ test · {views} attempts</span>'
             f'<h3>{esc(quiz_titles[path])}</h3>'
             f'<p class="ilink">Attempt the set →</p></a>')
 
@@ -8250,7 +8250,7 @@ def archive_index_html(kind, slug, label, records, index):
         title = f"{label[:52].rstrip()} | HOA"
     desc = fit_description(
         f"Every document {noun} {label} on House of Aspirants - study notes, "
-        f"current affairs, magazine issues, quiz sets and preparation guides "
+        f"current affairs, magazine issues, MCQ sets and preparation guides "
         f"for Punjab competitive exams, newest first.")
     facets = filter_facets(records, index)
     cards = "".join(doc_card(r, NAV_ENTRY.get(r["collection"],
@@ -8292,7 +8292,7 @@ def search_page_html():
     title = "Search | House of Aspirants"
     desc = fit_description(
         "Search every study note, current affairs article, magazine issue, "
-        "strategy, quiz set and guide on House of Aspirants - by title, "
+        "strategy, MCQ set and guide on House of Aspirants - by title, "
         "subject, exam tag, keyword, category or author.")
     body = """    <section class="section" style="padding-top:0">
       <div class="container">

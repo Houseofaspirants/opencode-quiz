@@ -128,7 +128,7 @@
         relatedSubjects(index, cur.subjectId).map((s) =>
           `<li><a class="ilink" href="${esc(HOA.hubHref(s))}">${esc(s.icon)} ${esc(s.name)}</a></li>`)));
 
-      cards.push(card("Keep practising", "Related quizzes",
+      cards.push(card("Keep practising", "Related tests",
         relatedQuizzes(index, cur).slice(0, 6).map((q) =>
           `<li><a class="ilink" href="${q.href}">${esc(q.icon)} ${esc(q.name)}</a>
              <span class="text-sm"> · ${esc(q.subjectName)}${q.count ? ` · ${q.count} Q` : ""}</span></li>`)));

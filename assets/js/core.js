@@ -1840,13 +1840,13 @@ const HOA = (() => {
     const p = progress.get();
     const acc = p.answered ? Math.round((p.correct / p.answered) * 100) : 0;
     return [
-      { id: "first",  icon: "🎯", name: "First Step",   desc: "Complete 1 quiz",        got: p.quizzes >= 1 },
-      { id: "ten",    icon: "🔟", name: "Warm Up",      desc: "Complete 10 quizzes",     got: p.quizzes >= 10 },
-      { id: "fifty",  icon: "🚀", name: "Relentless",   desc: "Complete 50 quizzes",     got: p.quizzes >= 50 },
+      { id: "first",  icon: "🎯", name: "First Step",   desc: "Complete 1 test",        got: p.quizzes >= 1 },
+      { id: "ten",    icon: "🔟", name: "Warm Up",      desc: "Complete 10 tests",     got: p.quizzes >= 10 },
+      { id: "fifty",  icon: "🚀", name: "Relentless",   desc: "Complete 50 tests",     got: p.quizzes >= 50 },
       { id: "streak3",icon: "🔥", name: "On Fire",      desc: "3 day streak",            got: progress.streak() >= 3 },
       { id: "streak7",icon: "⚡", name: "Unstoppable",  desc: "7 day streak",            got: progress.streak() >= 7 },
       { id: "acc80",  icon: "🏆", name: "Sharpshooter", desc: "80% lifetime accuracy",   got: acc >= 80 },
-      { id: "best90", icon: "🌟", name: "High Roller",  desc: "Score 90%+ in a quiz",    got: p.best >= 90 },
+      { id: "best90", icon: "🌟", name: "High Roller",  desc: "Score 90%+ in a test",    got: p.best >= 90 },
       { id: "time5h", icon: "⏱️", name: "Marathon",     desc: "5 hours of practice",     got: p.studySeconds >= 5 * 3600 },
     ];
   }
@@ -2504,10 +2504,10 @@ const HOA = (() => {
     const pa = getLang() === "pa";
     const T = pa
       ? { ask: "ਤੁਸੀਂ ਕਿਹੜੇ exam ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਹੋ?", hint: "ਇੱਕ ਚੁਣੋ, ਫਿਰ ਇਹ ਪੰਨਾ ਸਿੱਧਾ ਤੁਹਾਡੇ exam ਦੀ ਤਿਆਰੀ ਵਿਖਾਵੇਗਾ।",
-          mine: "ਤੁਹਾਡਾ exam", syl: "ਸਿਲੇਬਸ ਅਤੇ ਪੈਟਰਨ", pyq: "ਪਿਛਲੇ ਪੇਪਰ", quiz: "ਪ੍ਰੈਕਟਿਸ ਕੁਇਜ਼ ਅਤੇ ਨੋਟਸ",
+          mine: "ਤੁਹਾਡਾ exam", syl: "ਸਿਲੇਬਸ ਅਤੇ ਪੈਟਰਨ", pyq: "ਪਿਛਲੇ ਪੇਪਰ", quiz: "ਪ੍ਰੈਕਟਿਸ ਟੈਸਟ ਅਤੇ ਨੋਟਸ",
           change: "ਬਦਲੋ", other: "ਹੋਰ exams →", set: "⭐ ਇਸਨੂੰ ਮੇਰਾ exam ਬਣਾਓ", isSet: "✓ ਇਹ ਤੁਹਾਡਾ exam ਹੈ" }
       : { ask: "Which exam are you preparing for?", hint: "Pick one and this page opens on your exam's preparation every time.",
-          mine: "Your exam", syl: "Syllabus & pattern", pyq: "Previous papers", quiz: "Practice quizzes & notes",
+          mine: "Your exam", syl: "Syllabus & pattern", pyq: "Previous papers", quiz: "Practice tests & notes",
           change: "Change", other: "Other exams →", set: "⭐ Make this my exam", isSet: "✓ This is your exam" };
 
     const choose = (id) => {
@@ -2771,7 +2771,7 @@ const HOA = (() => {
       .join(" · ");
     return (
       `<span class="badge badge-lang" ` +
-      `title="Published in ${title} — switch inside the quiz">` +
+      `title="Published in ${title} — switch inside the test">` +
       `${short}</span>`
     );
   }

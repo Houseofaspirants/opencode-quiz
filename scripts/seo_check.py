@@ -132,8 +132,8 @@ LANDING_MANIFEST = ROOT / "data" / "landing-manifest.json"
 # prints them so the gate can compare the report row against the shipped HTML.
 PAIR_LABEL = {
     ("subject", "topic"): "Subject → Topic",
-    ("topic", "quiz"): "Topic → Quiz",
-    ("quiz", "subject"): "Quiz → Subject",
+    ("topic", "quiz"): "Topic → Test",
+    ("quiz", "subject"): "Test → Subject",
     ("exam", "subject"): "Exam → Subject",
     ("exam", "topic"): "Exam → Topic",
 }
@@ -1890,7 +1890,7 @@ if landing_pages:
         sid = r.get("entity", "")
         for frag, label in (
             ("<h2>Related subjects</h2>", "Related Subjects section"),
-            ("<h2>Related quizzes</h2>", "Related Quizzes section"),
+            ("<h2>Related tests</h2>", "Related Tests section"),
             (r"Exams that lean on ", "Related Exams section"),
             ("<h2>All about ", "intro section"),
         ):
@@ -2002,8 +2002,8 @@ if landing_pages:
             ("wa.me", "WhatsApp share"),
             ("twitter.com/intent", "X/Twitter share"),
             ("data-copy-url", "copy-link share"),
-            ("<h2>Previous and next quizzes</h2>", "Previous/Next Quiz nav"),
-            ("<h2>Related quizzes</h2>", "Related Quiz section"),
+            ("<h2>Previous and next tests</h2>", "Previous/Next Test nav"),
+            ("<h2>Related tests</h2>", "Related Test section"),
             ("<h2>About the ", "About this quiz section"),
         ):
             if frag not in h:

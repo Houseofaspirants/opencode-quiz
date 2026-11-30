@@ -84,7 +84,7 @@
             <p>${esc(s.description || "Topic-wise MCQ practice.")}</p>
             <div class="subject-meta">
               <span class="badge">${s.topics.length} topic${s.topics.length === 1 ? "" : "s"}</span>
-              <span class="badge ${live.length ? "badge-success" : "badge-muted"}">${live.length} quiz${live.length === 1 ? "" : "zes"}</span>
+              <span class="badge ${live.length ? "badge-success" : "badge-muted"}">${live.length} test${live.length === 1 ? "" : "s"}</span>
               <span class="badge badge-muted">${qCount} Q</span>
             </div>
           </a>`;
@@ -114,8 +114,8 @@
     live.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
 
     if (!live.length) {
-      latestWrap.innerHTML = emptyBox("🚧", "No quizzes published yet.",
-        `The quiz engine is ready. Add your first JSON file, e.g. <code>questions/gk/polity/your-topic.json</code>, and the card will appear here instantly.`);
+      latestWrap.innerHTML = emptyBox("🚧", "No tests published yet.",
+        `The test engine is ready. Add your first JSON file, e.g. <code>questions/gk/polity/your-topic.json</code>, and the card will appear here instantly.`);
     } else {
       latestWrap.innerHTML = live
         .slice(0, 8)
@@ -197,7 +197,7 @@
         eyebrow: "Continue learning",
         title: subject ? subject.name : last,
         sub: prog.quizzes
-          ? `${prog.quizzes} quiz${prog.quizzes === 1 ? "" : "zes"} attempted in this subject.`
+          ? `${prog.quizzes} test${prog.quizzes === 1 ? "" : "s"} attempted in this subject.`
           : "Pick up where you left off.",
         meta: "Resume →",
       }));

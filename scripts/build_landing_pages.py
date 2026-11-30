@@ -975,7 +975,8 @@ def build_subject(s):
     authored = copy_subjects.get(sid, {})
     cfg_desc = s.get("description", "").strip()
 
-    title = fit_title(f"{name} MCQs: Chapter Wise Quiz for Punjab Exams",
+    title = fit_title(first_fit(f"{name} MCQs Chapter Wise with Answers | Punjab Exams",
+                                f"{name} MCQs Chapter Wise for Punjab Exams"),
                       f"{name} MCQs for Punjab Exams")
     if n_topics:
         description = fit_desc(
@@ -985,8 +986,8 @@ def build_subject(s):
     else:
         description = fit_desc(
             f"{name} MCQs for Punjab Police, PSSSB and PPSC practice - "
-            f"daily quizzes, instant answers, full explanations and accuracy tracking.")
-    kw = keywords(f"{name} MCQs", f"{name} quiz", f"{name} questions",
+            f"daily MCQ tests, instant answers, full explanations and accuracy tracking.")
+    kw = keywords(f"{name} MCQs", f"{name} test", f"{name} questions",
                   "Punjab Police MCQ", "Online MCQ test", cfg_desc)
     h1 = f"{name} MCQs for Punjab Exams"
     lead = (f"{cfg_desc.rstrip('.')} - organised into short, untimed sets you can "
@@ -1006,7 +1007,7 @@ def build_subject(s):
         f"with four options and a written explanation, so a wrong answer teaches the next "
         f"attempt instead of only scoring it.")
     intro.append(
-        f"Work it in three moves: open the daily quiz ({SITE_DAILY} questions) to find the "
+        f"Work it in three moves: open the daily MCQ test ({SITE_DAILY} questions) to find the "
         f"lane that is costing you marks, run a topic set when you want depth, and keep a "
         f"full mock test for the weekend. A set is cleared at {SITE_PASS}% accuracy, and "
         f"your subject-wise accuracy is tracked on the progress page.")
@@ -1024,10 +1025,10 @@ def build_subject(s):
     # ---- facts ---------------------------------------------------------------
     if cats:
         facts = facts_grid([("Categories", str(len(cats))), ("Topic sets", str(n_topics)),
-                            ("Questions", str(q_total)), ("Live quizzes", str(n_live))])
+                            ("Questions", str(q_total)), ("Live MCQ sets", str(n_live))])
     else:
         facts = facts_grid([("Topic sets", str(n_topics)), ("Questions", str(q_total)),
-                            ("Live quizzes", str(n_live)), ("Study guides", str(len(guides)))])
+                            ("Live MCQ sets", str(n_live)), ("Study guides", str(len(guides)))])
 
     # ---- sections ------------------------------------------------------------
     body = []
@@ -1050,9 +1051,9 @@ def build_subject(s):
                 f"{t.get('count', 0)} MCQs" + ("" if t.get("available") else " - being written"))
                for _, t in topics], 3) if topics else
            note_box(f"{name} topic sets are being published",
-                    "The first topic quizzes for this subject are still being written. "
-                    "Meanwhile the daily quiz and the mock test keep the subject covered.",
-                    [("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
+                    "The first topic MCQ tests for this subject are still being written. "
+                    "Meanwhile the daily MCQ test and the mock test keep the subject covered.",
+                    [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
                      ("Open the subject view", f"subject.html?subject={sid}")]))))
 
     # Subject -> Chapter: the derived chapters of a flat subject (quant,
@@ -1092,13 +1093,13 @@ def build_subject(s):
                      for sub, _c, t in all_quizzes() if sub["id"] != sid][:3]
     quiz_items = own_quizzes or other_quizzes
     quiz_section = card_section(
-        "Practice", f"Related quizzes",
-        ("Every published quiz in this subject, ready to start." if own_quizzes
-         else "No topic quiz in this subject yet - these are the sets live on the portal right now."),
+        "Practice", f"Related tests",
+        ("Every published test in this subject, ready to start." if own_quizzes
+         else "No topic MCQ test in this subject yet - these are the sets live on the portal right now."),
         quiz_items,
-        empty_note=note_box("Try the daily quiz instead",
+        empty_note=note_box("Try the daily MCQ test instead",
                             f"{SITE_DAILY} fresh questions every day, mixed from every subject.",
-                            [("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]))
+                            [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]))
     if quiz_section:
         body.append(quiz_section)
     for _t, _b, href, _m in quiz_items:
@@ -1145,7 +1146,7 @@ def build_subject(s):
     if guides:
         body.append(card_section(
             "Read next", "Study guides for this subject",
-            "Long-form study guides that pair with the quizzes above.",
+            "Long-form study guides that pair with the tests above.",
             guide_cards(guides), cols=3))
 
     body.append(section_wrap(cta_card(
@@ -1153,7 +1154,7 @@ def build_subject(s):
         f"Open the live subject view for the full topic grid, or jump straight into "
         f"today's mixed set.",
         [(f"Open {name} view", f"subject.html?subject={sid}"),
-         ("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
+         ("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html"),
          ("Track progress", "progress.html")]), pad_top=False))
 
     # ---- FAQ -----------------------------------------------------------------
@@ -1163,7 +1164,7 @@ def build_subject(s):
                f"time before you start, and new sets are added as they are verified.")
     else:
         q1a = (f"Topic sets for {name} are still being written. Until the first one lands, "
-               f"the daily quiz and the full mock test keep the subject covered - both pull "
+               f"the daily MCQ test and the full mock test keep the subject covered - both pull "
                f"from every subject on the portal.")
     if ex_list:
         names = ", ".join(e["name"] for e in ex_list[:4])
@@ -1179,13 +1180,13 @@ def build_subject(s):
         if n_topics else (f"Question sets are untimed. Once a "
                            f"set publishes for {name} its length and estimated time appear "
                            f"here before you start.")
-    q4a = ("No. You can open any quiz and answer questions immediately. A Google sign-in is "
+    q4a = ("No. You can open any test and answer questions immediately. A Google sign-in is "
            "optional and is only needed to save scores, bookmarks, streaks and progress "
            "across devices.")
     faqs = [
         (f"How many {name} questions are in this library?", q1a),
         (f"Which exams test {name}?", q2a),
-        (f"How long does a {name} quiz take?", q3a),
+        (f"How long does a {name} test take?", q3a),
         ("Do I need an account to practise?", q4a),
     ]
 
@@ -1241,11 +1242,11 @@ def build_category(s, c):
         f"with instant answers, explanations and exam-relevant practice.") if topics else \
         fit_desc(f"{name} MCQs inside {s['name']} - topic sets publish as they are "
                  f"verified, with instant answers, explanations and exam-relevant practice.")
-    kw = keywords(f"{name} MCQs", f"{name} questions", f"{s['name']} quiz",
+    kw = keywords(f"{name} MCQs", f"{name} questions", f"{s['name']} test",
                   "Punjab Police MCQ", "Online MCQ test")
     h1 = f"{name} MCQs for Punjab Exams"
     lead = (f"A focused lane inside {s['name']} - one folder, one set of facts, "
-            f"and a short quiz to prove you know them.")
+            f"and a short test to prove you know them.")
     answer = authored.get("answer") or (
         f"{name} is a lane inside {s['name']}. Practise it here as short untimed MCQ sets with "
         f"four options, an instant result and a full explanation after every question.")
@@ -1295,7 +1296,7 @@ def build_category(s, c):
         + "\n" + intro_html))
     body.append(section_wrap(
         section_head("Structure", f"Topics in {name}",
-                     "Each topic opens its own landing page, then the quiz itself.")
+                     "Each topic opens its own landing page, then the test itself.")
         + "\n" + (card_grid([(t["name"], "", topic_file(sid, t["id"]),
                               f"{t.get('count', 0)} MCQs" + ("" if t.get("available")
                                                              else " - being written"))
@@ -1304,7 +1305,7 @@ def build_category(s, c):
                             "No topic file lives in this folder yet. Add one and the build "
                             "detects it automatically - nothing else to touch.",
                             [("Back to " + s["name"], subject_file(sid)),
-                             ("Daily Quiz", "quiz.html?mode=daily")]))))
+                             ("Daily MCQs", "quiz.html?mode=daily")]))))
     for t in topics:
         link_record(filename, "category", topic_file(sid, t["id"]), "topic", t["name"])
 
@@ -1313,12 +1314,12 @@ def build_category(s, c):
     other = [(t["name"], f"From {sub['name']}", quiz_file(sub["id"], t["id"]),
               f"{t.get('count',0)} MCQs") for sub, _c, t in all_quizzes()][:3]
     qs = own_quizzes or other
-    body.append(card_section("Practice", f"Related quizzes - {name}",
+    body.append(card_section("Practice", f"Related tests - {name}",
                              "Start with the sets inside this lane, then the rest of the portal.",
                              qs,
                              empty_note=note_box("Nothing live in this lane yet",
-                                                 "The daily quiz still mixes in this subject.",
-                                                 [("Daily Quiz", "quiz.html?mode=daily"),
+                                                 "The daily MCQ test still mixes in this subject.",
+                                                 [("Daily MCQs", "quiz.html?mode=daily"),
                                                   ("Open " + s["name"], subject_file(sid))])))
     for _t, _b, href, _m in qs:
         link_record(filename, "category", href, "quiz", _t)
@@ -1361,7 +1362,7 @@ def build_category(s, c):
         "Start practising", f"Practise {name} now",
         "Open the live subject view with this lane pre-selected, or take today's mixed set.",
         [(f"Open {s['name']} view", f"subject.html?subject={sid}&category={cid}"),
-         ("Parent subject", subject_file(sid)), ("Daily Quiz", "quiz.html?mode=daily")]
+         ("Parent subject", subject_file(sid)), ("Daily MCQs", "quiz.html?mode=daily")]
         + ([("ਪੰਜਾਬੀ ਵਿੱਚ (Punjabi)", category_pa_file(sid, cid))]
            if category_pa_topics(c) else [])),
         pad_top=False))
@@ -1451,7 +1452,7 @@ def build_topic(s, c, t):
     description = fit_desc(
         f"{name} ({s['name']}) - why it is asked, what to expect, and "
         f"{count} MCQs with instant answers and full explanations.")
-    kw = keywords(name, f"{name} MCQs", f"{s['name']} quiz",
+    kw = keywords(name, f"{name} MCQs", f"{s['name']} test",
                   f"{cat_name} MCQs" if cat_name else "", "Punjab exam MCQs")
     h1 = f"{name} - Topic Guide and MCQs"
     lead = (f"Part of {s['name']}" + (f" > {cat_name}" if cat_name else "")
@@ -1525,7 +1526,7 @@ def build_topic(s, c, t):
         + "\n" + cta_card("Daily habit", "Keep the Expected MCQs habit running",
                           f"{SITE_DAILY} fresh mixed questions a day, plus the current-affairs "
                           f"sets examiners keep reusing.",
-                          [("Daily Quiz", "quiz.html?mode=daily"),
+                          [("Daily MCQs", "quiz.html?mode=daily"),
                            ("Expected MCQs", "expected-mcqs.html")]),
         pad_top=False))
 
@@ -1538,9 +1539,9 @@ def build_topic(s, c, t):
             "questions stop being recall and start being easy marks.")])
         + "\n" + note_box("Where the previous-year sets live",
                           "Real past papers are collected on the Previous Year Questions "
-                          "page; the daily mixed quiz keeps the same topics in rotation.",
+                          "page; the daily mixed MCQ test keeps the same topics in rotation.",
                           [("Previous Year Questions", "previous-year-questions.html"),
-                           ("Daily Quiz", "quiz.html?mode=daily")]),
+                           ("Daily MCQs", "quiz.html?mode=daily")]),
         pad_top=False))
 
     if topic_rel:
@@ -1555,20 +1556,20 @@ def build_topic(s, c, t):
         rel_items,
         empty_note=note_box("More topics are on the way",
                             "This is the first topic set published on the portal. The daily "
-                            "quiz keeps the rest of the syllabus covered meanwhile.",
-                            [("Daily Quiz", "quiz.html?mode=daily"),
+                            "test keeps the rest of the syllabus covered meanwhile.",
+                            [("Daily MCQs", "quiz.html?mode=daily"),
                              ("Open " + s["name"], subject_file(sid))])))
     for _n, _b, href, _m in rel_items:
         link_record(filename, "topic", href, "topic", _n)
 
     body.append(section_wrap(cta_card(
-        "Start practising", f"Take the {name} quiz",
+        "Start practising", f"Take the {name} test",
         f"{count} questions, about {est}, instant scoring and a full review at the end.",
-        [(f"Start {name} quiz", quiz_file(sid, tid)),
+        [(f"Start {name} test", quiz_file(sid, tid)),
          (f"{s['name']} page", subject_file(sid)),
-         ("Daily Quiz", "quiz.html?mode=daily"),
+         ("Daily MCQs", "quiz.html?mode=daily"),
          ("Mock Tests", "mock.html")]), pad_top=False))
-    link_record(filename, "topic", quiz_file(sid, tid), "quiz", f"Start {name} quiz")
+    link_record(filename, "topic", quiz_file(sid, tid), "quiz", f"Start {name} test")
     link_record(filename, "topic", subject_file(sid), "subject", s["name"])
 
     if count:
@@ -1576,16 +1577,16 @@ def build_topic(s, c, t):
                f"The set clears at {SITE_PASS}% and you can retake it as often as you like.")
     else:
         q1a = (f"The first file for this topic has not been added yet. The build scans the "
-               f"questions folder on every deploy, so the set appears here - and in the quiz "
+               f"questions folder on every deploy, so the set appears here - and in the test "
                f"below - as soon as it is published.")
     q2a = (f"The set answers that: each question carries four options and a full explanation, "
            f"so you learn the wording an examiner uses, not just the fact behind it.")
-    q3a = (f"Open the quiz page above, or start from the {s['name']} subject page if you want "
+    q3a = (f"Open the test page above, or start from the {s['name']} subject page if you want "
            f"to drill neighbouring lanes in the same sitting.")
     q4a = (f"Scores, bookmarks and streaks need the optional Google sign-in. Opening the set "
            f"and answering questions does not.")
     faqs = [
-        (f"How long is the {name} quiz?", q1a),
+        (f"How long is the {name} test?", q1a),
         (f"What kind of questions does {name} ask?", q2a),
         (f"Where else can I practise {s['name']}?", q3a),
         ("Do my scores save?", q4a),
@@ -1806,7 +1807,7 @@ def build_topic_pa(s, c, t):
     lead = (f"{subj_pa} ਦੇ {count} ਸਵਾਲ ਪੰਜਾਬੀ ਵਿੱਚ। ਹਰ ਸਵਾਲ ਹੇਠਾਂ \"ਉੱਤਰ ਵੇਖੋ\" "
             f"ਦਬਾ ਕੇ ਸਹੀ ਉੱਤਰ ਅਤੇ ਵਿਆਖਿਆ ਪੜ੍ਹੋ।")
     answer = (f"ਇਸ ਸੈੱਟ ਵਿੱਚ {count} ਸਵਾਲ ਹਨ, ਲਗਭਗ {mins} ਦਾ ਅਭਿਆਸ। ਪਹਿਲਾਂ ਇੱਥੇ "
-              f"ਸਵਾਲ ਪੜ੍ਹ ਕੇ ਆਪ ਉੱਤਰ ਸੋਚੋ, ਫਿਰ ਟਾਈਮਡ ਕੁਇਜ਼ ਵਿੱਚ ਆਪਣਾ ਸਕੋਰ ਵੇਖੋ।")
+              f"ਸਵਾਲ ਪੜ੍ਹ ਕੇ ਆਪ ਉੱਤਰ ਸੋਚੋ, ਫਿਰ ਟਾਈਮਡ ਟੈਸਟ ਵਿੱਚ ਆਪਣਾ ਸਕੋਰ ਵੇਖੋ।")
     intro = [
         f"ਇਹ ਸਵਾਲ ਪੰਜਾਬ ਦੀਆਂ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਦੇ ਪੈਟਰਨ ਉੱਤੇ ਬਣਾਏ ਗਏ ਹਨ: ਚਾਰ ਵਿਕਲਪ, "
         f"ਇੱਕ ਸਹੀ ਉੱਤਰ ਅਤੇ ਹਰ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ। ਇਹੀ ਸੈੱਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਮੌਜੂਦ ਹੈ।",
@@ -1847,24 +1848,24 @@ def build_topic_pa(s, c, t):
             link_record(filename, "topic-pa", href, "topic-pa", _n)
 
     body.append(section_wrap(cta_card(
-        "ਟਾਈਮਡ ਅਭਿਆਸ", "ਹੁਣ ਘੜੀ ਨਾਲ ਕੁਇਜ਼ ਦਿਓ",
+        "ਟਾਈਮਡ ਅਭਿਆਸ", "ਹੁਣ ਘੜੀ ਨਾਲ ਟੈਸਟ ਦਿਓ",
         f"{count} ਸਵਾਲ, ਤੁਰੰਤ ਸਕੋਰ ਅਤੇ ਅੰਤ ਵਿੱਚ ਪੂਰਾ ਰਿਵਿਊ।",
-        [("ਕੁਇਜ਼ ਸ਼ੁਰੂ ਕਰੋ", quiz_file(sid, tid)),
+        [("ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ", quiz_file(sid, tid)),
          ("English version", topic_file(sid, tid))]
         + ([(f"ਪੂਰਾ ਅਧਿਆਇ: {CATEGORY_PA.get(c['id'], c['name'])}",
              category_pa_file(sid, c["id"]))] if c else [])
-        + [("ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼", "quiz.html?mode=daily")]), pad_top=False))
+        + [("ਰੋਜ਼ਾਨਾ ਟੈਸਟ", "quiz.html?mode=daily")]), pad_top=False))
     if c:
         link_record(filename, "topic-pa", category_pa_file(sid, c["id"]), "category-pa",
                     CATEGORY_PA.get(c["id"], c["name"]))
-    link_record(filename, "topic-pa", quiz_file(sid, tid), "quiz", "ਕੁਇਜ਼ ਸ਼ੁਰੂ ਕਰੋ")
+    link_record(filename, "topic-pa", quiz_file(sid, tid), "quiz", "ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ")
     link_record(filename, "topic-pa", topic_file(sid, tid), "topic", en_name)
 
     faqs = [
         (f"{name} ਵਿੱਚ ਕਿੰਨੇ ਸਵਾਲ ਹਨ?",
          f"ਇਸ ਸੈੱਟ ਵਿੱਚ {count} ਸਵਾਲ ਹਨ। ਹਰ ਸਵਾਲ ਦੇ ਚਾਰ ਵਿਕਲਪ ਹਨ ਅਤੇ ਹਰ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ ਦਿੱਤੀ ਗਈ ਹੈ।"),
         ("ਕੀ ਇਹ ਸਵਾਲ ਖੋਲ੍ਹਣ ਲਈ ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ?",
-         "ਨਹੀਂ। House of Aspirants ਦੇ ਸਾਰੇ ਸਵਾਲ, ਕੁਇਜ਼ ਅਤੇ ਨੋਟਸ ਬਿਨਾਂ ਲੌਗਇਨ ਖੁੱਲ੍ਹਦੇ ਹਨ।"),
+         "ਨਹੀਂ। House of Aspirants ਦੇ ਸਾਰੇ ਸਵਾਲ, ਟੈਸਟ ਅਤੇ ਨੋਟਸ ਬਿਨਾਂ ਲੌਗਇਨ ਖੁੱਲ੍ਹਦੇ ਹਨ।"),
         ("ਕੀ ਇਹੀ ਸਵਾਲ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਹਨ?",
          "ਹਾਂ। ਉੱਪਰ \"English version\" ਬਟਨ ਨਾਲ ਇਹੀ ਸੈੱਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ।"),
     ]
@@ -2009,7 +2010,7 @@ def build_category_pa(s, c):
         f"ਇਸ ਪੰਨੇ ਉੱਤੇ {subj_pa} ਦੇ ਅਧਿਆਇ \"{name}\" ਦੇ {len(sets)} ਪੰਜਾਬੀ ਸੈੱਟ ਹਨ, ਕੁੱਲ "
         f"{q_total} ਸਵਾਲ। ਸੈੱਟ: {', '.join(set_names[:6])}"
         + (" ਅਤੇ ਹੋਰ।" if len(set_names) > 6 else "।"),
-        "ਪਹਿਲਾਂ ਹਰ ਸੈੱਟ ਦੇ ਸਵਾਲ ਪੜ੍ਹ ਕੇ ਆਪ ਉੱਤਰ ਸੋਚੋ, ਫਿਰ ਟਾਈਮਡ ਕੁਇਜ਼ ਦਿਓ। ਜਿਹੜਾ ਸਵਾਲ "
+        "ਪਹਿਲਾਂ ਹਰ ਸੈੱਟ ਦੇ ਸਵਾਲ ਪੜ੍ਹ ਕੇ ਆਪ ਉੱਤਰ ਸੋਚੋ, ਫਿਰ ਟਾਈਮਡ ਟੈਸਟ ਦਿਓ। ਜਿਹੜਾ ਸਵਾਲ "
         "ਦੋ ਵਾਰ ਗਲਤ ਹੋਵੇ, ਉਹ ਦੁਹਰਾਈ ਦੀ ਸੂਚੀ ਵਿੱਚ ਲਿਖ ਲਓ।",
     ]
     intro_html = (f'        <div class="landing-intro" data-landing="intro" lang="pa">\n'
@@ -2042,7 +2043,7 @@ def build_category_pa(s, c):
         "ਪਹਿਲਾ ਸੈੱਟ ਖੋਲ੍ਹੋ, ਜਾਂ ਇਹੀ ਅਧਿਆਇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੇਖੋ।",
         [("ਪਹਿਲਾ ਸੈੱਟ", topic_pa_file(sid, sets[0]["id"])),
          ("English version", category_file(sid, cid)),
-         ("ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼", "quiz.html?mode=daily")]), pad_top=False))
+         ("ਰੋਜ਼ਾਨਾ ਟੈਸਟ", "quiz.html?mode=daily")]), pad_top=False))
     link_record(filename, "category-pa", category_file(sid, cid), "category", c["name"])
 
     faqs = [
@@ -2050,7 +2051,7 @@ def build_category_pa(s, c):
          f"ਇਸ ਵੇਲੇ {len(sets)} ਸੈੱਟ ਅਤੇ ਕੁੱਲ {q_total} ਸਵਾਲ ਪੰਜਾਬੀ ਵਿੱਚ ਹਨ। ਨਵਾਂ ਸੈੱਟ "
          f"ਛਪਦੇ ਹੀ ਇਸ ਪੰਨੇ ਉੱਤੇ ਜੁੜ ਜਾਂਦਾ ਹੈ।"),
         ("ਕੀ ਇਹ ਸਵਾਲ ਖੋਲ੍ਹਣ ਲਈ ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ?",
-         "ਨਹੀਂ। ਸਾਰੇ ਸਵਾਲ, ਕੁਇਜ਼ ਅਤੇ ਨੋਟਸ ਬਿਨਾਂ ਲੌਗਇਨ ਖੁੱਲ੍ਹਦੇ ਹਨ।"),
+         "ਨਹੀਂ। ਸਾਰੇ ਸਵਾਲ, ਟੈਸਟ ਅਤੇ ਨੋਟਸ ਬਿਨਾਂ ਲੌਗਇਨ ਖੁੱਲ੍ਹਦੇ ਹਨ।"),
         (f"ਕੀ {name} ਦੇ ਸਵਾਲ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਵੀ ਹਨ?",
          "ਹਾਂ। ਹਰ ਪੰਜਾਬੀ ਸੈੱਟ ਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਹੈ - ਉਹੀ ਸਵਾਲ, ਉਹੀ ਕ੍ਰਮ। \"English "
          "version\" ਬਟਨ ਨਾਲ ਖੋਲ੍ਹੋ।"),
@@ -2092,35 +2093,35 @@ def build_quiz(s, c, t):
     updated = fmt_date(t.get("updatedAt"))
     diff = difficulty_label(qs)
 
-    title = fit_title(f"{name} MCQs with Answers - Online Quiz",
+    title = fit_title(f"{name} MCQs with Answers - Online Test",
                       first_fit(f"{name} MCQs with Answers", f"{name} MCQs"),
                       trim_suffix=" MCQs")
     description = fit_desc(
         f"Practise {name} online: {count} MCQs in about {est}, instant scoring, question "
-        f"palette and a full answer review. Topic quiz for Punjab exam preparation.")
-    kw = keywords(f"{name} quiz", f"{name} MCQs", f"{s['name']} MCQs",
+        f"palette and a full answer review. Topic test for Punjab exam preparation.")
+    kw = keywords(f"{name} test", f"{name} MCQs", f"{s['name']} MCQs",
                   "MCQ practice test", "Online MCQ test")
     h1 = name
     lead = (f"{count} questions from {s['name']}"
             + (f" > {c['name']}" if c else "")
             + f" - untimed, about {est} at a steady pace.")
-    answer = (f"{name} is an untimed topic quiz: {count} questions, about {est} at a "
+    answer = (f"{name} is an untimed topic MCQ test: {count} questions, about {est} at a "
               f"steady pace. You get a question palette, instant scoring, a "
               f"{SITE_PASS}% pass mark and a full answer review - and no sign-in is "
               f"needed to start.")
 
     faqs = [
-        (f"How many questions are in the {name} quiz?",
+        (f"How many questions are in the {name} test?",
          f"{count} questions with no timer, about {est} at a steady pace. Every question "
          f"has four options, and the review screen shows the explanation behind each answer."),
         ("What counts as a pass?",
          f"A set is cleared at {SITE_PASS}% - that is {max(1, round(count * SITE_PASS / 100))} "
          f"of {count} questions. You can retake it immediately, as many times as you like."),
-        ("Can I pause, bookmark or retake the quiz?",
+        ("Can I pause, bookmark or retake the test?",
          "Yes. Answers autosave, any question can be bookmarked or marked for review, and "
-         "Restart quiz clears the session so you can run the set again from zero."),
-        ("Do I need an account to start a quiz?",
-         "No. You can open any quiz and answer questions immediately. A Google sign-in is "
+         "Restart test clears the session so you can run the set again from zero."),
+        ("Do I need an account to start a test?",
+         "No. You can open any test and answer questions immediately. A Google sign-in is "
          "optional and is only needed to save scores, bookmarks, streaks and progress across "
          "devices."),
     ]
@@ -2134,8 +2135,8 @@ def build_quiz(s, c, t):
 
     # ---- sections inserted AFTER the engine, before the ad slot -------------
     share_enc_url = quote(url, safe="")
-    share_enc_title = quote(f"{name} Quiz - House of Aspirants", safe="")
-    share_enc_both = quote(f"{name} Quiz {url}", safe="")
+    share_enc_title = quote(f"{name} Test - House of Aspirants", safe="")
+    share_enc_both = quote(f"{name} Test {url}", safe="")
 
     quiz_list = all_quizzes()
     pos = next((i for i, (qsub, _qc, qt) in enumerate(quiz_list)
@@ -2158,7 +2159,7 @@ def build_quiz(s, c, t):
 
     bottom = []
     bottom.append(section_wrap(
-        section_head("About this quiz", f"About the {name} quiz",
+        section_head("About this test", f"About the {name} test",
                      "What you are about to attempt, in one screen.")
         + "\n" + '        <div class="answer-box">\n'
         + '          <span class="ab-label">Quick answer</span>\n'
@@ -2169,7 +2170,7 @@ def build_quiz(s, c, t):
             + (f" > {c['name']}" if c else "")
             + f", with no timer. A question palette in the sidebar "
               f"tracks answered, skipped and marked questions, Submit appears once all are answered, progress autosaves if you "
-              f"leave mid-quiz, and the final screen replays every answer with its "
+              f"leave mid-test, and the final screen replays every answer with its "
               f"explanation.",
             (f"Difficulty is reported as {diff} because "
              + ("the file already tags its questions by level."
@@ -2181,7 +2182,7 @@ def build_quiz(s, c, t):
         pad_top=False))
 
     bottom.append(section_wrap(
-        section_head("Share", f"Share the {name} quiz",
+        section_head("Share", f"Share the {name} test",
                      "Send it to somebody preparing for the same paper.")
         + "\n" + '        <div class="btn-row mt-3">'
         + f'\n          <a class="btn btn-sm btn-soft" href="https://t.me/share/url?url={share_enc_url}&amp;text={share_enc_title}" target="_blank" rel="noopener">✈ Telegram</a>'
@@ -2192,27 +2193,27 @@ def build_quiz(s, c, t):
         + "\n        </div>", pad_top=False))
 
     nav_section = card_section(
-        "Quiz navigation", "Previous and next quizzes",
+        "Test navigation", "Previous and next tests",
         "Ordered by subject across every published set.",
         neighbours,
-        empty_note=note_box("This is the first published quiz",
+        empty_note=note_box("This is the first published test",
                             "New sets are added as their question files are verified - the "
-                            "quiz above stays at the front of the queue.",
-                            [("All quizzes start here", subject_file(sid)),
-                             ("Daily Quiz", "quiz.html?mode=daily")]))
+                            "test above stays at the front of the queue.",
+                            [("All tests start here", subject_file(sid)),
+                             ("Daily MCQs", "quiz.html?mode=daily")]))
     if nav_section:
         bottom.append(nav_section)
     for _n, _b, href, _m in neighbours:
         link_record(filename, "quiz", href, "quiz", _n)
 
     related_section = card_section(
-        "Keep going", "Related quizzes",
+        "Keep going", "Related tests",
         "Other sets on the portal, then the subject they belong to.",
         related,
-        empty_note=note_box("More quizzes are on the way",
-                            "The daily quiz and the full mock test cover the rest of the "
+        empty_note=note_box("More tests are on the way",
+                            "The daily MCQ test and the full mock test cover the rest of the "
                             "syllabus in the meantime.",
-                            [("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]))
+                            [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]))
     if related_section:
         bottom.append(related_section)
     for _n, _b, href, _m in related:
@@ -2220,18 +2221,18 @@ def build_quiz(s, c, t):
 
     bottom.append(section_wrap(cta_card(
         "Study path", f"Study {s['name']} next",
-        f"The quiz above sits inside {s['name']}"
+        f"The test above sits inside {s['name']}"
         + (f" > {c['name']}" if c else "")
         + ". The subject page lists every lane, exam link and guide that goes with it.",
         [(f"{s['name']} page", subject_file(sid)),
          ("Topic guide", topic_file(sid, tid)),
-         ("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]),
+         ("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")]),
         pad_top=False))
     link_record(filename, "quiz", subject_file(sid), "subject", s["name"])
     link_record(filename, "quiz", topic_file(sid, tid), "topic", f"{name} guide")
 
     bottom.append(curator_box())
-    bottom.append(faq_section("Questions", f"{name} quiz - common questions",
+    bottom.append(faq_section("Questions", f"{name} test - common questions",
                               "How the portal runs this set.", faqs))
 
     # ---- static JSON-LD ---------------------------------------------------
@@ -2266,7 +2267,7 @@ def build_quiz(s, c, t):
     write_page(filename, page)
     register(filename, url, "quiz", key, title, description, h1, 0,
              {"WebPage", "BreadcrumbList", "FAQPage"})
-    info(f"quiz     {filename}  {count}q  flashcards={len(cards_nodes)}  faq={len(faqs)}")
+    info(f"test     {filename}  {count}q  flashcards={len(cards_nodes)}  faq={len(faqs)}")
     return filename
 
 
@@ -2300,23 +2301,23 @@ def build_quiz_pa(s, c, t):
     # that tail is all that tells one part's title from the next.
     _part = re.search(r"\s*-?\s*(?:Part|ਭਾਗ)\s*\d+\s*$", name)
     title = next((" ".join(x.split()) for x in (
-        f"{name} ਕੁਇਜ਼ | ਪੰਜਾਬੀ ਵਿੱਚ MCQ ਟੈਸਟ", f"{name} ਕੁਇਜ਼ - ਪੰਜਾਬੀ",
-        f"{name} ਕੁਇਜ਼") if len(" ".join(x.split())) <= 60), "")
+        f"{name} MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ | ਪੰਜਾਬੀ ਵਿੱਚ ਟੈਸਟ", f"{name} MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ",
+        f"{name} MCQ ਟੈਸਟ") if len(" ".join(x.split())) <= 60), "")
     if not title:
-        _tail = (f" - {' '.join(_part.group().strip(' -').split())} ਕੁਇਜ਼"
-                 if _part else " ਕੁਇਜ਼")
+        _tail = (f" - {' '.join(_part.group().strip(' -').split())} MCQ"
+                 if _part else " MCQ ਟੈਸਟ")
         _head = " ".join((name[:_part.start()] if _part else name).split())
         title = _head[:60 - len(_tail)].rsplit(" ", 1)[0].rstrip(" ,-") + _tail
-    _d1 = (f"{name} ਆਨਲਾਈਨ ਕੁਇਜ਼: {count} MCQ ਪੰਜਾਬੀ ਵਿੱਚ, ਤੁਰੰਤ ਸਕੋਰ ਅਤੇ ਹਰ ਉੱਤਰ "
+    _d1 = (f"{name} MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ: {count} ਸਵਾਲ ਪੰਜਾਬੀ ਵਿੱਚ, ਆਨਲਾਈਨ ਟੈਸਟ, ਤੁਰੰਤ ਸਕੋਰ ਅਤੇ ਹਰ ਉੱਤਰ "
            f"ਦੀ ਵਿਆਖਿਆ। ")
     _tails = ["Punjab Police, PSSSB ਅਤੇ ਹੋਰ ਪੰਜਾਬ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਅਭਿਆਸ।",
               "Punjab Police ਅਤੇ PSSSB ਲਈ ਅਭਿਆਸ।", "ਅਭਿਆਸ ਕਰੋ।"]
     description = fit_desc(next((_d1 + x for x in _tails if len(_d1 + x) <= 160),
                                 _d1 + _tails[-1]))
-    kw = keywords(f"{name} ਕੁਇਜ਼", f"{name} MCQ", f"{en_name} quiz in Punjabi",
-                  f"{subj_pa} ਕੁਇਜ਼", "ਪੰਜਾਬੀ ਵਿੱਚ MCQ ਟੈਸਟ")
-    h1 = f"{name} ਕੁਇਜ਼"
-    answer = (f"ਇਹ {count} ਸਵਾਲਾਂ ਦਾ ਪੰਜਾਬੀ ਕੁਇਜ਼ ਹੈ, ਲਗਭਗ {mins} ਦਾ ਅਭਿਆਸ। ਹਰ ਉੱਤਰ "
+    kw = keywords(f"{name} MCQ", f"{name} ਪ੍ਰਸ਼ਨ ਉੱਤਰ", f"{en_name} MCQ in Punjabi",
+                  f"{subj_pa} MCQ", "ਪੰਜਾਬੀ ਵਿੱਚ MCQ ਟੈਸਟ")
+    h1 = f"{name} MCQ ਪ੍ਰਸ਼ਨ ਉੱਤਰ"
+    answer = (f"ਇਹ {count} ਸਵਾਲਾਂ ਦਾ ਪੰਜਾਬੀ ਟੈਸਟ ਹੈ, ਲਗਭਗ {mins} ਦਾ ਅਭਿਆਸ। ਹਰ ਉੱਤਰ "
               f"ਚੁਣਦੇ ਹੀ ਸਹੀ/ਗਲਤ ਦਿਸਦਾ ਹੈ, ਅੰਤ ਵਿੱਚ ਪੂਰਾ ਰਿਵਿਊ ਮਿਲਦਾ ਹੈ ਅਤੇ "
               f"{SITE_PASS}% ਉੱਤੇ ਸੈੱਟ ਪਾਸ ਹੁੰਦਾ ਹੈ। ਲੌਗਇਨ ਦੀ ਲੋੜ ਨਹੀਂ।")
     intro = [
@@ -2327,26 +2328,26 @@ def build_quiz_pa(s, c, t):
         "ਉਹੀ ਸਵਾਲ, ਉਹੀ ਕ੍ਰਮ, ਤੁਹਾਡੇ ਉੱਤਰ ਵੀ ਉਹੀ।",
     ]
     faqs = [
-        (f"{name} ਕੁਇਜ਼ ਵਿੱਚ ਕਿੰਨੇ ਸਵਾਲ ਹਨ?",
+        (f"{name} ਟੈਸਟ ਵਿੱਚ ਕਿੰਨੇ ਸਵਾਲ ਹਨ?",
          f"{count} ਸਵਾਲ, ਲਗਭਗ {mins}। ਹਰ ਸਵਾਲ ਦੇ ਚਾਰ ਵਿਕਲਪ ਹਨ ਅਤੇ ਰਿਵਿਊ ਵਿੱਚ ਹਰ "
          f"ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ ਹੈ।"),
         ("ਪਾਸ ਹੋਣ ਲਈ ਕਿੰਨੇ ਸਹੀ ਚਾਹੀਦੇ ਹਨ?",
          f"{SITE_PASS}% - ਭਾਵ {count} ਵਿੱਚੋਂ {max(1, round(count * SITE_PASS / 100))}। "
          f"ਸੈੱਟ ਜਿੰਨੀ ਵਾਰ ਚਾਹੋ ਦੁਬਾਰਾ ਦੇ ਸਕਦੇ ਹੋ।"),
-        ("ਕੀ ਇਹੀ ਕੁਇਜ਼ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹੈ?",
+        ("ਕੀ ਇਹੀ ਟੈਸਟ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹੈ?",
          "ਹਾਂ। ਉੱਪਰ English ਬਟਨ ਦਬਾਓ - ਤੁਸੀਂ ਉਸੇ ਸਵਾਲ ਉੱਤੇ ਅੰਗਰੇਜ਼ੀ ਪੰਨੇ ਉੱਤੇ ਪਹੁੰਚੋਗੇ "
          "ਅਤੇ ਤੁਹਾਡੇ ਉੱਤਰ ਸੁਰੱਖਿਅਤ ਰਹਿਣਗੇ। ਹਰ ਸਵਾਲ ਹੇਠਾਂ ਉਸਦਾ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਵੀ ਵੇਖ ਸਕਦੇ ਹੋ।"),
         ("ਕੀ ਲੌਗਇਨ ਜ਼ਰੂਰੀ ਹੈ?",
-         "ਨਹੀਂ। ਕੁਇਜ਼ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ। Google ਸਾਈਨ-ਇਨ ਸਿਰਫ਼ ਸਕੋਰ, ਬੁੱਕਮਾਰਕ ਅਤੇ ਸਟ੍ਰੀਕ "
+         "ਨਹੀਂ। ਟੈਸਟ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ। Google ਸਾਈਨ-ਇਨ ਸਿਰਫ਼ ਸਕੋਰ, ਬੁੱਕਮਾਰਕ ਅਤੇ ਸਟ੍ਰੀਕ "
          "ਦੂਜੇ ਫ਼ੋਨ/ਕੰਪਿਊਟਰ ਉੱਤੇ ਲਿਜਾਣ ਲਈ ਹੈ।"),
     ]
     crumbs = pa_trail(s, c, chapter_of(s, t)) + [(name, None, None)]
 
     share_enc_url = quote(url, safe="")
-    share_enc_title = quote(f"{name} ਕੁਇਜ਼ - House of Aspirants", safe="")
-    share_enc_both = quote(f"{name} ਕੁਇਜ਼ {url}", safe="")
+    share_enc_title = quote(f"{name} ਟੈਸਟ - House of Aspirants", safe="")
+    share_enc_both = quote(f"{name} ਟੈਸਟ {url}", safe="")
     bottom = [section_wrap(
-        section_head("ਇਸ ਕੁਇਜ਼ ਬਾਰੇ", f"{name} ਕੁਇਜ਼ ਬਾਰੇ",
+        section_head("ਇਸ ਟੈਸਟ ਬਾਰੇ", f"{name} ਟੈਸਟ ਬਾਰੇ",
                      "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਨਜ਼ਰ।")
         + "\n" + '        <div class="answer-box">\n'
         + '          <span class="ab-label">ਛੋਟਾ ਜਵਾਬ</span>\n'
@@ -2354,7 +2355,7 @@ def build_quiz_pa(s, c, t):
         + '        <div class="landing-intro" data-landing="intro" lang="pa">\n'
         + join_paras(intro) + "\n        </div>", pad_top=False)]
     bottom.append(section_wrap(
-        section_head("ਸਾਂਝਾ ਕਰੋ", f"{name} ਕੁਇਜ਼ ਭੇਜੋ",
+        section_head("ਸਾਂਝਾ ਕਰੋ", f"{name} ਟੈਸਟ ਭੇਜੋ",
                      "ਉਸੇ ਪੇਪਰ ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਦੋਸਤ ਨੂੰ ਭੇਜੋ।")
         + "\n" + '        <div class="btn-row mt-3">'
         + f'\n          <a class="btn btn-sm btn-soft" href="https://t.me/share/url?url={share_enc_url}&amp;text={share_enc_title}" target="_blank" rel="noopener">✈ Telegram</a>'
@@ -2365,15 +2366,15 @@ def build_quiz_pa(s, c, t):
         "ਸਵਾਲ ਬੈਂਕ", "ਸਾਰੇ ਸਵਾਲ ਉੱਤਰਾਂ ਸਮੇਤ ਪੜ੍ਹੋ",
         f"{name} ਦੇ ਸਾਰੇ {count} ਸਵਾਲ, ਸਹੀ ਉੱਤਰ ਅਤੇ ਵਿਆਖਿਆ ਇੱਕੋ ਪੰਨੇ ਉੱਤੇ।",
         [("ਸਵਾਲ ਬੈਂਕ ਖੋਲ੍ਹੋ", topic_pa_file(sid, tid)),
-         ("English quiz", quiz_file(sid, tid))]
+         ("English MCQs", quiz_file(sid, tid))]
         + ([(f"ਪੂਰਾ ਅਧਿਆਇ: {CATEGORY_PA.get(c['id'], c['name'])}",
              category_pa_file(sid, c["id"]))]
            if c and category_pa_topics(c) else [])
-        + [("ਰੋਜ਼ਾਨਾ ਕੁਇਜ਼", "quiz.html?mode=daily")]), pad_top=False))
+        + [("ਰੋਜ਼ਾਨਾ ਟੈਸਟ", "quiz.html?mode=daily")]), pad_top=False))
     link_record(filename, "quiz-pa", topic_pa_file(sid, tid), "topic-pa", "ਸਵਾਲ ਬੈਂਕ")
     link_record(filename, "quiz-pa", quiz_file(sid, tid), "quiz", en_name)
     bottom.append(curator_box("pa"))
-    bottom.append(faq_section("ਸਵਾਲ", f"{name} ਕੁਇਜ਼ - ਆਮ ਸਵਾਲ", "ਇਹ ਸੈੱਟ ਕਿਵੇਂ ਚੱਲਦਾ ਹੈ।",
+    bottom.append(faq_section("ਸਵਾਲ", f"{name} ਟੈਸਟ - ਆਮ ਸਵਾਲ", "ਇਹ ਸੈੱਟ ਕਿਵੇਂ ਚੱਲਦਾ ਹੈ।",
                               faqs, lang="pa"))
 
     page_ld = webpage_ld(url, h1, description, f"{url}#breadcrumb",
@@ -2557,7 +2558,7 @@ def quiz_shell(*, lang, title, description, kw, url, h1, graph, top_block, botto
         '  <script>\n'
         '    /* Programmatic SEO landing-page seed, written by '
         'scripts/build_landing_pages.py. quiz.js reads it at boot (see "0. BOOT") so this\n'
-        '       page runs as a topic quiz with no query string, keeps this page\'s static\n'
+        '       page runs as a topic MCQ test with no query string, keeps this page\'s static\n'
         '       metadata, and never re-emits schema over the static graph in the head. */\n'
         f'    window.__HOA_QUIZ_SEED = {seed_json};\n  </script>\n')
     # The tag may carry clean-links.mjs's ?v=<n> asset version.
@@ -3187,16 +3188,16 @@ def build_exam(e):
     title = fit_title(f"{name}: Preparation, Subjects and MCQs",
                       f"{name}: Preparation and MCQs")
     description = fit_desc(
-        f"Prepare for {name} - which subjects to study, which topic quizzes to run and the "
+        f"Prepare for {name} - which subjects to study, which topic MCQ tests to run and the "
         f"MCQ sets that cover them on House of Aspirants.")
     kw = keywords(f"{name} preparation", f"{name} syllabus", f"{name} MCQs",
                   "Punjab government exam", "Online MCQ test")
     h1 = f"{name} - Preparation and MCQs"
     lead = (f"What to study for {name}, in the order that scores: subjects first, topic "
-            f"quizzes second, mock tests last.")
+            f"tests second, mock tests last.")
     answer = (f"To prepare for {name}, study the subjects it leans on"
               + (f" - {', '.join(s['name'] for s in exam_subjects[:3])}" if exam_subjects else "")
-              + f", run their topic quizzes at your own pace, then finish with a full mock test. "
+              + f", run their topic MCQ tests at your own pace, then finish with a full mock test. "
                 f"Every part of that route links out from this page.")
 
     intro = [summary] if summary else []
@@ -3206,7 +3207,7 @@ def build_exam(e):
             + ", ".join(f"{s['name']}" for s in exam_subjects)
             + (f" (with {len(cat_ids)} lanes called out specifically)"
                if cat_ids else "")
-            + ". Each subject page below lays out its categories, the quiz sets inside them "
+            + ". Each subject page below lays out its categories, the MCQ sets inside them "
               "and the other exams that lean on the same material, so the route from exam to "
               "question set takes two clicks.")
         intro.append(
@@ -3225,7 +3226,7 @@ def build_exam(e):
     intro_html = f'        <div class="landing-intro" data-landing="intro">\n{join_paras(intro)}\n        </div>'
 
     facts = facts_grid([("Subjects mapped", str(len(exam_subjects))),
-                        ("Topic quizzes", str(len(derived))),
+                        ("Topic tests", str(len(derived))),
                         ("PYQ exams", str(len(ex_pyq))),
                         ("Notes chapters", str(len(ex_notes)))])
 
@@ -3273,7 +3274,7 @@ def build_exam(e):
 
     if derived:
         body.append(card_section(
-            "Question sets", f"Topic quizzes for {name}",
+            "Question sets", f"Topic tests for {name}",
             "Derived from the subjects and lanes this paper leans on.",
             [(f"{t['name']}", f"{sub['name']}" + (f" > {c['name']}" if c else ""),
               topic_file(sub["id"], t["id"]), f"{t.get('count',0)} MCQs")
@@ -3283,9 +3284,9 @@ def build_exam(e):
     else:
         body.append(section_wrap(note_box(
             "No topic file matches this paper yet",
-            "Topic sets are added as question files are verified. Until then the daily quiz "
+            "Topic sets are added as question files are verified. Until then the daily MCQ test "
             "and the mock test still cover the general sections.",
-            [("Daily Quiz", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")])))
+            [("Daily MCQs", "quiz.html?mode=daily"), ("Mock Tests", "mock.html")])))
 
     if ex_notes:
         body.append(card_section(
@@ -3330,7 +3331,7 @@ def build_exam(e):
     body.append(section_wrap(cta_card(
         "Keep practising", f"Start preparing for {name}",
         "Open the exam hub for the full list, or take today's mixed set right now.",
-        [("All Punjab exams", "punjab-exams.html"), ("Daily Quiz", "quiz.html?mode=daily"),
+        [("All Punjab exams", "punjab-exams.html"), ("Daily MCQs", "quiz.html?mode=daily"),
          ("Mock Tests", "mock.html"), ("Track progress", "progress.html")]),
         pad_top=False))
 
@@ -3338,12 +3339,12 @@ def build_exam(e):
         q1a = ("Start with "
                + ", ".join(s["name"] for s in exam_subjects[:3])
                + (" and the rest of the subject library" if len(exam_subjects) > 3 else "")
-               + ". Each subject page above lists its categories, its quizzes and the exams "
+               + ". Each subject page above lists its categories, its tests and the exams "
                  "that rely on it, so you never have to guess what to open next.")
     else:
         q1a = ("This portal does not publish a subject list for this paper. The study guide "
                "above covers the planning side, and the subject library covers the questions.")
-    q2a = ("No. Every quiz, mock test and study guide on House of Aspirants opens without an "
+    q2a = ("No. Every test, mock test and study guide on House of Aspirants opens without an "
            "account - no sign-in is needed to open a set - Google sign-in is optional and only saves "
            "scores, bookmarks and progress.")
     q3a = ("No, and that is deliberate. Vacancies, dates, marks and admit cards change and "
@@ -3481,7 +3482,7 @@ def build_cluster(c):
 
     if live:
         body.append(card_section(
-            "Question sets", f"Quiz sets for {name}",
+            "Question sets", f"MCQ sets for {name}",
             "Verified question files that sit inside this lane.",
             [(t["name"], sub["name"] + (f" > {cc['name']}" if cc else ""),
               quiz_file(sub["id"], t["id"]), f"{t.get('count', 0)} MCQs")
@@ -3492,7 +3493,7 @@ def build_cluster(c):
         body.append(section_wrap(note_box(
             "No question file covers this lane yet",
             "Topic sets are published as they are verified, so this page does not link to "
-            "a quiz that does not exist. The subject page lists what is live now.",
+            "a test that does not exist. The subject page lists what is live now.",
             [(subj_name, subject_file(subj["id"])) if subj
              else ("All subjects", "index.html#subjects")])))
         if subj:
@@ -3527,7 +3528,7 @@ def build_cluster(c):
         "Open the subject hub for the full library, or take today's mixed set.",
         [(subj_name or "All subjects",
           subject_file(subj["id"]) if subj else "index.html#subjects"),
-         ("Daily Quiz", "quiz.html?mode=daily"),
+         ("Daily MCQs", "quiz.html?mode=daily"),
          ("Mock Tests", "mock.html"),
          ("Study guides", "articles.html")]),
         pad_top=False))
@@ -3542,7 +3543,7 @@ def build_cluster(c):
            f"ordered so each rests on the one before it. Once they are familiar, switch to "
            f"a timed mock test, which clears at "
            f"{SITE_PASS}% accuracy.")
-    q3a = ("No. Every quiz, mock test and study guide on House of Aspirants opens without an "
+    q3a = ("No. Every test, mock test and study guide on House of Aspirants opens without an "
            "account - no sign-in is needed to open a set - Google sign-in is optional and only saves "
            "scores, bookmarks and progress.")
     faqs = [
@@ -3669,8 +3670,8 @@ def write_manifest(records):
 
 PAIR_LABEL = {
     ("subject", "topic"): "Subject → Topic",
-    ("topic", "quiz"): "Topic → Quiz",
-    ("quiz", "subject"): "Quiz → Subject",
+    ("topic", "quiz"): "Topic → Test",
+    ("quiz", "subject"): "Test → Subject",
     ("exam", "subject"): "Exam → Subject",
     ("exam", "topic"): "Exam → Topic",
 }
@@ -3808,10 +3809,10 @@ def write_report(records):
     add("")
     add("| Type | Title template |")
     add("| --- | --- |")
-    add("| Subject | `<Subject> MCQs: Chapter Wise Quiz for Punjab Exams` |")
+    add("| Subject | `<Subject> MCQs Chapter Wise for Punjab Exams` |")
     add("| Category | `<Category> MCQs Chapter Wise for Punjab Exams` |")
     add("| Topic | `<Topic>: Topic Guide and MCQ Practice` |")
-    add("| Quiz | `<Topic> MCQs with Answers - Online Quiz` |")
+    add("| Test | `<Topic> MCQs with Answers - Online Test` |")
     add("| Exam | `<Exam>: Preparation, Subjects and MCQs` |")
     add("| Cluster | `<Cluster>: Syllabus, Topics and MCQs` |")
     add("")
@@ -3875,7 +3876,7 @@ def write_report(records):
     add("")
     add("Residual risk notes:")
     add("")
-    add("- The generated quiz page and `/quiz?subject=...&topic=...` run the **same engine on "
+    add("- The generated test page and `/quiz?subject=...&topic=...` run the **same engine on "
         "the same questions**. They are intentionally canonicalised to the generated page, "
         "which carries the static Quiz/FAQ schema; the parameter URL keeps only its runtime "
         "UI.")

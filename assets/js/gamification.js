@@ -85,7 +85,7 @@
 
   /* ----------------------------------------------------------- BADGES ---- */
   const BADGES = Object.freeze([
-    { id: "quiz-champion",   icon: "🏆", name: "Quiz Champion",   desc: "Complete 25 quizzes" },
+    { id: "quiz-champion",   icon: "🏆", name: "Test Champion",   desc: "Complete 25 tests" },
     { id: "streak-master",   icon: "🔥", name: "Streak Master",   desc: "Hold a 7 day streak" },
     { id: "punjab-gk",       icon: "📚", name: "Punjab GK Expert", desc: "80%+ accuracy in Punjab GK" },
     { id: "fast-solver",     icon: "⚡", name: "Fast Solver",     desc: "Average under 20s per question" },

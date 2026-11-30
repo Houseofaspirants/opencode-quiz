@@ -29,8 +29,8 @@
   const COPY = {
     lbLiveText: ["Live rankings", "ਲਾਈਵ ਰੈਂਕਿੰਗ"],
     lbTagline: [
-      "Real scores from real Punjab Police and PSSSB aspirants. Every correct answer on the site earns points - sign in once and your name climbs the board automatically after each quiz.",
-      "ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਅਸਲੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅਸਲੀ ਸਕੋਰ। ਹਰ ਸਹੀ ਜਵਾਬ ਨਾਲ points ਮਿਲਦੇ ਹਨ - ਇੱਕ ਵਾਰ sign in ਕਰੋ, ਫਿਰ ਹਰ quiz ਤੋਂ ਬਾਅਦ ਤੁਹਾਡਾ ਨਾਮ ਆਪਣੇ ਆਪ ਉੱਪਰ ਚੜ੍ਹੇਗਾ।",
+      "Real scores from real Punjab Police and PSSSB aspirants. Every correct answer on the site earns points - sign in once and your name climbs the board automatically after each test.",
+      "ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਦੀ ਤਿਆਰੀ ਕਰ ਰਹੇ ਅਸਲੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅਸਲੀ ਸਕੋਰ। ਹਰ ਸਹੀ ਜਵਾਬ ਨਾਲ points ਮਿਲਦੇ ਹਨ - ਇੱਕ ਵਾਰ sign in ਕਰੋ, ਫਿਰ ਹਰ test ਤੋਂ ਬਾਅਦ ਤੁਹਾਡਾ ਨਾਮ ਆਪਣੇ ਆਪ ਉੱਪਰ ਚੜ੍ਹੇਗਾ।",
     ],
     lbSeasonLab: ["Season", "ਸੀਜ਼ਨ"],
     lbSumLab1: ["Students ranked", "ਰੈਂਕ ਵਿੱਚ ਵਿਦਿਆਰਥੀ"],
@@ -169,7 +169,7 @@
     } else if (state.status === "live" && !state.rows.length) {
       box.innerHTML = `<div class="lb2-state__art">🏆</div>
         <h2>${t(`Nobody on ${periodName(period)}'s board yet`, `${periodName(period)} ਦੇ ਬੋਰਡ 'ਤੇ ਹਾਲੇ ਕੋਈ ਨਹੀਂ`)}</h2>
-        <p>${t("Finish any quiz now and take the No. 1 spot.", "ਹੁਣੇ ਕੋਈ ਵੀ quiz ਪੂਰਾ ਕਰੋ ਅਤੇ No. 1 'ਤੇ ਆਓ।")}</p>
+        <p>${t("Finish any test now and take the No. 1 spot.", "ਹੁਣੇ ਕੋਈ ਵੀ test ਪੂਰਾ ਕਰੋ ਅਤੇ No. 1 'ਤੇ ਆਓ।")}</p>
         <div class="btn-row"><a class="btn btn-primary" href="quiz?mode=daily">${t("Start the Daily Challenge", "Daily Challenge ਸ਼ੁਰੂ ਕਰੋ")}</a>
           <a class="btn" href="./#subjects">${t("Browse subjects", "ਵਿਸ਼ੇ ਦੇਖੋ")}</a></div>`;
     } else {
@@ -200,8 +200,8 @@
     if (!auth || !auth.cloudEnabled()) {
       box.innerHTML = `<div class="lb2-me__join">
         <h2>${t("Put your name on the board", "ਬੋਰਡ 'ਤੇ ਆਪਣਾ ਨਾਮ ਲਿਆਓ")}</h2>
-        <p>${t("Sign in once with Google. After that, every quiz you finish adds points to your row - nothing else to do.",
-          "ਇੱਕ ਵਾਰ Google ਨਾਲ sign in ਕਰੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਹਰ quiz ਦੇ points ਆਪਣੇ ਆਪ ਜੁੜਦੇ ਜਾਣਗੇ।")}</p>
+        <p>${t("Sign in once with Google. After that, every test you finish adds points to your row - nothing else to do.",
+          "ਇੱਕ ਵਾਰ Google ਨਾਲ sign in ਕਰੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਹਰ test ਦੇ points ਆਪਣੇ ਆਪ ਜੁੜਦੇ ਜਾਣਗੇ।")}</p>
         <ul class="lb2-me__perks">
           <li>${t("Takes 3 seconds", "3 ਸਕਿੰਟ ਲੱਗਦੇ ਹਨ")}</li>
           <li>${t("Only your name and photo are shown - never your email", "ਸਿਰਫ਼ ਨਾਮ ਅਤੇ photo ਦਿਖਦੀ ਹੈ - email ਕਦੇ ਨਹੀਂ")}</li>
@@ -222,8 +222,8 @@
 
     if (!r || !r.points) {
       box.innerHTML = `${head}
-        <p class="lb2-me__note">${t(`You're not on ${periodName(period)}'s board yet. Finish any quiz and you're in.`,
-          `ਤੁਸੀਂ ਹਾਲੇ ${periodName(period)} ਦੇ ਬੋਰਡ 'ਤੇ ਨਹੀਂ ਹੋ। ਕੋਈ ਵੀ quiz ਪੂਰਾ ਕਰੋ ਅਤੇ ਤੁਸੀਂ ਬੋਰਡ 'ਤੇ ਹੋਵੋਗੇ।`)}</p>
+        <p class="lb2-me__note">${t(`You're not on ${periodName(period)}'s board yet. Finish any test and you're in.`,
+          `ਤੁਸੀਂ ਹਾਲੇ ${periodName(period)} ਦੇ ਬੋਰਡ 'ਤੇ ਨਹੀਂ ਹੋ। ਕੋਈ ਵੀ test ਪੂਰਾ ਕਰੋ ਅਤੇ ਤੁਸੀਂ ਬੋਰਡ 'ਤੇ ਹੋਵੋਗੇ।`)}</p>
         <a class="btn btn-primary" href="quiz?mode=daily">${t("Take today's Daily Challenge", "ਅੱਜ ਦਾ Daily Challenge ਦਿਓ")}</a>`;
       return;
     }
