@@ -5,7 +5,9 @@
 //   1. /study?subject=... - the old study.html links (middleware.js, generated)
 //   2. vercel.json redirects (cloudflare/redirects.json, from build_cf.mjs),
 //      including every old /content/*.pdf link -> files.houseofaspirants.in
-//   3. anything else that is not a file -> 404.html with status 404
+//   3. /page.html and /page/ (run_worker_first in wrangler.json): the asset
+//      server's 307 to /page becomes a permanent 301
+//   4. anything else that is not a file -> 404.html with status 404
 import studyRedirect from "../middleware.js";
 import REDIRECTS from "./redirects.json";
 
@@ -53,6 +55,9 @@ export default {
     if (r) return r;
 
     const res = await env.ASSETS.fetch(request);
+    if (res.status === 307 && res.headers.has("Location")) {
+      return new Response(null, { status: 301, headers: { Location: res.headers.get("Location") } });
+    }
     if (res.status !== 404) return res;
 
     const page = await env.ASSETS.fetch(new Request(new URL("/404", url.origin)));

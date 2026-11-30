@@ -5768,6 +5768,17 @@ def study_page_for(subject_id):
     return "study.html"
 
 
+# Retired study chapter pages Google still knows -> the note that replaced
+# them. study_redirects() owns every /study-* rule in vercel.json, so a
+# hand-written one there would be dropped on the next build; list it here.
+RETIRED_STUDY_PAGES = {
+    "study-history-modern-history-02-expansion-of-english-east-india-company-in-india.html":
+        "material-east-india-company-expansion-notes-english.html",
+    "pa/study-history-modern-history-02-expansion-of-english-east-india-company-in-india.html":
+        "material-east-india-company-expansion-notes-punjabi.html",
+}
+
+
 def study_page_file(subject_id, lang, chapter_slug=""):
     """`study-quant.html` / `pa/study-quant.html` / `study-history-...html`."""
     stem = "study-" + study_material.page_slug(subject_id) + (
@@ -6050,6 +6061,12 @@ def study_section_plan(manifest, records):
                               target.replace("/index.html", ".html")))
     for lang in ("en", "pa"):
         moved[study_page_file("current-affairs", lang)] = "current-affairs.html"
+    # Chapter pages that were once published and are gone now (the chapter
+    # shrank to one note): 301 to the note, while it is still published.
+    written = {p["file"] for p in pages}
+    for old, new in RETIRED_STUDY_PAGES.items():
+        if new in by_file and old not in written:
+            moved[old] = new
     by_page = {p["file"]: p for p in pages}
     for p in pages:
         other = by_page.get(p["file"][3:] if p["lang"] == "pa" else f"pa/{p['file']}")

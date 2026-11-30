@@ -12,6 +12,9 @@
     "run_worker_first": [
       "/study",
       "/study.html",
+      "/*.html",
+      "/*/",
+      "!/",
       "/archive-category-english",
       "/archive-category-english.html",
       "/archive-category-punjabi",

@@ -129,7 +129,11 @@ for (const f of tracked) {
   if (p.endsWith("/index.html")) assetPaths.add(norm(p.slice(0, -"/index.html".length) || "/"));
 }
 const shadowing = Object.keys(literal).filter((p) => assetPaths.has(p));
-const firstPaths = ["/study", "/study.html"];
+// "/*.html" and "/*/" (not "/" itself): html_handling answers /page.html and
+// /page/ with a 307, which Google treats as temporary; the Worker turns that
+// into a 301. Site links never use either form, so only old links reach it.
+// (`*` is ".*" in Cloudflare's matcher, across "/".)
+const firstPaths = ["/study", "/study.html", "/*.html", "/*/", "!/"];
 for (const p of shadowing) firstPaths.push(p, p + ".html");
 
 const wrangler = {

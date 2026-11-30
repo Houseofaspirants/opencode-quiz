@@ -16,6 +16,11 @@
       "statusCode": 301
     },
     {
+      "source": "/pa/study-history-modern-history-02-expansion-of-english-east-india-company-in-india",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
       "source": "/pa/study-quant",
       "destination": "/study-quant",
       "statusCode": 301
@@ -28,6 +33,11 @@
     {
       "source": "/study-current-affairs",
       "destination": "/current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-history-modern-history-02-expansion-of-english-east-india-company-in-india",
+      "destination": "/material-east-india-company-expansion-notes-english",
       "statusCode": 301
     },
     {
