@@ -62,9 +62,7 @@
         if (!t || !t.available) return;
         if (cur.topicId && s.id === cur.subjectId && t.id === cur.topicId &&
             (cat || "") === (cur.categoryId || "")) return; // it's the quiz you're on
-        const href = cat
-          ? `quiz.html?subject=${encodeURIComponent(s.id)}&topic=${encodeURIComponent(t.id)}&category=${encodeURIComponent(cat)}`
-          : `quiz.html?subject=${encodeURIComponent(s.id)}&topic=${encodeURIComponent(t.id)}`;
+        const href = HOA.quizHref(s, cat ? { ...t, category: cat } : t);
         let rank;
         if (s.id !== cur.subjectId) rank = 2 + sIdx * 0.01;
         else if (cur.categoryId && cat && cat !== cur.categoryId) rank = 1;
@@ -128,7 +126,7 @@
     if (index) {
       cards.push(card("Neighbourhood", "Related subjects",
         relatedSubjects(index, cur.subjectId).map((s) =>
-          `<li><a class="ilink" href="subject?subject=${encodeURIComponent(s.id)}">${esc(s.icon)} ${esc(s.name)}</a></li>`)));
+          `<li><a class="ilink" href="${esc(HOA.hubHref(s))}">${esc(s.icon)} ${esc(s.name)}</a></li>`)));
 
       cards.push(card("Keep practising", "Related quizzes",
         relatedQuizzes(index, cur).slice(0, 6).map((q) =>

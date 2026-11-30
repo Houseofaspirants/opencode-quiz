@@ -573,7 +573,7 @@ HUBS = {
         "empty_p": ("The daily current affairs sets are already live on the "
                     "subject page. Explained articles will be published here as "
                     "they are written and reviewed."),
-        "empty_cta": ("subject.html?subject=current-affairs",
+        "empty_cta": ("subject-current-affairs.html",
                       "Practise current affairs sets"),
         "schema_hub": "Current Affairs",
     },
@@ -607,7 +607,7 @@ HUBS = {
         "empty_p": ("The first monthly issue is being assembled from this month's "
                     "current affairs sets. The current affairs quizzes are already "
                     "live if you want to start there."),
-        "empty_cta": ("subject.html?subject=current-affairs", "Practise current affairs"),
+        "empty_cta": ("subject-current-affairs.html", "Practise current affairs"),
         "schema_hub": "Monthly Magazine",
     },
     "strategy": {
@@ -976,7 +976,7 @@ HUBS = {
         "empty_p": ("Subject guides are being written one subject at a time so "
                     "each one covers the full syllabus rather than a slice of "
                     "it. The subject hub and the daily quiz are ready now."),
-        "empty_cta": ("subject.html?subject=gk", "Open a subject hub"),
+        "empty_cta": ("subject-gk.html", "Open a subject hub"),
         "schema_hub": "Subject Guides",
     },
     "topic-guides": {
@@ -4010,17 +4010,17 @@ EXPLORE_COMMON = [
 EXPLORE_BY_COLL = {
     "notes": [
         ("articles.html", "Pillar guides", "Four long-form study guides"),
-        ("subject.html?subject=gk", "Subject hub", "Punjab GK notes and quizzes"),
+        ("subject-gk.html", "Subject hub", "Punjab GK notes and quizzes"),
         ("current-affairs.html", "Current affairs", "This month, explained"),
     ],
     "current-affairs": [
-        ("subject.html?subject=current-affairs", "Practice", "Current affairs MCQ sets"),
+        ("subject-current-affairs.html", "Practice", "Current affairs MCQ sets"),
         ("magazine.html", "Monthly magazine", "The issue covering this month"),
         ("news.html", "Exam news", "Official notices behind the events"),
     ],
     "magazine": [
         ("current-affairs.html", "Current affairs", "The articles each issue draws from"),
-        ("subject.html?subject=current-affairs", "Practice", "Current affairs MCQ sets"),
+        ("subject-current-affairs.html", "Practice", "Current affairs MCQ sets"),
         ("quiz.html?mode=daily", "Daily", "Today's daily challenge"),
     ],
     "strategy": [
@@ -4100,7 +4100,7 @@ EXPLORE_BY_COLL = {
     ],
     "topic-guides": [
         ("study-notes.html", "Study notes", "The concepts around it"),
-        ("subject.html?subject=gk", "Subject hub", "Where this topic sits"),
+        ("subject-gk.html", "Subject hub", "Where this topic sits"),
         ("current-affairs.html", "Current affairs", "The topic in the news"),
     ],
     "daily-practice": [
@@ -4187,8 +4187,7 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
                 else [src.split(":", 1)[1]])
         for sid in (sids or [])[:limit]:
             name = subject_name(ctx["index"], sid)
-            href = (f"subject-{sid}.html" if (ROOT / f"subject-{sid}.html").exists()
-                    else f"subject.html?subject={sid}")
+            href = hub_href(sid)
             cards.append({"href": href, "eyebrow": "Subject hub", "title": name,
                           "sub": "Notes, quizzes and topics for this subject",
                           "meta": "Open the subject →"})
@@ -6398,7 +6397,7 @@ def hub_fallback(coll, index):
         subj = [s for s in index.get("subjects", [])
                 if any(t.get("available") for t in s.get("topics", []))]
         chips = "".join(
-            f'<a class="btn btn-sm btn-soft" href="subject.html?subject={esc(s["id"])}">'
+            f'<a class="btn btn-sm btn-soft" href="{esc(hub_href(s["id"]))}">'
             f'{s.get("icon", "")} {esc(s["name"])} · '
             f'{sum(1 for t in s["topics"] if t.get("available"))}</a>' for s in subj)
         cards = "".join(
@@ -6805,7 +6804,7 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
           <span class="eyebrow">Related current affairs</span>
           <h2>Current affairs sets</h2>
           <p>The published quiz sets each issue draws from.</p>
-        </div><a class="btn btn-soft" href="subject.html?subject=current-affairs">All current affairs</a></div>
+        </div><a class="btn btn-soft" href="subject-current-affairs.html">All current affairs</a></div>
         <div class="grid grid-3">{cards}</div>
       </div>
     </section>""")
@@ -6962,6 +6961,14 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
     html = enforce_link_floor(html, coll, hub["file"])
     html += TAIL
     return html, live
+
+
+def hub_href(sid):
+    """A subject's clean landing page (subject-<id>.html, the URL Google
+    indexes) when build_landing_pages.py has made one, else the app view."""
+    if (ROOT / f"subject-{sid}.html").exists():
+        return f"subject-{sid}.html"
+    return f"subject.html?subject={sid}"
 
 
 def quiz_href(t):
@@ -7191,7 +7198,7 @@ def subject_strip(index):
         n = sum(1 for t in s.get("topics", []) if t.get("available"))
         if not n:
             continue
-        cards.append(f'<a class="card card-pad reveal" href="subject.html?subject={s["id"]}">'
+        cards.append(f'<a class="card card-pad reveal" href="{esc(hub_href(s["id"]))}">'
                      f'<span class="eyebrow">{esc(s.get("icon", ""))} {n} sets</span>'
                      f'<h3>{esc(s.get("name", ""))}</h3>'
                      f'<p class="ilink">Practise now →</p></a>')
@@ -7292,7 +7299,7 @@ def feed_html(kind, items, index):
             <h2>This month's current affairs</h2>
             <p>Fresh sets and notes - newest first, in Punjabi and English.</p>
           </div>
-          <a class="btn btn-soft" href="subject.html?subject=current-affairs">All current affairs</a>
+          <a class="btn btn-soft" href="subject-current-affairs.html">All current affairs</a>
         </div>
         <div class="grid grid-3">{cards}</div>
       </div>
@@ -7779,7 +7786,7 @@ def archives_page(items, index, popularity):
             if rows:
                 by_subject.append((s["name"], f"{len(rows)} item(s)", rows,
                                    f'<a class="arch-more" '
-                                   f'href="subject.html?subject={s["id"]}">'
+                                   f'href="{esc(hub_href(s["id"]))}">'
                                    f'Practise →</a>'))
         for heading, sub, rows, link in by_subject:
             sections.append(group(heading, "By subject", rows, link=link))

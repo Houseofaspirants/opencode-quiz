@@ -174,6 +174,16 @@ def join_paras(paras):
 
 
 # ---------------------------------------------------------------- metadata --
+def first_fit(*candidates):
+    """The first title candidate at or under 60 chars, else the last one
+    (fit_title then trims it). Titles lead with the words students type:
+    "<chapter> MCQs", "chapter wise", "with answers"."""
+    for c in candidates:
+        if len(" ".join(str(c).split())) <= 60:
+            return c
+    return candidates[-1]
+
+
 def fit_title(base, fallback, trim_suffix=""):
     """Keep titles at or under 60 chars (Google truncation point)."""
     t = " ".join(str(base).split())
@@ -965,7 +975,7 @@ def build_subject(s):
     authored = copy_subjects.get(sid, {})
     cfg_desc = s.get("description", "").strip()
 
-    title = fit_title(f"{name} Quiz: MCQs for Punjab Exams",
+    title = fit_title(f"{name} MCQs: Chapter Wise Quiz for Punjab Exams",
                       f"{name} MCQs for Punjab Exams")
     if n_topics:
         description = fit_desc(
@@ -1219,7 +1229,12 @@ def build_category(s, c):
     guides = guides_for([sid], category=cid)
     authored = copy_categories.get(cid, {})
 
-    title = fit_title(f"{name} Quiz: {s['name']} MCQs for Punjab Exams",
+    # A month folder (Current Affairs "August 2026") is not a chapter: it
+    # leads with the subject so the title still says what the MCQs are about.
+    monthly = bool(re.fullmatch(r"[A-Z][a-z]+ \d{4}", name))
+    title = fit_title(first_fit(f"{s['name']} {name} MCQs for Punjab Exams") if monthly
+                      else first_fit(f"{name} MCQs Chapter Wise for Punjab Exams",
+                                     f"{name} MCQs Chapter Wise"),
                       f"{name} MCQs for Punjab Exams")
     description = fit_desc(
         f"{name} MCQs inside {s['name']} - {len(topics)} topic sets ({q_total} questions) "
@@ -1511,7 +1526,7 @@ def build_topic(s, c, t):
                           f"{SITE_DAILY} fresh mixed questions a day, plus the current-affairs "
                           f"sets examiners keep reusing.",
                           [("Daily Quiz", "quiz.html?mode=daily"),
-                           ("Expected MCQs", "subject.html?subject=current-affairs")]),
+                           ("Expected MCQs", "expected-mcqs.html")]),
         pad_top=False))
 
     body.append(section_wrap(section_head(
@@ -1522,9 +1537,9 @@ def build_topic(s, c, t):
             "Run the same set until every distractor is familiar - previous-year style "
             "questions stop being recall and start being easy marks.")])
         + "\n" + note_box("Where the previous-year sets live",
-                          "The portal's previous-year practice runs through the General "
-                          "Knowledge lane and the daily mixed quiz.",
-                          [("Previous Year Questions", "subject.html?subject=gk"),
+                          "Real past papers are collected on the Previous Year Questions "
+                          "page; the daily mixed quiz keeps the same topics in rotation.",
+                          [("Previous Year Questions", "previous-year-questions.html"),
                            ("Daily Quiz", "quiz.html?mode=daily")]),
         pad_top=False))
 
@@ -2077,9 +2092,9 @@ def build_quiz(s, c, t):
     updated = fmt_date(t.get("updatedAt"))
     diff = difficulty_label(qs)
 
-    title = fit_title(f"{name} Quiz ({count} MCQs) - Online Test",
-                      f"{name} Quiz - MCQs" if len(f"{name} Quiz - MCQs") <= 60
-                      else f"{name} Quiz", trim_suffix=" Quiz")
+    title = fit_title(f"{name} MCQs with Answers - Online Quiz",
+                      first_fit(f"{name} MCQs with Answers", f"{name} MCQs"),
+                      trim_suffix=" MCQs")
     description = fit_desc(
         f"Practise {name} online: {count} MCQs in about {est}, instant scoring, question "
         f"palette and a full answer review. Topic quiz for Punjab exam preparation.")
@@ -3045,7 +3060,7 @@ QUIZ_UI_PA = [
     (">📅 Daily Expected MCQs</a>", ">📅 ਰੋਜ਼ਾਨਾ ਸੰਭਾਵਿਤ MCQs</a>"),
     (">🧪 Mock Tests</a>", ">🧪 ਮੌਕ ਟੈਸਟ</a>"),
     (">Previous Year Questions</a>", ">ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਸਵਾਲ</a>"),
-    ('href="subject?subject=current-affairs">Expected MCQs</a>',
+    ('href="expected-mcqs">Expected MCQs</a>',
      'href="pa/expected-mcqs">ਸੰਭਾਵਿਤ MCQs</a>'),
     (">📌 Punjab GK</a>", ">📌 ਪੰਜਾਬ ਜੀਕੇ</a>"),
     (">📚 Study Guides</a>", ">📚 ਅਧਿਐਨ ਗਾਈਡ</a>"),
@@ -3793,10 +3808,10 @@ def write_report(records):
     add("")
     add("| Type | Title template |")
     add("| --- | --- |")
-    add("| Subject | `<Subject> Quiz: MCQs for Punjab Exams` |")
-    add("| Category | `<Category> Quiz: <Subject> MCQs for Punjab Exams` |")
+    add("| Subject | `<Subject> MCQs: Chapter Wise Quiz for Punjab Exams` |")
+    add("| Category | `<Category> MCQs Chapter Wise for Punjab Exams` |")
     add("| Topic | `<Topic>: Topic Guide and MCQ Practice` |")
-    add("| Quiz | `<Topic> Quiz (<n> MCQs) - Online Test` |")
+    add("| Quiz | `<Topic> MCQs with Answers - Online Quiz` |")
     add("| Exam | `<Exam>: Preparation, Subjects and MCQs` |")
     add("| Cluster | `<Cluster>: Syllabus, Topics and MCQs` |")
     add("")

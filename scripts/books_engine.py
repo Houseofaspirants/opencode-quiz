@@ -684,7 +684,8 @@ def keep_going(book: dict) -> str:
     cards = [
         (bc.study_page_for(subject), "Study",
          f"{label_for(SUBJECT_LABELS, subject)} notes and guides"),
-        ("subject.html?subject=" + subject, "Practice",
+        ((f"subject-{subject}.html" if (ROOT / f"subject-{subject}.html").exists()
+          else "subject.html?subject=" + subject), "MCQs",
          f"{label_for(SUBJECT_LABELS, subject)} questions to attempt"),
         ("books.html", "Books", "Back to the whole shelf"),
         ("expected-mcqs.html", "Practice", "Topic-wise expected MCQs"),

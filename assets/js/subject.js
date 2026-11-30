@@ -171,7 +171,7 @@
     if (crumbSubject) crumbSubject.classList.add("hidden");
     if (crumbSubjectLink) {
       crumbSubjectLink.textContent = subject.name;
-      crumbSubjectLink.href = `subject?subject=${encodeURIComponent(subject.id)}`;
+      crumbSubjectLink.href = HOA.hubHref(subject);
       crumbSubjectLink.classList.remove("hidden");
     }
     if (crumbSep) crumbSep.classList.remove("hidden");
@@ -194,7 +194,7 @@
     if (badCategory) {
       ldEl.textContent = "";
     } else {
-      const subjectUrl = `${siteBase}/subject?subject=${encodeURIComponent(subject.id)}`;
+      const subjectUrl = `${siteBase}/${HOA.hubHref(subject)}`;
       const crumbList = [
         { name: "Home", url: `${siteBase}/` },
         { name: "Subjects", url: `${siteBase}/#subjects` },
@@ -206,7 +206,7 @@
       if (level === "root") {
         items = categories.map((c) => ({
           name: c.name,
-          url: `${subjectUrl}&category=${encodeURIComponent(c.id)}`,
+          url: `${siteBase}/${HOA.hubHref(subject, c)}`,
         }));
       } else {
         const list = (level === "category" ? category.topics : subject.topics) || [];
@@ -214,9 +214,11 @@
           .filter((t) => t.available)
           .map((t) => ({
             name: t.name,
-            // JSON-LD links the canonical URL; the anchor keeps its .html
-            // form so the static host keeps serving it without rewrites.
-            url: `${siteBase}/${topicHref(t).replace("quiz.html?", "quiz?")}`,
+            // JSON-LD names the canonical URL: the set's landing page when
+            // the build made one, else the extensionless quiz app view.
+            url: t.landing
+              ? `${siteBase}${t.landing}`
+              : `${siteBase}/${appTopicHref(t).replace("quiz.html?", "quiz?")}`,
           }));
       }
 
@@ -432,7 +434,7 @@
     } else if (monthParts) {
       secTitle.textContent = "Pick a part to start";
       secHint.innerHTML =
-        `<a href="subject?subject=${encodeURIComponent(subject.id)}">← All months</a>`;
+        `<a href="${esc(HOA.hubHref(subject))}">← All months</a>`;
     } else if (level === "root") {
       secTitle.textContent = "Pick a category to study";
       secHint.textContent =
@@ -522,7 +524,7 @@
         ? "No MCQ sets yet — add a JSON file"
         : `${n} topic${n === 1 ? "" : "s"} · ${q} question${q === 1 ? "" : "s"} · Open →`);
     return `
-    <a class="card quiz-card" href="subject?subject=${encodeURIComponent(subject.id)}&category=${encodeURIComponent(c.id)}">
+    <a class="card quiz-card" href="${esc(HOA.hubHref(subject, c))}">
       <span class="qc-icon">${monthly ? "🗓️" : c.icon || "📁"}</span>
       <span>
         <h3>${esc(c.name)}</h3>
@@ -568,9 +570,17 @@
   }
 
   /** Categorized topics link with &category= (matches the sitemap canonical). */
-  function topicHref(t) {
+  /** The quiz app view of a set (quiz.html?subject=…&topic=…). */
+  function appTopicHref(t) {
     const cat = t.category ? `&category=${encodeURIComponent(t.category)}` : "";
     return `quiz.html?subject=${encodeURIComponent(subject.id)}&topic=${encodeURIComponent(t.id)}${cat}`;
+  }
+
+  /** Where a set card links: its static quiz page (the canonical, indexable
+      URL, same quiz engine) when the build made one, in the reader's language
+      when that edition exists — the same rule the search overlay uses. */
+  function topicHref(t) {
+    return HOA.quizHref(subject, t);
   }
 
   /** One chapter folder. A single-set chapter links straight to its quiz,
@@ -651,7 +661,7 @@
         <h3>Category not found</h3>
         <p><code>${esc(categoryId)}</code> is not a category of ${esc(subject.name)}.
         Pick one from the subject page.</p>
-        <p class="mt-2"><a class="btn btn-primary" href="subject?subject=${encodeURIComponent(subject.id)}">Back to ${esc(subject.name)}</a></p></div>`;
+        <p class="mt-2"><a class="btn btn-primary" href="${esc(HOA.hubHref(subject))}">Back to ${esc(subject.name)}</a></p></div>`;
       return;
     }
     if (showCategories) {

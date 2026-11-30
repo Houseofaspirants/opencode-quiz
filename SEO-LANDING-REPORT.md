@@ -24,70 +24,70 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 
 | # | URL | Type | Title (chars) | Meta description (chars) | H1 | Intro words | Schema |
 | ---: | --- | --- | --- | --- | --- | ---: | --- |
-| 1 | `/subject-gk` | subject | General Knowledge Quiz: MCQs for Punjab Exams (45) | 156 | General Knowledge MCQs for Punjab Exams | 366 | BreadcrumbList, FAQPage, WebPage |
-| 2 | `/subject-quant` | subject | Quantitative Aptitude Quiz: MCQs for Punjab Exams (49) | 159 | Quantitative Aptitude MCQs for Punjab Exams | 328 | BreadcrumbList, FAQPage, WebPage |
-| 3 | `/subject-reasoning` | subject | Reasoning Quiz: MCQs for Punjab Exams (37) | 147 | Reasoning MCQs for Punjab Exams | 330 | BreadcrumbList, FAQPage, WebPage |
-| 4 | `/subject-punjabi` | subject | Punjabi Quiz: MCQs for Punjab Exams (35) | 145 | Punjabi MCQs for Punjab Exams | 322 | BreadcrumbList, FAQPage, WebPage |
-| 5 | `/subject-english` | subject | English Quiz: MCQs for Punjab Exams (35) | 145 | English MCQs for Punjab Exams | 295 | BreadcrumbList, FAQPage, WebPage |
-| 6 | `/subject-computer` | subject | Computer Quiz: MCQs for Punjab Exams (36) | 146 | Computer MCQs for Punjab Exams | 330 | BreadcrumbList, FAQPage, WebPage |
-| 7 | `/subject-current-affairs` | subject | Current Affairs Quiz: MCQs for Punjab Exams (43) | 153 | Current Affairs MCQs for Punjab Exams | 309 | BreadcrumbList, FAQPage, WebPage |
-| 8 | `/category-gk-history` | category | History Quiz: General Knowledge MCQs for Punjab Exams (53) | 143 | History MCQs for Punjab Exams | 189 | BreadcrumbList, FAQPage, WebPage |
-| 9 | `/category-gk-ancient-history` | category | Ancient History MCQs for Punjab Exams (37) | 151 | Ancient History MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 10 | `/category-gk-medieval-history` | category | Medieval History MCQs for Punjab Exams (38) | 152 | Medieval History MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
-| 11 | `/category-gk-modern-history` | category | Modern History Quiz: General Knowledge MCQs for Punjab Exams (60) | 153 | Modern History MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 12 | `/category-gk-polity` | category | Indian Polity Quiz: General Knowledge MCQs for Punjab Exams (59) | 152 | Indian Polity MCQs for Punjab Exams | 186 | BreadcrumbList, FAQPage, WebPage |
-| 13 | `/category-gk-geography-environment` | category | Geography & Environment MCQs for Punjab Exams (45) | 159 | Geography & Environment MCQs for Punjab Exams | 181 | BreadcrumbList, FAQPage, WebPage |
-| 14 | `/category-gk-economy` | category | Indian Economy Quiz: General Knowledge MCQs for Punjab Exams (60) | 153 | Indian Economy MCQs for Punjab Exams | 179 | BreadcrumbList, FAQPage, WebPage |
-| 15 | `/category-gk-punjab-gk` | category | Punjab GK Quiz: General Knowledge MCQs for Punjab Exams (55) | 145 | Punjab GK MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
-| 16 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs for Punjab Exams (39) | 142 | History of Punjab MCQs for Punjab Exams | 217 | BreadcrumbList, FAQPage, WebPage |
-| 17 | `/category-gk-culture-of-punjab` | category | Culture of Punjab MCQs for Punjab Exams (39) | 140 | Culture of Punjab MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 18 | `/category-gk-geography-of-punjab` | category | Geography of Punjab MCQs for Punjab Exams (41) | 142 | Geography of Punjab MCQs for Punjab Exams | 212 | BreadcrumbList, FAQPage, WebPage |
-| 19 | `/category-gk-economy-of-punjab` | category | Economy of Punjab MCQs for Punjab Exams (39) | 140 | Economy of Punjab MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 20 | `/category-gk-others` | category | Others Quiz: General Knowledge MCQs for Punjab Exams (52) | 142 | Others MCQs for Punjab Exams | 181 | BreadcrumbList, FAQPage, WebPage |
-| 21 | `/category-quant-01-number-system` | category | 01 Number System MCQs for Punjab Exams (38) | 144 | 01   Number System MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 22 | `/category-quant-02-hcf-and-lcm-of-numbers` | category | 02 HCF And LCM Of Numbers MCQs for Punjab Exams (47) | 153 | 02   HCF And LCM Of Numbers MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
-| 23 | `/category-quant-03-decimal-fractions` | category | 03 Decimal Fractions MCQs for Punjab Exams (42) | 148 | 03   Decimal Fractions MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 24 | `/category-quant-04-simplification` | category | 04 Simplification MCQs for Punjab Exams (39) | 145 | 04   Simplification MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 25 | `/category-quant-05-average` | category | 05 Average Quiz: Quantitative Aptitude MCQs for Punjab Exams (60) | 152 | 05   Average MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 26 | `/category-quant-06-problems-on-numbers` | category | 06 Problems On Numbers MCQs for Punjab Exams (44) | 150 | 06   Problems On Numbers MCQs for Punjab Exams | 208 | BreadcrumbList, FAQPage, WebPage |
-| 27 | `/category-reasoning-01-number-series` | category | 01 Number Series Quiz: Reasoning MCQs for Punjab Exams (54) | 159 | 01   Number Series MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 28 | `/category-reasoning-02-analogy` | category | 02 Analogy Quiz: Reasoning MCQs for Punjab Exams (48) | 157 | 02   Analogy MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 29 | `/category-reasoning-03-verbal-classifications` | category | 03 Verbal Classifications MCQs for Punjab Exams (47) | 141 | 03   Verbal Classifications MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 30 | `/category-reasoning-04-coding-and-decoding` | category | 04 Coding And Decoding Quiz: Reasoning MCQs for Punjab Exams (60) | 152 | 04   Coding And Decoding MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 31 | `/category-reasoning-05-ranking-and-time-sequence-test` | category | 05 Ranking And Time Sequence Test MCQs for Punjab Exams (55) | 149 | 05   Ranking And Time Sequence Test MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
-| 32 | `/category-reasoning-06-blood-relations` | category | 06 Blood Relations Quiz: Reasoning MCQs for Punjab Exams (56) | 148 | 06   Blood Relations MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 33 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams (53) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 34 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams (52) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 35 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams (47) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 36 | `/category-punjabi-04-naanv-noun` | category | ਨਾਂਵ (Noun) Quiz: Punjabi MCQs for Punjab Exams (47) | 155 | ਨਾਂਵ (Noun) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 37 | `/category-punjabi-05-ling-gender` | category | ਲਿੰਗ (Gender) Quiz: Punjabi MCQs for Punjab Exams (49) | 157 | ਲਿੰਗ (Gender) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 38 | `/category-punjabi-06-vachan-number` | category | ਵਚਨ (Number) Quiz: Punjabi MCQs for Punjab Exams (48) | 156 | ਵਚਨ (Number) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 39 | `/category-punjabi-07-karak-case` | category | ਕਾਰਕ (Case) Quiz: Punjabi MCQs for Punjab Exams (47) | 151 | ਕਾਰਕ (Case) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 40 | `/category-punjabi-08-parnaanv-pronoun` | category | ਪੜਨਾਂਵ (Pronoun) Quiz: Punjabi MCQs for Punjab Exams (52) | 142 | ਪੜਨਾਂਵ (Pronoun) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 41 | `/category-punjabi-09-visheshan-adjective` | category | ਵਿਸ਼ੇਸ਼ਣ (Adjective) Quiz: Punjabi MCQs for Punjab Exams (56) | 146 | ਵਿਸ਼ੇਸ਼ਣ (Adjective) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 42 | `/category-punjabi-10-kiriya-visheshan-adverb` | category | ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb) Quiz: Punjabi MCQs for Punjab Exams (59) | 149 | ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 43 | `/category-punjabi-11-sambandhak-postposition` | category | ਸੰਬੰਧਕ (Postposition) Quiz: Punjabi MCQs for Punjab Exams (57) | 147 | ਸੰਬੰਧਕ (Postposition) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 44 | `/category-punjabi-12-yojak-conjunction` | category | ਯੋਜਕ (Conjunction) Quiz: Punjabi MCQs for Punjab Exams (54) | 144 | ਯੋਜਕ (Conjunction) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 45 | `/category-punjabi-13-vismik-interjection` | category | ਵਿਸਮਿਕ (Interjection) Quiz: Punjabi MCQs for Punjab Exams (57) | 147 | ਵਿਸਮਿਕ (Interjection) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 46 | `/category-punjabi-14-samas-compound-words` | category | ਸਮਾਸ (Compound Words) Quiz: Punjabi MCQs for Punjab Exams (57) | 147 | ਸਮਾਸ (Compound Words) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
-| 47 | `/category-punjabi-15-vaak-bodh-sentence` | category | ਵਾਕ ਬੋਧ (Sentence) Quiz: Punjabi MCQs for Punjab Exams (54) | 144 | ਵਾਕ ਬੋਧ (Sentence) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 48 | `/category-punjabi-16-shudh-ashudh-spelling` | category | ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ ਸ਼ਬਦ (Correct Spelling) MCQs for Punjab Exams (58) | 152 | ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ ਸ਼ਬਦ (Correct Spelling) MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 49 | `/category-punjabi-17-muhavare-idioms` | category | ਮੁਹਾਵਰੇ (Idioms) Quiz: Punjabi MCQs for Punjab Exams (52) | 142 | ਮੁਹਾਵਰੇ (Idioms) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 1 | `/subject-gk` | subject | General Knowledge MCQs: Chapter Wise Quiz for Punjab Exams (58) | 156 | General Knowledge MCQs for Punjab Exams | 366 | BreadcrumbList, FAQPage, WebPage |
+| 2 | `/subject-quant` | subject | Quantitative Aptitude MCQs for Punjab Exams (43) | 159 | Quantitative Aptitude MCQs for Punjab Exams | 328 | BreadcrumbList, FAQPage, WebPage |
+| 3 | `/subject-reasoning` | subject | Reasoning MCQs: Chapter Wise Quiz for Punjab Exams (50) | 147 | Reasoning MCQs for Punjab Exams | 330 | BreadcrumbList, FAQPage, WebPage |
+| 4 | `/subject-punjabi` | subject | Punjabi MCQs: Chapter Wise Quiz for Punjab Exams (48) | 145 | Punjabi MCQs for Punjab Exams | 322 | BreadcrumbList, FAQPage, WebPage |
+| 5 | `/subject-english` | subject | English MCQs: Chapter Wise Quiz for Punjab Exams (48) | 145 | English MCQs for Punjab Exams | 295 | BreadcrumbList, FAQPage, WebPage |
+| 6 | `/subject-computer` | subject | Computer MCQs: Chapter Wise Quiz for Punjab Exams (49) | 146 | Computer MCQs for Punjab Exams | 330 | BreadcrumbList, FAQPage, WebPage |
+| 7 | `/subject-current-affairs` | subject | Current Affairs MCQs: Chapter Wise Quiz for Punjab Exams (56) | 153 | Current Affairs MCQs for Punjab Exams | 309 | BreadcrumbList, FAQPage, WebPage |
+| 8 | `/category-gk-history` | category | History MCQs Chapter Wise for Punjab Exams (42) | 143 | History MCQs for Punjab Exams | 189 | BreadcrumbList, FAQPage, WebPage |
+| 9 | `/category-gk-ancient-history` | category | Ancient History MCQs Chapter Wise for Punjab Exams (50) | 151 | Ancient History MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
+| 10 | `/category-gk-medieval-history` | category | Medieval History MCQs Chapter Wise for Punjab Exams (51) | 152 | Medieval History MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
+| 11 | `/category-gk-modern-history` | category | Modern History MCQs Chapter Wise for Punjab Exams (49) | 153 | Modern History MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 12 | `/category-gk-polity` | category | Indian Polity MCQs Chapter Wise for Punjab Exams (48) | 152 | Indian Polity MCQs for Punjab Exams | 186 | BreadcrumbList, FAQPage, WebPage |
+| 13 | `/category-gk-geography-environment` | category | Geography & Environment MCQs Chapter Wise for Punjab Exams (58) | 159 | Geography & Environment MCQs for Punjab Exams | 181 | BreadcrumbList, FAQPage, WebPage |
+| 14 | `/category-gk-economy` | category | Indian Economy MCQs Chapter Wise for Punjab Exams (49) | 153 | Indian Economy MCQs for Punjab Exams | 179 | BreadcrumbList, FAQPage, WebPage |
+| 15 | `/category-gk-punjab-gk` | category | Punjab GK MCQs Chapter Wise for Punjab Exams (44) | 145 | Punjab GK MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
+| 16 | `/category-gk-history-of-punjab` | category | History of Punjab MCQs Chapter Wise for Punjab Exams (52) | 142 | History of Punjab MCQs for Punjab Exams | 217 | BreadcrumbList, FAQPage, WebPage |
+| 17 | `/category-gk-culture-of-punjab` | category | Culture of Punjab MCQs Chapter Wise for Punjab Exams (52) | 140 | Culture of Punjab MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
+| 18 | `/category-gk-geography-of-punjab` | category | Geography of Punjab MCQs Chapter Wise for Punjab Exams (54) | 142 | Geography of Punjab MCQs for Punjab Exams | 212 | BreadcrumbList, FAQPage, WebPage |
+| 19 | `/category-gk-economy-of-punjab` | category | Economy of Punjab MCQs Chapter Wise for Punjab Exams (52) | 140 | Economy of Punjab MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 20 | `/category-gk-others` | category | Others MCQs Chapter Wise for Punjab Exams (41) | 142 | Others MCQs for Punjab Exams | 181 | BreadcrumbList, FAQPage, WebPage |
+| 21 | `/category-quant-01-number-system` | category | 01 Number System MCQs Chapter Wise for Punjab Exams (51) | 144 | 01   Number System MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 22 | `/category-quant-02-hcf-and-lcm-of-numbers` | category | 02 HCF And LCM Of Numbers MCQs Chapter Wise for Punjab Exams (60) | 153 | 02   HCF And LCM Of Numbers MCQs for Punjab Exams | 210 | BreadcrumbList, FAQPage, WebPage |
+| 23 | `/category-quant-03-decimal-fractions` | category | 03 Decimal Fractions MCQs Chapter Wise for Punjab Exams (55) | 148 | 03   Decimal Fractions MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 24 | `/category-quant-04-simplification` | category | 04 Simplification MCQs Chapter Wise for Punjab Exams (52) | 145 | 04   Simplification MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 25 | `/category-quant-05-average` | category | 05 Average MCQs Chapter Wise for Punjab Exams (45) | 152 | 05   Average MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 26 | `/category-quant-06-problems-on-numbers` | category | 06 Problems On Numbers MCQs Chapter Wise for Punjab Exams (57) | 150 | 06   Problems On Numbers MCQs for Punjab Exams | 208 | BreadcrumbList, FAQPage, WebPage |
+| 27 | `/category-reasoning-01-number-series` | category | 01 Number Series MCQs Chapter Wise for Punjab Exams (51) | 159 | 01   Number Series MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 28 | `/category-reasoning-02-analogy` | category | 02 Analogy MCQs Chapter Wise for Punjab Exams (45) | 157 | 02   Analogy MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 29 | `/category-reasoning-03-verbal-classifications` | category | 03 Verbal Classifications MCQs Chapter Wise for Punjab Exams (60) | 141 | 03   Verbal Classifications MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 30 | `/category-reasoning-04-coding-and-decoding` | category | 04 Coding And Decoding MCQs Chapter Wise for Punjab Exams (57) | 152 | 04   Coding And Decoding MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 31 | `/category-reasoning-05-ranking-and-time-sequence-test` | category | 05 Ranking And Time Sequence Test MCQs Chapter Wise (51) | 149 | 05   Ranking And Time Sequence Test MCQs for Punjab Exams | 209 | BreadcrumbList, FAQPage, WebPage |
+| 32 | `/category-reasoning-06-blood-relations` | category | 06 Blood Relations MCQs Chapter Wise for Punjab Exams (53) | 148 | 06   Blood Relations MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 33 | `/category-punjabi-01-punjabi-bhasha-language` | category | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs Chapter Wise (49) | 144 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 34 | `/category-punjabi-02-gurmukhi-lipi-bodh` | category | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs Chapter Wise (48) | 143 | ਗੁਰਮੁਖੀ ਲਿਪੀ (Gurmukhi Script) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 35 | `/category-punjabi-03-shabad-bodh` | category | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs Chapter Wise for Punjab Exams (60) | 152 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 36 | `/category-punjabi-04-naanv-noun` | category | ਨਾਂਵ (Noun) MCQs Chapter Wise for Punjab Exams (46) | 155 | ਨਾਂਵ (Noun) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 37 | `/category-punjabi-05-ling-gender` | category | ਲਿੰਗ (Gender) MCQs Chapter Wise for Punjab Exams (48) | 157 | ਲਿੰਗ (Gender) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 38 | `/category-punjabi-06-vachan-number` | category | ਵਚਨ (Number) MCQs Chapter Wise for Punjab Exams (47) | 156 | ਵਚਨ (Number) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 39 | `/category-punjabi-07-karak-case` | category | ਕਾਰਕ (Case) MCQs Chapter Wise for Punjab Exams (46) | 151 | ਕਾਰਕ (Case) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 40 | `/category-punjabi-08-parnaanv-pronoun` | category | ਪੜਨਾਂਵ (Pronoun) MCQs Chapter Wise for Punjab Exams (51) | 142 | ਪੜਨਾਂਵ (Pronoun) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 41 | `/category-punjabi-09-visheshan-adjective` | category | ਵਿਸ਼ੇਸ਼ਣ (Adjective) MCQs Chapter Wise for Punjab Exams (55) | 146 | ਵਿਸ਼ੇਸ਼ਣ (Adjective) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 42 | `/category-punjabi-10-kiriya-visheshan-adverb` | category | ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb) MCQs Chapter Wise for Punjab Exams (58) | 149 | ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ (Adverb) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 43 | `/category-punjabi-11-sambandhak-postposition` | category | ਸੰਬੰਧਕ (Postposition) MCQs Chapter Wise for Punjab Exams (56) | 147 | ਸੰਬੰਧਕ (Postposition) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 44 | `/category-punjabi-12-yojak-conjunction` | category | ਯੋਜਕ (Conjunction) MCQs Chapter Wise for Punjab Exams (53) | 144 | ਯੋਜਕ (Conjunction) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 45 | `/category-punjabi-13-vismik-interjection` | category | ਵਿਸਮਿਕ (Interjection) MCQs Chapter Wise for Punjab Exams (56) | 147 | ਵਿਸਮਿਕ (Interjection) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 46 | `/category-punjabi-14-samas-compound-words` | category | ਸਮਾਸ (Compound Words) MCQs Chapter Wise for Punjab Exams (56) | 147 | ਸਮਾਸ (Compound Words) MCQs for Punjab Exams | 205 | BreadcrumbList, FAQPage, WebPage |
+| 47 | `/category-punjabi-15-vaak-bodh-sentence` | category | ਵਾਕ ਬੋਧ (Sentence) MCQs Chapter Wise for Punjab Exams (53) | 144 | ਵਾਕ ਬੋਧ (Sentence) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 48 | `/category-punjabi-16-shudh-ashudh-spelling` | category | ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ ਸ਼ਬਦ (Correct Spelling) MCQs Chapter Wise (54) | 152 | ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ ਸ਼ਬਦ (Correct Spelling) MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 49 | `/category-punjabi-17-muhavare-idioms` | category | ਮੁਹਾਵਰੇ (Idioms) MCQs Chapter Wise for Punjab Exams (51) | 142 | ਮੁਹਾਵਰੇ (Idioms) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
 | 50 | `/category-punjabi-18-samanarthak-virodhi-shabad` | category | ਸਮਾਨਾਰਥਕ ਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms & Antonyms) MCQs for (54) | 157 | ਸਮਾਨਾਰਥਕ ਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ (Synonyms & Antonyms) MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 51 | `/category-punjabi-19-akhaan-proverbs` | category | ਅਖਾਣ (Proverbs) Quiz: Punjabi MCQs for Punjab Exams (51) | 141 | ਅਖਾਣ (Proverbs) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
-| 52 | `/category-punjabi-20-english-to-punjabi-translation` | category | ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (Translation) MCQs for Punjab (56) | 156 | ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (Translation) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 51 | `/category-punjabi-19-akhaan-proverbs` | category | ਅਖਾਣ (Proverbs) MCQs Chapter Wise for Punjab Exams (50) | 141 | ਅਖਾਣ (Proverbs) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
+| 52 | `/category-punjabi-20-english-to-punjabi-translation` | category | ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (Translation) MCQs Chapter Wise (58) | 156 | ਅੰਗਰੇਜ਼ੀ ਤੋਂ ਪੰਜਾਬੀ ਅਨੁਵਾਦ (Translation) MCQs for Punjab Exams | 204 | BreadcrumbList, FAQPage, WebPage |
 | 53 | `/category-punjabi-21-shabad-badal-one-word-substitution` | category | ਸ਼ਬਦ-ਸਮੂਹ ਲਈ ਇੱਕ ਸ਼ਬਦ (One Word Substitution) MCQs for (54) | 157 | ਸ਼ਬਦ-ਸਮੂਹ ਲਈ ਇੱਕ ਸ਼ਬਦ (One Word Substitution) MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 54 | `/category-computer-01-fundamentals-of-computers` | category | 01 Fundamentals Of Computers MCQs for Punjab Exams (50) | 142 | 01   Fundamentals Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 55 | `/category-computer-02-evolution-of-computers` | category | 02 Evolution Of Computers MCQs for Punjab Exams (47) | 153 | 02   Evolution Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 56 | `/category-computer-03-generations-of-computers` | category | 03 Generations Of Computers MCQs for Punjab Exams (49) | 141 | 03   Generations Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 57 | `/category-computer-04-input-devices` | category | 04 Input Devices Quiz: Computer MCQs for Punjab Exams (53) | 157 | 04   Input Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 58 | `/category-computer-05-output-devices` | category | 05 Output Devices Quiz: Computer MCQs for Punjab Exams (54) | 158 | 05   Output Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 59 | `/category-computer-06-central-processing-unit` | category | 06 Central Processing Unit MCQs for Punjab Exams (48) | 140 | 06   Central Processing Unit MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
-| 60 | `/category-computer-07-computer-system` | category | 07 Computer System Quiz: Computer MCQs for Punjab Exams (55) | 159 | 07   Computer System MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 61 | `/category-current-affairs-october` | category | October 2026 Quiz: Current Affairs MCQs for Punjab Exams (56) | 148 | October 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 62 | `/category-current-affairs-september` | category | September 2026 Quiz: Current Affairs MCQs for Punjab Exams (58) | 150 | September 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 63 | `/category-current-affairs-august` | category | August 2026 Quiz: Current Affairs MCQs for Punjab Exams (55) | 160 | August 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
-| 64 | `/category-current-affairs-july` | category | July 2026 Quiz: Current Affairs MCQs for Punjab Exams (53) | 158 | July 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 54 | `/category-computer-01-fundamentals-of-computers` | category | 01 Fundamentals Of Computers MCQs Chapter Wise (46) | 142 | 01   Fundamentals Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 55 | `/category-computer-02-evolution-of-computers` | category | 02 Evolution Of Computers MCQs Chapter Wise for Punjab Exams (60) | 153 | 02   Evolution Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 56 | `/category-computer-03-generations-of-computers` | category | 03 Generations Of Computers MCQs Chapter Wise (45) | 141 | 03   Generations Of Computers MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 57 | `/category-computer-04-input-devices` | category | 04 Input Devices MCQs Chapter Wise for Punjab Exams (51) | 157 | 04   Input Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 58 | `/category-computer-05-output-devices` | category | 05 Output Devices MCQs Chapter Wise for Punjab Exams (52) | 158 | 05   Output Devices MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 59 | `/category-computer-06-central-processing-unit` | category | 06 Central Processing Unit MCQs Chapter Wise (44) | 140 | 06   Central Processing Unit MCQs for Punjab Exams | 207 | BreadcrumbList, FAQPage, WebPage |
+| 60 | `/category-computer-07-computer-system` | category | 07 Computer System MCQs Chapter Wise for Punjab Exams (53) | 159 | 07   Computer System MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 61 | `/category-current-affairs-october` | category | Current Affairs October 2026 MCQs for Punjab Exams (50) | 148 | October 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 62 | `/category-current-affairs-september` | category | Current Affairs September 2026 MCQs for Punjab Exams (52) | 150 | September 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 63 | `/category-current-affairs-august` | category | Current Affairs August 2026 MCQs for Punjab Exams (49) | 160 | August 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
+| 64 | `/category-current-affairs-july` | category | Current Affairs July 2026 MCQs for Punjab Exams (47) | 158 | July 2026 MCQs for Punjab Exams | 206 | BreadcrumbList, FAQPage, WebPage |
 | 65 | `/topic-gk-1857-revolt-part-1` | topic | 1857 Revolt - Part 1: Topic Guide and MCQ Practice (50) | 158 | 1857 Revolt - Part 1 - Topic Guide and MCQs | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 66 | `/topic-gk-1857-revolt-part-2` | topic | 1857 Revolt - Part 2: Topic Guide and MCQ Practice (50) | 158 | 1857 Revolt - Part 2 - Topic Guide and MCQs | 80 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 67 | `/topic-gk-arrival-of-european-in-india-part-1` | topic | Arrival of Europeans - Part 1: Topic Guide and MCQ Practice (59) | 140 | Arrival of Europeans - Part 1 - Topic Guide and MCQs | 81 | BreadcrumbList, FAQPage, Quiz, WebPage |
@@ -265,183 +265,183 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 239 | `/topic-current-affairs-current-affairs-july-2026-part2-international-economy-banking` | topic | Current Affairs July 2026 - Part 2 MCQ Practice (47) | 143 | Current Affairs July 2026 - Part 2 - Topic Guide and MCQs | 82 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 240 | `/topic-current-affairs-current-affairs-july-2026-part3-defence-science-environment` | topic | Current Affairs July 2026 - Part 3 MCQ Practice (47) | 143 | Current Affairs July 2026 - Part 3 - Topic Guide and MCQs | 82 | BreadcrumbList, FAQPage, Quiz, WebPage |
 | 241 | `/topic-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | topic | Current Affairs July 2026 - Part 4 MCQ Practice (47) | 143 | Current Affairs July 2026 - Part 4 - Topic Guide and MCQs | 82 | BreadcrumbList, FAQPage, Quiz, WebPage |
-| 242 | `/quiz-gk-1857-revolt-part-1` | quiz | 1857 Revolt - Part 1 Quiz (25 MCQs) - Online Test (49) | 152 | 1857 Revolt - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 243 | `/quiz-gk-1857-revolt-part-2` | quiz | 1857 Revolt - Part 2 Quiz (25 MCQs) - Online Test (49) | 152 | 1857 Revolt - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 244 | `/quiz-gk-arrival-of-european-in-india-part-1` | quiz | Arrival of Europeans - Part 1 Quiz (25 MCQs) - Online Test (58) | 160 | Arrival of Europeans - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 245 | `/quiz-gk-arrival-of-european-in-india-part-2` | quiz | Arrival of Europeans - Part 2 Quiz (25 MCQs) - Online Test (58) | 160 | Arrival of Europeans - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 246 | `/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1` | quiz | Baba Banda Singh Bahadur and the Dal Khalsa - Part 1 Quiz (57) | 154 | Baba Banda Singh Bahadur and the Dal Khalsa - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 247 | `/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2` | quiz | Baba Banda Singh Bahadur and the Dal Khalsa - Part 2 Quiz (57) | 154 | Baba Banda Singh Bahadur and the Dal Khalsa - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 248 | `/quiz-gk-banking-system-in-india-part-1` | quiz | Banking System in India - Part 1 Quiz - MCQs (44) | 149 | Banking System in India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 249 | `/quiz-gk-banking-system-in-india-part-2` | quiz | Banking System in India - Part 2 Quiz - MCQs (44) | 149 | Banking System in India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 250 | `/quiz-gk-basic-concepts-of-economy-part-1` | quiz | Basic Concepts of Economy - Part 1 Quiz - MCQs (46) | 149 | Basic Concepts of Economy - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 251 | `/quiz-gk-basic-concepts-of-economy-part-2` | quiz | Basic Concepts of Economy - Part 2 Quiz - MCQs (46) | 149 | Basic Concepts of Economy - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 252 | `/quiz-gk-05-dpsp-and-fundamental-duties-part1` | quiz | DPSP and Fundamental Duties - Part 1 Quiz - MCQs (48) | 140 | DPSP and Fundamental Duties - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 253 | `/quiz-gk-05-dpsp-and-fundamental-duties-part2` | quiz | DPSP and Fundamental Duties - Part 2 Quiz - MCQs (48) | 140 | DPSP and Fundamental Duties - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 254 | `/quiz-gk-05-dpsp-and-fundamental-duties-part3` | quiz | DPSP and Fundamental Duties - Part 3 Quiz - MCQs (48) | 140 | DPSP and Fundamental Duties - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 255 | `/quiz-gk-economic-planning-five-year-plans-part-1` | quiz | Economic Planning & Five Year Plans - Part 1 Quiz - MCQs (56) | 145 | Economic Planning & Five Year Plans - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 256 | `/quiz-gk-economic-planning-five-year-plans-part-2` | quiz | Economic Planning & Five Year Plans - Part 2 Quiz - MCQs (56) | 145 | Economic Planning & Five Year Plans - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 257 | `/quiz-gk-economic-planning-five-year-plans-part-3` | quiz | Economic Planning & Five Year Plans - Part 3 Quiz - MCQs (56) | 145 | Economic Planning & Five Year Plans - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 258 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-1` | quiz | Expansion of English East India Company - Part 1 Quiz - MCQs (60) | 150 | Expansion of English East India Company - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 259 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-2` | quiz | Expansion of English East India Company - Part 2 Quiz - MCQs (60) | 150 | Expansion of English East India Company - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 260 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-3` | quiz | Expansion of English East India Company - Part 3 Quiz - MCQs (60) | 150 | Expansion of English East India Company - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 261 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-1` | quiz | Extension of British Paramountcy - Part 1 Quiz - MCQs (53) | 145 | Extension of British Paramountcy - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 262 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-2` | quiz | Extension of British Paramountcy - Part 2 Quiz - MCQs (53) | 145 | Extension of British Paramountcy - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 263 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-3` | quiz | Extension of British Paramountcy - Part 3 Quiz - MCQs (53) | 145 | Extension of British Paramountcy - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 264 | `/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1` | quiz | Financial Position and Agriculture of Punjab - Part 1 Quiz (58) | 157 | Financial Position and Agriculture of Punjab - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 265 | `/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-2` | quiz | Financial Position and Agriculture of Punjab - Part 2 Quiz (58) | 157 | Financial Position and Agriculture of Punjab - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 266 | `/quiz-gk-04-fundamental-rights-and-writs-part1` | quiz | Fundamental Rights and Writs - Part 1 Quiz - MCQs (49) | 141 | Fundamental Rights and Writs - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 267 | `/quiz-gk-04-fundamental-rights-and-writs-part2` | quiz | Fundamental Rights and Writs - Part 2 Quiz - MCQs (49) | 141 | Fundamental Rights and Writs - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 268 | `/quiz-gk-04-fundamental-rights-and-writs-part3` | quiz | Fundamental Rights and Writs - Part 3 Quiz - MCQs (49) | 141 | Fundamental Rights and Writs - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 269 | `/quiz-gk-government-administration-after-1857-part-1` | quiz | Government Administration After 1857 - Part 1 Quiz - MCQs (57) | 149 | Government Administration After 1857 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 270 | `/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1` | quiz | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 1 Quiz (57) | 154 | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 271 | `/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-2` | quiz | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 2 Quiz (57) | 154 | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 272 | `/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1` | quiz | Guru Granth Sahib Ji and the Five Takhts - Part 1 Quiz (54) | 153 | Guru Granth Sahib Ji and the Five Takhts - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 273 | `/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1` | quiz | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 1 Quiz (60) | 156 | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 274 | `/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-2` | quiz | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 2 Quiz (60) | 158 | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 275 | `/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1` | quiz | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 1 Quiz - MCQs (60) | 152 | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 276 | `/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2` | quiz | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 2 Quiz - MCQs (60) | 148 | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 277 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 1 Quiz (58) | 155 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 278 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-2` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 2 Quiz (58) | 155 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 279 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 3 Quiz (58) | 154 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 280 | `/quiz-gk-maharaja-ranjit-singh-part-1` | quiz | Maharaja Ranjit Singh - Part 1 Quiz (20 MCQs) - Online Test (59) | 159 | Maharaja Ranjit Singh - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 281 | `/quiz-gk-maharaja-ranjit-singh-part-2` | quiz | Maharaja Ranjit Singh - Part 2 Quiz (20 MCQs) - Online Test (59) | 159 | Maharaja Ranjit Singh - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 282 | `/quiz-gk-maharaja-ranjit-singh-part-3` | quiz | Maharaja Ranjit Singh - Part 3 Quiz (20 MCQs) - Online Test (59) | 159 | Maharaja Ranjit Singh - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 283 | `/quiz-gk-01-making-of-the-indian-constitution-part1` | quiz | Making of the Indian Constitution - Part 1 Quiz - MCQs (54) | 146 | Making of the Indian Constitution - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 284 | `/quiz-gk-01-making-of-the-indian-constitution-part2` | quiz | Making of the Indian Constitution - Part 2 Quiz - MCQs (54) | 146 | Making of the Indian Constitution - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 285 | `/quiz-gk-money-money-supply-part-1` | quiz | Money & Money Supply - Part 1 Quiz (18 MCQs) - Online Test (58) | 158 | Money & Money Supply - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 286 | `/quiz-gk-money-money-supply-part-2` | quiz | Money & Money Supply - Part 2 Quiz (17 MCQs) - Online Test (58) | 159 | Money & Money Supply - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 287 | `/quiz-gk-national-income-part-1` | quiz | National Income - Part 1 Quiz (16 MCQs) - Online Test (53) | 153 | National Income - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 288 | `/quiz-gk-national-income-part-2` | quiz | National Income - Part 2 Quiz (16 MCQs) - Online Test (53) | 153 | National Income - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 289 | `/quiz-gk-physical-features-and-rivers-of-punjab-part-1` | quiz | Physical Features and Rivers of Punjab - Part 1 Quiz - MCQs (59) | 151 | Physical Features and Rivers of Punjab - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 290 | `/quiz-gk-physical-features-and-rivers-of-punjab-part-2` | quiz | Physical Features and Rivers of Punjab - Part 2 Quiz - MCQs (59) | 151 | Physical Features and Rivers of Punjab - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 291 | `/quiz-gk-02-preamble-and-parts-of-the-constitution-part1` | quiz | Preamble and Parts of the Constitution - Part 1 Quiz - MCQs (59) | 151 | Preamble and Parts of the Constitution - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 292 | `/quiz-gk-02-preamble-and-parts-of-the-constitution-part2` | quiz | Preamble and Parts of the Constitution - Part 2 Quiz - MCQs (59) | 151 | Preamble and Parts of the Constitution - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 293 | `/quiz-gk-01-punjabi-language-script-calendar-part-1` | quiz | Punjabi Language, Script and Calendar - Part 1 Quiz - MCQs (58) | 149 | Punjabi Language, Script and Calendar - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 294 | `/quiz-gk-01-punjabi-language-script-calendar-part-2` | quiz | Punjabi Language, Script and Calendar - Part 2 Quiz - MCQs (58) | 149 | Punjabi Language, Script and Calendar - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 295 | `/quiz-gk-regions-administration-and-location-of-punjab-part-1` | quiz | Regions Administration And Location Of Punjab Part 1 Quiz (57) | 154 | Regions Administration And Location Of Punjab Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 296 | `/quiz-gk-regions-administration-and-location-of-punjab-part-2` | quiz | Regions Administration And Location Of Punjab Part 2 Quiz (57) | 154 | Regions Administration And Location Of Punjab Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 297 | `/quiz-gk-reserve-bank-of-india-part-1` | quiz | Reserve Bank of India - Part 1 Quiz (18 MCQs) - Online Test (59) | 158 | Reserve Bank of India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 298 | `/quiz-gk-reserve-bank-of-india-part-2` | quiz | Reserve Bank of India - Part 2 Quiz (18 MCQs) - Online Test (59) | 158 | Reserve Bank of India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 299 | `/quiz-gk-reserve-bank-of-india-part-3` | quiz | Reserve Bank of India - Part 3 Quiz (18 MCQs) - Online Test (59) | 158 | Reserve Bank of India - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 300 | `/quiz-gk-06-system-of-government-in-india-part1` | quiz | System of Government in India - Part 1 Quiz - MCQs (50) | 142 | System of Government in India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 301 | `/quiz-gk-06-system-of-government-in-india-part2` | quiz | System of Government in India - Part 2 Quiz - MCQs (50) | 142 | System of Government in India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 302 | `/quiz-gk-03-union-and-its-territory-part1` | quiz | Union and its Territory - Part 1 Quiz - MCQs (44) | 150 | Union and its Territory - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 303 | `/quiz-gk-03-union-and-its-territory-part2` | quiz | Union and its Territory - Part 2 Quiz - MCQs (44) | 150 | Union and its Territory - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 304 | `/quiz-gk-03-union-and-its-territory-part3` | quiz | Union and its Territory - Part 3 Quiz - MCQs (44) | 150 | Union and its Territory - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 305 | `/quiz-quant-05-average-part-1` | quiz | Average MCQ – Part 1 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 306 | `/quiz-quant-05-average-part-2` | quiz | Average MCQ – Part 2 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 307 | `/quiz-quant-05-average-part-3` | quiz | Average MCQ – Part 3 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 308 | `/quiz-quant-05-average-part-4` | quiz | Average MCQ – Part 4 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 309 | `/quiz-quant-05-average-part-5` | quiz | Average MCQ – Part 5 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 310 | `/quiz-quant-05-average-part-6` | quiz | Average MCQ – Part 6 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 311 | `/quiz-quant-05-average-part-7` | quiz | Average MCQ – Part 7 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 7 | - | BreadcrumbList, FAQPage, WebPage |
-| 312 | `/quiz-quant-05-average-part-8` | quiz | Average MCQ – Part 8 Quiz (25 MCQs) - Online Test (49) | 150 | Average MCQ – Part 8 | - | BreadcrumbList, FAQPage, WebPage |
-| 313 | `/quiz-quant-03-decimal-fractions-part-1` | quiz | Decimal Fractions MCQ – Part 1 Quiz (25 MCQs) - Online Test (59) | 159 | Decimal Fractions MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 314 | `/quiz-quant-03-decimal-fractions-part-2` | quiz | Decimal Fractions MCQ – Part 2 Quiz (25 MCQs) - Online Test (59) | 159 | Decimal Fractions MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 315 | `/quiz-quant-03-decimal-fractions-part-3` | quiz | Decimal Fractions MCQ – Part 3 Quiz (25 MCQs) - Online Test (59) | 159 | Decimal Fractions MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 316 | `/quiz-quant-03-decimal-fractions-part-4` | quiz | Decimal Fractions MCQ – Part 4 Quiz (25 MCQs) - Online Test (59) | 159 | Decimal Fractions MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 317 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-1` | quiz | HCF and LCM of Numbers MCQ – Part 1 Quiz - MCQs (47) | 151 | HCF and LCM of Numbers MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 318 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-2` | quiz | HCF and LCM of Numbers MCQ – Part 2 Quiz - MCQs (47) | 151 | HCF and LCM of Numbers MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 319 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-3` | quiz | HCF and LCM of Numbers MCQ – Part 3 Quiz - MCQs (47) | 151 | HCF and LCM of Numbers MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 320 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-4` | quiz | HCF and LCM of Numbers MCQ – Part 4 Quiz - MCQs (47) | 151 | HCF and LCM of Numbers MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 321 | `/quiz-quant-01-number-system-part-1` | quiz | Number System MCQ – Part 1 Quiz (25 MCQs) - Online Test (55) | 156 | Number System MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 322 | `/quiz-quant-01-number-system-part-2` | quiz | Number System MCQ – Part 2 Quiz (25 MCQs) - Online Test (55) | 156 | Number System MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 323 | `/quiz-quant-01-number-system-part-3` | quiz | Number System MCQ – Part 3 Quiz (25 MCQs) - Online Test (55) | 156 | Number System MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 324 | `/quiz-quant-01-number-system-part-4` | quiz | Number System MCQ – Part 4 Quiz (25 MCQs) - Online Test (55) | 156 | Number System MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 325 | `/quiz-quant-06-problems-on-numbers-part-1` | quiz | Problems on Numbers MCQ – Part 1 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 326 | `/quiz-quant-06-problems-on-numbers-part-2` | quiz | Problems on Numbers MCQ – Part 2 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 327 | `/quiz-quant-06-problems-on-numbers-part-3` | quiz | Problems on Numbers MCQ – Part 3 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 328 | `/quiz-quant-06-problems-on-numbers-part-4` | quiz | Problems on Numbers MCQ – Part 4 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 329 | `/quiz-quant-06-problems-on-numbers-part-5` | quiz | Problems on Numbers MCQ – Part 5 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 330 | `/quiz-quant-06-problems-on-numbers-part-6` | quiz | Problems on Numbers MCQ – Part 6 Quiz - MCQs (44) | 148 | Problems on Numbers MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 331 | `/quiz-quant-04-simplification-part-1` | quiz | Simplification MCQ – Part 1 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 332 | `/quiz-quant-04-simplification-part-2` | quiz | Simplification MCQ – Part 2 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 333 | `/quiz-quant-04-simplification-part-3` | quiz | Simplification MCQ – Part 3 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 334 | `/quiz-quant-04-simplification-part-4` | quiz | Simplification MCQ – Part 4 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 335 | `/quiz-quant-04-simplification-part-5` | quiz | Simplification MCQ – Part 5 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 336 | `/quiz-quant-04-simplification-part-6` | quiz | Simplification MCQ – Part 6 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 337 | `/quiz-quant-04-simplification-part-7` | quiz | Simplification MCQ – Part 7 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 7 | - | BreadcrumbList, FAQPage, WebPage |
-| 338 | `/quiz-quant-04-simplification-part-8` | quiz | Simplification MCQ – Part 8 Quiz (25 MCQs) - Online Test (56) | 157 | Simplification MCQ – Part 8 | - | BreadcrumbList, FAQPage, WebPage |
-| 339 | `/quiz-reasoning-02-analogy-part-1` | quiz | Analogy MCQ – Part 1 Quiz (25 MCQs) - Online Test (49) | 150 | Analogy MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 340 | `/quiz-reasoning-02-analogy-part-2` | quiz | Analogy MCQ – Part 2 Quiz (25 MCQs) - Online Test (49) | 150 | Analogy MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 341 | `/quiz-reasoning-02-analogy-part-3` | quiz | Analogy MCQ – Part 3 Quiz (25 MCQs) - Online Test (49) | 150 | Analogy MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 342 | `/quiz-reasoning-02-analogy-part-4` | quiz | Analogy MCQ – Part 4 Quiz (25 MCQs) - Online Test (49) | 150 | Analogy MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 343 | `/quiz-reasoning-06-blood-relations-part-1` | quiz | Blood Relations MCQ – Part 1 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 344 | `/quiz-reasoning-06-blood-relations-part-2` | quiz | Blood Relations MCQ – Part 2 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 345 | `/quiz-reasoning-06-blood-relations-part-3` | quiz | Blood Relations MCQ – Part 3 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 346 | `/quiz-reasoning-06-blood-relations-part-4` | quiz | Blood Relations MCQ – Part 4 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 347 | `/quiz-reasoning-06-blood-relations-part-5` | quiz | Blood Relations MCQ – Part 5 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 348 | `/quiz-reasoning-06-blood-relations-part-6` | quiz | Blood Relations MCQ – Part 6 Quiz (25 MCQs) - Online Test (57) | 158 | Blood Relations MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 349 | `/quiz-reasoning-04-coding-and-decoding-part-1` | quiz | Coding and Decoding MCQ – Part 1 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 350 | `/quiz-reasoning-04-coding-and-decoding-part-2` | quiz | Coding and Decoding MCQ – Part 2 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 351 | `/quiz-reasoning-04-coding-and-decoding-part-3` | quiz | Coding and Decoding MCQ – Part 3 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 352 | `/quiz-reasoning-04-coding-and-decoding-part-4` | quiz | Coding and Decoding MCQ – Part 4 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 353 | `/quiz-reasoning-04-coding-and-decoding-part-5` | quiz | Coding and Decoding MCQ – Part 5 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 354 | `/quiz-reasoning-04-coding-and-decoding-part-6` | quiz | Coding and Decoding MCQ – Part 6 Quiz - MCQs (44) | 148 | Coding and Decoding MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 355 | `/quiz-reasoning-01-number-series-part-1` | quiz | Number Series MCQ – Part 1 Quiz (25 MCQs) - Online Test (55) | 156 | Number Series MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 356 | `/quiz-reasoning-01-number-series-part-2` | quiz | Number Series MCQ – Part 2 Quiz (25 MCQs) - Online Test (55) | 156 | Number Series MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 357 | `/quiz-reasoning-01-number-series-part-3` | quiz | Number Series MCQ – Part 3 Quiz (25 MCQs) - Online Test (55) | 156 | Number Series MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 358 | `/quiz-reasoning-01-number-series-part-4` | quiz | Number Series MCQ – Part 4 Quiz (25 MCQs) - Online Test (55) | 156 | Number Series MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 359 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-1` | quiz | Ranking and Time Sequence Test MCQ – Part 1 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 360 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-2` | quiz | Ranking and Time Sequence Test MCQ – Part 2 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 361 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-3` | quiz | Ranking and Time Sequence Test MCQ – Part 3 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 362 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-4` | quiz | Ranking and Time Sequence Test MCQ – Part 4 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 363 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-5` | quiz | Ranking and Time Sequence Test MCQ – Part 5 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
-| 364 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-6` | quiz | Ranking and Time Sequence Test MCQ – Part 6 Quiz - MCQs (55) | 145 | Ranking and Time Sequence Test MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
-| 365 | `/quiz-reasoning-03-verbal-classifications-part-1` | quiz | Verbal Classifications MCQ – Part 1 Quiz - MCQs (47) | 151 | Verbal Classifications MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 366 | `/quiz-reasoning-03-verbal-classifications-part-2` | quiz | Verbal Classifications MCQ – Part 2 Quiz - MCQs (47) | 151 | Verbal Classifications MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 367 | `/quiz-reasoning-03-verbal-classifications-part-3` | quiz | Verbal Classifications MCQ – Part 3 Quiz - MCQs (47) | 151 | Verbal Classifications MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 368 | `/quiz-reasoning-03-verbal-classifications-part-4` | quiz | Verbal Classifications MCQ – Part 4 Quiz - MCQs (47) | 151 | Verbal Classifications MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 369 | `/quiz-punjabi-04-naanv-noun-mcq-part-1` | quiz | ਨਾਂਵ (Noun) MCQ – Part 1 Quiz (25 MCQs) - Online Test (53) | 156 | ਨਾਂਵ (Noun) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 370 | `/quiz-punjabi-04-naanv-noun-mcq-part-2` | quiz | ਨਾਂਵ (Noun) MCQ – Part 2 Quiz (25 MCQs) - Online Test (53) | 156 | ਨਾਂਵ (Noun) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 371 | `/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1` | quiz | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 1 Quiz (59) | 158 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 372 | `/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-2` | quiz | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 2 Quiz (59) | 158 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 373 | `/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-1` | quiz | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 1 Quiz - MCQs (51) | 143 | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 374 | `/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-2` | quiz | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 2 Quiz - MCQs (51) | 143 | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 375 | `/quiz-punjabi-05-ling-gender-mcq-part-1` | quiz | ਲਿੰਗ (Gender) MCQ – Part 1 Quiz (25 MCQs) - Online Test (55) | 158 | ਲਿੰਗ (Gender) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 376 | `/quiz-punjabi-05-ling-gender-mcq-part-2` | quiz | ਲਿੰਗ (Gender) MCQ – Part 2 Quiz (25 MCQs) - Online Test (55) | 158 | ਲਿੰਗ (Gender) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 377 | `/quiz-punjabi-06-vachan-number-mcq-part-1` | quiz | ਵਚਨ (Number) MCQ – Part 1 Quiz (25 MCQs) - Online Test (54) | 157 | ਵਚਨ (Number) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 378 | `/quiz-punjabi-06-vachan-number-mcq-part-2` | quiz | ਵਚਨ (Number) MCQ – Part 2 Quiz (25 MCQs) - Online Test (54) | 157 | ਵਚਨ (Number) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 379 | `/quiz-punjabi-03-shabad-bodh-mcq-part-1` | quiz | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 1 Quiz - MCQs (50) | 142 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 380 | `/quiz-punjabi-03-shabad-bodh-mcq-part-2` | quiz | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 2 Quiz - MCQs (50) | 142 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 381 | `/quiz-english-01-subject-and-predicate-part-1` | quiz | 01 Subject And Predicate Part 1 Quiz (25 MCQs) - Online Test (60) | 149 | 01 Subject And Predicate Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 382 | `/quiz-english-02-clauses-and-phrases-part-1` | quiz | 02 Clauses And Phrases Part 1 Quiz (25 MCQs) - Online Test (58) | 160 | 02 Clauses And Phrases Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 383 | `/quiz-english-03-types-of-sentences-part-1` | quiz | 03 Types Of Sentences Part 1 Quiz (25 MCQs) - Online Test (57) | 159 | 03 Types Of Sentences Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 384 | `/quiz-english-04-simple-compound-and-complex-sentences-part-1` | quiz | 04 Simple Compound And Complex Sentences Part 1 Quiz - MCQs (59) | 151 | 04 Simple Compound And Complex Sentences Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 385 | `/quiz-english-06-subject-verb-agreement-part-1` | quiz | 06 Subject Verb Agreement Part 1 Quiz - MCQs (44) | 150 | 06 Subject Verb Agreement Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 386 | `/quiz-english-06-subject-verb-agreement-part-2` | quiz | 06 Subject Verb Agreement Part 2 Quiz - MCQs (44) | 150 | 06 Subject Verb Agreement Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 387 | `/quiz-english-06-subject-verb-agreement-part-3` | quiz | 06 Subject Verb Agreement Part 3 Quiz - MCQs (44) | 150 | 06 Subject Verb Agreement Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 388 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 1 Quiz - MCQs (56) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 389 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 2 Quiz - MCQs (56) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 390 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 3 Quiz - MCQs (56) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 391 | `/quiz-computer-06-central-processing-unit-part1` | quiz | Central Processing Unit - Part 1 Quiz - MCQs (44) | 150 | Central Processing Unit - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 392 | `/quiz-computer-07-computer-system-part1` | quiz | Computer System - Part 1 Quiz (25 MCQs) - Online Test (53) | 156 | Computer System - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 393 | `/quiz-computer-07-computer-system-part2` | quiz | Computer System - Part 2 Quiz (25 MCQs) - Online Test (53) | 156 | Computer System - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 394 | `/quiz-computer-02-evolution-of-computers-part1` | quiz | Evolution of Computers - Part 1 Quiz (25 MCQs) - Online Test (60) | 149 | Evolution of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 395 | `/quiz-computer-01-fundamentals-of-computers-part1` | quiz | Fundamentals of Computers - Part 1 Quiz - MCQs (46) | 152 | Fundamentals of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 396 | `/quiz-computer-01-fundamentals-of-computers-part2` | quiz | Fundamentals of Computers - Part 2 Quiz - MCQs (46) | 152 | Fundamentals of Computers - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 397 | `/quiz-computer-03-generations-of-computers-part1` | quiz | Generations of Computers - Part 1 Quiz - MCQs (45) | 151 | Generations of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 398 | `/quiz-computer-03-generations-of-computers-part2` | quiz | Generations of Computers - Part 2 Quiz - MCQs (45) | 151 | Generations of Computers - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 399 | `/quiz-computer-04-input-devices-part1` | quiz | Input Devices - Part 1 Quiz (25 MCQs) - Online Test (51) | 154 | Input Devices - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 400 | `/quiz-computer-04-input-devices-part2` | quiz | Input Devices - Part 2 Quiz (25 MCQs) - Online Test (51) | 154 | Input Devices - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 401 | `/quiz-computer-05-output-devices-part1` | quiz | Output Devices - Part 1 Quiz (25 MCQs) - Online Test (52) | 155 | Output Devices - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 402 | `/quiz-computer-05-output-devices-part2` | quiz | Output Devices - Part 2 Quiz (25 MCQs) - Online Test (52) | 155 | Output Devices - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 403 | `/quiz-current-affairs-current-affairs-october-2026-part1-punjab-national-states` | quiz | Current Affairs October 2026 - Part 1 Quiz - MCQs (49) | 141 | Current Affairs October 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 404 | `/quiz-current-affairs-current-affairs-october-2026-part2-international-economy-banking` | quiz | Current Affairs October 2026 - Part 2 Quiz - MCQs (49) | 141 | Current Affairs October 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 405 | `/quiz-current-affairs-current-affairs-october-2026-part3-defence-science-environment` | quiz | Current Affairs October 2026 - Part 3 Quiz - MCQs (49) | 141 | Current Affairs October 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 406 | `/quiz-current-affairs-current-affairs-october-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs October 2026 - Part 4 Quiz - MCQs (49) | 141 | Current Affairs October 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 407 | `/quiz-current-affairs-current-affairs-september-2026-part1-punjab-national-states` | quiz | Current Affairs September 2026 - Part 1 Quiz - MCQs (51) | 143 | Current Affairs September 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 408 | `/quiz-current-affairs-current-affairs-september-2026-part2-international-economy-banking` | quiz | Current Affairs September 2026 - Part 2 Quiz - MCQs (51) | 143 | Current Affairs September 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 409 | `/quiz-current-affairs-current-affairs-september-2026-part3-defence-science-environment` | quiz | Current Affairs September 2026 - Part 3 Quiz - MCQs (51) | 143 | Current Affairs September 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 410 | `/quiz-current-affairs-current-affairs-september-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs September 2026 - Part 4 Quiz - MCQs (51) | 143 | Current Affairs September 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 411 | `/quiz-current-affairs-current-affairs-august-2026-part1-punjab-national-states` | quiz | Current Affairs August 2026 - Part 1 Quiz - MCQs (48) | 140 | Current Affairs August 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 412 | `/quiz-current-affairs-current-affairs-august-2026-part2-international-economy-banking` | quiz | Current Affairs August 2026 - Part 2 Quiz - MCQs (48) | 140 | Current Affairs August 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 413 | `/quiz-current-affairs-current-affairs-august-2026-part3-defence-science-environment` | quiz | Current Affairs August 2026 - Part 3 Quiz - MCQs (48) | 140 | Current Affairs August 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 414 | `/quiz-current-affairs-current-affairs-august-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs August 2026 - Part 4 Quiz - MCQs (48) | 140 | Current Affairs August 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
-| 415 | `/quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states` | quiz | Current Affairs July 2026 - Part 1 Quiz - MCQs (46) | 152 | Current Affairs July 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
-| 416 | `/quiz-current-affairs-current-affairs-july-2026-part2-international-economy-banking` | quiz | Current Affairs July 2026 - Part 2 Quiz - MCQs (46) | 152 | Current Affairs July 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
-| 417 | `/quiz-current-affairs-current-affairs-july-2026-part3-defence-science-environment` | quiz | Current Affairs July 2026 - Part 3 Quiz - MCQs (46) | 152 | Current Affairs July 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
-| 418 | `/quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs July 2026 - Part 4 Quiz - MCQs (46) | 152 | Current Affairs July 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 242 | `/quiz-gk-1857-revolt-part-1` | quiz | 1857 Revolt - Part 1 MCQs with Answers - Online Quiz (52) | 152 | 1857 Revolt - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 243 | `/quiz-gk-1857-revolt-part-2` | quiz | 1857 Revolt - Part 2 MCQs with Answers - Online Quiz (52) | 152 | 1857 Revolt - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 244 | `/quiz-gk-arrival-of-european-in-india-part-1` | quiz | Arrival of Europeans - Part 1 MCQs with Answers (47) | 160 | Arrival of Europeans - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 245 | `/quiz-gk-arrival-of-european-in-india-part-2` | quiz | Arrival of Europeans - Part 2 MCQs with Answers (47) | 160 | Arrival of Europeans - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 246 | `/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1` | quiz | Baba Banda Singh Bahadur and the Dal Khalsa - Part 1 MCQs (57) | 154 | Baba Banda Singh Bahadur and the Dal Khalsa - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 247 | `/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2` | quiz | Baba Banda Singh Bahadur and the Dal Khalsa - Part 2 MCQs (57) | 154 | Baba Banda Singh Bahadur and the Dal Khalsa - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 248 | `/quiz-gk-banking-system-in-india-part-1` | quiz | Banking System in India - Part 1 MCQs with Answers (50) | 149 | Banking System in India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 249 | `/quiz-gk-banking-system-in-india-part-2` | quiz | Banking System in India - Part 2 MCQs with Answers (50) | 149 | Banking System in India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 250 | `/quiz-gk-basic-concepts-of-economy-part-1` | quiz | Basic Concepts of Economy - Part 1 MCQs with Answers (52) | 149 | Basic Concepts of Economy - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 251 | `/quiz-gk-basic-concepts-of-economy-part-2` | quiz | Basic Concepts of Economy - Part 2 MCQs with Answers (52) | 149 | Basic Concepts of Economy - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 252 | `/quiz-gk-05-dpsp-and-fundamental-duties-part1` | quiz | DPSP and Fundamental Duties - Part 1 MCQs with Answers (54) | 140 | DPSP and Fundamental Duties - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 253 | `/quiz-gk-05-dpsp-and-fundamental-duties-part2` | quiz | DPSP and Fundamental Duties - Part 2 MCQs with Answers (54) | 140 | DPSP and Fundamental Duties - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 254 | `/quiz-gk-05-dpsp-and-fundamental-duties-part3` | quiz | DPSP and Fundamental Duties - Part 3 MCQs with Answers (54) | 140 | DPSP and Fundamental Duties - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 255 | `/quiz-gk-economic-planning-five-year-plans-part-1` | quiz | Economic Planning & Five Year Plans - Part 1 MCQs (49) | 145 | Economic Planning & Five Year Plans - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 256 | `/quiz-gk-economic-planning-five-year-plans-part-2` | quiz | Economic Planning & Five Year Plans - Part 2 MCQs (49) | 145 | Economic Planning & Five Year Plans - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 257 | `/quiz-gk-economic-planning-five-year-plans-part-3` | quiz | Economic Planning & Five Year Plans - Part 3 MCQs (49) | 145 | Economic Planning & Five Year Plans - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 258 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-1` | quiz | Expansion of English East India Company - Part 1 MCQs (53) | 150 | Expansion of English East India Company - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 259 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-2` | quiz | Expansion of English East India Company - Part 2 MCQs (53) | 150 | Expansion of English East India Company - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 260 | `/quiz-gk-expansion-of-english-east-india-company-in-india-part-3` | quiz | Expansion of English East India Company - Part 3 MCQs (53) | 150 | Expansion of English East India Company - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 261 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-1` | quiz | Extension of British Paramountcy - Part 1 MCQs with Answers (59) | 145 | Extension of British Paramountcy - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 262 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-2` | quiz | Extension of British Paramountcy - Part 2 MCQs with Answers (59) | 145 | Extension of British Paramountcy - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 263 | `/quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-3` | quiz | Extension of British Paramountcy - Part 3 MCQs with Answers (59) | 145 | Extension of British Paramountcy - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 264 | `/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1` | quiz | Financial Position and Agriculture of Punjab - Part 1 MCQs (58) | 157 | Financial Position and Agriculture of Punjab - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 265 | `/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-2` | quiz | Financial Position and Agriculture of Punjab - Part 2 MCQs (58) | 157 | Financial Position and Agriculture of Punjab - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 266 | `/quiz-gk-04-fundamental-rights-and-writs-part1` | quiz | Fundamental Rights and Writs - Part 1 MCQs with Answers (55) | 141 | Fundamental Rights and Writs - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 267 | `/quiz-gk-04-fundamental-rights-and-writs-part2` | quiz | Fundamental Rights and Writs - Part 2 MCQs with Answers (55) | 141 | Fundamental Rights and Writs - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 268 | `/quiz-gk-04-fundamental-rights-and-writs-part3` | quiz | Fundamental Rights and Writs - Part 3 MCQs with Answers (55) | 141 | Fundamental Rights and Writs - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 269 | `/quiz-gk-government-administration-after-1857-part-1` | quiz | Government Administration After 1857 - Part 1 MCQs (50) | 149 | Government Administration After 1857 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 270 | `/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1` | quiz | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 1 MCQs (57) | 154 | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 271 | `/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-2` | quiz | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 2 MCQs (57) | 154 | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 272 | `/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1` | quiz | Guru Granth Sahib Ji and the Five Takhts - Part 1 MCQs (54) | 153 | Guru Granth Sahib Ji and the Five Takhts - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 273 | `/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1` | quiz | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 1 MCQs (60) | 156 | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 274 | `/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-2` | quiz | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 2 MCQs (60) | 158 | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 275 | `/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1` | quiz | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 1 MCQs (53) | 152 | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 276 | `/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2` | quiz | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 2 MCQs (53) | 148 | Guru Nanak Dev Ji and Guru Angad Dev Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 277 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 1 MCQs (58) | 155 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 278 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-2` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 2 MCQs (58) | 155 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 279 | `/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3` | quiz | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 3 MCQs (58) | 154 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 280 | `/quiz-gk-maharaja-ranjit-singh-part-1` | quiz | Maharaja Ranjit Singh - Part 1 MCQs with Answers (48) | 159 | Maharaja Ranjit Singh - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 281 | `/quiz-gk-maharaja-ranjit-singh-part-2` | quiz | Maharaja Ranjit Singh - Part 2 MCQs with Answers (48) | 159 | Maharaja Ranjit Singh - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 282 | `/quiz-gk-maharaja-ranjit-singh-part-3` | quiz | Maharaja Ranjit Singh - Part 3 MCQs with Answers (48) | 159 | Maharaja Ranjit Singh - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 283 | `/quiz-gk-01-making-of-the-indian-constitution-part1` | quiz | Making of the Indian Constitution - Part 1 MCQs with Answers (60) | 146 | Making of the Indian Constitution - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 284 | `/quiz-gk-01-making-of-the-indian-constitution-part2` | quiz | Making of the Indian Constitution - Part 2 MCQs with Answers (60) | 146 | Making of the Indian Constitution - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 285 | `/quiz-gk-money-money-supply-part-1` | quiz | Money & Money Supply - Part 1 MCQs with Answers (47) | 158 | Money & Money Supply - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 286 | `/quiz-gk-money-money-supply-part-2` | quiz | Money & Money Supply - Part 2 MCQs with Answers (47) | 159 | Money & Money Supply - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 287 | `/quiz-gk-national-income-part-1` | quiz | National Income - Part 1 MCQs with Answers - Online Quiz (56) | 153 | National Income - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 288 | `/quiz-gk-national-income-part-2` | quiz | National Income - Part 2 MCQs with Answers - Online Quiz (56) | 153 | National Income - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 289 | `/quiz-gk-physical-features-and-rivers-of-punjab-part-1` | quiz | Physical Features and Rivers of Punjab - Part 1 MCQs (52) | 151 | Physical Features and Rivers of Punjab - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 290 | `/quiz-gk-physical-features-and-rivers-of-punjab-part-2` | quiz | Physical Features and Rivers of Punjab - Part 2 MCQs (52) | 151 | Physical Features and Rivers of Punjab - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 291 | `/quiz-gk-02-preamble-and-parts-of-the-constitution-part1` | quiz | Preamble and Parts of the Constitution - Part 1 MCQs (52) | 151 | Preamble and Parts of the Constitution - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 292 | `/quiz-gk-02-preamble-and-parts-of-the-constitution-part2` | quiz | Preamble and Parts of the Constitution - Part 2 MCQs (52) | 151 | Preamble and Parts of the Constitution - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 293 | `/quiz-gk-01-punjabi-language-script-calendar-part-1` | quiz | Punjabi Language, Script and Calendar - Part 1 MCQs (51) | 149 | Punjabi Language, Script and Calendar - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 294 | `/quiz-gk-01-punjabi-language-script-calendar-part-2` | quiz | Punjabi Language, Script and Calendar - Part 2 MCQs (51) | 149 | Punjabi Language, Script and Calendar - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 295 | `/quiz-gk-regions-administration-and-location-of-punjab-part-1` | quiz | Regions Administration And Location Of Punjab Part 1 MCQs (57) | 154 | Regions Administration And Location Of Punjab Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 296 | `/quiz-gk-regions-administration-and-location-of-punjab-part-2` | quiz | Regions Administration And Location Of Punjab Part 2 MCQs (57) | 154 | Regions Administration And Location Of Punjab Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 297 | `/quiz-gk-reserve-bank-of-india-part-1` | quiz | Reserve Bank of India - Part 1 MCQs with Answers (48) | 158 | Reserve Bank of India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 298 | `/quiz-gk-reserve-bank-of-india-part-2` | quiz | Reserve Bank of India - Part 2 MCQs with Answers (48) | 158 | Reserve Bank of India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 299 | `/quiz-gk-reserve-bank-of-india-part-3` | quiz | Reserve Bank of India - Part 3 MCQs with Answers (48) | 158 | Reserve Bank of India - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 300 | `/quiz-gk-06-system-of-government-in-india-part1` | quiz | System of Government in India - Part 1 MCQs with Answers (56) | 142 | System of Government in India - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 301 | `/quiz-gk-06-system-of-government-in-india-part2` | quiz | System of Government in India - Part 2 MCQs with Answers (56) | 142 | System of Government in India - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 302 | `/quiz-gk-03-union-and-its-territory-part1` | quiz | Union and its Territory - Part 1 MCQs with Answers (50) | 150 | Union and its Territory - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 303 | `/quiz-gk-03-union-and-its-territory-part2` | quiz | Union and its Territory - Part 2 MCQs with Answers (50) | 150 | Union and its Territory - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 304 | `/quiz-gk-03-union-and-its-territory-part3` | quiz | Union and its Territory - Part 3 MCQs with Answers (50) | 150 | Union and its Territory - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 305 | `/quiz-quant-05-average-part-1` | quiz | Average MCQ – Part 1 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 306 | `/quiz-quant-05-average-part-2` | quiz | Average MCQ – Part 2 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 307 | `/quiz-quant-05-average-part-3` | quiz | Average MCQ – Part 3 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 308 | `/quiz-quant-05-average-part-4` | quiz | Average MCQ – Part 4 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 309 | `/quiz-quant-05-average-part-5` | quiz | Average MCQ – Part 5 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 310 | `/quiz-quant-05-average-part-6` | quiz | Average MCQ – Part 6 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 311 | `/quiz-quant-05-average-part-7` | quiz | Average MCQ – Part 7 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 7 | - | BreadcrumbList, FAQPage, WebPage |
+| 312 | `/quiz-quant-05-average-part-8` | quiz | Average MCQ – Part 8 MCQs with Answers - Online Quiz (52) | 150 | Average MCQ – Part 8 | - | BreadcrumbList, FAQPage, WebPage |
+| 313 | `/quiz-quant-03-decimal-fractions-part-1` | quiz | Decimal Fractions MCQ – Part 1 MCQs with Answers (48) | 159 | Decimal Fractions MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 314 | `/quiz-quant-03-decimal-fractions-part-2` | quiz | Decimal Fractions MCQ – Part 2 MCQs with Answers (48) | 159 | Decimal Fractions MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 315 | `/quiz-quant-03-decimal-fractions-part-3` | quiz | Decimal Fractions MCQ – Part 3 MCQs with Answers (48) | 159 | Decimal Fractions MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 316 | `/quiz-quant-03-decimal-fractions-part-4` | quiz | Decimal Fractions MCQ – Part 4 MCQs with Answers (48) | 159 | Decimal Fractions MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 317 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-1` | quiz | HCF and LCM of Numbers MCQ – Part 1 MCQs with Answers (53) | 151 | HCF and LCM of Numbers MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 318 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-2` | quiz | HCF and LCM of Numbers MCQ – Part 2 MCQs with Answers (53) | 151 | HCF and LCM of Numbers MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 319 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-3` | quiz | HCF and LCM of Numbers MCQ – Part 3 MCQs with Answers (53) | 151 | HCF and LCM of Numbers MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 320 | `/quiz-quant-02-hcf-and-lcm-of-numbers-part-4` | quiz | HCF and LCM of Numbers MCQ – Part 4 MCQs with Answers (53) | 151 | HCF and LCM of Numbers MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 321 | `/quiz-quant-01-number-system-part-1` | quiz | Number System MCQ – Part 1 MCQs with Answers - Online Quiz (58) | 156 | Number System MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 322 | `/quiz-quant-01-number-system-part-2` | quiz | Number System MCQ – Part 2 MCQs with Answers - Online Quiz (58) | 156 | Number System MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 323 | `/quiz-quant-01-number-system-part-3` | quiz | Number System MCQ – Part 3 MCQs with Answers - Online Quiz (58) | 156 | Number System MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 324 | `/quiz-quant-01-number-system-part-4` | quiz | Number System MCQ – Part 4 MCQs with Answers - Online Quiz (58) | 156 | Number System MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 325 | `/quiz-quant-06-problems-on-numbers-part-1` | quiz | Problems on Numbers MCQ – Part 1 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 326 | `/quiz-quant-06-problems-on-numbers-part-2` | quiz | Problems on Numbers MCQ – Part 2 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 327 | `/quiz-quant-06-problems-on-numbers-part-3` | quiz | Problems on Numbers MCQ – Part 3 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 328 | `/quiz-quant-06-problems-on-numbers-part-4` | quiz | Problems on Numbers MCQ – Part 4 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 329 | `/quiz-quant-06-problems-on-numbers-part-5` | quiz | Problems on Numbers MCQ – Part 5 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 330 | `/quiz-quant-06-problems-on-numbers-part-6` | quiz | Problems on Numbers MCQ – Part 6 MCQs with Answers (50) | 148 | Problems on Numbers MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 331 | `/quiz-quant-04-simplification-part-1` | quiz | Simplification MCQ – Part 1 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 332 | `/quiz-quant-04-simplification-part-2` | quiz | Simplification MCQ – Part 2 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 333 | `/quiz-quant-04-simplification-part-3` | quiz | Simplification MCQ – Part 3 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 334 | `/quiz-quant-04-simplification-part-4` | quiz | Simplification MCQ – Part 4 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 335 | `/quiz-quant-04-simplification-part-5` | quiz | Simplification MCQ – Part 5 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 336 | `/quiz-quant-04-simplification-part-6` | quiz | Simplification MCQ – Part 6 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 337 | `/quiz-quant-04-simplification-part-7` | quiz | Simplification MCQ – Part 7 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 7 | - | BreadcrumbList, FAQPage, WebPage |
+| 338 | `/quiz-quant-04-simplification-part-8` | quiz | Simplification MCQ – Part 8 MCQs with Answers - Online Quiz (59) | 157 | Simplification MCQ – Part 8 | - | BreadcrumbList, FAQPage, WebPage |
+| 339 | `/quiz-reasoning-02-analogy-part-1` | quiz | Analogy MCQ – Part 1 MCQs with Answers - Online Quiz (52) | 150 | Analogy MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 340 | `/quiz-reasoning-02-analogy-part-2` | quiz | Analogy MCQ – Part 2 MCQs with Answers - Online Quiz (52) | 150 | Analogy MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 341 | `/quiz-reasoning-02-analogy-part-3` | quiz | Analogy MCQ – Part 3 MCQs with Answers - Online Quiz (52) | 150 | Analogy MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 342 | `/quiz-reasoning-02-analogy-part-4` | quiz | Analogy MCQ – Part 4 MCQs with Answers - Online Quiz (52) | 150 | Analogy MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 343 | `/quiz-reasoning-06-blood-relations-part-1` | quiz | Blood Relations MCQ – Part 1 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 344 | `/quiz-reasoning-06-blood-relations-part-2` | quiz | Blood Relations MCQ – Part 2 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 345 | `/quiz-reasoning-06-blood-relations-part-3` | quiz | Blood Relations MCQ – Part 3 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 346 | `/quiz-reasoning-06-blood-relations-part-4` | quiz | Blood Relations MCQ – Part 4 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 347 | `/quiz-reasoning-06-blood-relations-part-5` | quiz | Blood Relations MCQ – Part 5 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 348 | `/quiz-reasoning-06-blood-relations-part-6` | quiz | Blood Relations MCQ – Part 6 MCQs with Answers - Online Quiz (60) | 158 | Blood Relations MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 349 | `/quiz-reasoning-04-coding-and-decoding-part-1` | quiz | Coding and Decoding MCQ – Part 1 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 350 | `/quiz-reasoning-04-coding-and-decoding-part-2` | quiz | Coding and Decoding MCQ – Part 2 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 351 | `/quiz-reasoning-04-coding-and-decoding-part-3` | quiz | Coding and Decoding MCQ – Part 3 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 352 | `/quiz-reasoning-04-coding-and-decoding-part-4` | quiz | Coding and Decoding MCQ – Part 4 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 353 | `/quiz-reasoning-04-coding-and-decoding-part-5` | quiz | Coding and Decoding MCQ – Part 5 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 354 | `/quiz-reasoning-04-coding-and-decoding-part-6` | quiz | Coding and Decoding MCQ – Part 6 MCQs with Answers (50) | 148 | Coding and Decoding MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 355 | `/quiz-reasoning-01-number-series-part-1` | quiz | Number Series MCQ – Part 1 MCQs with Answers - Online Quiz (58) | 156 | Number Series MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 356 | `/quiz-reasoning-01-number-series-part-2` | quiz | Number Series MCQ – Part 2 MCQs with Answers - Online Quiz (58) | 156 | Number Series MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 357 | `/quiz-reasoning-01-number-series-part-3` | quiz | Number Series MCQ – Part 3 MCQs with Answers - Online Quiz (58) | 156 | Number Series MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 358 | `/quiz-reasoning-01-number-series-part-4` | quiz | Number Series MCQ – Part 4 MCQs with Answers - Online Quiz (58) | 156 | Number Series MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 359 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-1` | quiz | Ranking and Time Sequence Test MCQ – Part 1 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 360 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-2` | quiz | Ranking and Time Sequence Test MCQ – Part 2 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 361 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-3` | quiz | Ranking and Time Sequence Test MCQ – Part 3 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 362 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-4` | quiz | Ranking and Time Sequence Test MCQ – Part 4 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 363 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-5` | quiz | Ranking and Time Sequence Test MCQ – Part 5 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 5 | - | BreadcrumbList, FAQPage, WebPage |
+| 364 | `/quiz-reasoning-05-ranking-and-time-sequence-test-part-6` | quiz | Ranking and Time Sequence Test MCQ – Part 6 MCQs (48) | 145 | Ranking and Time Sequence Test MCQ – Part 6 | - | BreadcrumbList, FAQPage, WebPage |
+| 365 | `/quiz-reasoning-03-verbal-classifications-part-1` | quiz | Verbal Classifications MCQ – Part 1 MCQs with Answers (53) | 151 | Verbal Classifications MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 366 | `/quiz-reasoning-03-verbal-classifications-part-2` | quiz | Verbal Classifications MCQ – Part 2 MCQs with Answers (53) | 151 | Verbal Classifications MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 367 | `/quiz-reasoning-03-verbal-classifications-part-3` | quiz | Verbal Classifications MCQ – Part 3 MCQs with Answers (53) | 151 | Verbal Classifications MCQ – Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 368 | `/quiz-reasoning-03-verbal-classifications-part-4` | quiz | Verbal Classifications MCQ – Part 4 MCQs with Answers (53) | 151 | Verbal Classifications MCQ – Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 369 | `/quiz-punjabi-04-naanv-noun-mcq-part-1` | quiz | ਨਾਂਵ (Noun) MCQ – Part 1 MCQs with Answers - Online Quiz (56) | 156 | ਨਾਂਵ (Noun) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 370 | `/quiz-punjabi-04-naanv-noun-mcq-part-2` | quiz | ਨਾਂਵ (Noun) MCQ – Part 2 MCQs with Answers - Online Quiz (56) | 156 | ਨਾਂਵ (Noun) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 371 | `/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1` | quiz | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 1 MCQs (59) | 158 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 372 | `/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-2` | quiz | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 2 MCQs (59) | 158 | ਭਾਸ਼ਾ ਅਤੇ ਪੰਜਾਬੀ ਭਾਸ਼ਾ (Punjabi Language) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 373 | `/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-1` | quiz | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 1 MCQs with Answers (57) | 143 | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 374 | `/quiz-punjabi-02-gurmukhi-lipi-bodh-mcq-part-2` | quiz | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 2 MCQs with Answers (57) | 143 | ਲਿਪੀ ਬੋਧ (Gurmukhi Script) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 375 | `/quiz-punjabi-05-ling-gender-mcq-part-1` | quiz | ਲਿੰਗ (Gender) MCQ – Part 1 MCQs with Answers - Online Quiz (58) | 158 | ਲਿੰਗ (Gender) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 376 | `/quiz-punjabi-05-ling-gender-mcq-part-2` | quiz | ਲਿੰਗ (Gender) MCQ – Part 2 MCQs with Answers - Online Quiz (58) | 158 | ਲਿੰਗ (Gender) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 377 | `/quiz-punjabi-06-vachan-number-mcq-part-1` | quiz | ਵਚਨ (Number) MCQ – Part 1 MCQs with Answers - Online Quiz (57) | 157 | ਵਚਨ (Number) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 378 | `/quiz-punjabi-06-vachan-number-mcq-part-2` | quiz | ਵਚਨ (Number) MCQ – Part 2 MCQs with Answers - Online Quiz (57) | 157 | ਵਚਨ (Number) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 379 | `/quiz-punjabi-03-shabad-bodh-mcq-part-1` | quiz | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 1 MCQs with Answers (56) | 142 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 380 | `/quiz-punjabi-03-shabad-bodh-mcq-part-2` | quiz | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 2 MCQs with Answers (56) | 142 | ਸ਼ਬਦ ਬੋਧ (Word Knowledge) MCQ – Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 381 | `/quiz-english-01-subject-and-predicate-part-1` | quiz | 01 Subject And Predicate Part 1 MCQs with Answers (49) | 149 | 01 Subject And Predicate Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 382 | `/quiz-english-02-clauses-and-phrases-part-1` | quiz | 02 Clauses And Phrases Part 1 MCQs with Answers (47) | 160 | 02 Clauses And Phrases Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 383 | `/quiz-english-03-types-of-sentences-part-1` | quiz | 03 Types Of Sentences Part 1 MCQs with Answers - Online Quiz (60) | 159 | 03 Types Of Sentences Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 384 | `/quiz-english-04-simple-compound-and-complex-sentences-part-1` | quiz | 04 Simple Compound And Complex Sentences Part 1 MCQs (52) | 151 | 04 Simple Compound And Complex Sentences Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 385 | `/quiz-english-06-subject-verb-agreement-part-1` | quiz | 06 Subject Verb Agreement Part 1 MCQs with Answers (50) | 150 | 06 Subject Verb Agreement Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 386 | `/quiz-english-06-subject-verb-agreement-part-2` | quiz | 06 Subject Verb Agreement Part 2 MCQs with Answers (50) | 150 | 06 Subject Verb Agreement Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 387 | `/quiz-english-06-subject-verb-agreement-part-3` | quiz | 06 Subject Verb Agreement Part 3 MCQs with Answers (50) | 150 | 06 Subject Verb Agreement Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 388 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 1 MCQs (49) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 389 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 2 MCQs (49) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 390 | `/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3` | quiz | 07 Parts Of Speech Nouns And Pronouns Part 3 MCQs (49) | 148 | 07 Parts Of Speech Nouns And Pronouns Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 391 | `/quiz-computer-06-central-processing-unit-part1` | quiz | Central Processing Unit - Part 1 MCQs with Answers (50) | 150 | Central Processing Unit - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 392 | `/quiz-computer-07-computer-system-part1` | quiz | Computer System - Part 1 MCQs with Answers - Online Quiz (56) | 156 | Computer System - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 393 | `/quiz-computer-07-computer-system-part2` | quiz | Computer System - Part 2 MCQs with Answers - Online Quiz (56) | 156 | Computer System - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 394 | `/quiz-computer-02-evolution-of-computers-part1` | quiz | Evolution of Computers - Part 1 MCQs with Answers (49) | 149 | Evolution of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 395 | `/quiz-computer-01-fundamentals-of-computers-part1` | quiz | Fundamentals of Computers - Part 1 MCQs with Answers (52) | 152 | Fundamentals of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 396 | `/quiz-computer-01-fundamentals-of-computers-part2` | quiz | Fundamentals of Computers - Part 2 MCQs with Answers (52) | 152 | Fundamentals of Computers - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 397 | `/quiz-computer-03-generations-of-computers-part1` | quiz | Generations of Computers - Part 1 MCQs with Answers (51) | 151 | Generations of Computers - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 398 | `/quiz-computer-03-generations-of-computers-part2` | quiz | Generations of Computers - Part 2 MCQs with Answers (51) | 151 | Generations of Computers - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 399 | `/quiz-computer-04-input-devices-part1` | quiz | Input Devices - Part 1 MCQs with Answers - Online Quiz (54) | 154 | Input Devices - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 400 | `/quiz-computer-04-input-devices-part2` | quiz | Input Devices - Part 2 MCQs with Answers - Online Quiz (54) | 154 | Input Devices - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 401 | `/quiz-computer-05-output-devices-part1` | quiz | Output Devices - Part 1 MCQs with Answers - Online Quiz (55) | 155 | Output Devices - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 402 | `/quiz-computer-05-output-devices-part2` | quiz | Output Devices - Part 2 MCQs with Answers - Online Quiz (55) | 155 | Output Devices - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 403 | `/quiz-current-affairs-current-affairs-october-2026-part1-punjab-national-states` | quiz | Current Affairs October 2026 - Part 1 MCQs with Answers (55) | 141 | Current Affairs October 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 404 | `/quiz-current-affairs-current-affairs-october-2026-part2-international-economy-banking` | quiz | Current Affairs October 2026 - Part 2 MCQs with Answers (55) | 141 | Current Affairs October 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 405 | `/quiz-current-affairs-current-affairs-october-2026-part3-defence-science-environment` | quiz | Current Affairs October 2026 - Part 3 MCQs with Answers (55) | 141 | Current Affairs October 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 406 | `/quiz-current-affairs-current-affairs-october-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs October 2026 - Part 4 MCQs with Answers (55) | 141 | Current Affairs October 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 407 | `/quiz-current-affairs-current-affairs-september-2026-part1-punjab-national-states` | quiz | Current Affairs September 2026 - Part 1 MCQs with Answers (57) | 143 | Current Affairs September 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 408 | `/quiz-current-affairs-current-affairs-september-2026-part2-international-economy-banking` | quiz | Current Affairs September 2026 - Part 2 MCQs with Answers (57) | 143 | Current Affairs September 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 409 | `/quiz-current-affairs-current-affairs-september-2026-part3-defence-science-environment` | quiz | Current Affairs September 2026 - Part 3 MCQs with Answers (57) | 143 | Current Affairs September 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 410 | `/quiz-current-affairs-current-affairs-september-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs September 2026 - Part 4 MCQs with Answers (57) | 143 | Current Affairs September 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 411 | `/quiz-current-affairs-current-affairs-august-2026-part1-punjab-national-states` | quiz | Current Affairs August 2026 - Part 1 MCQs with Answers (54) | 140 | Current Affairs August 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 412 | `/quiz-current-affairs-current-affairs-august-2026-part2-international-economy-banking` | quiz | Current Affairs August 2026 - Part 2 MCQs with Answers (54) | 140 | Current Affairs August 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 413 | `/quiz-current-affairs-current-affairs-august-2026-part3-defence-science-environment` | quiz | Current Affairs August 2026 - Part 3 MCQs with Answers (54) | 140 | Current Affairs August 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 414 | `/quiz-current-affairs-current-affairs-august-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs August 2026 - Part 4 MCQs with Answers (54) | 140 | Current Affairs August 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
+| 415 | `/quiz-current-affairs-current-affairs-july-2026-part1-punjab-national-states` | quiz | Current Affairs July 2026 - Part 1 MCQs with Answers (52) | 152 | Current Affairs July 2026 - Part 1 | - | BreadcrumbList, FAQPage, WebPage |
+| 416 | `/quiz-current-affairs-current-affairs-july-2026-part2-international-economy-banking` | quiz | Current Affairs July 2026 - Part 2 MCQs with Answers (52) | 152 | Current Affairs July 2026 - Part 2 | - | BreadcrumbList, FAQPage, WebPage |
+| 417 | `/quiz-current-affairs-current-affairs-july-2026-part3-defence-science-environment` | quiz | Current Affairs July 2026 - Part 3 MCQs with Answers (52) | 152 | Current Affairs July 2026 - Part 3 | - | BreadcrumbList, FAQPage, WebPage |
+| 418 | `/quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk` | quiz | Current Affairs July 2026 - Part 4 MCQs with Answers (52) | 152 | Current Affairs July 2026 - Part 4 | - | BreadcrumbList, FAQPage, WebPage |
 | 419 | `/pa/topic-gk-1857-revolt-part-1` | topic-pa | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 1 | MCQ ਪੰਜਾਬੀ ਵਿੱਚ (39) | 149 | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 1 - MCQ ਸਵਾਲ ਅਤੇ ਉੱਤਰ | 13 | BreadcrumbList, FAQPage, WebPage |
 | 420 | `/pa/quiz-gk-1857-revolt-part-1` | quiz-pa | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 1 ਕੁਇਜ਼ | ਪੰਜਾਬੀ ਵਿੱਚ MCQ ਟੈਸਟ (50) | 145 | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 1 ਕੁਇਜ਼ | 6 | BreadcrumbList, FAQPage, WebPage |
 | 421 | `/pa/topic-gk-1857-revolt-part-2` | topic-pa | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 2 | MCQ ਪੰਜਾਬੀ ਵਿੱਚ (39) | 149 | 1857 ਦੀ ਬਗ਼ਾਵਤ - ਭਾਗ 2 - MCQ ਸਵਾਲ ਅਤੇ ਉੱਤਰ | 13 | BreadcrumbList, FAQPage, WebPage |
@@ -901,18 +901,18 @@ Title templates (entity name + real site data only, no invented facts):
 
 | Type | Title template |
 | --- | --- |
-| Subject | `<Subject> Quiz: MCQs for Punjab Exams` |
-| Category | `<Category> Quiz: <Subject> MCQs for Punjab Exams` |
+| Subject | `<Subject> MCQs: Chapter Wise Quiz for Punjab Exams` |
+| Category | `<Category> MCQs Chapter Wise for Punjab Exams` |
 | Topic | `<Topic>: Topic Guide and MCQ Practice` |
-| Quiz | `<Topic> Quiz (<n> MCQs) - Online Test` |
+| Quiz | `<Topic> MCQs with Answers - Online Quiz` |
 | Exam | `<Exam>: Preparation, Subjects and MCQs` |
 | Cluster | `<Cluster>: Syllabus, Topics and MCQs` |
 
 All landing metadata is **static HTML** - it is present before JavaScript runs, so crawlers never have to render the page to see the title, description, canonical or JSON-LD.
 
-## 3. Internal links created (19121)
+## 3. Internal links created (19465)
 
-- Links between generated entities: **19121**
+- Links between generated entities: **19465**
 - Every internal anchor on the 861 generated pages: **31226** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
@@ -936,6 +936,7 @@ Additional routes generated automatically:
 | Quiz → Quiz | 883 |
 | Category → Subject | 477 |
 | Topic → Subject | 354 |
+| Quiz → Category | 344 |
 | Topic-pa → Category-pa | 334 |
 | Quiz-pa → Hub-pa | 334 |
 | Quiz-pa → Category-pa | 334 |
@@ -947,7 +948,6 @@ Additional routes generated automatically:
 | Quiz → Topic | 177 |
 | Category → Topic | 167 |
 | Topic → Category | 167 |
-| Quiz → Category | 167 |
 | Topic-pa → Hub-pa | 167 |
 | Topic-pa → Subject-pa | 167 |
 | Topic-pa → Quiz | 167 |
@@ -955,6 +955,7 @@ Additional routes generated automatically:
 | Quiz-pa → Subject-pa | 167 |
 | Quiz-pa → Topic-pa | 167 |
 | Quiz-pa → Quiz | 167 |
+| Quiz-pa → Category | 167 |
 | Subject-pa → Quiz-pa | 167 |
 | Cluster → Exam | 152 |
 | Exam → Cluster | 132 |

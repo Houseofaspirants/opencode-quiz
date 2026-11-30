@@ -78,7 +78,7 @@
           const live = s.topics.filter((t) => t.available);
           const qCount = live.reduce((n, t) => n + t.count, 0);
           return `
-          <a class="card subject-card" style="--sc:${s.color}" href="subject?subject=${encodeURIComponent(s.id)}">
+          <a class="card subject-card" style="--sc:${s.color}" href="${esc(HOA.hubHref(s))}">
             <span class="subject-icon">${s.icon}</span>
             <h3>${esc(s.name)}</h3>
             <p>${esc(s.description || "Topic-wise MCQ practice.")}</p>

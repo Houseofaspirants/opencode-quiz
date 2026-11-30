@@ -128,13 +128,13 @@ PROMOS = [
      "/leaderboard"),
     ("🌾 Punjab GK - ਪੱਕੇ ਨੰਬਰ",
      "ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ, ਸੱਭਿਆਚਾਰ, ਭੂਗੋਲ - topic-wise MCQs ਅਤੇ ਨੋਟਸ।",
-     "/subject?subject=gk&category=punjab-gk"),
+     "/category-gk-punjab-gk"),
     ("🧩 Reasoning practice - ਰਫ਼ਤਾਰ ਬਣਾਓ",
      "Number Series ਅਤੇ ਹੋਰ topics ਦੇ timed sets - ਹਰ ਸਵਾਲ ਨੂੰ 1 ਮਿੰਟ।",
-     "/subject?subject=reasoning"),
+     "/subject-reasoning"),
     ("💻 Computer MCQs",
      "Fundamentals, MS Word, Mobile Phones - ਹਰ ਸਰਕਾਰੀ ਪੇਪਰ ਦਾ ਪੱਕਾ ਹਿੱਸਾ।",
-     "/subject?subject=computer"),
+     "/subject-computer"),
 ]
 
 CLOSERS = [

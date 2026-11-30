@@ -643,8 +643,9 @@ ca_hub_src = (read_audit_source(ROOT / CA_HUB, encoding="utf-8")
 for link in REQUIRED_LINKS:
     if link not in core:
         errors.append(f"footer/nav missing internal link {link}")
-# Subjects are emitted from one template + the SUBJECT_LINKS config.
-if "subject.html?subject=${" not in core:
+# Subjects are emitted from one template + the SUBJECT_LINKS config, linking
+# each subject's clean landing page (subject-<id>), never the ?subject= view.
+if 'href="subject-${id}"' not in core:
     errors.append("footer: subject link template missing")
 if '["current-affairs"' not in core and '"current-affairs"' not in core:
     errors.append("footer: Current Affairs subject missing")
@@ -676,8 +677,8 @@ for marker in ('"@type": "ItemList"', "`${canonical}#list`"):
 DESTINATIONS = {
     "Home": 'href="index.html"',
     "Subjects": 'href="index.html#subjects"',
-    "Current Affairs": 'subject.html?subject=current-affairs',
-    "Punjab GK": 'subject.html?subject=gk&amp;category=punjab-gk',
+    "Current Affairs": 'subject-current-affairs',
+    "Punjab GK": 'category-gk-punjab-gk',
     "Mock Tests": 'href="mock.html"',
     "Expected MCQs": ">Expected MCQs<",
     "Previous Year Questions": ">Previous Year Questions<",
@@ -689,7 +690,7 @@ DESTINATIONS = {
     "Terms": 'href="terms.html"',
 }
 # A handful of destinations are emitted from config rather than typed out: the
-# subject list template below writes `subject.html?subject=<id>` for every entry
+# subject list template below writes `subject-<id>` for every entry
 # in SUBJECT_LINKS, so "Current Affairs" is a live chrome link on every page even
 # though the literal string never appears in the template. Accept that shape for
 # that one row - the proof is the same (the chrome reaches the destination).
@@ -697,7 +698,7 @@ for label, frag in DESTINATIONS.items():
     if frag in core:
         continue
     if (label == "Current Affairs"
-            and 'subject.html?subject=${' in core
+            and 'href="subject-${id}"' in core
             and '"current-affairs"' in core):
         continue
     errors.append(f"chrome missing destination link: {label}")
@@ -1517,7 +1518,7 @@ if not rel_js_path.exists():
     errors.append("assets/js/related.js missing")
 else:
     rel_js = read_audit_source(rel_js_path, encoding="utf-8")
-    for frag in ("data/index.json", "data/articles.json", "subject.html?subject="):
+    for frag in ("data/index.json", "data/articles.json", "HOA.hubHref("):
         if frag not in rel_js:
             errors.append(f"related.js: missing {frag}")
 notes.append("linking: 13 chrome destinations + related subjects/quizzes/guides modules enforced")

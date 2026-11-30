@@ -690,9 +690,7 @@
    *    page actually discusses. No question is written or stored here.
    * ====================================================================== */
   const DISCUSSED = ["gk", "quant", "reasoning", "punjabi", "english", "computer", "current-affairs"];
-  const quizHref = (subjectId, t) =>
-    `quiz.html?subject=${encodeURIComponent(subjectId)}&topic=${encodeURIComponent(t.id)}` +
-    (t.category ? `&category=${encodeURIComponent(t.category)}` : "");
+  const quizHref = (subjectId, t) => HOA.quizHref({ id: subjectId }, t);
 
   async function renderPractice() {
     const host = $("rbQuiz");
@@ -709,11 +707,11 @@
         `<span class="n">${num(t.count)} Q</span></a></li>`).join("");
       const more = topics.length > 6
         ? `<p class="rb-empty-note">+ ${topics.length - 6} more sets on
-             <a class="ilink" href="practice">Practice</a>.</p>` : "";
+             <a class="ilink" href="practice">MCQs</a>.</p>` : "";
       const empty = topics.length
         ? ""
         : `<p class="rb-empty-note">Sets for this subject are being added on
-             <a class="ilink" href="practice">Practice</a>.</p>`;
+             <a class="ilink" href="practice">MCQs</a>.</p>`;
       return (
         `<div class="card card-pad rb-grp">` +
         `<div class="rb-grp-top"><h3>${esc(s.name)}</h3>` +

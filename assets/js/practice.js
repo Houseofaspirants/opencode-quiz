@@ -37,7 +37,7 @@
         ? `${cats.length} month${cats.length === 1 ? "" : "s"}`
         : `${chapters} chapter${chapters === 1 ? "" : "s"}`;
       return `
-        <a class="card subject-card" style="--sc:${s.color}" href="subject?subject=${esc(s.id)}">
+        <a class="card subject-card" style="--sc:${s.color}" href="${esc(HOA.hubHref(s))}">
           <span class="subject-icon">${s.icon}</span>
           <h3>${esc(s.name)}</h3>
           <p>${esc(s.description || "Topic-wise MCQ practice for this subject.")}</p>

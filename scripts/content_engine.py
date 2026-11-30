@@ -103,7 +103,7 @@ TEMPLATES = {
              "reserved": "Scheme explainers appear here as they are published."},
             {"src": "subject:gk", "eyebrow": "Punjab GK",
              "title": "The static side of this event", "limit": 1,
-             "fallback": "subject.html?subject=gk",
+             "fallback": "category-gk-punjab-gk.html",
              "fallback_title": "Punjab GK practice"},
         ],
     },

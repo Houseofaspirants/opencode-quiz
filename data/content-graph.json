@@ -21,7 +21,7 @@
  },
  "counts": {
   "nodes": 1893,
-  "edges": 13676,
+  "edges": 13694,
   "silos": 35,
   "clusters": 245,
   "pillars": 34
@@ -42099,7 +42099,43 @@
   },
   {
    "from": "archives.html",
-   "to": "subject.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "subject-reasoning.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -54711,7 +54747,43 @@
   },
   {
    "from": "exams.html",
-   "to": "subject.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "subject-reasoning.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68415,7 +68487,43 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "subject.html",
+   "to": "subject-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "subject-reasoning.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68577,7 +68685,7 @@
   },
   {
    "from": "magazine.html",
-   "to": "subject.html",
+   "to": "subject-current-affairs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -105657,7 +105765,7 @@
   },
   {
    "from": "subject-guides.html",
-   "to": "subject.html",
+   "to": "subject-gk.html",
    "rel": "contextual",
    "weight": 1
   },

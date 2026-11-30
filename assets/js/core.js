@@ -248,6 +248,7 @@ const HOA = (() => {
     "About": "ਬਾਰੇ",
     "Contact": "ਸੰਪਰਕ",
     "Practice": "ਅਭਿਆਸ",
+    "MCQs & Tests": "MCQs ਅਤੇ ਟੈਸਟ",
     "More": "ਹੋਰ",
     "Updates": "ਅਪਡੇਟਸ",
     "Notifications": "ਸੂਚਨਾਵਾਂ",
@@ -264,7 +265,7 @@ const HOA = (() => {
     "Start Expected MCQs": "ਸੰਭਾਵਿਤ MCQs ਸ਼ੁਰੂ ਕਰੋ",
     "Study Notes": "ਅਧਿਐਨ ਨੋਟਾਂ",
     /* mobile bottom bar */
-    "MCQs": "ਸਵਾਲ",
+    "MCQs": "MCQs",
     "Notes": "ਨੋਟਸ",
     /* Study menu + footer column (content hub navigation) */
     "Study": "ਅਧਿਐਨ",
@@ -522,6 +523,36 @@ const HOA = (() => {
    * Pages just render <div data-site-header></div> / <div data-site-footer></div>,
    * so navigation edits happen in exactly one file.
    * ======================================================================= */
+  /** Clean, indexable URL of a subject or category hub: its generated landing
+   *  page (subject.landing / category.landing in data/index.json, written by
+   *  scripts/build_landing_pages.py). Internal links go there rather than to
+   *  the subject?subject= app view, which canonicalises onto the same page, so
+   *  every link Google follows lands on the URL it indexes. No landing page
+   *  yet → the app view, exactly as before.
+   *  @param {{id: string, landing?: string}} subj
+   *  @param {{id: string, landing?: string}} [cat] */
+  function hubHref(subj, cat) {
+    const landing = cat ? cat.landing : subj.landing;
+    if (landing) return landing.replace(/^\//, "");
+    const q = `subject?subject=${encodeURIComponent(subj.id)}`;
+    return cat ? `${q}&category=${encodeURIComponent(cat.id)}` : q;
+  }
+
+  /** Where a link to one MCQ set goes: its static quiz page (quiz-<s>-<t>,
+   *  the canonical URL, same quiz engine) when the build made one, in the
+   *  reader's language when that edition exists; otherwise the quiz app view.
+   *  @param {{id: string}} subj
+   *  @param {{id: string, landing?: string, category?: string, variants?: any}} t */
+  function quizHref(subj, t) {
+    const usePa = getLang() === "pa" && !!(t.variants || {}).pa;
+    if (t.landing && /^\/quiz-/.test(t.landing)) {
+      return `${usePa ? "pa/" : ""}${t.landing.replace(/^\//, "")}`;
+    }
+    return `quiz.html?subject=${encodeURIComponent(subj.id)}&topic=${encodeURIComponent(t.id)}` +
+      (t.category ? `&category=${encodeURIComponent(t.category)}` : "") +
+      (usePa ? "&lang=pa" : "");
+  }
+
   const SUBJECT_LINKS = [
     ["gk", "🏛️", "General Knowledge"],
     ["quant", "➗", "Quantitative Aptitude"],
@@ -720,7 +751,7 @@ const HOA = (() => {
                the content build rewrites. -->
           <li class="nav-drop" data-nav-drop>
             <button class="nav-link nav-drop-btn" data-nav="practice" aria-haspopup="true" aria-expanded="false">
-              <span data-i18n="Practice">Practice</span>
+              <span data-i18n="MCQs">MCQs</span>
               <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none"
                    stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
@@ -729,7 +760,7 @@ const HOA = (() => {
                 <span class="nav-col-head" data-i18n="By subject">By subject</span>
                 ${SUBJECT_LINKS.map(
                   ([id, icon, name]) =>
-                    `<a data-nav="${id}" href="subject?subject=${id}">${icon} ${name}</a>`
+                    `<a data-nav="${id}" href="subject-${id}">${icon} ${name}</a>`
                 ).join("")}
               </div>
               <div class="nav-col">
@@ -821,11 +852,11 @@ const HOA = (() => {
       <!-- /HOA-NAV:drawer -->
     </div>
 
-    <p class="mm-group" data-i18n="Practice">Practice</p>
+    <p class="mm-group" data-i18n="MCQs">MCQs</p>
     <div data-subject-list>
       ${SUBJECT_LINKS.map(
         ([id, icon, name]) =>
-          `<a class="mm-link" data-nav="${id}" href="subject?subject=${id}"><span class="mm-emoji">${icon}</span> ${name}</a>`
+          `<a class="mm-link" data-nav="${id}" href="subject-${id}"><span class="mm-emoji">${icon}</span> ${name}</a>`
       ).join("")}
     </div>
     <a class="mm-link mm-practice" href="progress"><span class="mm-emoji">📈</span> <span data-i18n="My Progress">My Progress</span></a>
@@ -897,7 +928,7 @@ const HOA = (() => {
         </div>
 
         <div class="footer-col">
-          <h2 data-i18n="Practice">Practice</h2>
+          <h2 data-i18n="MCQs &amp; Tests">MCQs &amp; Tests</h2>
           <a href="punjab-exams" data-i18n="Punjab Exams">Punjab Exams</a>
           <a href="quiz?mode=daily" data-i18n="Daily Expected MCQs">Daily Expected MCQs</a>
           <a href="expected-mcqs" data-i18n="Expected MCQs">Expected MCQs</a>
@@ -912,9 +943,9 @@ const HOA = (() => {
         <div class="footer-col">
           <h2 data-i18n="Subjects">Subjects</h2>
           <a data-i18n="All Subjects" href="./#subjects">All Subjects</a>
-          <a href="subject?subject=gk&amp;category=punjab-gk"><span aria-hidden="true">📌</span> <span data-i18n="Punjab GK">Punjab GK</span></a>
+          <a href="category-gk-punjab-gk"><span aria-hidden="true">📌</span> <span data-i18n="Punjab GK">Punjab GK</span></a>
           ${SUBJECT_LINKS.map(
-            ([id, , name]) => `<a href="subject?subject=${id}">${name}</a>`
+            ([id, , name]) => `<a href="subject-${id}">${name}</a>`
           ).join("")}
         </div>
 
@@ -1078,14 +1109,14 @@ const HOA = (() => {
     // promise a subject the shelf does not have.
     loadIndex().then((idx) => {
       document.querySelectorAll("[data-subject-list]").forEach((list) => {
-        const base =
-          list.getAttribute("data-subject-base") || "subject?subject=";
+        const base = list.getAttribute("data-subject-base");
         // Study's tree is the shelf's (below), never the question tree's.
-        if (/^study/.test(base)) return;
+        if (base && /^study/.test(base)) return;
         const isMobile = !!list.closest(".mobile-menu");
         (idx.subjects || []).forEach((s) => {
-          const href = base + encodeURIComponent(s.id);
+          const href = base ? base + encodeURIComponent(s.id) : hubHref(s);
           if (list.querySelector(`a[href="${href}"]`)) return; // already static
+          if (list.querySelector(`a[data-nav="${s.id}"]`)) return;
           const a = document.createElement("a");
           a.href = href;
           if (!isMobile) a.className = "nav-link";
@@ -1259,12 +1290,12 @@ const HOA = (() => {
         const flat = [];
         (idx.subjects || []).forEach((s) => {
           flat.push({ type: "subject", label: s.name, sub: `${s.topics.length} topics`,
-                      href: `subject?subject=${s.id}`, icon: s.icon });
+                      href: hubHref(s), icon: s.icon });
           const catNames = {};
           (s.categories || []).forEach((c) => {
             catNames[c.id] = c.name;
             flat.push({ type: "category", label: c.name, sub: s.name,
-                        href: `subject?subject=${s.id}&category=${c.id}`,
+                        href: hubHref(s, c),
                         icon: c.icon || s.icon });
           });
           /* One row per set, never one per language: the row speaks the
@@ -1277,17 +1308,14 @@ const HOA = (() => {
             const inPa = !!v.pa;
             const inEn = !!v.en || !inPa;
             const usePa = lang === "pa" && inPa;
-            const quizLanding = t.landing && /^\/quiz-/.test(t.landing);
             flat.push({
               type: "topic",
               label: usePa && pa ? pa.replace(/\bPart\s*(\d+)\s*$/, "ਭਾਗ $1") : t.name,
               sub: (t.category ? `${catNames[t.category] || t.category} · ${s.name}` : s.name) +
                 ` · ${[inPa ? "ਪੰਜਾਬੀ" : "", inEn ? "English" : ""].filter(Boolean).join(" + ")}`,
               href: t.available
-                ? (quizLanding
-                    ? `${usePa ? "pa/" : ""}${t.landing.replace(/^\//, "")}.html`
-                    : `quiz.html?subject=${s.id}&topic=${t.id}${t.category ? `&category=${t.category}` : ""}${usePa ? "&lang=pa" : ""}`)
-                : `subject?subject=${s.id}${t.category ? `&category=${t.category}` : ""}`,
+                ? quizHref(s, t)
+                : hubHref(s, t.category ? (s.categories || []).find((c) => c.id === t.category) : undefined),
               icon: s.icon, count: t.count,
               hay: `${t.name} ${pa} ${s.name}`,
               // 1 = the set exists in the reader's language (listed first)
@@ -2789,7 +2817,7 @@ const HOA = (() => {
   return {
     seen,
     db, loadIndex, loadQuestions, normalizeQuestions, loadStudySubjects, questionHtml,
-    toast, esc, seo, countUp, fmtTime, uid, langBadge,
+    toast, esc, seo, countUp, fmtTime, uid, langBadge, hubHref, quizHref,
     fileUrl,
     /* The one search index builder, and the sections it folds in. search.html
        reads both so the full-page search and the Ctrl+K overlay agree on what

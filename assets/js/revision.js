@@ -21,10 +21,9 @@
       ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
         "/": "&#47;" }[c]));
 
-  /** Same link shape subject.js builds, so revision and practice agree. */
+  /** Same link subject.js builds (HOA.quizHref), so revision and practice agree. */
   function topicHref(subject, t) {
-    const cat = t.category ? `&category=${encodeURIComponent(t.category)}` : "";
-    return `quiz.html?subject=${encodeURIComponent(subject.id)}&topic=${encodeURIComponent(t.id)}${cat}`;
+    return HOA.quizHref(subject, t);
   }
 
   function subjectCard(s) {
@@ -45,7 +44,7 @@
       <p class="text-sm muted">Attempt these cold. Do not reread the notes first.</p>
       ${chips ? `<div class="chip-wrap">${chips}</div>` : `<p class="text-sm muted">No live set yet.</p>`}
       <p class="btn-row" style="margin-bottom:0">
-        <a class="btn btn-soft" href="subject?subject=${encodeURIComponent(s.id)}">All chapters →</a>
+        <a class="btn btn-soft" href="${esc(HOA.hubHref(s))}">All chapters →</a>
         <a class="btn btn-soft" href="mock">Mixed test →</a>
       </p>
     </article>`;
