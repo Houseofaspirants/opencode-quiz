@@ -23,7 +23,7 @@
   "nodes": 1893,
   "edges": 13694,
   "silos": 35,
-  "clusters": 245,
+  "clusters": 251,
   "pillars": 34
  },
  "nodes": [
@@ -24185,8 +24185,56 @@
    "hub": ""
   },
   {
+   "id": "quiz-english-06-subject-verb-agreement-part-2.html",
+   "url": "/quiz-english-06-subject-verb-agreement-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-06-subject-verb-agreement-part-3.html",
+   "url": "/quiz-english-06-subject-verb-agreement-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
    "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
+   "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
+   "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -24259,18 +24307,6 @@
   {
    "id": "quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1.html",
    "url": "/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-2.html",
-   "url": "/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -24391,18 +24427,6 @@
   {
    "id": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "url": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2.html",
-   "url": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -24557,18 +24581,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-guru-amar-das-ram-das-arjan-dev-part-2.html",
-   "url": "/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1.html",
    "url": "/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1.html",
    "type": "quiz",
@@ -24583,18 +24595,6 @@
   {
    "id": "quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
    "url": "/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2.html",
-   "url": "/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -68343,25 +68343,61 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-2.html",
+   "to": "quiz-english-01-subject-and-predicate-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1.html",
+   "to": "quiz-english-02-clauses-and-phrases-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-2.html",
+   "to": "quiz-english-03-types-of-sentences-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1.html",
+   "to": "quiz-english-04-simple-compound-and-complex-sentences-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-06-subject-verb-agreement-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-06-subject-verb-agreement-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-06-subject-verb-agreement-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68380,12 +68416,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68434,36 +68464,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-extension-of-british-paramountcy-through-administrative-policy-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-guru-amar-das-ram-das-arjan-dev-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108427,6 +108427,12 @@
    "pillar": "punjab-police-exam-preparation.html",
    "hub": "subject-english.html",
    "clusters": [
+    "category-english-01-subject-and-predicate.html",
+    "category-english-02-clauses-and-phrases.html",
+    "category-english-03-types-of-sentences.html",
+    "category-english-04-simple-compound-and-complex-sentences.html",
+    "category-english-06-subject-verb-agreement.html",
+    "category-english-07-parts-of-speech-nouns-and-pronouns.html",
     "topic-english-01-subject-and-predicate-part-1.html",
     "topic-english-02-clauses-and-phrases-part-1.html",
     "topic-english-03-types-of-sentences-part-1.html",

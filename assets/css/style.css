@@ -4398,3 +4398,20 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
 .chx-soon li a { display: inline-flex; gap: 6px; padding: 6px 12px; border-radius: 999px;
   background: var(--surface); border: 1px solid var(--border); }
 .chx-soon li a:hover { color: var(--text); }
+/* Chapter card = one link: the title's link stretches over the whole card. */
+.chx-card.chx-link { position: relative; }
+.chx-card.chx-link h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.chx-head { align-items: center; }
+.chx-go {
+  margin-left: auto; flex: none; width: 36px; height: 36px; border-radius: 11px;
+  display: grid; place-items: center; color: #fff; background: var(--chx);
+  transition: transform .2s var(--ease);
+}
+.chx-card.chx-link:hover .chx-go { transform: translateX(4px); }
+/* Category page: a folder holding several chapters lists each chapter's
+   parts under the chapter's own name. */
+.chx-chapter + .chx-chapter { margin-top: 26px; }
+.chx-chapter-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border); font-size: 1.08rem; }
+.chx-chapter-head .chx-num { flex: none; }
+.chx-chapter { --chx: var(--brand); }

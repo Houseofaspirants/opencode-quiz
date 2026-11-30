@@ -3,7 +3,7 @@
   "generatedAt": "2026-11-29T08:27:25.308Z",
   "stats": {
     "subjects": 7,
-    "categories": 57,
+    "categories": 63,
     "topics": 177,
     "quizzes": 177,
     "questions": 4182,
@@ -8759,15 +8759,16 @@
           "id": "01-subject-and-predicate-part-1",
           "name": "01 Subject And Predicate Part 1",
           "description": "",
-          "file": "questions/english/01-subject-and-predicate-part-1-en.json",
+          "file": "questions/english/01 - Subject and Predicate/01-subject-and-predicate-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "01-subject-and-predicate",
           "language": "en",
           "variants": {
-            "en": "questions/english/01-subject-and-predicate-part-1-en.json"
+            "en": "questions/english/01 - Subject and Predicate/01-subject-and-predicate-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8784,15 +8785,16 @@
           "id": "02-clauses-and-phrases-part-1",
           "name": "02 Clauses And Phrases Part 1",
           "description": "",
-          "file": "questions/english/02-clauses-and-phrases-part-1-en.json",
+          "file": "questions/english/02 - Clauses and Phrases/02-clauses-and-phrases-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "02-clauses-and-phrases",
           "language": "en",
           "variants": {
-            "en": "questions/english/02-clauses-and-phrases-part-1-en.json"
+            "en": "questions/english/02 - Clauses and Phrases/02-clauses-and-phrases-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8809,15 +8811,16 @@
           "id": "03-types-of-sentences-part-1",
           "name": "03 Types Of Sentences Part 1",
           "description": "",
-          "file": "questions/english/03-types-of-sentences-part-1-en.json",
+          "file": "questions/english/03 - Types of Sentences/03-types-of-sentences-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "03-types-of-sentences",
           "language": "en",
           "variants": {
-            "en": "questions/english/03-types-of-sentences-part-1-en.json"
+            "en": "questions/english/03 - Types of Sentences/03-types-of-sentences-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8834,15 +8837,16 @@
           "id": "04-simple-compound-and-complex-sentences-part-1",
           "name": "04 Simple Compound And Complex Sentences Part 1",
           "description": "",
-          "file": "questions/english/04-simple-compound-and-complex-sentences-part-1-en.json",
+          "file": "questions/english/04 - Simple Compound and Complex Sentences/04-simple-compound-and-complex-sentences-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "04-simple-compound-and-complex-sentences",
           "language": "en",
           "variants": {
-            "en": "questions/english/04-simple-compound-and-complex-sentences-part-1-en.json"
+            "en": "questions/english/04 - Simple Compound and Complex Sentences/04-simple-compound-and-complex-sentences-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8859,15 +8863,16 @@
           "id": "06-subject-verb-agreement-part-1",
           "name": "06 Subject Verb Agreement Part 1",
           "description": "",
-          "file": "questions/english/06-subject-verb-agreement-part-1-en.json",
+          "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "06-subject-verb-agreement",
           "language": "en",
           "variants": {
-            "en": "questions/english/06-subject-verb-agreement-part-1-en.json"
+            "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8884,15 +8889,16 @@
           "id": "06-subject-verb-agreement-part-2",
           "name": "06 Subject Verb Agreement Part 2",
           "description": "",
-          "file": "questions/english/06-subject-verb-agreement-part-2-en.json",
+          "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-2-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "06-subject-verb-agreement",
           "language": "en",
           "variants": {
-            "en": "questions/english/06-subject-verb-agreement-part-2-en.json"
+            "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-2-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8909,15 +8915,16 @@
           "id": "06-subject-verb-agreement-part-3",
           "name": "06 Subject Verb Agreement Part 3",
           "description": "",
-          "file": "questions/english/06-subject-verb-agreement-part-3-en.json",
+          "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-3-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1793647706415,
+          "updatedAt": 1796059689705,
+          "category": "06-subject-verb-agreement",
           "language": "en",
           "variants": {
-            "en": "questions/english/06-subject-verb-agreement-part-3-en.json"
+            "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-3-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8934,15 +8941,16 @@
           "id": "07-parts-of-speech-nouns-and-pronouns-part-1",
           "name": "07 Parts Of Speech Nouns And Pronouns Part 1",
           "description": "",
-          "file": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-1-en.json",
+          "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-1-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1795319846275,
+          "updatedAt": 1796059689705,
+          "category": "07-parts-of-speech-nouns-and-pronouns",
           "language": "en",
           "variants": {
-            "en": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-1-en.json"
+            "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-1-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8959,15 +8967,16 @@
           "id": "07-parts-of-speech-nouns-and-pronouns-part-2",
           "name": "07 Parts Of Speech Nouns And Pronouns Part 2",
           "description": "",
-          "file": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-2-en.json",
+          "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-2-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1795319846275,
+          "updatedAt": 1796059689705,
+          "category": "07-parts-of-speech-nouns-and-pronouns",
           "language": "en",
           "variants": {
-            "en": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-2-en.json"
+            "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-2-en.json"
           },
           "availableLanguages": [
             "en"
@@ -8984,15 +8993,16 @@
           "id": "07-parts-of-speech-nouns-and-pronouns-part-3",
           "name": "07 Parts Of Speech Nouns And Pronouns Part 3",
           "description": "",
-          "file": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-3-en.json",
+          "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json",
           "count": 25,
           "empty": false,
           "available": true,
           "timeLimit": 0,
-          "updatedAt": 1795319846275,
+          "updatedAt": 1796059689705,
+          "category": "07-parts-of-speech-nouns-and-pronouns",
           "language": "en",
           "variants": {
-            "en": "questions/english/07-parts-of-speech-nouns-and-pronouns-part-3-en.json"
+            "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json"
           },
           "availableLanguages": [
             "en"
@@ -9006,7 +9016,322 @@
           "landing": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3"
         }
       ],
-      "categories": [],
+      "categories": [
+        {
+          "id": "01-subject-and-predicate",
+          "name": "01   Subject And Predicate",
+          "folder": "01 - Subject and Predicate",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "01-subject-and-predicate-part-1",
+              "name": "01 Subject And Predicate Part 1",
+              "description": "",
+              "file": "questions/english/01 - Subject and Predicate/01-subject-and-predicate-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "01-subject-and-predicate",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/01 - Subject and Predicate/01-subject-and-predicate-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "01 Subject And Predicate Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-01-subject-and-predicate-part-1"
+            }
+          ],
+          "landing": "/category-english-01-subject-and-predicate"
+        },
+        {
+          "id": "02-clauses-and-phrases",
+          "name": "02   Clauses And Phrases",
+          "folder": "02 - Clauses and Phrases",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "02-clauses-and-phrases-part-1",
+              "name": "02 Clauses And Phrases Part 1",
+              "description": "",
+              "file": "questions/english/02 - Clauses and Phrases/02-clauses-and-phrases-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "02-clauses-and-phrases",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/02 - Clauses and Phrases/02-clauses-and-phrases-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "02 Clauses And Phrases Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-02-clauses-and-phrases-part-1"
+            }
+          ],
+          "landing": "/category-english-02-clauses-and-phrases"
+        },
+        {
+          "id": "03-types-of-sentences",
+          "name": "03   Types Of Sentences",
+          "folder": "03 - Types of Sentences",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "03-types-of-sentences-part-1",
+              "name": "03 Types Of Sentences Part 1",
+              "description": "",
+              "file": "questions/english/03 - Types of Sentences/03-types-of-sentences-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "03-types-of-sentences",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/03 - Types of Sentences/03-types-of-sentences-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "03 Types Of Sentences Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-03-types-of-sentences-part-1"
+            }
+          ],
+          "landing": "/category-english-03-types-of-sentences"
+        },
+        {
+          "id": "04-simple-compound-and-complex-sentences",
+          "name": "04   Simple Compound And Complex Sentences",
+          "folder": "04 - Simple Compound and Complex Sentences",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "04-simple-compound-and-complex-sentences-part-1",
+              "name": "04 Simple Compound And Complex Sentences Part 1",
+              "description": "",
+              "file": "questions/english/04 - Simple Compound and Complex Sentences/04-simple-compound-and-complex-sentences-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "04-simple-compound-and-complex-sentences",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/04 - Simple Compound and Complex Sentences/04-simple-compound-and-complex-sentences-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "04 Simple Compound And Complex Sentences Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-04-simple-compound-and-complex-sentences-part-1"
+            }
+          ],
+          "landing": "/category-english-04-simple-compound-and-complex-sentences"
+        },
+        {
+          "id": "06-subject-verb-agreement",
+          "name": "06   Subject Verb Agreement",
+          "folder": "06 - Subject Verb Agreement",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "06-subject-verb-agreement-part-1",
+              "name": "06 Subject Verb Agreement Part 1",
+              "description": "",
+              "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "06-subject-verb-agreement",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "06 Subject Verb Agreement Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-06-subject-verb-agreement-part-1"
+            },
+            {
+              "id": "06-subject-verb-agreement-part-2",
+              "name": "06 Subject Verb Agreement Part 2",
+              "description": "",
+              "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "06-subject-verb-agreement",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-2-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "06 Subject Verb Agreement Part 2"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-06-subject-verb-agreement-part-2"
+            },
+            {
+              "id": "06-subject-verb-agreement-part-3",
+              "name": "06 Subject Verb Agreement Part 3",
+              "description": "",
+              "file": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-3-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "06-subject-verb-agreement",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-3-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "06 Subject Verb Agreement Part 3"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-06-subject-verb-agreement-part-3"
+            }
+          ],
+          "landing": "/category-english-06-subject-verb-agreement"
+        },
+        {
+          "id": "07-parts-of-speech-nouns-and-pronouns",
+          "name": "07   Parts Of Speech Nouns And Pronouns",
+          "folder": "07 - Parts of Speech Nouns and Pronouns",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "07-parts-of-speech-nouns-and-pronouns-part-1",
+              "name": "07 Parts Of Speech Nouns And Pronouns Part 1",
+              "description": "",
+              "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "07-parts-of-speech-nouns-and-pronouns",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-1-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "07 Parts Of Speech Nouns And Pronouns Part 1"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1"
+            },
+            {
+              "id": "07-parts-of-speech-nouns-and-pronouns-part-2",
+              "name": "07 Parts Of Speech Nouns And Pronouns Part 2",
+              "description": "",
+              "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "07-parts-of-speech-nouns-and-pronouns",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-2-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "07 Parts Of Speech Nouns And Pronouns Part 2"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2"
+            },
+            {
+              "id": "07-parts-of-speech-nouns-and-pronouns-part-3",
+              "name": "07 Parts Of Speech Nouns And Pronouns Part 3",
+              "description": "",
+              "file": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796059689705,
+              "category": "07-parts-of-speech-nouns-and-pronouns",
+              "language": "en",
+              "variants": {
+                "en": "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json"
+              },
+              "availableLanguages": [
+                "en"
+              ],
+              "titles": {
+                "en": "07 Parts Of Speech Nouns And Pronouns Part 3"
+              },
+              "counts": {
+                "en": 25
+              },
+              "landing": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3"
+            }
+          ],
+          "landing": "/category-english-07-parts-of-speech-nouns-and-pronouns"
+        }
+      ],
       "landing": "/subject-english"
     },
     {
@@ -10930,45 +11255,45 @@
       "4db03bbd84f1a308",
       1793647706415
     ],
-    "questions/english/01-subject-and-predicate-part-1-en.json": [
+    "questions/english/01 - Subject and Predicate/01-subject-and-predicate-part-1-en.json": [
       "05b7588e9f6d62d6",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/02-clauses-and-phrases-part-1-en.json": [
+    "questions/english/02 - Clauses and Phrases/02-clauses-and-phrases-part-1-en.json": [
       "9886b511518ba3b4",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/03-types-of-sentences-part-1-en.json": [
+    "questions/english/03 - Types of Sentences/03-types-of-sentences-part-1-en.json": [
       "76683d5099ffca81",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/04-simple-compound-and-complex-sentences-part-1-en.json": [
+    "questions/english/04 - Simple Compound and Complex Sentences/04-simple-compound-and-complex-sentences-part-1-en.json": [
       "1e1ddabf25036640",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/06-subject-verb-agreement-part-1-en.json": [
+    "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-1-en.json": [
       "72b88adaa5bf1c91",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/06-subject-verb-agreement-part-2-en.json": [
+    "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-2-en.json": [
       "dba9f381e97c10c7",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/06-subject-verb-agreement-part-3-en.json": [
+    "questions/english/06 - Subject Verb Agreement/06-subject-verb-agreement-part-3-en.json": [
       "ba74ee0c3355300a",
-      1793647706415
+      1796059689705
     ],
-    "questions/english/07-parts-of-speech-nouns-and-pronouns-part-1-en.json": [
+    "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-1-en.json": [
       "2469149717a30653",
-      1795319846275
+      1796059689705
     ],
-    "questions/english/07-parts-of-speech-nouns-and-pronouns-part-2-en.json": [
+    "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-2-en.json": [
       "c6652baf664326ad",
-      1795319846275
+      1796059689705
     ],
-    "questions/english/07-parts-of-speech-nouns-and-pronouns-part-3-en.json": [
+    "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json": [
       "cea16f5f555c28e3",
-      1795319846275
+      1796059689705
     ],
     "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
       "7aeedccb67a660fa",

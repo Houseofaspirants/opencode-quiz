@@ -1227,6 +1227,31 @@ def build_subject(s):
 
 
 # =========================================================== CATEGORY PAGE ===
+def chapter_topic_grid(sid, topics):
+    """A category's topic cards. A folder that holds one chapter (Computer,
+    Quant, a Current Affairs month) keeps its single grid; a folder holding
+    several chapters (Modern History, Polity) lists each chapter's parts
+    under that chapter's name, in syllabus order."""
+    def item(t):
+        return (t["name"], "", topic_file(sid, t["id"]),
+                f"{t.get('count', 0)} MCQs" + ("" if t.get("available") else " - being written"))
+    groups = topic_groups(topics, sid=sid)
+    if len(groups) <= 1:
+        return card_grid([item(t) for t in topics], 3)
+    out, shown = [], set()
+    for i, g in enumerate(groups, 1):
+        ts = [t for _n, t in g["parts"]]
+        shown.update(t["id"] for t in ts)
+        out.append('        <div class="chx-chapter">\n'
+                   f'          <h3 class="chx-chapter-head"><span class="chx-num">Chapter {i:02d}</span>'
+                   f'{esc(g["title"])}</h3>\n' + card_grid([item(t) for t in ts], 3)
+                   + "\n        </div>")
+    rest = [t for t in topics if t["id"] not in shown]
+    if rest:
+        out.append(card_grid([item(t) for t in rest], 3))
+    return "\n".join(out)
+
+
 def build_category(s, c):
     sid, cid, name = s["id"], c["id"], c["name"]
     filename = category_file(sid, cid)
@@ -1305,10 +1330,7 @@ def build_category(s, c):
     body.append(section_wrap(
         section_head("Structure", f"Topics in {name}",
                      "Each topic opens its own landing page, then the test itself.")
-        + "\n" + (card_grid([(t["name"], "", topic_file(sid, t["id"]),
-                              f"{t.get('count', 0)} MCQs" + ("" if t.get("available")
-                                                             else " - being written"))
-                             for t in topics], 3) if topics else
+        + "\n" + (chapter_topic_grid(sid, topics) if topics else
                    note_box(f"{name} topic sets are being published",
                             "No topic file lives in this folder yet. Add one and the build "
                             "detects it automatically - nothing else to touch.",
@@ -2030,8 +2052,27 @@ def build_category_pa(s, c):
                                       "ਸੈੱਟ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।") + "\n" + intro_html)]
     items = [(n, "", topic_pa_file(sid, t["id"]), f"{t.get('count', 0)} MCQ")
              for n, t in zip(set_names, sets)]
-    body.append(card_section("ਸੈੱਟ", f"{name}: ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ",
-                             "ਹਰ ਸੈੱਟ ਦੇ ਸਾਰੇ ਸਵਾਲ ਅਤੇ ਉੱਤਰ ਉਸਦੇ ਪੰਨੇ ਉੱਤੇ ਹਨ।", items))
+    pa_groups = topic_groups(sets, lang="pa", sid=sid)
+    if len(pa_groups) > 1:
+        # Several chapters in one folder: each chapter's parts under its name.
+        by_id = {t["id"]: it for t, it in zip(sets, items)}
+        blocks = []
+        for i, g in enumerate(pa_groups, 1):
+            blocks.append('        <div class="chx-chapter">\n'
+                          f'          <h3 class="chx-chapter-head"><span class="chx-num">ਅਧਿਆਇ {i:02d}</span>'
+                          f'{esc(g["title"])}</h3>\n'
+                          + card_grid([by_id[t["id"]] for _n, t in g["parts"] if t["id"] in by_id], 3)
+                          + "\n        </div>")
+        grouped_ids = {t["id"] for g in pa_groups for _n, t in g["parts"]}
+        rest = [it for t, it in zip(sets, items) if t["id"] not in grouped_ids]
+        if rest:
+            blocks.append(card_grid(rest, 3))
+        body.append(section_wrap(section_head("ਸੈੱਟ", f"{name}: ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ",
+                                              "ਹਰ ਸੈੱਟ ਦੇ ਸਾਰੇ ਸਵਾਲ ਅਤੇ ਉੱਤਰ ਉਸਦੇ ਪੰਨੇ ਉੱਤੇ ਹਨ।")
+                                 + "\n" + "\n".join(blocks)))
+    else:
+        body.append(card_section("ਸੈੱਟ", f"{name}: ਸਾਰੇ ਪੰਜਾਬੀ ਸੈੱਟ",
+                                 "ਹਰ ਸੈੱਟ ਦੇ ਸਾਰੇ ਸਵਾਲ ਅਤੇ ਉੱਤਰ ਉਸਦੇ ਪੰਨੇ ਉੱਤੇ ਹਨ।", items))
     for _n, _b, href, _m in items:
         link_record(filename, "category-pa", href, "topic-pa", _n)
 
@@ -2982,53 +3023,31 @@ def chapter_browser(s, lang="en", src=""):
         (live if any(t.get("available") for t in ch["topics"]) else soon).append(ch)
     color = s.get("color") or "#4f46e5"
     cards = []
-    for idx_, ch in enumerate(live, 1):
-        groups = topic_groups(ch["topics"], lang=lang, sid=sid)
-        n_sets = sum(len(g["parts"]) for g in groups)
-        q = sum(int(t.get("count") or 0) for g in groups for _n, t in g["parts"])
+    for ch in live:
+        sets = [t for t in ch["topics"] if t.get("available")]
+        q = sum(int(t.get("count") or 0) for t in sets)
         title = ch["name_pa"] if pa else ch["name"]
         href = (ch["href_pa"] or ch["href"]) if pa else ch["href"]
         num = ch["num"]
         label = (f"ਅਧਿਆਇ {num:02d}" if pa else f"Chapter {num:02d}") if num else ""
-        if pa:
-            meta = f"{n_sets} ਭਾਗ · {q} ਸਵਾਲ" if len(groups) == 1 else \
-                   f"{len(groups)} ਵਿਸ਼ੇ · {n_sets} ਸੈੱਟ · {q} ਸਵਾਲ"
-        else:
-            meta = (f"{n_sets} part{'s' if n_sets != 1 else ''} · {q} questions"
-                    if len(groups) == 1 else
-                    f"{len(groups)} topics · {n_sets} sets · {q} questions")
+        # Same wording the chapter cards always carried; the parts live on
+        # the chapter's own page, not on this card.
+        meta = f"{len(sets)} ਸੈੱਟ" if pa else f"{len(sets)} topic sets, {q} questions"
         hl = ' hreflang="en"' if pa and not ch["href_pa"] else ""
         head = f'<a href="{esc(href)}"{hl}>{esc(title)}</a>' if href else esc(title)
-        body = []
-        # A flat subject's set with no chapter page opens its topic page,
-        # which is that set's only landing page.
-        to_topic = not s.get("categories") and not ch["href"] and not pa
-        if len(groups) == 1:
-            body.append(_chip_list(sid, groups[0]["parts"], lang, to_topic))
-        else:
-            for gi, g in enumerate(groups, 1):
-                body.append('<div class="chx-topic">'
-                            f'<span class="chx-topic-name"><span class="chx-idx">{gi:02d}</span>'
-                            f'{esc(g["title"])}</span>'
-                            f'{_chip_list(sid, g["parts"], lang, to_topic)}</div>')
+        num_html = f'<span class="chx-num">{esc(label)}</span>' if label else ""
         cards.append(
-            f'          <article class="chx-card">\n'
+            f'          <article class="chx-card{" chx-link" if href else ""}">\n'
             f'            <header class="chx-head">\n'
             f'              <span class="chx-icon" aria-hidden="true">{esc(ch["icon"])}</span>\n'
-            f'              <div class="chx-title">{f'<span class="chx-num">{esc(label)}</span>' if label else ""}'
+            f'              <div class="chx-title">{num_html}'
             f'<h3>{head}</h3><p class="chx-meta">{esc(meta)}</p></div>\n'
+            f'              <span class="chx-go" aria-hidden="true">&rarr;</span>\n'
             f'            </header>\n'
-            f'            <div class="chx-body">{"".join(body)}</div>\n'
             f'          </article>')
         if src and href:
             link_record(src, "subject-pa" if pa else "subject", href,
                         "category-pa" if pa and ch["href_pa"] else "category", title)
-        if src:
-            for g in groups:
-                for _n, t in g["parts"]:
-                    qh = _chip_href(sid, t, lang, to_topic)
-                    link_record(src, "subject-pa" if pa else "subject", qh,
-                                "topic" if to_topic else "quiz", t.get("name", ""))
     soon_html = ""
     if soon:
         items = []
@@ -3046,11 +3065,11 @@ def chapter_browser(s, lang="en", src=""):
                      '        </div>')
     n_q = sum(int(t.get("count") or 0) for ch in live for t in ch["topics"] if t.get("available"))
     if pa:
-        head = section_head("ਅਧਿਆਇ ਅਨੁਸਾਰ MCQs", f"{SUBJECT_PA.get(sid, s['name'])}: ਅਧਿਆਇ ਚੁਣੋ",
-                            f"{len(live)} ਅਧਿਆਇ · {n_q} ਸਵਾਲ - ਕੋਈ ਵੀ ਭਾਗ ਦਬਾਓ ਅਤੇ ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ।")
+        head = section_head("ਅਧਿਆਇ", f"{SUBJECT_PA.get(sid, s['name'])}: ਅਧਿਆਇ ਅਨੁਸਾਰ",
+                            "ਅਧਿਆਇ ਖੋਲ੍ਹੋ ਅਤੇ ਉਸਦੇ ਭਾਗ ਹੱਲ ਕਰੋ।")
     else:
-        head = section_head("Chapter-wise MCQs", f"{s['name']} chapters",
-                            f"{len(live)} chapters · {n_q} questions - pick a part to start the test.")
+        head = section_head("Structure", f"Inside {s['name']}",
+                            "Every lane below is its own page - open one and practise.")
     grid = ('        <div class="chx-grid" style="--chx:' + esc(color) + '">\n'
             + "\n".join(cards) + "\n        </div>") if cards else ""
     return section_wrap(head + "\n" + grid + ("\n" + soon_html if soon_html else ""), pad_top=False)
