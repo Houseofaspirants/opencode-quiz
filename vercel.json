@@ -802,7 +802,7 @@
     },
     {
       "source": "/material-articles",
-      "destination": "/material-important-articles-of-indian-constitution-notes-english",
+      "destination": "/study-polity",
       "statusCode": 301
     },
     {
@@ -982,7 +982,7 @@
     },
     {
       "source": "/material-cultural-fairs-en",
-      "destination": "/material-fairs-of-punjab-notes-english",
+      "destination": "/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -992,7 +992,7 @@
     },
     {
       "source": "/material-cultural-fairs-pa",
-      "destination": "/material-fairs-of-punjab-notes-punjabi",
+      "destination": "/pa/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1037,7 +1037,7 @@
     },
     {
       "source": "/material-punjab-folk-dance-en",
-      "destination": "/material-punjab-folk-dances-notes-english",
+      "destination": "/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1047,7 +1047,7 @@
     },
     {
       "source": "/material-punjab-folk-dance-pa",
-      "destination": "/material-punjab-folk-dances-notes-punjabi",
+      "destination": "/pa/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1117,7 +1117,7 @@
     },
     {
       "source": "/material-rivers-of-punjab-pa",
-      "destination": "/material-rivers-of-punjab-notes-punjabi",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-punjabi",
       "statusCode": 301
     },
     {
@@ -1127,7 +1127,7 @@
     },
     {
       "source": "/material-rivers-of-punjab",
-      "destination": "/material-rivers-of-punjab-notes-english",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-english",
       "statusCode": 301
     },
     {
@@ -1262,32 +1262,32 @@
     },
     {
       "source": "/material-01-number-series",
-      "destination": "/material-reasoning-en-ch01",
+      "destination": "/material-reasoning-number-series-notes-punjabi-english",
       "permanent": true
     },
     {
       "source": "/material-01-number-series-2",
-      "destination": "/material-reasoning-pa-ch01",
+      "destination": "/material-reasoning-number-series-notes-punjabi-english",
       "permanent": true
     },
     {
       "source": "/material-02-analogy",
-      "destination": "/material-reasoning-en-ch02",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
       "permanent": true
     },
     {
       "source": "/material-02-analogy-2",
-      "destination": "/material-reasoning-pa-ch02",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
       "permanent": true
     },
     {
       "source": "/material-03-verbal-classifications",
-      "destination": "/material-reasoning-en-ch03",
+      "destination": "/material-reasoning-verbal-classification-notes-punjabi-english",
       "permanent": true
     },
     {
       "source": "/material-03-verbal-classifications-2",
-      "destination": "/material-reasoning-pa-ch03",
+      "destination": "/material-reasoning-verbal-classification-notes-punjabi-english",
       "permanent": true
     },
     {
@@ -1303,6 +1303,806 @@
     {
       "source": "/assets/proof/:path(.*\\.(?:pdf|PDF))",
       "destination": "https://files.houseofaspirants.in/assets/proof/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-fast-track-arithmetic",
+      "destination": "/book-rs-aggarwal-quantitative-aptitude",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-india-year-book",
+      "destination": "/book-recommendations",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-lucent-general-science",
+      "destination": "/book-lucent-general-knowledge",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-objective-computer-awareness",
+      "destination": "/book-arihant-computer-awareness",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-objective-general-english",
+      "destination": "/book-wren-martin-english-grammar",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-pratiyogita-darpan",
+      "destination": "/book-recommendations",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-wren-martin-grammar",
+      "destination": "/book-wren-martin-english-grammar",
+      "statusCode": 301
+    },
+    {
+      "source": "/ca-current-affairs-august",
+      "destination": "/ca-current-affairs-august-2026-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/ca-current-affairs-july",
+      "destination": "/ca-current-affairs-july-2026-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-computer-fundamentals-of-computer",
+      "destination": "/category-computer-01-fundamentals-of-computers",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-computer-mobile-phones",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-computer-ms-word",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-punjab-literature",
+      "destination": "/category-gk-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-gk-science-technology",
+      "destination": "/subject-gk",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-quant-number-system",
+      "destination": "/category-quant-01-number-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-reasoning-analogy",
+      "destination": "/category-reasoning-02-analogy",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-reasoning-number-series",
+      "destination": "/category-reasoning-01-number-series",
+      "statusCode": 301
+    },
+    {
+      "source": "/magazine-august-2026-english",
+      "destination": "/ca-current-affairs-august-2026-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/magazine-current-affairs-july",
+      "destination": "/ca-current-affairs-july-2026-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/magazine-current-affairs-july-2026",
+      "destination": "/ca-current-affairs-july-2026-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-01-fundamentals-of-computers-part1-en",
+      "destination": "/material-computer-fundamentals-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-01-fundamentals-of-computers-part2-en",
+      "destination": "/material-computer-fundamentals-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-02-evolution-of-computers-part1-en",
+      "destination": "/material-evolution-of-computers-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-evolution-of-computer-en",
+      "destination": "/material-evolution-of-computers-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-evolution-of-computers-en",
+      "destination": "/material-evolution-of-computers-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-evolution-of-computers-pa",
+      "destination": "/material-evolution-of-computers-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-1-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-1-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-2-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-3-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-4-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-5-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-5-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-6-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-english-east-india-company-in-india-part-2-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-english-east-india-company-in-india-part-2-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-english-east-india-company-in-india-part-3-pa",
+      "destination": "/material-east-india-company-expansion-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-fairs-of-punjab-notes-english",
+      "destination": "/study-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-fundamentals-of-computer",
+      "destination": "/material-computer-fundamentals-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-fundamentals-of-computer-punjabi",
+      "destination": "/material-computer-fundamentals-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-fundamentals-of-computers-en",
+      "destination": "/material-computer-fundamentals-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-generations-of-computers-en",
+      "destination": "/material-generations-of-computer-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-important-articles-of-indian-constitution-notes-english",
+      "destination": "/study-polity",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-jainreshnj-aph-kanpiutrs",
+      "destination": "/material-generations-of-computer-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-mobail-phon",
+      "destination": "/pa/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-mobile-phone",
+      "destination": "/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-ms-word-pa",
+      "destination": "/pa/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-number-series",
+      "destination": "/material-reasoning-number-series-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-number-series-en",
+      "destination": "/material-reasoning-number-series-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-1-en",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-1-pa",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-2-en",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-2-english-en",
+      "destination": "/material-arrival-of-europeans-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-2-pa",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-3-english",
+      "destination": "/material-arrival-of-europeans-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-3-english-2",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-3-pa",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-3-punjabi",
+      "destination": "/material-arrival-of-europeans-in-india-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-4-english",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-4-punjabi",
+      "destination": "/material-arrival-of-europeans-in-india-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-5-english-en",
+      "destination": "/material-arrival-of-europeans-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-part-5-punjabi-pa",
+      "destination": "/material-arrival-of-europeans-in-india-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-punjab-folk-dances-notes-english",
+      "destination": "/study-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-punjab-folk-dances-notes-punjabi",
+      "destination": "/pa/study-culture-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-punjabi-language-script-and-calendar-notes-punjabi",
+      "destination": "/material-01-panjabi-bhasha-lipi-ate-kailandr",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-rivers-of-punjab-notes-english",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-rivers-of-punjab-notes-punjabi",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-sikhism-en",
+      "destination": "/study-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/category-quant-number-system",
+      "destination": "/pa/category-quant-01-number-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/category-reasoning-analogy",
+      "destination": "/pa/category-reasoning-02-analogy",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/chapter-quant-01-number-system",
+      "destination": "/pa/category-quant-01-number-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/quiz-current-affairs-current-affairs-july-2026-part1-geography-environment",
+      "destination": "/pa/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-fundamentals-of-computers-part1",
+      "destination": "/pa/topic-computer-01-fundamentals-of-computers-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-ms-word-part-1",
+      "destination": "/pa/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-computer-ms-word-part-2",
+      "destination": "/pa/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-current-affairs-current-affairs-july-2026-part1-geography-environment",
+      "destination": "/pa/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-current-affairs-current-affairs-july-2026-part3-governance-digital-services",
+      "destination": "/pa/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-baba-banda-singh-bahadur",
+      "destination": "/pa/topic-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-dal-khalsa",
+      "destination": "/pa/topic-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-dpsp-fundamental-duties-part-1",
+      "destination": "/pa/topic-gk-05-dpsp-and-fundamental-duties-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-expansion-of-british-power-part-2",
+      "destination": "/pa/topic-gk-expansion-of-english-east-india-company-in-india-part-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-five-takhts",
+      "destination": "/pa/topic-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-five-year-plans-20-mcqs-",
+      "destination": "/pa/topic-gk-economic-planning-five-year-plans-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-amar-das-ji",
+      "destination": "/pa/topic-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-angad-dev-ji",
+      "destination": "/pa/topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-arjan-dev-ji",
+      "destination": "/pa/topic-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-gobind-singh-ji",
+      "destination": "/pa/topic-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-granth-sahib-ji",
+      "destination": "/pa/topic-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-har-krishan-ji",
+      "destination": "/pa/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-har-rai-ji",
+      "destination": "/pa/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-hargobind-ji",
+      "destination": "/pa/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-nanak-dev-ji",
+      "destination": "/pa/topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-ram-das-ji",
+      "destination": "/pa/topic-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-guru-teg-bahadur-ji",
+      "destination": "/pa/topic-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-sikhism-part1-20-mcqs",
+      "destination": "/pa/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-sikhism-part2-20-mcqs",
+      "destination": "/pa/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-gk-sikhism-part3-20-mcqs",
+      "destination": "/pa/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-reasoning-analogy-part-1",
+      "destination": "/pa/topic-reasoning-02-analogy-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-reasoning-analogy-part-3",
+      "destination": "/pa/topic-reasoning-02-analogy-part-3",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/topic-reasoning-analogy-part-4",
+      "destination": "/pa/topic-reasoning-02-analogy-part-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/pyq-2022-question-paper1",
+      "destination": "/pyq",
+      "statusCode": 301
+    },
+    {
+      "source": "/pyq-2022-question-paper2",
+      "destination": "/pyq",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-fundamentals-of-computers-part1",
+      "destination": "/quiz-computer-01-fundamentals-of-computers-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-mobile-phone-part1-25-mcqs",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-ms-word-part-1",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-computer-ms-word-part-2",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-current-affairs-current-affairs-july-2026-part3-governance-digital-services",
+      "destination": "/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-current-affairs-current-affairs-july-2026-part4-economy-international-awards-defence-science-sports-energy",
+      "destination": "/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-english-04-simple-compound-and-complex-sentences-part-1-en 9.16.34 PM",
+      "destination": "/quiz-english-04-simple-compound-and-complex-sentences-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-dal-khalsa",
+      "destination": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-dpsp-fundamental-duties-part-1",
+      "destination": "/quiz-gk-05-dpsp-and-fundamental-duties-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-expansion-of-british-power-part-2",
+      "destination": "/quiz-gk-expansion-of-english-east-india-company-in-india-part-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-five-takhts",
+      "destination": "/quiz-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-five-year-plans-20-mcqs-",
+      "destination": "/quiz-gk-economic-planning-five-year-plans-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-amar-das-ji",
+      "destination": "/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-angad-dev-ji",
+      "destination": "/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-arjan-dev-ji",
+      "destination": "/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-gobind-singh-ji",
+      "destination": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-har-krishan-ji",
+      "destination": "/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-har-rai-ji",
+      "destination": "/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-hargobind-ji",
+      "destination": "/quiz-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-nanak-dev-ji",
+      "destination": "/quiz-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-guru-ram-das-ji",
+      "destination": "/quiz-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-sikhism-part1-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-sikhism-part2-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-sikhism-part3-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-gk-sikhism-part4-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-reasoning-analogy-part-1",
+      "destination": "/quiz-reasoning-02-analogy-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-reasoning-number-series-part-1",
+      "destination": "/quiz-reasoning-01-number-series-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-reasoning-number-series-part-3",
+      "destination": "/quiz-reasoning-01-number-series-part-3",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-reasoning-number-series-part-4",
+      "destination": "/quiz-reasoning-01-number-series-part-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-mobile-phone-part1-25-mcqs",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-ms-word-part-1",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-computer-ms-word-part-2",
+      "destination": "/subject-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-current-affairs-current-affairs-july-2026-part1-geography-environment",
+      "destination": "/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-current-affairs-current-affairs-july-2026-part3-governance-digital-services",
+      "destination": "/category-current-affairs-july",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-english-04-simple-compound-and-complex-sentences-part-1-en 9.16.34 PM",
+      "destination": "/topic-english-04-simple-compound-and-complex-sentences-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-english-05-subject-and-predicate-complete-and-simple-forms-part-1",
+      "destination": "/topic-english-01-subject-and-predicate-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-baba-banda-singh-bahadur",
+      "destination": "/topic-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-dal-khalsa",
+      "destination": "/topic-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-dpsp-fundamental-duties-part-1",
+      "destination": "/topic-gk-05-dpsp-and-fundamental-duties-part1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-expansion-of-british-power-part-1",
+      "destination": "/topic-gk-expansion-of-english-east-india-company-in-india-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-expansion-of-british-power-part-2",
+      "destination": "/topic-gk-expansion-of-english-east-india-company-in-india-part-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-amar-das-ji",
+      "destination": "/topic-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-angad-dev-ji",
+      "destination": "/topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-gobind-singh-ji",
+      "destination": "/topic-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-granth-sahib-ji",
+      "destination": "/topic-gk-guru-granth-sahib-ji-and-the-five-takhts-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-har-krishan-ji",
+      "destination": "/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-har-rai-ji",
+      "destination": "/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-hargobind-ji",
+      "destination": "/topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-nanak-dev-ji",
+      "destination": "/topic-gk-guru-nanak-dev-ji-and-guru-angad-dev-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-ram-das-ji",
+      "destination": "/topic-gk-guru-amar-das-ram-das-arjan-dev-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-guru-teg-bahadur-ji",
+      "destination": "/topic-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-sikhism-part1-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-gk-sikhism-part3-20-mcqs",
+      "destination": "/category-gk-history-of-punjab",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-reasoning-analogy-part-1",
+      "destination": "/topic-reasoning-02-analogy-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-reasoning-analogy-part-2",
+      "destination": "/topic-reasoning-02-analogy-part-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-reasoning-analogy-part-3",
+      "destination": "/topic-reasoning-02-analogy-part-3",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-reasoning-analogy-part-4",
+      "destination": "/topic-reasoning-02-analogy-part-4",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-reasoning-number-series-part-2",
+      "destination": "/topic-reasoning-01-number-series-part-2",
       "statusCode": 301
     },
     {
