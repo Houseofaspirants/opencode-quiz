@@ -1032,13 +1032,20 @@ def build_subject(s):
 
     # ---- sections ------------------------------------------------------------
     body = []
+    # The MCQ tab's main view: chapters with their parts, first thing below
+    # the hero. It replaces the old flat "Inside" grid and the long flat
+    # "Related tests" list, which showed the same links without any order.
+    browser = chapter_browser(s, "en", filename)
+    if browser:
+        body.append(browser)
     # Answer-first intro (the 250+ word block the gate measures on .landing-intro)
     body.append(section_wrap(
         section_head("About this subject", f"All about {name}",
                      "What this page holds and how to work through it.")
         + "\n" + intro_html))
-    body.append(section_wrap(
-        section_head("Structure", f"Inside {name}", 
+    if not browser:
+      body.append(section_wrap(
+        section_head("Structure", f"Inside {name}",
                      "Every lane below is its own page - open one and practise.")
         + "\n" + (card_grid([
             (c["name"],
@@ -1058,7 +1065,7 @@ def build_subject(s):
 
     # Subject -> Chapter: the derived chapters of a flat subject (quant,
     # reasoning), each a page of its own in both languages.
-    chapters = flat_chapters(s)
+    chapters = [] if browser else flat_chapters(s)
     if chapters:
         ch_items = [(ch["en"], f"{len(ch['topics'])} parts", chapter_file(sid, ch["id"]),
                      f"{sum(int(t.get('count') or 0) for t in ch['topics'])} MCQs")
@@ -1091,10 +1098,11 @@ def build_subject(s):
     other_quizzes = [(t["name"], f"From {sub['name']}", quiz_file(sub["id"], t["id"]),
                       f"{t.get('count', 0)} MCQs")
                      for sub, _c, t in all_quizzes() if sub["id"] != sid][:3]
-    quiz_items = own_quizzes or other_quizzes
+    quiz_items = other_quizzes if (browser and own_quizzes) else (own_quizzes or other_quizzes)
     quiz_section = card_section(
         "Practice", f"Related tests",
-        ("Every published test in this subject, ready to start." if own_quizzes
+        ("Sets from other subjects to mix into the same study session." if browser and own_quizzes
+         else "Every published test in this subject, ready to start." if own_quizzes
          else "No topic MCQ test in this subject yet - these are the sets live on the portal right now."),
         quiz_items,
         empty_note=note_box("Try the daily MCQ test instead",
@@ -2763,6 +2771,291 @@ def pa_set_items(s, sets):
     return items
 
 
+# ------------------------------------------------- CHAPTER BROWSER -----
+# The MCQ tab's main view: one card per chapter (a category folder, or a
+# derived chapter of a flat subject) in syllabus order, each with its own
+# icon and its parts as numbered chips that open the quiz directly. Chapters
+# with no published set collapse into one "coming soon" strip at the end.
+_ICON_RULES = []
+try:
+    _ICON_RULES = [(r["icon"], [w.lower() for w in r.get("match", [])])
+                   for r in read_json(os.path.join(DATA, "chapter-icons.json")).get("rules", [])]
+except Exception as exc:  # optional file: no rules -> subject icon everywhere
+    warn(f"chapter-icons.json not read: {exc}")
+
+
+def chapter_icon(*texts, fallback="📘", explicit=""):
+    """Icon for a chapter: an explicit (non-default) icon, else the first rule
+    in data/chapter-icons.json with a word matching one of `texts` as a word
+    prefix, else `fallback`."""
+    if explicit and explicit not in ("📁", "📂"):
+        return explicit
+    hay = " " + " ".join(re.sub(r"[^a-z0-9]+", " ", str(t).lower()) for t in texts if t) + " "
+    for icon, words_ in _ICON_RULES:
+        if any(" " + w in hay for w in words_):
+            return icon
+    return fallback
+
+
+_SMALL_WORDS = {"and", "of", "the", "in", "to", "a", "an", "for", "on", "its"}
+
+
+def clean_chapter_name(name):
+    """'01   HCF And LCM Of Numbers' -> 'HCF and LCM of Numbers'."""
+    n = re.sub(r"^\s*\d{1,3}(?!\d)\s*[-_.:]?\s*(?=\D)", "", str(name)).strip()
+    n = re.sub(r"\s{2,}", " ", n)
+    out = []
+    for i, w in enumerate(n.split(" ")):
+        out.append(w.lower() if i and w.lower() in _SMALL_WORDS and not w.isupper() else w)
+    return " ".join(out) or str(name)
+
+
+def lead_num(*texts):
+    for t in texts:
+        m = re.match(r"\s*(\d{1,3})(?:\s|[-_.:])", str(t or ""))
+        if m:
+            return int(m.group(1))
+    return 0
+
+
+_PART_NAME = re.compile(r"[\s,–—:-]*(?:MCQs?\b)?[\s–—:-]*(?:Part|ਭਾਗ)\s*(\d+)\s*$", re.I)
+_PART_ID = re.compile(r"[\s_-]*part[\s_-]*(\d+)(?:[\s_-].*)?$", re.I)
+
+
+def part_no(t):
+    m = _PART_NAME.search(str(t.get("name", ""))) or _PART_ID.search(str(t.get("id", "")))
+    return int(m.group(1)) if m else 0
+
+
+def base_title(name):
+    """A set's name without its part tail: 'Average MCQ – Part 3' -> 'Average'."""
+    b = _PART_NAME.sub("", str(name)).strip(" -–—:,")
+    b = re.sub(r"\s+MCQs?$", "", b, flags=re.I)
+    return clean_chapter_name(b) if b else str(name)
+
+
+_STUDY_NUMS = None
+
+
+def study_chapter_num(text):
+    """Syllabus number of the Study chapter whose title matches `text`
+    (same token rule as subject.js), so unnumbered quiz files follow the
+    order the notes already use. 0 when nothing matches well."""
+    global _STUDY_NUMS
+    stop = {"ji", "and", "the", "of", "in", "a", "an", "to", "mcq", "mcqs"}
+
+    def toks(x):
+        x = re.sub(r"^.*/", "", str(x).lower())
+        x = re.sub(r"^\s*(chapter|ਅਧਿਆਇ)?\s*\d{1,3}\s*[:.\-–_ ]\s*", "", x)
+        return {w for w in re.split(r"[^a-z0-9]+", x) if w and w not in stop}
+
+    if _STUDY_NUMS is None:
+        _STUDY_NUMS = []
+
+        def walk(o):
+            if isinstance(o, list):
+                for x in o:
+                    walk(x)
+            elif isinstance(o, dict):
+                chs = o.get("chapters")
+                for c in chs if isinstance(chs, list) else []:
+                    if not isinstance(c, dict):
+                        continue
+                    m = (re.search(r"(?:^|/)\s*(?:chapter|ਅਧਿਆਇ)?\s*(\d{1,3})\b", str(c.get("id")), re.I)
+                         or re.match(r"\s*(?:chapter|ਅਧਿਆਇ)?\s*(\d{1,3})\b", str(c.get("name")), re.I))
+                    if m:
+                        _STUDY_NUMS.append((toks(c.get("id")), int(m.group(1))))
+                        _STUDY_NUMS.append((toks(c.get("name")), int(m.group(1))))
+                for k, v in o.items():
+                    if k != "parts":
+                        walk(v)
+        try:
+            walk(read_json(os.path.join(DATA, "study-manifest.json")))
+        except Exception:
+            pass
+    mine = toks(text)
+    best, num = 0.0, 0
+    for known, n in _STUDY_NUMS:
+        both = len(mine & known)
+        if both >= 2:
+            score = both / len(mine | known)
+            if score > best:
+                best, num = score, n
+    return num if best >= 0.6 else 0
+
+
+def topic_groups(topics, lang="en", sid=""):
+    """Sets of one chapter grouped by title, parts in order:
+    [{"title", "num", "parts": [(n, t)]}] in syllabus order."""
+    groups = {}
+    for i, t in enumerate(topics):
+        if not t.get("available"):
+            continue
+        key = re.sub(r"[^a-z0-9]+", "-", base_title(t.get("name", "")).lower()).strip("-")
+        g = groups.get(key)
+        if g is None:
+            title = base_title(t.get("name", ""))
+            if lang == "pa" and topic_pa_variant(t):
+                title = base_title(PA_TITLE.get((sid, t["id"])) or (t.get("titles") or {}).get("pa")
+                                   or t.get("name", ""))
+            num = lead_num(t.get("id")) or study_chapter_num(_PART_ID.sub("", str(t.get("id"))))
+            g = groups[key] = {"title": title, "num": num, "order": i, "parts": []}
+        g["parts"].append((part_no(t), t))
+    out = list(groups.values())
+    for g in out:
+        g["parts"].sort(key=lambda p: (p[0] or 999, p[1]["id"]))
+    out.sort(key=lambda g: (0 if g["num"] else 1, g["num"], g["order"]))
+    return out
+
+
+def _chip_href(sid, t, lang, to_topic=False):
+    if to_topic:
+        return topic_file(sid, t["id"])
+    if lang == "pa" and topic_pa_variant(t):
+        return quiz_pa_file(sid, t["id"])
+    return quiz_file(sid, t["id"])
+
+
+def _chip_list(sid, parts, lang, to_topic=False):
+    chips = []
+    for n, t in parts:
+        pa_ok = lang == "pa" and topic_pa_variant(t)
+        href = _chip_href(sid, t, lang, to_topic)
+        if n:
+            label = f"ਭਾਗ {n}" if lang == "pa" else f"Part {n}"
+        else:
+            label = "ਸ਼ੁਰੂ ਕਰੋ" if lang == "pa" else "Start"
+        q = int(t.get("count") or 0)
+        tip = f"{q} ਸਵਾਲ" if lang == "pa" else f"{q} questions"
+        hl = ' hreflang="en"' if lang == "pa" and not pa_ok else ""
+        chips.append(f'<li><a class="chx-part" href="{esc(href)}"{hl} title="{esc(tip)}">'
+                     f'{esc(label)}</a></li>')
+    return '<ol class="chx-parts">' + "".join(chips) + "</ol>"
+
+
+def subject_chapters(s):
+    """Chapters of a subject for the browser: [{id, name, name_pa, num, icon,
+    href, href_pa, topics}] - category folders, or a flat subject's sets
+    grouped by title."""
+    sid = s["id"]
+    out = []
+    cats = s.get("categories", [])
+    for i, c in enumerate(cats):
+        name = clean_chapter_name(c["name"])
+        out.append({
+            "id": c["id"], "name": name,
+            "name_pa": CATEGORY_PA.get(c["id"], c["name"]),
+            "num": lead_num(c["id"], c["name"]), "order": i,
+            "icon": chapter_icon(c["id"], c["name"], fallback=s.get("icon") or "📘",
+                                 explicit=c.get("icon", "")),
+            "href": category_file(sid, c["id"]),
+            "href_pa": category_pa_file(sid, c["id"]) if category_pa_topics(c) else "",
+            "topics": c.get("topics", [])})
+    if not cats:
+        fc = {ch["id"]: ch for ch in flat_chapters(s)}
+        for i, g in enumerate(topic_groups(s.get("topics", []), sid=sid)):
+            ids = {t["id"] for _n, t in g["parts"]}
+            ch = next((x for x in fc.values() if ids & {t["id"] for t in x["topics"]}), None)
+            out.append({
+                "id": g["title"], "name": g["title"], "name_pa": ch["pa"] if ch else g["title"],
+                "num": g["num"], "order": i,
+                "icon": chapter_icon(g["title"], *[t["id"] for _n, t in g["parts"][:1]],
+                                     fallback=s.get("icon") or "📘"),
+                "href": chapter_file(sid, ch["id"]) if ch else "",
+                "href_pa": chapter_pa_file(sid, ch["id"]) if ch else "",
+                "topics": [t for _n, t in g["parts"]]})
+    # Numbered chapters in syllabus order; unnumbered keep their config order.
+    if out and all(c["num"] for c in out):
+        out.sort(key=lambda c: (c["num"], c["order"]))
+    return out
+
+
+def chapter_browser(s, lang="en", src=""):
+    """The chapter-wise MCQ browser section for a subject page."""
+    sid = s["id"]
+    pa = lang == "pa"
+    chapters = subject_chapters(s)
+    if not chapters:
+        return ""
+    live, soon = [], []
+    for ch in chapters:
+        (live if any(t.get("available") for t in ch["topics"]) else soon).append(ch)
+    color = s.get("color") or "#4f46e5"
+    cards = []
+    for idx_, ch in enumerate(live, 1):
+        groups = topic_groups(ch["topics"], lang=lang, sid=sid)
+        n_sets = sum(len(g["parts"]) for g in groups)
+        q = sum(int(t.get("count") or 0) for g in groups for _n, t in g["parts"])
+        title = ch["name_pa"] if pa else ch["name"]
+        href = (ch["href_pa"] or ch["href"]) if pa else ch["href"]
+        num = ch["num"]
+        label = (f"ਅਧਿਆਇ {num:02d}" if pa else f"Chapter {num:02d}") if num else ""
+        if pa:
+            meta = f"{n_sets} ਭਾਗ · {q} ਸਵਾਲ" if len(groups) == 1 else \
+                   f"{len(groups)} ਵਿਸ਼ੇ · {n_sets} ਸੈੱਟ · {q} ਸਵਾਲ"
+        else:
+            meta = (f"{n_sets} part{'s' if n_sets != 1 else ''} · {q} questions"
+                    if len(groups) == 1 else
+                    f"{len(groups)} topics · {n_sets} sets · {q} questions")
+        hl = ' hreflang="en"' if pa and not ch["href_pa"] else ""
+        head = f'<a href="{esc(href)}"{hl}>{esc(title)}</a>' if href else esc(title)
+        body = []
+        # A flat subject's set with no chapter page opens its topic page,
+        # which is that set's only landing page.
+        to_topic = not s.get("categories") and not ch["href"] and not pa
+        if len(groups) == 1:
+            body.append(_chip_list(sid, groups[0]["parts"], lang, to_topic))
+        else:
+            for gi, g in enumerate(groups, 1):
+                body.append('<div class="chx-topic">'
+                            f'<span class="chx-topic-name"><span class="chx-idx">{gi:02d}</span>'
+                            f'{esc(g["title"])}</span>'
+                            f'{_chip_list(sid, g["parts"], lang, to_topic)}</div>')
+        cards.append(
+            f'          <article class="chx-card">\n'
+            f'            <header class="chx-head">\n'
+            f'              <span class="chx-icon" aria-hidden="true">{esc(ch["icon"])}</span>\n'
+            f'              <div class="chx-title">{f'<span class="chx-num">{esc(label)}</span>' if label else ""}'
+            f'<h3>{head}</h3><p class="chx-meta">{esc(meta)}</p></div>\n'
+            f'            </header>\n'
+            f'            <div class="chx-body">{"".join(body)}</div>\n'
+            f'          </article>')
+        if src and href:
+            link_record(src, "subject-pa" if pa else "subject", href,
+                        "category-pa" if pa and ch["href_pa"] else "category", title)
+        if src:
+            for g in groups:
+                for _n, t in g["parts"]:
+                    qh = _chip_href(sid, t, lang, to_topic)
+                    link_record(src, "subject-pa" if pa else "subject", qh,
+                                "topic" if to_topic else "quiz", t.get("name", ""))
+    soon_html = ""
+    if soon:
+        items = []
+        for ch in soon:
+            title = ch["name_pa"] if pa else ch["name"]
+            inner = f'<span aria-hidden="true">{esc(ch["icon"])}</span> {esc(title)}'
+            items.append(f'<li><a href="{esc(ch["href"])}">{inner}</a></li>' if ch["href"]
+                         else f"<li>{inner}</li>")
+            if src and ch["href"]:
+                link_record(src, "subject-pa" if pa else "subject", ch["href"], "category", title)
+        soon_html = ('        <div class="chx-soon">\n'
+                     f'          <span class="chx-soon-head">{"ਜਲਦੀ ਆ ਰਹੇ ਅਧਿਆਇ" if pa else "Coming soon"}'
+                     f' <span class="chx-count">{len(soon)}</span></span>\n'
+                     f'          <ul>{"".join(items)}</ul>\n'
+                     '        </div>')
+    n_q = sum(int(t.get("count") or 0) for ch in live for t in ch["topics"] if t.get("available"))
+    if pa:
+        head = section_head("ਅਧਿਆਇ ਅਨੁਸਾਰ MCQs", f"{SUBJECT_PA.get(sid, s['name'])}: ਅਧਿਆਇ ਚੁਣੋ",
+                            f"{len(live)} ਅਧਿਆਇ · {n_q} ਸਵਾਲ - ਕੋਈ ਵੀ ਭਾਗ ਦਬਾਓ ਅਤੇ ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ।")
+    else:
+        head = section_head("Chapter-wise MCQs", f"{s['name']} chapters",
+                            f"{len(live)} chapters · {n_q} questions - pick a part to start the test.")
+    grid = ('        <div class="chx-grid" style="--chx:' + esc(color) + '">\n'
+            + "\n".join(cards) + "\n        </div>") if cards else ""
+    return section_wrap(head + "\n" + grid + ("\n" + soon_html if soon_html else ""), pad_top=False)
+
+
 # ------------------------------------------------------ PUNJABI SUBJECT ----
 def build_subject_pa(s):
     """pa/subject-<id>.html - the Punjabi edition of a subject page."""
@@ -2794,9 +3087,13 @@ def build_subject_pa(s):
     facts = facts_grid([("ਸੈੱਟ", str(len(pa_sets))), ("ਸਵਾਲ", str(q_total)),
                         ("ਭਾਸ਼ਾ", "ਪੰਜਾਬੀ + English")])
 
-    body = [section_wrap(lang_choice(subject_file(sid), filename) + "\n"
-                         + section_head("ਜਾਣ-ਪਛਾਣ", f"{subj_pa} ਬਾਰੇ", "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।")
-                         + "\n" + intro_html)]
+    intro_sec = section_wrap(section_head("ਜਾਣ-ਪਛਾਣ", f"{subj_pa} ਬਾਰੇ", "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।")
+                             + "\n" + intro_html)
+    browser = chapter_browser(s, "pa", filename)
+    body = [section_wrap(lang_choice(subject_file(sid), filename), pad_top=False)]
+    if browser:
+        body.append(browser)
+    body.append(intro_sec)
     # Chapters: the category lanes, or the derived chapters of a flat subject.
     ch_items = []
     for c in s.get("categories", []):
@@ -2812,14 +3109,15 @@ def build_subject_pa(s):
     for ch in flat_chapters(s):
         ch_items.append((ch["pa"], f"{len(ch['topics'])} ਭਾਗ",
                          chapter_pa_file(sid, ch["id"]), False))
-    if ch_items:
+    if ch_items and not browser:
         body.append(section_wrap(section_head("ਅਧਿਆਇ", f"{subj_pa}: ਅਧਿਆਇ ਅਨੁਸਾਰ",
                                               "ਅਧਿਆਇ ਖੋਲ੍ਹੋ ਅਤੇ ਉਸਦੇ ਭਾਗ ਹੱਲ ਕਰੋ।")
                                  + "\n" + edition_cards(ch_items)))
         for _n, _m, href, _e in ch_items:
             link_record(filename, "subject-pa", href, "category-pa", _n)
-    set_items = pa_set_items(s, live)
-    body.append(section_wrap(section_head("ਸੈੱਟ", f"{subj_pa}: ਸਾਰੇ ਸੈੱਟ",
+    set_items = [] if browser else pa_set_items(s, live)
+    if set_items:
+      body.append(section_wrap(section_head("ਸੈੱਟ", f"{subj_pa}: ਸਾਰੇ ਸੈੱਟ",
                                           "ਸੈੱਟ ਖੋਲ੍ਹੋ ਅਤੇ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ।")
                              + "\n" + edition_cards(set_items)))
     for _n, _m, href, _e in set_items:
