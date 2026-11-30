@@ -818,20 +818,20 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 57,
+      "count": 58,
       "newest": "2026-11-30",
-      "totalSize": 112738999,
-      "chapters": 52,
+      "totalSize": 114590882,
+      "chapters": 53,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 57,
-          "chapters": 52,
-          "pages": 284,
-          "totalSize": 112738999,
+          "files": 58,
+          "chapters": 53,
+          "pages": 290,
+          "totalSize": 114590882,
           "newest": "2026-11-30",
           "categories": 10,
           "regions": 2
@@ -842,10 +842,10 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 33,
-              "chapters": 28,
-              "pages": 170,
-              "totalSize": 70338493,
+              "files": 34,
+              "chapters": 29,
+              "pages": 176,
+              "totalSize": 72190376,
               "newest": "2026-11-30",
               "categories": 5
             },
@@ -1427,10 +1427,10 @@
                   "economy"
                 ],
                 "stats": {
-                  "files": 11,
-                  "chapters": 11,
-                  "pages": 65,
-                  "totalSize": 20272152,
+                  "files": 12,
+                  "chapters": 12,
+                  "pages": 71,
+                  "totalSize": 22124035,
                   "newest": "2026-11-30"
                 },
                 "languages": [
@@ -1439,7 +1439,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 5,
+                    "count": 6,
                     "chapters": [
                       {
                         "id": "ਅਧਿਆਇ 01 - ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ (Basic Concepts of Economy)",
@@ -1495,6 +1495,17 @@
                           }
                         ],
                         "pages": 5
+                      },
+                      {
+                        "id": "ਅਧਿਆਇ 06 - ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India)",
+                        "name": "ਅਧਿਆਇ 06 ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ Reserve Bank of India",
+                        "parts": [
+                          {
+                            "file": "material-reserve-bank-of-india-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 6
                       }
                     ]
                   },
@@ -2080,7 +2091,7 @@
       },
       "counts": {
         "en": 29,
-        "pa": 28
+        "pa": 29
       },
       "pages": {
         "en": "study-gk.html",
@@ -2461,16 +2472,16 @@
       "color": "#0ea5e9",
       "description": "Budget, banking, taxes, schemes and five-year plans.",
       "order": 11,
-      "count": 11,
+      "count": 12,
       "newest": "2026-11-30",
-      "totalSize": 20272152,
+      "totalSize": 22124035,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 5,
+          "count": 6,
           "chapters": [
             {
               "id": "ਅਧਿਆਇ 01 - ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ (Basic Concepts of Economy)",
@@ -2526,6 +2537,17 @@
                 }
               ],
               "pages": 5
+            },
+            {
+              "id": "ਅਧਿਆਇ 06 - ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India)",
+              "name": "ਅਧਿਆਇ 06 ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ Reserve Bank of India",
+              "parts": [
+                {
+                  "file": "material-reserve-bank-of-india-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 6
             }
           ]
         },
@@ -2605,11 +2627,11 @@
           ]
         }
       ],
-      "chapters": 11,
+      "chapters": 12,
       "hidden": true,
       "counts": {
         "en": 6,
-        "pa": 5
+        "pa": 6
       },
       "pages": {
         "en": "study-economy.html",
@@ -3130,6 +3152,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 111,
+  "total": 112,
   "generatedBy": "scripts/study_material.py"
 }

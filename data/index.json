@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 57,
-    "topics": 174,
-    "quizzes": 174,
-    "questions": 4128,
+    "topics": 177,
+    "quizzes": 177,
+    "questions": 4182,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1713,6 +1713,96 @@
           "landing": "/quiz-gk-regions-administration-and-location-of-punjab-part-2"
         },
         {
+          "id": "reserve-bank-of-india-part-1",
+          "name": "Reserve Bank of India - Part 1",
+          "description": "",
+          "file": "questions/gk/economy/reserve-bank-of-india-part-1.en.json",
+          "count": 18,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796024078271,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/reserve-bank-of-india-part-1.en.json",
+            "pa": "questions/gk/economy/reserve-bank-of-india-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Reserve Bank of India - Part 1",
+            "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 1"
+          },
+          "counts": {
+            "en": 18,
+            "pa": 18
+          },
+          "landing": "/quiz-gk-reserve-bank-of-india-part-1"
+        },
+        {
+          "id": "reserve-bank-of-india-part-2",
+          "name": "Reserve Bank of India - Part 2",
+          "description": "",
+          "file": "questions/gk/economy/reserve-bank-of-india-part-2.en.json",
+          "count": 18,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796024078271,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/reserve-bank-of-india-part-2.en.json",
+            "pa": "questions/gk/economy/reserve-bank-of-india-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Reserve Bank of India - Part 2",
+            "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 2"
+          },
+          "counts": {
+            "en": 18,
+            "pa": 18
+          },
+          "landing": "/quiz-gk-reserve-bank-of-india-part-2"
+        },
+        {
+          "id": "reserve-bank-of-india-part-3",
+          "name": "Reserve Bank of India - Part 3",
+          "description": "",
+          "file": "questions/gk/economy/reserve-bank-of-india-part-3.en.json",
+          "count": 18,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796024078271,
+          "category": "economy",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/economy/reserve-bank-of-india-part-3.en.json",
+            "pa": "questions/gk/economy/reserve-bank-of-india-part-3.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Reserve Bank of India - Part 3",
+            "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 3"
+          },
+          "counts": {
+            "en": 18,
+            "pa": 18
+          },
+          "landing": "/quiz-gk-reserve-bank-of-india-part-3"
+        },
+        {
           "id": "06-system-of-government-in-india-part1",
           "name": "System of Government in India - Part 1",
           "description": "",
@@ -3029,6 +3119,96 @@
                 "pa": 16
               },
               "landing": "/quiz-gk-national-income-part-2"
+            },
+            {
+              "id": "reserve-bank-of-india-part-1",
+              "name": "Reserve Bank of India - Part 1",
+              "description": "",
+              "file": "questions/gk/economy/reserve-bank-of-india-part-1.en.json",
+              "count": 18,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796024078271,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/reserve-bank-of-india-part-1.en.json",
+                "pa": "questions/gk/economy/reserve-bank-of-india-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Reserve Bank of India - Part 1",
+                "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 1"
+              },
+              "counts": {
+                "en": 18,
+                "pa": 18
+              },
+              "landing": "/quiz-gk-reserve-bank-of-india-part-1"
+            },
+            {
+              "id": "reserve-bank-of-india-part-2",
+              "name": "Reserve Bank of India - Part 2",
+              "description": "",
+              "file": "questions/gk/economy/reserve-bank-of-india-part-2.en.json",
+              "count": 18,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796024078271,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/reserve-bank-of-india-part-2.en.json",
+                "pa": "questions/gk/economy/reserve-bank-of-india-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Reserve Bank of India - Part 2",
+                "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 2"
+              },
+              "counts": {
+                "en": 18,
+                "pa": 18
+              },
+              "landing": "/quiz-gk-reserve-bank-of-india-part-2"
+            },
+            {
+              "id": "reserve-bank-of-india-part-3",
+              "name": "Reserve Bank of India - Part 3",
+              "description": "",
+              "file": "questions/gk/economy/reserve-bank-of-india-part-3.en.json",
+              "count": 18,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796024078271,
+              "category": "economy",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/economy/reserve-bank-of-india-part-3.en.json",
+                "pa": "questions/gk/economy/reserve-bank-of-india-part-3.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Reserve Bank of India - Part 3",
+                "pa": "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) - Part 3"
+              },
+              "counts": {
+                "en": 18,
+                "pa": 18
+              },
+              "landing": "/quiz-gk-reserve-bank-of-india-part-3"
             }
           ],
           "landing": "/category-gk-economy"
@@ -10849,6 +11029,18 @@
     "questions/gk/economy/national-income-part-2.en.json": [
       "1b359e81a3dcd512",
       1793647706415
+    ],
+    "questions/gk/economy/reserve-bank-of-india-part-1.en.json": [
+      "670388d18eb241fa",
+      1796024078271
+    ],
+    "questions/gk/economy/reserve-bank-of-india-part-2.en.json": [
+      "2714055058f0f38b",
+      1796024078271
+    ],
+    "questions/gk/economy/reserve-bank-of-india-part-3.en.json": [
+      "28bc150cdd480555",
+      1796024078271
     ],
     "questions/gk/geography-of-punjab/physical-features-and-rivers-of-punjab-part-1.en.json": [
       "7ab56f89f609eeb6",

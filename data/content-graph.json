@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1890,
-  "edges": 13656,
+  "nodes": 1893,
+  "edges": 13676,
   "silos": 35,
-  "clusters": 242,
+  "clusters": 245,
   "pillars": 34
  },
  "nodes": [
@@ -14663,6 +14663,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-reserve-bank-of-india-notes-punjabi",
+   "url": "/material-reserve-bank-of-india-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-reserve-bank-of-india-notes-punjabi.html",
+   "url": "/material-reserve-bank-of-india-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 06 ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ Reserve Bank of India",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-system-of-government-in-india-notes-english",
    "url": "/material-system-of-government-in-india-notes-english",
    "type": "document",
@@ -24293,30 +24317,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-2.html",
-   "url": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3.html",
-   "url": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-05-dpsp-and-fundamental-duties-part1.html",
    "url": "/quiz-gk-05-dpsp-and-fundamental-duties-part1.html",
    "type": "quiz",
@@ -24655,6 +24655,42 @@
   {
    "id": "quiz-gk-regions-administration-and-location-of-punjab-part-1.html",
    "url": "/quiz-gk-regions-administration-and-location-of-punjab-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "url": "/quiz-gk-reserve-bank-of-india-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-reserve-bank-of-india-part-2.html",
+   "url": "/quiz-gk-reserve-bank-of-india-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-reserve-bank-of-india-part-3.html",
+   "url": "/quiz-gk-reserve-bank-of-india-part-3.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -26128,6 +26164,12 @@
   {
    "from": "archive-category-economy.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-economy.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41350,6 +41392,12 @@
   {
    "from": "archives.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68247,18 +68295,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -68361,7 +68397,19 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-maharaja-ranjit-singh-part-1.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-3.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69669,13 +69717,13 @@
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69771,13 +69819,13 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71391,13 +71439,13 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71493,13 +71541,13 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -74145,13 +74193,13 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -74247,13 +74295,13 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75333,13 +75381,13 @@
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75435,13 +75483,13 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75537,13 +75585,13 @@
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75639,13 +75687,13 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -76095,13 +76143,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -76179,13 +76227,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -79107,7 +79155,7 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "quiz-gk-banking-system-in-india-part-1.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79173,7 +79221,109 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "exams/psssb-vdo.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "pa/study-economy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-indian-economy-basic-concepts-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-national-income-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-banking-system-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -101073,12 +101223,6 @@
   },
   {
    "from": "pdfs.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pdfs.html",
    "to": "material-maths-average-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
@@ -101128,6 +101272,12 @@
   {
    "from": "pdfs.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pdfs.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -105219,6 +105369,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-system-of-government-in-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -105369,12 +105525,6 @@
   },
   {
    "from": "study-notes.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "study-notes.html",
    "to": "material-maths-average-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
@@ -105424,6 +105574,12 @@
   {
    "from": "study-notes.html",
    "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-notes.html",
+   "to": "material-reserve-bank-of-india-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108299,7 +108455,10 @@
     "topic-gk-physical-features-and-rivers-of-punjab-part-1.html",
     "topic-gk-physical-features-and-rivers-of-punjab-part-2.html",
     "topic-gk-regions-administration-and-location-of-punjab-part-1.html",
-    "topic-gk-regions-administration-and-location-of-punjab-part-2.html"
+    "topic-gk-regions-administration-and-location-of-punjab-part-2.html",
+    "topic-gk-reserve-bank-of-india-part-1.html",
+    "topic-gk-reserve-bank-of-india-part-2.html",
+    "topic-gk-reserve-bank-of-india-part-3.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
