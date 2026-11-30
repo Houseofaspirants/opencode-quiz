@@ -1019,14 +1019,15 @@
     paintSubmit();
   }
 
-  /** Untimed practice: Submit only once every question has an answer; until
-      then a "N left" button jumps to the next unanswered question. */
+  /** Submit is always available, as in a real paper: a candidate may hand in
+      with questions left unanswered (the confirm dialog says how many). Beside
+      it, untimed practice keeps a "N left" button that jumps to the next
+      unanswered question until none are left. */
   function paintSubmit() {
     if (!els.remaining) return;
     const left = QUIZ.questions.length - attempted();
-    const ready = timed || left === 0 || S.locked;
-    els.submit.classList.toggle("hidden", !ready);
-    els.remaining.classList.toggle("hidden", ready);
+    els.submit.classList.remove("hidden");
+    els.remaining.classList.toggle("hidden", timed || left === 0 || S.locked);
     els.remaining.textContent = say(`⏳ ${left} ਬਾਕੀ`, `⏳ ${left} left`);
     els.remaining.title = say("ਅਗਲੇ ਬਿਨਾਂ ਹੱਲ ਕੀਤੇ ਸਵਾਲ ਉੱਤੇ ਜਾਓ", "Go to the next unanswered question");
   }
@@ -1061,7 +1062,7 @@
       updateProgress();
       save();          // silent auto-save (localStorage only, no UI)
       if (!timed && !wasDone && allAnswered()) {
-        toast(say("ਸਾਰੇ ਸਵਾਲ ਹੱਲ ✓ ਹੁਣ ਜਮ੍ਹਾਂ ਕਰ ਸਕਦੇ ਹੋ 📤", "All questions answered ✓ You can submit now 📤"), 2200);
+        toast(say("ਸਾਰੇ ਸਵਾਲ ਹੱਲ ✓ ਤਿਆਰ ਹੋ ਤਾਂ 📤 ਜਮ੍ਹਾਂ ਕਰੋ", "All questions answered ✓ Submit 📤 when you are ready"), 2200);
       }
     });
     // Mock: tap answer → next question (scroll untouched). Practice stays put
@@ -1334,7 +1335,7 @@
     // restarting never throws the reader back to a different spot.
     document.getElementById("resumeReset")?.addEventListener("click", () => {
       if (!confirm(say("ਟੈਸਟ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੀਏ? ਇਸ ਦੇ ਸੇਵ ਕੀਤੇ ਉੱਤਰ ਮਿਟ ਜਾਣਗੇ।",
-          "Restart this quiz? Your saved answers for it will be cleared."))) return;
+          "Restart this test? Your saved answers for it will be cleared."))) return;
       try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch { /* ignore */ }
       HOA.db.remove("session:" + QUIZ.key);
       location.reload();
@@ -1350,7 +1351,11 @@
         if (idxNum < QUIZ.questions[S.i].options.length) choose(idxNum);
       } else if (e.key.toLowerCase() === "m") els.mark.click();
       else if (e.key.toLowerCase() === "s") els.skip.click();
-      else if (e.key === "Enter" && (timed || allAnswered())) confirmSubmit();
+      // The Enter shortcut stays gated (timed mocks, or every question
+      // answered) so a reader pressing Enter for "next" is never handed the
+      // submit dialog; the always-visible Submit button covers the rest.
+      else if (e.key === "Enter" && (timed || allAnswered()) &&
+               !/** @type {Element} */ (e.target).closest("button, a")) confirmSubmit();
     });
 
     // Label swaps (Mark / Bookmark) must not resize their buttons — with
@@ -1377,10 +1382,6 @@
 
   function confirmSubmit() {
     if (S.locked) { finish(); return; }
-    if (!timed && !allAnswered()) {
-      toast(say("ਪਹਿਲਾਂ ਸਾਰੇ ਸਵਾਲ ਹੱਲ ਕਰੋ, ਫਿਰ ਜਮ੍ਹਾਂ ਕਰੋ।", "Answer every question first, then submit."));
-      return;
-    }
     const un = QUIZ.questions.length - attempted();
     const ov = document.createElement("div");
     ov.className = "lock-overlay";

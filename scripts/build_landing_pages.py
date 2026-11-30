@@ -2169,7 +2169,7 @@ def build_quiz(s, c, t):
             f"{name} draws {count} questions from {s['name']}"
             + (f" > {c['name']}" if c else "")
             + f", with no timer. A question palette in the sidebar "
-              f"tracks answered, skipped and marked questions, Submit appears once all are answered, progress autosaves if you "
+              f"tracks answered, skipped and marked questions, Submit is available at any time, progress autosaves if you "
               f"leave mid-test, and the final screen replays every answer with its "
               f"explanation.",
             (f"Difficulty is reported as {diff} because "
