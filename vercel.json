@@ -807,7 +807,7 @@
     },
     {
       "source": "/content/study-material/polity/articles%20.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/polity/important-articles-of-indian-constitution-notes-english.pdf",
+      "destination": "/study-polity",
       "statusCode": 301
     },
     {
@@ -987,7 +987,7 @@
     },
     {
       "source": "/content/study-material/culture-of-punjab/english%20/cultural%20fairs%20/cultural-fairs-en.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/culture-of-punjab/english/Cultural%20Fairs/fairs-of-punjab-notes-english.pdf",
+      "destination": "/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -997,7 +997,7 @@
     },
     {
       "source": "/content/study-material/culture-of-punjab/Punjabi%20/Cultural%20Fairs/cultural-fairs-pa.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/culture-of-punjab/punjabi/Cultural%20Fairs/fairs-of-punjab-notes-punjabi.pdf",
+      "destination": "/pa/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1042,7 +1042,7 @@
     },
     {
       "source": "/content/study-material/culture-of-punjab/english%20/punjab%20folk%20dance/punjab-folk-dance-en.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/culture-of-punjab/english/Punjab%20Folk%20Dances/punjab-folk-dances-notes-english.pdf",
+      "destination": "/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1052,7 +1052,7 @@
     },
     {
       "source": "/content/study-material/culture-of-punjab/Punjabi%20/Punajb%20Folk%20dances/punjab-folk-dance-pa.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/culture-of-punjab/punjabi/Punjab%20Folk%20Dances/punjab-folk-dances-notes-punjabi.pdf",
+      "destination": "/pa/study-culture-of-punjab",
       "statusCode": 301
     },
     {
@@ -1122,7 +1122,7 @@
     },
     {
       "source": "/content/study-material/geography-of-punjab/Punjabi%20/rivers-of-punjab/rivers-of-punjab-pa.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/geography-of-punjab/punjabi/rivers-of-punjab/rivers-of-punjab-notes-punjabi.pdf",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-punjabi",
       "statusCode": 301
     },
     {
@@ -1132,7 +1132,7 @@
     },
     {
       "source": "/content/study-material/geography-of-punjab/english%20/rivers-of-punjab/rivers-of%20punjab.pdf",
-      "destination": "https://files.houseofaspirants.in/content/study-material/geography-of-punjab/english/rivers-of-punjab/rivers-of-punjab-notes-english.pdf",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-english",
       "statusCode": 301
     },
     {
@@ -2103,6 +2103,56 @@
     {
       "source": "/topic-reasoning-number-series-part-2",
       "destination": "/topic-reasoning-01-number-series-part-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/punjabi/punjabi%20/21%20-%20%E0%A8%B8%E0%A8%BC%E0%A8%AC%E0%A8%A6%20%E0%A8%AC%E0%A8%A6%E0%A8%B2%20%28One%20Word%20Substitution%29/%E0%A8%B8%E0%A8%BC%E0%A8%AC%E0%A8%A6%20%E0%A8%AC%E0%A8%A6%E0%A8%B2.pdf",
+      "destination": "/material-punjabi-grammar-shabad-badal-one-word-substitution-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/reasoning/punjabi/03%20-%20Verbal%20Classifications/03%20-%20Verbal%20Classifications.pdf",
+      "destination": "/material-reasoning-verbal-classification-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/history/punjabi/arrival-of-europeans/part%204%20%28punjabi%29.pdf",
+      "destination": "/material-arrival-of-europeans-in-india-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/history/english/arrival-of-europeans/part-1-english-en.pdf",
+      "destination": "/material-arrival-of-europeans-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/history/english/arrival-of-europeans/part-2-english-en.pdf",
+      "destination": "/material-arrival-of-europeans-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/reasoning/punjabi/analogy%20/part-2-pa.pdf",
+      "destination": "/material-reasoning-analogy-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/geography-of-punjab/english/rivers-of-punjab/rivers-of-punjab-notes-english.pdf",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/reasoning/english%20/01%20-%20Number%20Series/01%20-%20Number%20Series.pdf",
+      "destination": "/material-reasoning-number-series-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/computer/english/mobile%20phone/mobile%20phone.pdf",
+      "destination": "/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/computer/punjabi/06%20-%20%E0%A8%95%E0%A9%87%E0%A8%82%E0%A8%A6%E0%A8%B0%E0%A9%80%20%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A9%8B%E0%A8%B8%E0%A9%88%E0%A8%B8%E0%A8%BF%E0%A9%B0%E0%A8%97%20%E0%A8%AF%E0%A9%82%E0%A8%A8%E0%A8%BF%E0%A8%9F%20%28Processor%29/computer-pa-ch06.pdf",
+      "destination": "/material-cpu-central-processing-unit-notes-punjabi",
       "statusCode": 301
     },
     {
