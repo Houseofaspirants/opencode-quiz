@@ -818,21 +818,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 56,
-      "newest": "2026-11-24",
-      "totalSize": 110960003,
-      "chapters": 51,
+      "count": 57,
+      "newest": "2026-11-30",
+      "totalSize": 112738999,
+      "chapters": 52,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 56,
-          "chapters": 51,
-          "pages": 278,
-          "totalSize": 110960003,
-          "newest": "2026-11-24",
+          "files": 57,
+          "chapters": 52,
+          "pages": 284,
+          "totalSize": 112738999,
+          "newest": "2026-11-30",
           "categories": 10,
           "regions": 2
         },
@@ -842,11 +842,11 @@
             "name": "India GK",
             "description": "The national paper: history, polity, geography, science and the economy of India.",
             "stats": {
-              "files": 32,
-              "chapters": 27,
-              "pages": 164,
-              "totalSize": 68559497,
-              "newest": "2026-11-24",
+              "files": 33,
+              "chapters": 28,
+              "pages": 170,
+              "totalSize": 70338493,
+              "newest": "2026-11-30",
               "categories": 5
             },
             "categories": [
@@ -1427,11 +1427,11 @@
                   "economy"
                 ],
                 "stats": {
-                  "files": 10,
-                  "chapters": 10,
-                  "pages": 59,
-                  "totalSize": 18493156,
-                  "newest": "2026-11-17"
+                  "files": 11,
+                  "chapters": 11,
+                  "pages": 65,
+                  "totalSize": 20272152,
+                  "newest": "2026-11-30"
                 },
                 "languages": [
                   {
@@ -1503,7 +1503,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 5,
+                    "count": 6,
                     "chapters": [
                       {
                         "id": "Chapter 01 - Basic Concepts of Economy",
@@ -1559,6 +1559,17 @@
                           }
                         ],
                         "pages": 5
+                      },
+                      {
+                        "id": "Chapter 06 - Reserve Bank of India",
+                        "name": "Chapter 06: Reserve Bank of India",
+                        "parts": [
+                          {
+                            "file": "material-reserve-bank-of-india-notes-english.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 6
                       }
                     ]
                   }
@@ -2068,7 +2079,7 @@
         ]
       },
       "counts": {
-        "en": 28,
+        "en": 29,
         "pa": 28
       },
       "pages": {
@@ -2450,9 +2461,9 @@
       "color": "#0ea5e9",
       "description": "Budget, banking, taxes, schemes and five-year plans.",
       "order": 11,
-      "count": 10,
-      "newest": "2026-11-17",
-      "totalSize": 18493156,
+      "count": 11,
+      "newest": "2026-11-30",
+      "totalSize": 20272152,
       "languages": [
         {
           "id": "pa",
@@ -2523,7 +2534,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 5,
+          "count": 6,
           "chapters": [
             {
               "id": "Chapter 01 - Basic Concepts of Economy",
@@ -2579,14 +2590,25 @@
                 }
               ],
               "pages": 5
+            },
+            {
+              "id": "Chapter 06 - Reserve Bank of India",
+              "name": "Chapter 06: Reserve Bank of India",
+              "parts": [
+                {
+                  "file": "material-reserve-bank-of-india-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 6
             }
           ]
         }
       ],
-      "chapters": 10,
+      "chapters": 11,
       "hidden": true,
       "counts": {
-        "en": 5,
+        "en": 6,
         "pa": 5
       },
       "pages": {
@@ -3108,6 +3130,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 110,
+  "total": 111,
   "generatedBy": "scripts/study_material.py"
 }

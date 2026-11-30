@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1888,
-  "edges": 13633,
+  "nodes": 1890,
+  "edges": 13656,
   "silos": 35,
   "clusters": 242,
   "pillars": 34
@@ -14639,6 +14639,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-reserve-bank-of-india-notes-english",
+   "url": "/material-reserve-bank-of-india-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-reserve-bank-of-india-notes-english.html",
+   "url": "/material-reserve-bank-of-india-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 06: Reserve Bank of India (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-system-of-government-in-india-notes-english",
    "url": "/material-system-of-government-in-india-notes-english",
    "type": "document",
@@ -26098,6 +26122,12 @@
   {
    "from": "archive-category-economy.html",
    "to": "material-national-income-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-economy.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41314,6 +41344,12 @@
   {
    "from": "archives.html",
    "to": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69639,7 +69675,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "material-money-and-money-supply-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69741,7 +69777,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71360,6 +71396,12 @@
    "weight": 1
   },
   {
+   "from": "material-economic-planning-and-five-year-plans-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
    "rel": "contextual",
@@ -71457,7 +71499,7 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -74108,6 +74150,12 @@
    "weight": 1
   },
   {
+   "from": "material-indian-economy-basic-concepts-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
    "rel": "contextual",
@@ -74205,7 +74253,7 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75291,7 +75339,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "material-money-and-money-supply-notes-punjabi.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75393,7 +75441,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75490,6 +75538,12 @@
   {
    "from": "material-national-income-notes-english.html",
    "to": "material-banking-system-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-national-income-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -75591,7 +75645,7 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "material-money-and-money-supply-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -76047,7 +76101,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -76131,7 +76185,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -79019,6 +79073,108 @@
    "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
    "to": "material-regions-administration-and-location-of-punjab-notes-english.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "exams/psssb-vdo.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-reserve-bank-of-india-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "quiz-gk-banking-system-in-india-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "study-economy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-economic-planning-and-five-year-plans-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-indian-economy-basic-concepts-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-national-income-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-banking-system-in-india-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-banking-system-in-india-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-money-and-money-supply-notes-english.html",
+   "rel": "related-study-material",
    "weight": 1
   },
   {
@@ -100935,12 +101091,6 @@
   },
   {
    "from": "pdfs.html",
-   "to": "material-maths-simplification-notes-punjabi-english.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pdfs.html",
    "to": "material-money-and-money-supply-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -100972,6 +101122,12 @@
   {
    "from": "pdfs.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pdfs.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -105057,6 +105213,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-system-of-government-in-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -105225,12 +105387,6 @@
   },
   {
    "from": "study-notes.html",
-   "to": "material-maths-simplification-notes-punjabi-english.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "study-notes.html",
    "to": "material-money-and-money-supply-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -105262,6 +105418,12 @@
   {
    "from": "study-notes.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-notes.html",
+   "to": "material-reserve-bank-of-india-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
