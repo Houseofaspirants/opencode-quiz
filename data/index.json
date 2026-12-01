@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-01T08:49:18.191Z",
+  "generatedAt": "2026-12-01T09:12:03.870Z",
   "stats": {
     "subjects": 7,
     "categories": 63,
-    "topics": 175,
-    "quizzes": 175,
-    "questions": 4152,
+    "topics": 181,
+    "quizzes": 181,
+    "questions": 4260,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1203,6 +1203,126 @@
           "landing": "/quiz-gk-04-guru-teg-bahadur-ji-and-guru-gobind-singh-ji-part-3"
         },
         {
+          "id": "literary-awards-and-gharanas-of-punjab-part-1",
+          "name": "Literary Awards and Gharanas of Punjab - Part 1",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json",
+          "count": 20,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json",
+            "pa": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Literary Awards and Gharanas of Punjab - Part 1",
+            "pa": "ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ - Part 1"
+          },
+          "counts": {
+            "en": 20,
+            "pa": 20
+          },
+          "landing": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-1"
+        },
+        {
+          "id": "literary-awards-and-gharanas-of-punjab-part-2",
+          "name": "Literary Awards and Gharanas of Punjab - Part 2",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.en.json",
+          "count": 18,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.en.json",
+            "pa": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Literary Awards and Gharanas of Punjab - Part 2",
+            "pa": "ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ - Part 2"
+          },
+          "counts": {
+            "en": 18,
+            "pa": 18
+          },
+          "landing": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-2"
+        },
+        {
+          "id": "02-literature-of-punjab-part-1",
+          "name": "Literature of Punjab - Part 1",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.en.json",
+          "count": 20,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.en.json",
+            "pa": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Literature of Punjab - Part 1",
+            "pa": "ਪੰਜਾਬੀ ਸਾਹਿਤ - Part 1"
+          },
+          "counts": {
+            "en": 20,
+            "pa": 20
+          },
+          "landing": "/quiz-gk-02-literature-of-punjab-part-1"
+        },
+        {
+          "id": "02-literature-of-punjab-part-2",
+          "name": "Literature of Punjab - Part 2",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json",
+          "count": 20,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json",
+            "pa": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Literature of Punjab - Part 2",
+            "pa": "ਪੰਜਾਬੀ ਸਾਹਿਤ - Part 2"
+          },
+          "counts": {
+            "en": 20,
+            "pa": 20
+          },
+          "landing": "/quiz-gk-02-literature-of-punjab-part-2"
+        },
+        {
           "id": "maharaja-ranjit-singh-part-1",
           "name": "Maharaja Ranjit Singh - Part 1",
           "description": "",
@@ -1591,6 +1711,66 @@
             "pa": 25
           },
           "landing": "/quiz-gk-02-preamble-and-parts-of-the-constitution-part2"
+        },
+        {
+          "id": "01-punjabi-language-script-calendar-part-1",
+          "name": "Punjabi Language, Script and Calendar - Part 1",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
+            "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Punjabi Language, Script and Calendar - Part 1",
+            "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 1"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-1"
+        },
+        {
+          "id": "01-punjabi-language-script-calendar-part-2",
+          "name": "Punjabi Language, Script and Calendar - Part 2",
+          "description": "",
+          "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
+          "count": 15,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796116319436,
+          "category": "culture-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
+            "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Punjabi Language, Script and Calendar - Part 2",
+            "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 2"
+          },
+          "counts": {
+            "en": 15,
+            "pa": 15
+          },
+          "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-2"
         },
         {
           "id": "regions-administration-and-location-of-punjab-part-1",
@@ -3625,7 +3805,188 @@
           "name": "Culture of Punjab",
           "folder": "culture-of-punjab",
           "icon": "📁",
-          "topics": [],
+          "topics": [
+            {
+              "id": "literary-awards-and-gharanas-of-punjab-part-1",
+              "name": "Literary Awards and Gharanas of Punjab - Part 1",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json",
+              "count": 20,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json",
+                "pa": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Literary Awards and Gharanas of Punjab - Part 1",
+                "pa": "ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ - Part 1"
+              },
+              "counts": {
+                "en": 20,
+                "pa": 20
+              },
+              "landing": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-1"
+            },
+            {
+              "id": "literary-awards-and-gharanas-of-punjab-part-2",
+              "name": "Literary Awards and Gharanas of Punjab - Part 2",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.en.json",
+              "count": 18,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.en.json",
+                "pa": "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Literary Awards and Gharanas of Punjab - Part 2",
+                "pa": "ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ - Part 2"
+              },
+              "counts": {
+                "en": 18,
+                "pa": 18
+              },
+              "landing": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-2"
+            },
+            {
+              "id": "02-literature-of-punjab-part-1",
+              "name": "Literature of Punjab - Part 1",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.en.json",
+              "count": 20,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.en.json",
+                "pa": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Literature of Punjab - Part 1",
+                "pa": "ਪੰਜਾਬੀ ਸਾਹਿਤ - Part 1"
+              },
+              "counts": {
+                "en": 20,
+                "pa": 20
+              },
+              "landing": "/quiz-gk-02-literature-of-punjab-part-1"
+            },
+            {
+              "id": "02-literature-of-punjab-part-2",
+              "name": "Literature of Punjab - Part 2",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json",
+              "count": 20,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json",
+                "pa": "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Literature of Punjab - Part 2",
+                "pa": "ਪੰਜਾਬੀ ਸਾਹਿਤ - Part 2"
+              },
+              "counts": {
+                "en": 20,
+                "pa": 20
+              },
+              "landing": "/quiz-gk-02-literature-of-punjab-part-2"
+            },
+            {
+              "id": "01-punjabi-language-script-calendar-part-1",
+              "name": "Punjabi Language, Script and Calendar - Part 1",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
+                "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Punjabi Language, Script and Calendar - Part 1",
+                "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 1"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-1"
+            },
+            {
+              "id": "01-punjabi-language-script-calendar-part-2",
+              "name": "Punjabi Language, Script and Calendar - Part 2",
+              "description": "",
+              "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
+              "count": 15,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796116319436,
+              "category": "culture-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
+                "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Punjabi Language, Script and Calendar - Part 2",
+                "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 2"
+              },
+              "counts": {
+                "en": 15,
+                "pa": 15
+              },
+              "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-2"
+            }
+          ],
           "landing": "/category-gk-culture-of-punjab"
         },
         {
@@ -11173,6 +11534,30 @@
     "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json": [
       "cea16f5f555c28e3",
       1796059689705
+    ],
+    "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
+      "7aeedccb67a660fa",
+      1796116319436
+    ],
+    "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json": [
+      "6cafa3ac6675a4cb",
+      1796116319436
+    ],
+    "questions/gk/culture-of-punjab/02-literature-of-punjab-part-1.en.json": [
+      "8278c3ddb2f28bfa",
+      1796116319436
+    ],
+    "questions/gk/culture-of-punjab/02-literature-of-punjab-part-2.en.json": [
+      "a1727817e57991b2",
+      1796116319436
+    ],
+    "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-1.en.json": [
+      "d8305c254d5f0b6a",
+      1796116319436
+    ],
+    "questions/gk/culture-of-punjab/literary-awards-and-gharanas-of-punjab-part-2.en.json": [
+      "6ac682cf7908d9e4",
+      1796116319436
     ],
     "questions/gk/economy-of-punjab/01-financial-position-and-agriculture-of-punjab-part-1.en.json": [
       "4a839dded5469642",
