@@ -4,6 +4,7 @@
     "punjab-police": {"name": "Punjab Police", "namePa": "ਪੰਜਾਬ ਪੁਲਿਸ"},
     "psssb": {"name": "PSSSB (Subordinate Services Board)", "namePa": "PSSSB (ਅਧੀਨ ਸੇਵਾਵਾਂ ਚੋਣ ਬੋਰਡ)"},
     "ppsc": {"name": "PPSC (Public Service Commission)", "namePa": "PPSC (ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ)"},
+    "upsc": {"name": "UPSC (Union Public Service Commission)", "namePa": "UPSC (ਸੰਘ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ)"},
     "teaching": {"name": "Teaching exams", "namePa": "ਅਧਿਆਪਕ ਭਰਤੀ"},
     "other": {"name": "Courts and Chandigarh", "namePa": "ਅਦਾਲਤਾਂ ਅਤੇ ਚੰਡੀਗੜ੍ਹ"}
   },
@@ -41,6 +42,7 @@
     "psssb-technical-assistant-2027-eligibility-syllabus": {"slug": "psssb-technical-assistant", "name": "PSSSB Technical Assistant", "namePa": "PSSSB ਟੈਕਨੀਕਲ ਅਸਿਸਟੈਂਟ", "board": "psssb", "pyq": "psssb-technical-assistant"},
     "punjab-panchayat-secretary-2027-exam-pattern": {"slug": "punjab-panchayat-secretary", "name": "Punjab Panchayat Secretary", "namePa": "ਪੰਜਾਬ ਪੰਚਾਇਤ ਸਕੱਤਰ", "board": "psssb", "pyq": "psssb-panchayat-secretary"},
     "punjab-pcs-syllabus-exam-pattern": {"slug": "punjab-pcs", "name": "Punjab PCS", "namePa": "ਪੰਜਾਬ PCS", "board": "ppsc", "pyq": "ppsc-punjab-civil-services", "practice": "punjab-pcs"},
+    "upsc-cse-syllabus-exam-pattern": {"slug": "upsc-cse", "name": "UPSC Civil Services (IAS/IPS)", "namePa": "UPSC ਸਿਵਲ ਸੇਵਾਵਾਂ (IAS/IPS)", "board": "upsc"},
     "punjab-naib-tehsildar-2027-syllabus-exam-pattern": {"slug": "punjab-naib-tehsildar", "name": "Punjab Naib Tehsildar", "namePa": "ਪੰਜਾਬ ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ", "board": "ppsc", "pyq": "ppsc-naib-tehsildar", "practice": "naib-tehsildar"},
     "punjab-pcs-judicial-2027-exam-pattern": {"slug": "punjab-pcs-judicial", "name": "Punjab PCS Judicial", "namePa": "ਪੰਜਾਬ PCS ਜੁਡੀਸ਼ੀਅਲ", "board": "ppsc", "pyq": "punjab-pcs-judicial"},
     "ppsc-cooperative-inspector-recruitment-exam-pattern": {"slug": "ppsc-cooperative-inspector", "name": "PPSC Cooperative Inspector", "namePa": "PPSC ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਇੰਸਪੈਕਟਰ", "board": "ppsc", "pyq": "ppsc-cooperative-inspector"},

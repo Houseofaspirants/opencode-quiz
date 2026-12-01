@@ -6493,6 +6493,7 @@ DIARY_TOPICS = (
       "your-circle-decides-your-preparation", "dealing-with-relatives-during-preparation")),
     ("family-career", "Family, career choices and Plan B", "ਪਰਿਵਾਰ, ਕਰੀਅਰ ਦੀ ਚੋਣ ਅਤੇ Plan B", "🧭",
      ("which-stream-after-10th-for-government-jobs", "ba-plus-self-study-plan-after-12th",
+      "plus2-to-government-job-3-year-roadmap",
       "campus-placement-vs-government-exam", "convince-family-for-police-job",
       "parents-guide-supporting-exam-aspirant", "plan-b-for-government-job-aspirants")),
     ("books-money", "Books and money", "ਕਿਤਾਬਾਂ ਅਤੇ ਪੈਸਾ", "📚",
