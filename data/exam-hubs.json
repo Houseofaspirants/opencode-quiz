@@ -2107,6 +2107,37 @@
       },
       "pyq": "pyq/punjab-police-sub-inspector/index.html",
       "practice": "exam-punjab-police-sub-inspector.html"
+    },
+    {
+      "slug": "upsc-cse",
+      "guide": "upsc-cse-syllabus-exam-pattern",
+      "board": "upsc",
+      "name": "UPSC Civil Services (IAS/IPS)",
+      "namePa": "UPSC ਸਿਵਲ ਸੇਵਾਵਾਂ (IAS/IPS)",
+      "file": "exams/upsc-cse.html",
+      "filePa": "pa/exams/upsc-cse.html",
+      "parts": {
+        "eligibility": {
+          "en": "exams/upsc-cse/eligibility.html",
+          "pa": "pa/exams/upsc-cse/eligibility.html"
+        },
+        "exam-pattern": {
+          "en": "exams/upsc-cse/exam-pattern.html",
+          "pa": "pa/exams/upsc-cse/exam-pattern.html"
+        },
+        "notification": {
+          "en": "exams/upsc-cse/notification.html",
+          "pa": "pa/exams/upsc-cse/notification.html"
+        },
+        "preparation": {
+          "en": "exams/upsc-cse/preparation.html",
+          "pa": "pa/exams/upsc-cse/preparation.html"
+        },
+        "syllabus": {
+          "en": "exams/upsc-cse/syllabus.html",
+          "pa": "pa/exams/upsc-cse/syllabus.html"
+        }
+      }
     }
   ]
 }

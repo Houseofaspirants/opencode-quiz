@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1897,
-  "edges": 13734,
+  "nodes": 1925,
+  "edges": 13919,
   "silos": 35,
   "clusters": 255,
   "pillars": 34
@@ -336,6 +336,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-after-12th.html",
+   "url": "/archive-tag-after-12th.html",
+   "type": "archive",
+   "template": "",
+   "title": "after 12th",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "after-12th"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-agriculture-department.html",
    "url": "/archive-tag-agriculture-department.html",
    "type": "archive",
@@ -598,6 +612,20 @@
    "exams": [],
    "tags": [
     "civil-judge"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-civil-services.html",
+   "url": "/archive-tag-civil-services.html",
+   "type": "archive",
+   "template": "",
+   "title": "civil services",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "civil-services"
    ],
    "hub": "archives.html"
   },
@@ -1610,6 +1638,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-ias.html",
+   "url": "/archive-tag-ias.html",
+   "type": "archive",
+   "template": "",
+   "title": "ias",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "ias"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-icds.html",
    "url": "/archive-tag-icds.html",
    "type": "archive",
@@ -1704,6 +1746,20 @@
    "exams": [],
    "tags": [
     "investigation-cadre"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-ips.html",
+   "url": "/archive-tag-ips.html",
+   "type": "archive",
+   "template": "",
+   "title": "ips",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "ips"
    ],
    "hub": "archives.html"
   },
@@ -2996,6 +3052,20 @@
    "hub": "archives.html"
   },
   {
+   "id": "archive-tag-roadmap.html",
+   "url": "/archive-tag-roadmap.html",
+   "type": "archive",
+   "template": "",
+   "title": "roadmap",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "roadmap"
+   ],
+   "hub": "archives.html"
+  },
+  {
    "id": "archive-tag-rs-aggarwal.html",
    "url": "/archive-tag-rs-aggarwal.html",
    "type": "archive",
@@ -3538,6 +3608,20 @@
    "exams": [],
    "tags": [
     "typing-test"
+   ],
+   "hub": "archives.html"
+  },
+  {
+   "id": "archive-tag-upsc.html",
+   "url": "/archive-tag-upsc.html",
+   "type": "archive",
+   "template": "",
+   "title": "upsc",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [
+    "upsc"
    ],
    "hub": "archives.html"
   },
@@ -4442,6 +4526,43 @@
    "hub": "blogs.html"
   },
   {
+   "id": "blog-plus2-to-government-job-3-year-roadmap",
+   "url": "/blog-plus2-to-government-job-3-year-roadmap",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "url": "/blog-plus2-to-government-job-3-year-roadmap.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "After +2 to a Government Job: My 3-Year Roadmap (PDF)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [
+    "UPSC Civil Services",
+    "Punjab PCS",
+    "Punjab Police Sub Inspector",
+    "PSSSB",
+    "SSC CGL"
+   ],
+   "tags": [
+    "study plan",
+    "roadmap",
+    "government job",
+    "after 12th",
+    "upsc",
+    "preparation strategy"
+   ],
+   "hub": "blogs.html"
+  },
+  {
    "id": "blog-previous-year-papers-613-to-713",
    "url": "/blog-previous-year-papers-613-to-713",
    "type": "document",
@@ -5039,6 +5160,54 @@
    "exams": [],
    "tags": [],
    "hub": "current-affairs.html"
+  },
+  {
+   "id": "category-gk-economy.html",
+   "url": "/category-gk-economy.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-geography-environment.html",
+   "url": "/category-gk-geography-environment.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-history.html",
+   "url": "/category-gk-history.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-polity.html",
+   "url": "/category-gk-polity.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "category-gk-punjab-gk.html",
@@ -12023,6 +12192,109 @@
    "hub": ""
   },
   {
+   "id": "exams/upsc-cse",
+   "url": "/exams/upsc-cse",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams/upsc-cse.html",
+   "url": "/exams/upsc-cse.html",
+   "type": "strategy",
+   "template": "preparation-strategy",
+   "title": "UPSC Civil Services (IAS/IPS) Exam 2026: Full Guide",
+   "lang": "en",
+   "subjects": [
+    "gk",
+    "current-affairs",
+    "reasoning",
+    "quant",
+    "english",
+    "punjabi"
+   ],
+   "exams": [
+    "UPSC Civil Services",
+    "IAS",
+    "IPS"
+   ],
+   "tags": [
+    "upsc",
+    "ias",
+    "ips",
+    "civil services",
+    "syllabus",
+    "exam pattern",
+    "eligibility"
+   ],
+   "hub": "exams.html"
+  },
+  {
+   "id": "exams/upsc-cse/eligibility.html",
+   "url": "/exams/upsc-cse/eligibility.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams/upsc-cse/exam-pattern.html",
+   "url": "/exams/upsc-cse/exam-pattern.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams/upsc-cse/notification.html",
+   "url": "/exams/upsc-cse/notification.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams/upsc-cse/preparation.html",
+   "url": "/exams/upsc-cse/preparation.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "exams/upsc-cse/syllabus.html",
+   "url": "/exams/upsc-cse/syllabus.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "expected-mcqs.html",
    "url": "/expected-mcqs.html",
    "type": "hub",
@@ -15614,6 +15886,43 @@
     "government job",
     "exam strategy",
     "mindset",
+    "preparation strategy"
+   ],
+   "hub": "blogs.html"
+  },
+  {
+   "id": "pa/blog-plus2-to-government-job-3-year-roadmap",
+   "url": "/pa/blog-plus2-to-government-job-3-year-roadmap",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "url": "/pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "type": "blogs",
+   "template": "exam-analysis",
+   "title": "+2 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ: 3 ਸਾਲ ਦਾ Roadmap (PDF)",
+   "lang": "pa",
+   "subjects": [],
+   "exams": [
+    "UPSC Civil Services",
+    "Punjab PCS",
+    "Punjab Police Sub Inspector",
+    "PSSSB",
+    "SSC CGL"
+   ],
+   "tags": [
+    "study plan",
+    "roadmap",
+    "government job",
+    "after 12th",
+    "upsc",
     "preparation strategy"
    ],
    "hub": "blogs.html"
@@ -22444,6 +22753,109 @@
    "hub": ""
   },
   {
+   "id": "pa/exams/upsc-cse",
+   "url": "/pa/exams/upsc-cse",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/exams/upsc-cse.html",
+   "url": "/pa/exams/upsc-cse.html",
+   "type": "strategy",
+   "template": "preparation-strategy",
+   "title": "UPSC ਸਿਵਲ ਸੇਵਾਵਾਂ (IAS/IPS) ਪ੍ਰੀਖਿਆ 2026: ਸਿਲੇਬਸ ਅਤੇ ਯੋਗਤਾ",
+   "lang": "pa",
+   "subjects": [
+    "gk",
+    "current-affairs",
+    "reasoning",
+    "quant",
+    "english",
+    "punjabi"
+   ],
+   "exams": [
+    "UPSC Civil Services",
+    "IAS",
+    "IPS"
+   ],
+   "tags": [
+    "upsc",
+    "ias",
+    "ips",
+    "civil services",
+    "syllabus",
+    "exam pattern",
+    "eligibility"
+   ],
+   "hub": "exams.html"
+  },
+  {
+   "id": "pa/exams/upsc-cse/eligibility.html",
+   "url": "/pa/exams/upsc-cse/eligibility.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/exams/upsc-cse/exam-pattern.html",
+   "url": "/pa/exams/upsc-cse/exam-pattern.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/exams/upsc-cse/notification.html",
+   "url": "/pa/exams/upsc-cse/notification.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/exams/upsc-cse/preparation.html",
+   "url": "/pa/exams/upsc-cse/preparation.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pa/exams/upsc-cse/syllabus.html",
+   "url": "/pa/exams/upsc-cse/syllabus.html",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pa/expected-mcqs.html",
    "url": "/pa/expected-mcqs.html",
    "type": "page",
@@ -27099,6 +27511,12 @@
   },
   {
    "from": "archive-category-preparation-strategy.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-preparation-strategy.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -27423,6 +27841,12 @@
   },
   {
    "from": "archive-category-study-plans.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-study-plans.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -27633,6 +28057,48 @@
   },
   {
    "from": "archive-tag-accounting.html",
+   "to": "study-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-after-12th.html",
    "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
@@ -28437,6 +28903,48 @@
   },
   {
    "from": "archive-tag-civil-judge.html",
+   "to": "study-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-civil-services.html",
    "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
@@ -30213,6 +30721,12 @@
   },
   {
    "from": "archive-tag-eligibility.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-eligibility.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -30700,6 +31214,12 @@
   {
    "from": "archive-tag-exam-pattern.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-exam-pattern.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31473,6 +31993,12 @@
   },
   {
    "from": "archive-tag-government-job.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-government-job.html",
    "to": "blog-self-study-vs-coaching.html",
    "rel": "contextual",
    "weight": 1
@@ -31982,6 +32508,48 @@
    "weight": 1
   },
   {
+   "from": "archive-tag-ias.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ias.html",
+   "to": "study-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
    "from": "archive-tag-icds.html",
    "to": "archives.html",
    "rel": "contextual",
@@ -32283,6 +32851,48 @@
   },
   {
    "from": "archive-tag-investigation-cadre.html",
+   "to": "study-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-ips.html",
    "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
@@ -34809,6 +35419,12 @@
   },
   {
    "from": "archive-tag-preparation-strategy.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-preparation-strategy.html",
    "to": "blog-self-study-vs-coaching.html",
    "rel": "contextual",
    "weight": 1
@@ -36464,6 +37080,48 @@
    "weight": 1
   },
   {
+   "from": "archive-tag-roadmap.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-roadmap.html",
+   "to": "study-notes.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
    "from": "archive-tag-rs-aggarwal.html",
    "to": "archives.html",
    "rel": "contextual",
@@ -37365,6 +38023,12 @@
   },
   {
    "from": "archive-tag-study-plan.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-study-plan.html",
    "to": "blog-self-study-vs-coaching.html",
    "rel": "contextual",
    "weight": 1
@@ -37923,6 +38587,12 @@
   },
   {
    "from": "archive-tag-syllabus.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-syllabus.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -38284,6 +38954,54 @@
   {
    "from": "archive-tag-typing-test.html",
    "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-upsc.html",
+   "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38775,6 +39493,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-after-12th.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-agriculture-department.html",
    "rel": "contextual",
    "weight": 1
@@ -38884,6 +39608,12 @@
   {
    "from": "archives.html",
    "to": "archive-tag-civil-judge.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "archive-tag-civil-services.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39321,6 +40051,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-ias.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-icds.html",
    "rel": "contextual",
    "weight": 1
@@ -39358,6 +40094,12 @@
   {
    "from": "archives.html",
    "to": "archive-tag-investigation-cadre.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "archive-tag-ips.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39915,6 +40657,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-rs-aggarwal.html",
    "rel": "contextual",
    "weight": 1
@@ -40149,6 +40897,12 @@
   },
   {
    "from": "archives.html",
+   "to": "archive-tag-upsc.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "archive-tag-ut-chandigarh.html",
    "rel": "contextual",
    "weight": 1
@@ -40336,6 +41090,12 @@
   {
    "from": "archives.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -40804,6 +41564,12 @@
   {
    "from": "archives.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41643,6 +42409,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/blog-previous-year-papers-613-to-713.html",
    "rel": "contextual",
    "weight": 1
@@ -42063,6 +42835,12 @@
   },
   {
    "from": "archives.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "pa/session-sunday-live-doubt-session-2026-10-04.html",
    "rel": "contextual",
    "weight": 1
@@ -42357,12 +43135,6 @@
   },
   {
    "from": "author-gurpreet-singh.html",
-   "to": "exams/psssb-senior-technical-assistant.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "author-gurpreet-singh.html",
    "to": "exams/psssb-steno-typist.html",
    "rel": "contextual",
    "weight": 1
@@ -42430,6 +43202,12 @@
   {
    "from": "author-gurpreet-singh.html",
    "to": "exams/punjab-police-intelligence-constable.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "author-gurpreet-singh.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42525,12 +43303,6 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-atomic-habits-10-minute-study-rule.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -42591,7 +43363,7 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -42609,13 +43381,13 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -42711,13 +43483,13 @@
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "magazine.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42747,13 +43519,13 @@
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-self-study-vs-coaching.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-which-stream-after-10th-for-government-jobs.html",
+   "to": "blog-self-study-vs-coaching.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -42765,7 +43537,7 @@
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -42783,13 +43555,13 @@
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/psssb-driver.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -42873,12 +43645,6 @@
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-campus-placement-vs-government-exam.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -42915,7 +43681,7 @@
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -42933,7 +43699,7 @@
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -42951,13 +43717,13 @@
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -43023,6 +43789,12 @@
   },
   {
    "from": "blog-common-preparation-mistakes.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-common-preparation-mistakes.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -43083,7 +43855,7 @@
   },
   {
    "from": "blog-common-preparation-mistakes.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43191,7 +43963,7 @@
   },
   {
    "from": "blog-convince-family-for-police-job.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43257,7 +44029,7 @@
   },
   {
    "from": "blog-convince-family-for-police-job.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43359,12 +44131,6 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-current-affairs-monthly-magazine-method.html",
    "to": "magazine",
    "rel": "contextual",
    "weight": 1
@@ -43425,7 +44191,7 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43443,13 +44209,13 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -43527,12 +44293,6 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-dealing-with-relatives-during-preparation.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -43593,7 +44353,7 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43611,13 +44371,13 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -43695,12 +44455,6 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -43761,7 +44515,7 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43779,13 +44533,13 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -43863,12 +44617,6 @@
   },
   {
    "from": "blog-discipline-and-consistency.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -43929,7 +44677,7 @@
   },
   {
    "from": "blog-discipline-and-consistency.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -43947,13 +44695,13 @@
   },
   {
    "from": "blog-discipline-and-consistency.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-discipline-and-consistency.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44037,12 +44785,6 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44103,7 +44845,7 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -44121,13 +44863,13 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44211,12 +44953,6 @@
   },
   {
    "from": "blog-fitness-is-your-identity.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44277,7 +45013,7 @@
   },
   {
    "from": "blog-fitness-is-your-identity.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -44289,12 +45025,6 @@
   },
   {
    "from": "blog-fitness-is-your-identity.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
    "to": "exams/punjab-police-intelligence-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -44302,6 +45032,12 @@
   {
    "from": "blog-fitness-is-your-identity.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-fitness-is-your-identity.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44379,12 +45115,6 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44445,7 +45175,7 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -44463,13 +45193,13 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44541,12 +45271,6 @@
   },
   {
    "from": "blog-gym-during-exam-preparation.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44607,7 +45331,7 @@
   },
   {
    "from": "blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -44625,13 +45349,13 @@
   },
   {
    "from": "blog-gym-during-exam-preparation.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-gym-during-exam-preparation.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44715,12 +45439,6 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-hours-i-studied-daily.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44781,7 +45499,7 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -44799,13 +45517,13 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44877,6 +45595,12 @@
   },
   {
    "from": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -44937,7 +45661,7 @@
   },
   {
    "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45039,12 +45763,6 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-to-stay-motivated.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45105,7 +45823,7 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45123,13 +45841,13 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -45219,12 +45937,6 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-to-stop-forgetting-in-exams.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45273,7 +45985,7 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-convince-family-for-police-job.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -45291,7 +46003,7 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45309,13 +46021,13 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -45387,6 +46099,12 @@
   },
   {
    "from": "blog-importance-of-mock-tests.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-importance-of-mock-tests.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45453,7 +46171,7 @@
   },
   {
    "from": "blog-importance-of-mock-tests.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45561,12 +46279,6 @@
   },
   {
    "from": "blog-last-3-months-strategy.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-last-3-months-strategy.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45627,7 +46339,7 @@
   },
   {
    "from": "blog-last-3-months-strategy.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45645,13 +46357,13 @@
   },
   {
    "from": "blog-last-3-months-strategy.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-last-3-months-strategy.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -45723,12 +46435,6 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-money-lessons-for-new-government-employees.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45783,7 +46489,7 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45801,13 +46507,13 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -45897,12 +46603,6 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-my-story-false-fir-to-si-rank-2.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -45963,7 +46663,7 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -45981,13 +46681,13 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -46071,12 +46771,6 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-non-syllabus-books-for-aspirants.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -46137,7 +46831,7 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -46155,13 +46849,13 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -46251,12 +46945,6 @@
   },
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-parents-guide-supporting-exam-aspirant.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -46311,7 +46999,7 @@
   },
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -46329,13 +47017,13 @@
   },
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -46431,12 +47119,6 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-plan-b-for-government-job-aspirants.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -46473,7 +47155,7 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -46497,7 +47179,7 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -46515,13 +47197,211 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-after-12th.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-government-job.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-study-plan.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-atomic-habits-10-minute-study-rule.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-weak-student-to-rank-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-your-circle-decides-your-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "category-gk-punjab-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams/punjab-pcs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pyq.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "quiz-gk-government-administration-after-1857-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-self-study-vs-coaching.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -46599,12 +47479,6 @@
   },
   {
    "from": "blog-previous-year-papers-613-to-713.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-previous-year-papers-613-to-713.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -46671,7 +47545,7 @@
   },
   {
    "from": "blog-previous-year-papers-613-to-713.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -46689,13 +47563,13 @@
   },
   {
    "from": "blog-previous-year-papers-613-to-713.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-previous-year-papers-613-to-713.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -46845,12 +47719,6 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-punjab-police-si-preparation-strategy.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -46905,7 +47773,7 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -46923,13 +47791,13 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -47013,7 +47881,7 @@
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47079,7 +47947,7 @@
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47181,12 +48049,6 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-read-in-your-mother-tongue.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -47235,7 +48097,7 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -47247,7 +48109,7 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47265,13 +48127,13 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -47361,7 +48223,7 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47409,7 +48271,7 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "blog-which-stream-after-10th-for-government-jobs.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -47421,7 +48283,7 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47523,7 +48385,7 @@
   },
   {
    "from": "blog-should-you-apply-for-every-government-exam.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47583,7 +48445,7 @@
   },
   {
    "from": "blog-should-you-apply-for-every-government-exam.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47685,12 +48547,6 @@
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-sleep-during-exam-preparation.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -47751,7 +48607,7 @@
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47769,13 +48625,13 @@
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -47841,12 +48697,6 @@
   },
   {
    "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -47907,7 +48757,7 @@
   },
   {
    "from": "blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47925,13 +48775,13 @@
   },
   {
    "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -48003,12 +48853,6 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-with-a-job.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -48069,7 +48913,7 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -48081,12 +48925,6 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-with-a-job.html",
    "to": "exams/punjab-police-intelligence-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -48094,6 +48932,12 @@
   {
    "from": "blog-study-with-a-job.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-study-with-a-job.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -48177,7 +49021,7 @@
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48231,7 +49075,7 @@
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-money-lessons-for-new-government-employees.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -48243,7 +49087,7 @@
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -48345,12 +49189,6 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-which-stream-after-10th-for-government-jobs.html",
    "to": "magazine.html",
    "rel": "contextual",
    "weight": 1
@@ -48399,7 +49237,7 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -48417,13 +49255,13 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "exams/psssb-labour-inspector.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -48477,6 +49315,12 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-your-circle-decides-your-preparation.html",
    "to": "blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "contextual",
    "weight": 1
@@ -48496,12 +49340,6 @@
   {
    "from": "blog-your-circle-decides-your-preparation.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "exams/psssb-vdo.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48567,7 +49405,7 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -48585,13 +49423,13 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
+   "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -48742,6 +49580,12 @@
   {
    "from": "blogs.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48964,6 +49808,12 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blogs.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49101,7 +49951,7 @@
   },
   {
    "from": "ca-current-affairs-august-2026-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49191,7 +50041,7 @@
   },
   {
    "from": "ca-current-affairs-august-2026-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49281,7 +50131,7 @@
   },
   {
    "from": "ca-current-affairs-july-2026-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49371,7 +50221,7 @@
   },
   {
    "from": "ca-current-affairs-july-2026-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49467,7 +50317,7 @@
   },
   {
    "from": "ca-current-affairs-september-2026-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49557,7 +50407,7 @@
   },
   {
    "from": "ca-current-affairs-september-2026-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49647,7 +50497,7 @@
   },
   {
    "from": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49737,7 +50587,7 @@
   },
   {
    "from": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52701,6 +53551,36 @@
   },
   {
    "from": "exams.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "exams/upsc-cse/eligibility.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "exams/upsc-cse/exam-pattern.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "exams/upsc-cse/notification.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -54819,6 +55699,36 @@
   },
   {
    "from": "exams.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "pa/exams/upsc-cse/eligibility.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "pa/exams/upsc-cse/exam-pattern.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "pa/exams/upsc-cse/notification.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
+   "to": "pa/exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams.html",
    "to": "subject-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -55083,13 +55993,13 @@
   },
   {
    "from": "exams/chandigarh-police-constable.html",
-   "to": "exams/psssb-excise-inspector.html",
+   "to": "exams/punjab-patwari.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "exams/chandigarh-police-constable.html",
-   "to": "exams/punjab-patwari.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -55535,6 +56445,12 @@
    "from": "exams/ppsc-cooperative-inspector.html",
    "to": "exams/ppsc-draftsman.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "exams/ppsc-cooperative-inspector.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "related-strategy",
    "weight": 1
   },
   {
@@ -64959,6 +65875,12 @@
   },
   {
    "from": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-vdo.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -65721,12 +66643,6 @@
   },
   {
    "from": "exams/punjab-ett-teacher.html",
-   "to": "exams/psssb-clerk-data-entry-operator.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-ett-teacher.html",
    "to": "exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
@@ -65734,6 +66650,12 @@
   {
    "from": "exams/punjab-ett-teacher.html",
    "to": "exams/pstet.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "exams/punjab-ett-teacher.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -65961,13 +66883,13 @@
   },
   {
    "from": "exams/punjab-haryana-high-court-clerk.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/punjab-pcs.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "exams/punjab-haryana-high-court-clerk.html",
-   "to": "exams/punjab-pcs.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -67143,6 +68065,12 @@
   },
   {
    "from": "exams/punjab-pcs-judicial.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "exams/punjab-pcs-judicial.html",
    "to": "pdfs.html",
    "rel": "section-pdfs",
    "weight": 1
@@ -67389,13 +68317,13 @@
   },
   {
    "from": "exams/punjab-pcs.html",
-   "to": "exams/psssb-forest-guard.html",
+   "to": "exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "exams/punjab-pcs.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -68133,13 +69061,13 @@
   },
   {
    "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "exams/psssb-clerk-data-entry-operator.html",
+   "to": "exams/punjab-police-head-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "exams/punjab-police-head-constable.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -68391,6 +69319,216 @@
   },
   {
    "from": "exams/punjab-police-sub-inspector.html",
+   "to": "pdfs.html",
+   "rel": "section-pdfs",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "archive-category-preparation-strategy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "archive-tag-civil-services.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "archive-tag-ias.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "archive-tag-ips.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "archive-tag-upsc.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "category-gk-economy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "category-gk-geography-environment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "category-gk-history.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "category-gk-polity.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse/eligibility.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse/exam-pattern.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse/notification.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse/preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "quiz-gk-1857-revolt-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "quiz-gk-1857-revolt-part-2.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "magazine.html",
+   "rel": "related-magazine",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/chandigarh-police-constable.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/ppsc-building-inspector.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/ppsc-cooperative-inspector.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/psssb-excise-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/psssb-vdo.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
+   "to": "exams/punjab-pcs.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "exams/upsc-cse.html",
    "to": "pdfs.html",
    "rel": "section-pdfs",
    "weight": 1
@@ -68769,7 +69907,7 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68859,7 +69997,7 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68949,7 +70087,7 @@
   },
   {
    "from": "material-02-literature-of-punjab.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69039,7 +70177,7 @@
   },
   {
    "from": "material-02-panjab-da-sahit.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69129,7 +70267,7 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69219,7 +70357,7 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69309,7 +70447,7 @@
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69411,7 +70549,7 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69513,7 +70651,7 @@
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69615,7 +70753,7 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69711,7 +70849,7 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69813,7 +70951,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69915,7 +71053,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70017,7 +71155,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70119,7 +71257,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70221,7 +71359,7 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70317,7 +71455,7 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70419,7 +71557,7 @@
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70521,7 +71659,7 @@
   },
   {
    "from": "material-computer-en-ch07.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70623,7 +71761,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70725,7 +71863,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70827,7 +71965,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70929,7 +72067,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71031,7 +72169,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71133,7 +72271,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71235,7 +72373,7 @@
   },
   {
    "from": "material-computer-pa-ch07.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71337,7 +72475,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71439,7 +72577,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71541,7 +72679,7 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71637,7 +72775,7 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71739,7 +72877,7 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71841,7 +72979,7 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71943,7 +73081,7 @@
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72045,7 +73183,7 @@
   },
   {
    "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72147,7 +73285,7 @@
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72249,7 +73387,7 @@
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72351,7 +73489,7 @@
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72453,7 +73591,7 @@
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72555,7 +73693,7 @@
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72657,7 +73795,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72759,7 +73897,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72861,7 +73999,7 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72963,7 +74101,7 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73065,7 +74203,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73167,7 +74305,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73269,7 +74407,7 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73371,7 +74509,7 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73473,7 +74611,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73575,7 +74713,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73677,7 +74815,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73779,7 +74917,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73881,7 +75019,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73983,7 +75121,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74085,7 +75223,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74187,7 +75325,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74289,7 +75427,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74391,7 +75529,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74493,7 +75631,7 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74595,7 +75733,7 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74697,7 +75835,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74799,7 +75937,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74901,7 +76039,7 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75003,7 +76141,7 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75105,7 +76243,7 @@
   },
   {
    "from": "material-maths-average-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75201,7 +76339,7 @@
   },
   {
    "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75297,7 +76435,7 @@
   },
   {
    "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75393,7 +76531,7 @@
   },
   {
    "from": "material-maths-number-system-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75489,7 +76627,7 @@
   },
   {
    "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75585,7 +76723,7 @@
   },
   {
    "from": "material-maths-simplification-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75681,7 +76819,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75783,7 +76921,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75885,7 +77023,7 @@
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75987,7 +77125,7 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76089,7 +77227,7 @@
   },
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76173,7 +77311,7 @@
   },
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76257,7 +77395,7 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76359,7 +77497,7 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76461,7 +77599,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76545,7 +77683,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76629,7 +77767,7 @@
   },
   {
    "from": "material-punjabi-grammar-akhan-proverbs-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76731,7 +77869,7 @@
   },
   {
    "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76833,7 +77971,7 @@
   },
   {
    "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76935,7 +78073,7 @@
   },
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77037,7 +78175,7 @@
   },
   {
    "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77139,7 +78277,7 @@
   },
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77241,7 +78379,7 @@
   },
   {
    "from": "material-punjabi-grammar-muhavre-idioms-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77343,7 +78481,7 @@
   },
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77445,7 +78583,7 @@
   },
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77547,7 +78685,7 @@
   },
   {
    "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77649,7 +78787,7 @@
   },
   {
    "from": "material-punjabi-grammar-samanarthak-virodhi-shabad-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77751,7 +78889,7 @@
   },
   {
    "from": "material-punjabi-grammar-samas-compound-words-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77853,7 +78991,7 @@
   },
   {
    "from": "material-punjabi-grammar-sambandhak-preposition-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77955,7 +79093,7 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-badal-one-word-substitution-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78057,7 +79195,7 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78159,7 +79297,7 @@
   },
   {
    "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78261,7 +79399,7 @@
   },
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78363,7 +79501,7 @@
   },
   {
    "from": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78465,7 +79603,7 @@
   },
   {
    "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78567,7 +79705,7 @@
   },
   {
    "from": "material-punjabi-grammar-vismik-interjection-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78669,7 +79807,7 @@
   },
   {
    "from": "material-punjabi-grammar-yojak-conjunction-notes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78771,7 +79909,7 @@
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78867,7 +80005,7 @@
   },
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78963,7 +80101,7 @@
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79059,7 +80197,7 @@
   },
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79155,7 +80293,7 @@
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79251,7 +80389,7 @@
   },
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79347,7 +80485,7 @@
   },
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79431,7 +80569,7 @@
   },
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79515,7 +80653,7 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79617,7 +80755,7 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79719,7 +80857,7 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79821,7 +80959,7 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79923,7 +81061,7 @@
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80025,7 +81163,7 @@
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80211,7 +81349,7 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80319,7 +81457,7 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -80337,13 +81475,13 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -80397,7 +81535,7 @@
   },
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80428,6 +81566,12 @@
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "to": "pa/blog-importance-of-mock-tests",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80493,7 +81637,7 @@
   },
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -80511,13 +81655,13 @@
   },
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/exams/psssb-driver.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -80565,7 +81709,7 @@
   },
   {
    "from": "pa/blog-campus-placement-vs-government-exam.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80661,7 +81805,7 @@
   },
   {
    "from": "pa/blog-campus-placement-vs-government-exam.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -80679,13 +81823,13 @@
   },
   {
    "from": "pa/blog-campus-placement-vs-government-exam.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-campus-placement-vs-government-exam.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -80739,7 +81883,7 @@
   },
   {
    "from": "pa/blog-common-preparation-mistakes.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80817,7 +81961,7 @@
   },
   {
    "from": "pa/blog-common-preparation-mistakes.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -80895,7 +82039,7 @@
   },
   {
    "from": "pa/blog-convince-family-for-police-job.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80991,7 +82135,7 @@
   },
   {
    "from": "pa/blog-convince-family-for-police-job.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81069,7 +82213,7 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81171,7 +82315,7 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81189,13 +82333,13 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -81249,7 +82393,7 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81345,7 +82489,7 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81363,13 +82507,13 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -81429,7 +82573,7 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81525,7 +82669,7 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81543,13 +82687,13 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -81603,7 +82747,7 @@
   },
   {
    "from": "pa/blog-discipline-and-consistency.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81699,7 +82843,7 @@
   },
   {
    "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81717,13 +82861,13 @@
   },
   {
    "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -81783,7 +82927,7 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81879,7 +83023,7 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -81897,13 +83041,13 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -81963,7 +83107,7 @@
   },
   {
    "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82059,7 +83203,7 @@
   },
   {
    "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82071,12 +83215,6 @@
   },
   {
    "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
    "to": "pa/exams/punjab-police-intelligence-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -82084,6 +83222,12 @@
   {
    "from": "pa/blog-fitness-is-your-identity.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-fitness-is-your-identity.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -82143,7 +83287,7 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82233,7 +83377,7 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82251,13 +83395,13 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -82311,7 +83455,7 @@
   },
   {
    "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82407,7 +83551,7 @@
   },
   {
    "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82425,13 +83569,13 @@
   },
   {
    "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -82485,7 +83629,7 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82587,7 +83731,7 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82605,13 +83749,13 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -82665,7 +83809,7 @@
   },
   {
    "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82755,7 +83899,7 @@
   },
   {
    "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82833,7 +83977,7 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82929,7 +84073,7 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -82947,13 +84091,13 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83013,7 +84157,7 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83097,7 +84241,7 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -83115,7 +84259,7 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83133,13 +84277,13 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83193,7 +84337,7 @@
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83295,7 +84439,7 @@
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83373,7 +84517,7 @@
   },
   {
    "from": "pa/blog-last-3-months-strategy.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83475,7 +84619,7 @@
   },
   {
    "from": "pa/blog-last-3-months-strategy.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83493,13 +84637,13 @@
   },
   {
    "from": "pa/blog-last-3-months-strategy.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-last-3-months-strategy.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83541,7 +84685,7 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83631,7 +84775,7 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83649,13 +84793,13 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83715,7 +84859,7 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83728,6 +84872,12 @@
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83811,7 +84961,7 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -83829,13 +84979,13 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83883,7 +85033,7 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83991,7 +85141,7 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84009,13 +85159,13 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -84075,7 +85225,7 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84171,7 +85321,7 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84189,13 +85339,13 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -84249,7 +85399,7 @@
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84345,7 +85495,7 @@
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84363,13 +85513,211 @@
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-after-12th.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-government-job.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "archive-tag-study-plan.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blogs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "category-gk-punjab-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-weak-student-to-rank-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/exams/punjab-pcs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pyq.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-self-study-vs-coaching.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -84423,7 +85771,7 @@
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84519,7 +85867,7 @@
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84537,13 +85885,13 @@
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -84597,7 +85945,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84759,7 +86107,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -84777,13 +86125,13 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -84837,7 +86185,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84933,7 +86281,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85011,7 +86359,7 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85030,6 +86378,12 @@
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
    "to": "pa/blog-non-syllabus-books-for-aspirants",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-read-in-your-mother-tongue.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85077,13 +86431,13 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -85095,7 +86449,7 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85113,13 +86467,13 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -85179,7 +86533,7 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85251,6 +86605,12 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-self-study-vs-coaching.html",
    "to": "pa/blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
@@ -85263,7 +86623,7 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85341,7 +86701,7 @@
   },
   {
    "from": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85437,7 +86797,7 @@
   },
   {
    "from": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85515,7 +86875,7 @@
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85611,7 +86971,7 @@
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85629,13 +86989,13 @@
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -85689,7 +87049,7 @@
   },
   {
    "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85779,7 +87139,7 @@
   },
   {
    "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85797,13 +87157,13 @@
   },
   {
    "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -85857,7 +87217,7 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85953,7 +87313,7 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -85965,12 +87325,6 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-with-a-job.html",
    "to": "pa/exams/punjab-police-intelligence-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -85978,6 +87332,12 @@
   {
    "from": "pa/blog-study-with-a-job.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-study-with-a-job.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -86031,7 +87391,7 @@
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86103,13 +87463,13 @@
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-money-lessons-for-new-government-employees.html",
+   "to": "pa/blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -86121,7 +87481,7 @@
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86199,7 +87559,7 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86289,7 +87649,7 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86301,13 +87661,13 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -86361,7 +87721,7 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86463,7 +87823,7 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86481,13 +87841,13 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
+   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -86703,13 +88063,13 @@
   },
   {
    "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "pa/exams/psssb-excise-inspector.html",
+   "to": "pa/exams/punjab-patwari.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "pa/exams/punjab-patwari.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -87135,7 +88495,7 @@
   },
   {
    "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "pa/exams/ppsc-draftsman.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -94269,6 +95629,12 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-accounts.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-senior-assistant-accounts.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
@@ -96705,12 +98071,6 @@
   },
   {
    "from": "pa/exams/punjab-ett-teacher.html",
-   "to": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-ett-teacher.html",
    "to": "pa/exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
@@ -96718,6 +98078,12 @@
   {
    "from": "pa/exams/punjab-ett-teacher.html",
    "to": "pa/exams/pstet.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/punjab-ett-teacher.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -96939,13 +98305,13 @@
   },
   {
    "from": "pa/exams/punjab-haryana-high-court-clerk.html",
-   "to": "pa/exams/psssb-vdo.html",
+   "to": "pa/exams/punjab-pcs.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-haryana-high-court-clerk.html",
-   "to": "pa/exams/punjab-pcs.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -98049,13 +99415,13 @@
   },
   {
    "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "pa/exams/ppsc-building-inspector.html",
+   "to": "pa/exams/punjab-pcs.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "pa/exams/punjab-pcs.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -98283,13 +99649,13 @@
   },
   {
    "from": "pa/exams/punjab-pcs.html",
-   "to": "pa/exams/psssb-forest-guard.html",
+   "to": "pa/exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-pcs.html",
-   "to": "pa/exams/psssb-vdo.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -98949,13 +100315,13 @@
   },
   {
    "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "pa/exams/psssb-clerk-data-entry-operator.html",
+   "to": "pa/exams/punjab-police-head-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "pa/exams/punjab-police-head-constable.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -99188,6 +100554,204 @@
    "weight": 1
   },
   {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "archive-category-preparation-strategy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "archive-tag-civil-services.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "archive-tag-ias.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "archive-tag-ips.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "archive-tag-upsc.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "author-gurpreet-singh.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "category-gk-polity.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/psssb-senior-assistant-accounts.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse/eligibility.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse/exam-pattern.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse/notification.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse/preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/upsc-cse/syllabus.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "quiz-gk-1857-revolt-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "quiz-gk-1857-revolt-part-2.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "magazine.html",
+   "rel": "related-magazine",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "exams/chandigarh-police-constable.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "exams/ppsc-building-inspector.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "exams/ppsc-cooperative-inspector.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/psssb-excise-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/psssb-vdo.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/punjab-pcs.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/upsc-cse.html",
+   "to": "pdfs.html",
+   "rel": "section-pdfs",
+   "weight": 1
+  },
+  {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
    "to": "archive-tag-doubt-session.html",
    "rel": "contextual",
@@ -99219,7 +100783,7 @@
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99285,7 +100849,7 @@
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -99303,13 +100867,13 @@
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "pa/exams/psssb-deputy-ranger.html",
+   "to": "pa/exams/punjab-pcs.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "pa/exams/punjab-pcs.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -99351,7 +100915,7 @@
   },
   {
    "from": "pa/tguide-anglo-sikh-wars-annexation-of-punjab.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99513,7 +101077,7 @@
   },
   {
    "from": "pa/tguide-blood-relations-reasoning.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99603,12 +101167,6 @@
   },
   {
    "from": "pa/tguide-blood-relations-reasoning.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-blood-relations-reasoning.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -99616,6 +101174,12 @@
   {
    "from": "pa/tguide-blood-relations-reasoning.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-blood-relations-reasoning.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -99681,7 +101245,7 @@
   },
   {
    "from": "pa/tguide-coding-decoding-reasoning.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99759,12 +101323,6 @@
   },
   {
    "from": "pa/tguide-coding-decoding-reasoning.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-coding-decoding-reasoning.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -99772,6 +101330,12 @@
   {
    "from": "pa/tguide-coding-decoding-reasoning.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-coding-decoding-reasoning.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -99837,7 +101401,7 @@
   },
   {
    "from": "pa/tguide-computer-shortcuts-ms-office-basics.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99999,7 +101563,7 @@
   },
   {
    "from": "pa/tguide-english-error-spotting-rules.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100089,12 +101653,6 @@
   },
   {
    "from": "pa/tguide-english-error-spotting-rules.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-english-error-spotting-rules.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -100102,6 +101660,12 @@
   {
    "from": "pa/tguide-english-error-spotting-rules.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-english-error-spotting-rules.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -100167,7 +101731,7 @@
   },
   {
    "from": "pa/tguide-fundamental-rights.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100341,7 +101905,7 @@
   },
   {
    "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100431,12 +101995,6 @@
   },
   {
    "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -100444,6 +102002,12 @@
   {
    "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -100509,7 +102073,7 @@
   },
   {
    "from": "pa/tguide-parliament-vs-state-legislature.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100671,7 +102235,7 @@
   },
   {
    "from": "pa/tguide-percentage-profit-and-loss.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100767,12 +102331,6 @@
   },
   {
    "from": "pa/tguide-percentage-profit-and-loss.html",
-   "to": "pa/exams/psssb-vdo.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-percentage-profit-and-loss.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -100780,6 +102338,12 @@
   {
    "from": "pa/tguide-percentage-profit-and-loss.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-percentage-profit-and-loss.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -100845,7 +102409,7 @@
   },
   {
    "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100935,12 +102499,6 @@
   },
   {
    "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -100948,6 +102506,12 @@
   {
    "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -101013,7 +102577,7 @@
   },
   {
    "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101109,12 +102673,6 @@
   },
   {
    "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -101122,6 +102680,12 @@
   {
    "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
+   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -101187,7 +102751,7 @@
   },
   {
    "from": "pa/tguide-sikh-misls-maharaja-ranjit-singh.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101361,7 +102925,7 @@
   },
   {
    "from": "pa/tguide-time-work-speed-distance.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102033,7 +103597,7 @@
   },
   {
    "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102081,7 +103645,7 @@
   },
   {
    "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -102105,7 +103669,7 @@
   },
   {
    "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102153,7 +103717,7 @@
   },
   {
    "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -102177,7 +103741,7 @@
   },
   {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102225,7 +103789,7 @@
   },
   {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -105015,12 +106579,6 @@
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "session-sunday-live-doubt-session-2026-10-04.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -105075,7 +106633,7 @@
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -105093,13 +106651,13 @@
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "exams/psssb-deputy-ranger.html",
+   "to": "exams/punjab-pcs.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "exams/punjab-pcs.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -106137,7 +107695,7 @@
   },
   {
    "from": "tguide-anglo-sikh-wars-annexation-of-punjab.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -106293,12 +107851,6 @@
   },
   {
    "from": "tguide-blood-relations-reasoning.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-blood-relations-reasoning.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -106377,12 +107929,6 @@
   },
   {
    "from": "tguide-blood-relations-reasoning.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-blood-relations-reasoning.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -106390,6 +107936,12 @@
   {
    "from": "tguide-blood-relations-reasoning.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-blood-relations-reasoning.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -106438,12 +107990,6 @@
   {
    "from": "tguide-coding-decoding-reasoning.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-coding-decoding-reasoning.html",
-   "to": "exams/psssb-vdo.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -106527,12 +108073,6 @@
   },
   {
    "from": "tguide-coding-decoding-reasoning.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-coding-decoding-reasoning.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -106540,6 +108080,12 @@
   {
    "from": "tguide-coding-decoding-reasoning.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-coding-decoding-reasoning.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -106593,7 +108139,7 @@
   },
   {
    "from": "tguide-computer-shortcuts-ms-office-basics.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -106743,12 +108289,6 @@
   },
   {
    "from": "tguide-english-error-spotting-rules.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-english-error-spotting-rules.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -106827,12 +108367,6 @@
   },
   {
    "from": "tguide-english-error-spotting-rules.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-english-error-spotting-rules.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -106840,6 +108374,12 @@
   {
    "from": "tguide-english-error-spotting-rules.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-english-error-spotting-rules.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -106899,7 +108439,7 @@
   },
   {
    "from": "tguide-fundamental-rights.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -107055,12 +108595,6 @@
   },
   {
    "from": "tguide-geography-of-punjab-rivers-regions.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-geography-of-punjab-rivers-regions.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -107139,12 +108673,6 @@
   },
   {
    "from": "tguide-geography-of-punjab-rivers-regions.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-geography-of-punjab-rivers-regions.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -107152,6 +108680,12 @@
   {
    "from": "tguide-geography-of-punjab-rivers-regions.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-geography-of-punjab-rivers-regions.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -107217,7 +108751,7 @@
   },
   {
    "from": "tguide-parliament-vs-state-legislature.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -107457,12 +108991,6 @@
   },
   {
    "from": "tguide-percentage-profit-and-loss.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-percentage-profit-and-loss.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -107470,6 +108998,12 @@
   {
    "from": "tguide-percentage-profit-and-loss.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-percentage-profit-and-loss.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -107524,12 +109058,6 @@
   {
    "from": "tguide-punjab-fairs-festivals-folk-dances.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "exams/psssb-vdo.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -107607,12 +109135,6 @@
   },
   {
    "from": "tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-punjab-fairs-festivals-folk-dances.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -107620,6 +109142,12 @@
   {
    "from": "tguide-punjab-fairs-festivals-folk-dances.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-punjab-fairs-festivals-folk-dances.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -107680,12 +109208,6 @@
   {
    "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
    "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "exams/psssb-vdo.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -107775,12 +109297,6 @@
   },
   {
    "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
    "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
@@ -107788,6 +109304,12 @@
   {
    "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
    "to": "exams/punjab-police-sub-inspector.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
+   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -107847,7 +109369,7 @@
   },
   {
    "from": "tguide-sikh-misls-maharaja-ranjit-singh.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108009,7 +109531,7 @@
   },
   {
    "from": "tguide-time-work-speed-distance.html",
-   "to": "exams/psssb-vdo.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108419,6 +109941,7 @@
     "blog-non-syllabus-books-for-aspirants.html",
     "blog-parents-guide-supporting-exam-aspirant.html",
     "blog-plan-b-for-government-job-aspirants.html",
+    "blog-plus2-to-government-job-3-year-roadmap.html",
     "blog-read-in-your-mother-tongue.html",
     "blog-self-study-vs-coaching.html",
     "blog-should-you-apply-for-every-government-exam.html",
@@ -108705,6 +110228,7 @@
     "exams/punjab-pcs-judicial.html",
     "exams/punjab-pcs.html",
     "exams/punjab-police-intelligence-constable.html",
+    "exams/upsc-cse.html",
     "session-sunday-live-doubt-session-2026-10-04.html"
    ]
   },
@@ -108775,6 +110299,7 @@
     "exams/punjab-police-constable.html",
     "exams/punjab-police-head-constable.html",
     "exams/punjab-police-sub-inspector.html",
+    "exams/upsc-cse.html",
     "tguide-english-error-spotting-rules.html"
    ]
   },
@@ -108925,6 +110450,7 @@
     "exams/punjab-police-head-constable.html",
     "exams/punjab-police-intelligence-constable.html",
     "exams/punjab-police-sub-inspector.html",
+    "exams/upsc-cse.html",
     "session-sunday-live-doubt-session-2026-10-04.html",
     "tguide-anglo-sikh-wars-annexation-of-punjab.html",
     "tguide-fundamental-rights.html",
@@ -109026,6 +110552,7 @@
     "exams/punjab-police-head-constable.html",
     "exams/punjab-police-intelligence-constable.html",
     "exams/punjab-police-sub-inspector.html",
+    "exams/upsc-cse.html",
     "session-sunday-live-doubt-session-2026-10-04.html",
     "tguide-punjabi-grammar-muhavare-akhan-samas.html"
    ]
@@ -109103,6 +110630,7 @@
     "exams/punjab-police-head-constable.html",
     "exams/punjab-police-intelligence-constable.html",
     "exams/punjab-police-sub-inspector.html",
+    "exams/upsc-cse.html",
     "tguide-percentage-profit-and-loss.html",
     "tguide-time-work-speed-distance.html"
    ]
@@ -109205,6 +110733,7 @@
     "exams/punjab-police-constable.html",
     "exams/punjab-police-head-constable.html",
     "exams/punjab-police-sub-inspector.html",
+    "exams/upsc-cse.html",
     "session-sunday-live-doubt-session-2026-10-04.html",
     "tguide-blood-relations-reasoning.html",
     "tguide-coding-decoding-reasoning.html"
