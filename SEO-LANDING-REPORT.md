@@ -10,7 +10,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 
 ---
 
-## 1. Pages optimized (883)
+## 1. Pages optimized (943)
 
 | Type | Pages | URL pattern |
 | --- | ---: | --- |
@@ -20,7 +20,7 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | Quiz | 181 | `quiz-<subject>-<topic>.html` |
 | Exam | 28 | `exam-<id>.html` |
 | Cluster | 38 | `cluster-<id>.html` |
-| **Total** | **883** | emitted at repo root (relative assets, shared chrome) |
+| **Total** | **943** | emitted at repo root (relative assets, shared chrome) |
 
 | # | URL | Type | Title (chars) | Meta description (chars) | H1 | Intro words | Schema |
 | ---: | --- | --- | --- | --- | --- | ---: | --- |
@@ -835,87 +835,147 @@ python3 scripts/seo_check.py            # gate (must exit 0)
 | 809 | `/pa/category-current-affairs-august` | category-pa | August 2026 MCQ ਪੰਜਾਬੀ ਵਿੱਚ | August 2026 MCQ in Punjabi (56) | 159 | August 2026 MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 29 | BreadcrumbList, FAQPage, WebPage |
 | 810 | `/pa/category-current-affairs-july` | category-pa | Current Affairs July MCQ in Punjabi | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ (56) | 144 | ਜੁਲਾਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 28 | BreadcrumbList, FAQPage, WebPage |
 | 811 | `/pa/subject-gk` | subject-pa | ਜਨਰਲ ਨਾਲੇਜ MCQ ਪੰਜਾਬੀ ਵਿੱਚ (26) | 147 | ਜਨਰਲ ਨਾਲੇਜ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 812 | `/pa/subject-quant` | subject-pa | ਗਣਿਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Quantitative Aptitude MCQ in Punjabi (59) | 140 | ਗਣਿਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 813 | `/pa/subject-reasoning` | subject-pa | ਰੀਜ਼ਨਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Reasoning MCQ in Punjabi (51) | 144 | ਰੀਜ਼ਨਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 814 | `/pa/subject-punjabi` | subject-pa | ਪੰਜਾਬੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi MCQ in Punjabi (47) | 142 | ਪੰਜਾਬੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 815 | `/pa/subject-computer` | subject-pa | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer MCQ in Punjabi (49) | 143 | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 816 | `/pa/subject-current-affairs` | subject-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ (28) | 148 | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
-| 817 | `/pa/expected-mcqs` | hub-pa | ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ | Expected MCQs in Punjabi (51) | 148 | ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ | - | BreadcrumbList, FAQPage, WebPage |
-| 818 | `/exam-punjab-police-constable` | exam | Punjab Police Constable: Preparation, Subjects and MCQs (55) | 147 | Punjab Police Constable - Preparation and MCQs | 138 | BreadcrumbList, FAQPage, WebPage |
-| 819 | `/exam-punjab-police-asi` | exam | Punjab Police ASI: Preparation, Subjects and MCQs (49) | 141 | Punjab Police ASI - Preparation and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 820 | `/exam-punjab-police-sub-inspector` | exam | Punjab Police Sub-Inspector (SI): Preparation and MCQs (54) | 156 | Punjab Police Sub-Inspector (SI) - Preparation and MCQs | 139 | BreadcrumbList, FAQPage, WebPage |
-| 821 | `/exam-punjab-police-intelligence-assistant` | exam | Punjab Police Intelligence Assistant: Preparation and MCQs (58) | 160 | Punjab Police Intelligence Assistant - Preparation and MCQs | 124 | BreadcrumbList, FAQPage, WebPage |
-| 822 | `/exam-punjab-police-jail-warder` | exam | Punjab Police Jail Warder: Preparation, Subjects and MCQs (57) | 149 | Punjab Police Jail Warder - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 823 | `/exam-punjab-police` | exam | Punjab Police: Preparation, Subjects and MCQs (45) | 151 | Punjab Police - Preparation and MCQs | 142 | BreadcrumbList, FAQPage, WebPage |
-| 824 | `/exam-punjab-police-driver` | exam | Punjab Police Driver: Preparation, Subjects and MCQs (52) | 144 | Punjab Police Driver - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 825 | `/exam-punjab-police-wireless-operator` | exam | Punjab Police Wireless Operator: Preparation and MCQs (53) | 155 | Punjab Police Wireless Operator - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 826 | `/exam-punjab-police-it-cadre` | exam | Punjab Police IT Cadre: Preparation, Subjects and MCQs (54) | 146 | Punjab Police IT Cadre - Preparation and MCQs | 125 | BreadcrumbList, FAQPage, WebPage |
-| 827 | `/exam-patwari` | exam | Patwari: Preparation, Subjects and MCQs (39) | 158 | Patwari - Preparation and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
-| 828 | `/exam-excise-inspector` | exam | Excise Inspector: Preparation, Subjects and MCQs (48) | 140 | Excise Inspector - Preparation and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 829 | `/exam-forest-guard` | exam | Forest Guard: Preparation, Subjects and MCQs (44) | 150 | Forest Guard - Preparation and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 830 | `/exam-naib-tehsildar` | exam | Naib Tehsildar: Preparation, Subjects and MCQs (46) | 152 | Naib Tehsildar - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 831 | `/exam-senior-assistant` | exam | Senior Assistant: Preparation, Subjects and MCQs (48) | 140 | Senior Assistant - Preparation and MCQs | 122 | BreadcrumbList, FAQPage, WebPage |
-| 832 | `/exam-clerk` | exam | Clerk: Preparation, Subjects and MCQs (37) | 160 | Clerk - Preparation and MCQs | 122 | BreadcrumbList, FAQPage, WebPage |
-| 833 | `/exam-revenue-officer` | exam | Revenue Officer: Preparation, Subjects and MCQs (47) | 153 | Revenue Officer - Preparation and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 834 | `/exam-food-supply-inspector` | exam | Food Supply Inspector: Preparation, Subjects and MCQs (53) | 145 | Food Supply Inspector - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
-| 835 | `/exam-lab-attendant` | exam | Lab Attendant: Preparation, Subjects and MCQs (45) | 151 | Lab Attendant - Preparation and MCQs | 123 | BreadcrumbList, FAQPage, WebPage |
-| 836 | `/exam-ppsc-posts` | exam | PPSC posts: Preparation, Subjects and MCQs (42) | 148 | PPSC posts - Preparation and MCQs | 111 | BreadcrumbList, FAQPage, WebPage |
-| 837 | `/exam-pspcl-jobs` | exam | PSPCL jobs: Preparation, Subjects and MCQs (42) | 148 | PSPCL jobs - Preparation and MCQs | 118 | BreadcrumbList, FAQPage, WebPage |
-| 838 | `/exam-psssb` | exam | PSSSB: Preparation, Subjects and MCQs (37) | 160 | PSSSB - Preparation and MCQs | 125 | BreadcrumbList, FAQPage, WebPage |
-| 839 | `/exam-punjab-police-head-constable` | exam | Punjab Police Head Constable: Preparation, Subjects and MCQs (60) | 152 | Punjab Police Head Constable - Preparation and MCQs | 140 | BreadcrumbList, FAQPage, WebPage |
-| 840 | `/exam-punjab-pcs` | exam | Punjab Civil Services: Preparation, Subjects and MCQs (53) | 145 | Punjab Civil Services - Preparation and MCQs | 137 | BreadcrumbList, FAQPage, WebPage |
-| 841 | `/exam-ssc` | exam | Staff Selection Commission: Preparation, Subjects and MCQs (58) | 150 | Staff Selection Commission - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
-| 842 | `/exam-railways` | exam | Railway Recruitment: Preparation, Subjects and MCQs (51) | 143 | Railway Recruitment - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
-| 843 | `/exam-banking` | exam | Banking Exams: Preparation, Subjects and MCQs (45) | 151 | Banking Exams - Preparation and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 844 | `/exam-upsc` | exam | Union Public Service Commission: Preparation and MCQs (53) | 155 | Union Public Service Commission - Preparation and MCQs | 138 | BreadcrumbList, FAQPage, WebPage |
-| 845 | `/exam-capf` | exam | Central Armed Police Forces: Preparation, Subjects and MCQs (59) | 151 | Central Armed Police Forces - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
-| 846 | `/cluster-indian-polity` | cluster | Indian Polity: Syllabus, Topics and MCQs (40) | 152 | Indian Polity - Study Guide and MCQs | 140 | BreadcrumbList, FAQPage, WebPage |
-| 847 | `/cluster-indian-history` | cluster | Indian History: Syllabus, Topics and MCQs (41) | 153 | Indian History - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 848 | `/cluster-modern-history` | cluster | Modern History: Syllabus, Topics and MCQs (41) | 153 | Modern History - Study Guide and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 849 | `/cluster-ancient-history` | cluster | Ancient History: Syllabus, Topics and MCQs (42) | 140 | Ancient History - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
-| 850 | `/cluster-medieval-history` | cluster | Medieval History: Syllabus, Topics and MCQs (43) | 141 | Medieval History - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
-| 851 | `/cluster-geography` | cluster | Geography: Syllabus, Topics and MCQs (36) | 148 | Geography - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 852 | `/cluster-punjab-geography` | cluster | Punjab Geography: Syllabus, Topics and MCQs (43) | 141 | Punjab Geography - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 853 | `/cluster-punjab-history` | cluster | Punjab History: Syllabus, Topics and MCQs (41) | 153 | Punjab History - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
-| 854 | `/cluster-punjab-culture` | cluster | Punjab Culture: Syllabus, Topics and MCQs (41) | 153 | Punjab Culture - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 855 | `/cluster-punjab-art` | cluster | Punjab Art: Syllabus, Topics and MCQs (37) | 149 | Punjab Art - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 856 | `/cluster-economy` | cluster | Economy: Syllabus, Topics and MCQs (34) | 159 | Economy - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 857 | `/cluster-science` | cluster | Science: Syllabus, Topics and MCQs (34) | 159 | Science - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 858 | `/cluster-biology` | cluster | Biology: Syllabus, Topics and MCQs (34) | 159 | Biology - Study Guide and MCQs | 134 | BreadcrumbList, FAQPage, WebPage |
-| 859 | `/cluster-physics` | cluster | Physics: Syllabus, Topics and MCQs (34) | 159 | Physics - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 860 | `/cluster-chemistry` | cluster | Chemistry: Syllabus, Topics and MCQs (36) | 148 | Chemistry - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
-| 861 | `/cluster-environment` | cluster | Environment: Syllabus, Topics and MCQs (38) | 150 | Environment - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
-| 862 | `/cluster-computer` | cluster | Computer: Syllabus, Topics and MCQs (35) | 160 | Computer - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
-| 863 | `/cluster-reasoning` | cluster | Reasoning: Syllabus, Topics and MCQs (36) | 148 | Reasoning - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
-| 864 | `/cluster-english` | cluster | English: Syllabus, Topics and MCQs (34) | 159 | English - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 865 | `/cluster-punjabi` | cluster | Punjabi: Syllabus, Topics and MCQs (34) | 159 | Punjabi - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
-| 866 | `/cluster-current-affairs` | cluster | Current Affairs: Syllabus, Topics and MCQs (42) | 140 | Current Affairs - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
-| 867 | `/cluster-punjab-current-affairs` | cluster | Punjab Current Affairs: Syllabus, Topics and MCQs (49) | 147 | Punjab Current Affairs - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 868 | `/cluster-sports` | cluster | Sports: Syllabus, Topics and MCQs (33) | 158 | Sports - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
-| 869 | `/cluster-awards` | cluster | Awards and Honours: Syllabus, Topics and MCQs (45) | 143 | Awards and Honours - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
-| 870 | `/cluster-books-authors` | cluster | Books and Authors: Syllabus, Topics and MCQs (44) | 142 | Books and Authors - Study Guide and MCQs | 134 | BreadcrumbList, FAQPage, WebPage |
-| 871 | `/cluster-important-days` | cluster | Important Days and Dates: Syllabus, Topics and MCQs (51) | 149 | Important Days and Dates - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 872 | `/cluster-constitution` | cluster | Indian Constitution: Syllabus, Topics and MCQs (46) | 144 | Indian Constitution - Study Guide and MCQs | 136 | BreadcrumbList, FAQPage, WebPage |
-| 873 | `/cluster-fundamental-rights` | cluster | Fundamental Rights: Syllabus, Topics and MCQs (45) | 143 | Fundamental Rights - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
-| 874 | `/cluster-directive-principles` | cluster | Directive Principles of State Policy (DPSP): Topics and MCQs (60) | 156 | Directive Principles of State Policy (DPSP) - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
-| 875 | `/cluster-fundamental-duties` | cluster | Fundamental Duties: Syllabus, Topics and MCQs (45) | 143 | Fundamental Duties - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
-| 876 | `/cluster-parliament` | cluster | Parliament: Syllabus, Topics and MCQs (37) | 149 | Parliament - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
-| 877 | `/cluster-president` | cluster | President of India: Syllabus, Topics and MCQs (45) | 143 | President of India - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
-| 878 | `/cluster-prime-minister` | cluster | Prime Minister and Council of Ministers: Topics and MCQs (56) | 159 | Prime Minister and Council of Ministers - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
-| 879 | `/cluster-judiciary` | cluster | Judiciary: Syllabus, Topics and MCQs (36) | 148 | Judiciary - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
-| 880 | `/cluster-emergency-provisions` | cluster | Emergency Provisions: Syllabus, Topics and MCQs (47) | 145 | Emergency Provisions - Study Guide and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
-| 881 | `/cluster-panchayati-raj` | cluster | Panchayati Raj: Syllabus, Topics and MCQs (41) | 153 | Panchayati Raj - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
-| 882 | `/cluster-local-government` | cluster | Local Government: Syllabus, Topics and MCQs (43) | 141 | Local Government - Study Guide and MCQs | 119 | BreadcrumbList, FAQPage, WebPage |
-| 883 | `/cluster-static-gk` | cluster | Static GK: Syllabus, Topics and MCQs (36) | 148 | Static GK - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 812 | `/chapter-gk-modern-history-arrival-of-europeans` | chapter | Arrival of Europeans Notes and MCQs | Modern History (52) | 151 | Arrival of Europeans: Notes and MCQs | 54 | BreadcrumbList, FAQPage, WebPage |
+| 813 | `/pa/chapter-gk-modern-history-arrival-of-europeans` | chapter-pa | ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ ਨੋਟਸ ਅਤੇ MCQ (40) | 151 | ਭਾਰਤ ਵਿੱਚ ਯੂਰਪੀਅਨਾਂ ਦਾ ਆਗਮਨ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 814 | `/chapter-gk-modern-history-expansion-of-english-east-india-company` | chapter | Expansion of English East India Company Notes and MCQs (54) | 156 | Expansion of English East India Company: Notes and MCQs | 57 | BreadcrumbList, FAQPage, WebPage |
+| 815 | `/pa/chapter-gk-modern-history-expansion-of-english-east-india-company` | chapter-pa | ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ ਨੋਟਸ ਅਤੇ MCQ (47) | 158 | ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਵਿਸਥਾਰ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 816 | `/chapter-gk-modern-history-extension-of-british-paramountcy` | chapter | Extension of British Paramountcy Notes and MCQs (47) | 149 | Extension of British Paramountcy: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 817 | `/pa/chapter-gk-modern-history-extension-of-british-paramountcy` | chapter-pa | ਬ੍ਰਿਟਿਸ਼ ਸਰਵਉੱਚਤਾ ਦਾ ਪ੍ਰਸ਼ਾਸਕੀ ਨੀਤੀ ਰਾਹੀਂ ਵਿਸਥਾਰ ਨੋਟਸ ਅਤੇ (57) | 157 | ਬ੍ਰਿਟਿਸ਼ ਸਰਵਉੱਚਤਾ ਦਾ ਪ੍ਰਸ਼ਾਸਕੀ ਨੀਤੀ ਰਾਹੀਂ ਵਿਸਥਾਰ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 818 | `/chapter-gk-modern-history-1857-revolt` | chapter | 1857 Revolt Notes and MCQs | Modern History (43) | 159 | 1857 Revolt: Notes and MCQs | 53 | BreadcrumbList, FAQPage, WebPage |
+| 819 | `/pa/chapter-gk-modern-history-1857-revolt` | chapter-pa | 1857 ਦੀ ਬਗ਼ਾਵਤ ਨੋਟਸ ਅਤੇ MCQ | 1857 Revolt Notes in Punjabi (57) | 151 | 1857 ਦੀ ਬਗ਼ਾਵਤ: ਨੋਟਸ ਅਤੇ MCQ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 820 | `/chapter-gk-modern-history-government-administration-after-1857` | chapter | Government Administration After 1857 Notes and MCQs (51) | 153 | Government Administration After 1857: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 821 | `/pa/chapter-gk-modern-history-government-administration-after-1857` | chapter-pa | 1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਪ੍ਰਸ਼ਾਸਨ ਨੋਟਸ ਅਤੇ MCQ (42) | 153 | 1857 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਪ੍ਰਸ਼ਾਸਨ: ਨੋਟਸ ਅਤੇ MCQ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 822 | `/chapter-gk-polity-making-of-the-indian-constitution` | chapter | Making of the Indian Constitution Notes and MCQs (48) | 149 | Making of the Indian Constitution: Notes and MCQs | 56 | BreadcrumbList, FAQPage, WebPage |
+| 823 | `/pa/chapter-gk-polity-making-of-the-indian-constitution` | chapter-pa | ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ ਨੋਟਸ ਅਤੇ MCQ (36) | 151 | ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਨਿਰਮਾਣ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 824 | `/chapter-gk-polity-preamble-and-parts-of-the-constitution` | chapter | Preamble and Parts of the Constitution Notes and MCQs (53) | 154 | Preamble and Parts of the Constitution: Notes and MCQs | 57 | BreadcrumbList, FAQPage, WebPage |
+| 825 | `/pa/chapter-gk-polity-preamble-and-parts-of-the-constitution` | chapter-pa | ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ ਨੋਟਸ ਅਤੇ MCQ (41) | 156 | ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਅਤੇ ਭਾਗ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 826 | `/chapter-gk-polity-union-and-its-territory` | chapter | Union and its Territory Notes and MCQs | Indian Polity (54) | 153 | Union and its Territory: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 827 | `/pa/chapter-gk-polity-union-and-its-territory` | chapter-pa | ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ ਨੋਟਸ ਅਤੇ MCQ (34) | 149 | ਸੰਘ ਅਤੇ ਇਸ ਦਾ ਰਾਜਖੇਤਰ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 828 | `/chapter-gk-polity-fundamental-rights-and-writs` | chapter | Fundamental Rights and Writs Notes and MCQs | Indian Polity (59) | 144 | Fundamental Rights and Writs: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 829 | `/pa/chapter-gk-polity-fundamental-rights-and-writs` | chapter-pa | ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ ਨੋਟਸ ਅਤੇ MCQ (36) | 151 | ਮੌਲਿਕ ਅਧਿਕਾਰ ਅਤੇ ਰਿੱਟਾਂ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 830 | `/chapter-gk-polity-dpsp-and-fundamental-duties` | chapter | DPSP and Fundamental Duties Notes and MCQs | Indian Polity (58) | 143 | DPSP and Fundamental Duties: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 831 | `/pa/chapter-gk-polity-dpsp-and-fundamental-duties` | chapter-pa | ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ ਨੋਟਸ ਅਤੇ MCQ (59) | 159 | ਰਾਜ ਦੀ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਮੌਲਿਕ ਕਰਤੱਵ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 832 | `/chapter-gk-polity-system-of-government-in-india` | chapter | System of Government in India Notes and MCQs | Indian Polity (60) | 145 | System of Government in India: Notes and MCQs | 56 | BreadcrumbList, FAQPage, WebPage |
+| 833 | `/pa/chapter-gk-polity-system-of-government-in-india` | chapter-pa | ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ ਨੋਟਸ ਅਤੇ MCQ (39) | 154 | ਭਾਰਤ ਵਿੱਚ ਸਰਕਾਰ ਦੀ ਪ੍ਰਣਾਲੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 834 | `/chapter-gk-economy-basic-concepts-of-economy` | chapter | Basic Concepts of Economy Notes and MCQs | Indian Economy (57) | 142 | Basic Concepts of Economy: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 835 | `/pa/chapter-gk-economy-basic-concepts-of-economy` | chapter-pa | ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ ਨੋਟਸ ਅਤੇ MCQ (38) | 157 | ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁੱਢਲੇ ਸੰਕਲਪ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 836 | `/chapter-gk-economy-economic-planning-five-year-plans` | chapter | Economic Planning & Five Year Plans Notes and MCQs (50) | 152 | Economic Planning & Five Year Plans: Notes and MCQs | 57 | BreadcrumbList, FAQPage, WebPage |
+| 837 | `/pa/chapter-gk-economy-economic-planning-five-year-plans` | chapter-pa | ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ ਨੋਟਸ ਅਤੇ MCQ (50) | 155 | ਆਰਥਿਕ ਯੋਜਨਾਬੰਦੀ ਅਤੇ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 838 | `/chapter-gk-economy-national-income` | chapter | National Income Notes and MCQs | Indian Economy (47) | 159 | National Income: Notes and MCQs | 53 | BreadcrumbList, FAQPage, WebPage |
+| 839 | `/pa/chapter-gk-economy-national-income` | chapter-pa | ਰਾਸ਼ਟਰੀ ਆਮਦਨ ਨੋਟਸ ਅਤੇ MCQ | National Income Notes in Punjabi (60) | 144 | ਰਾਸ਼ਟਰੀ ਆਮਦਨ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 840 | `/chapter-gk-economy-money-money-supply` | chapter | Money & Money Supply Notes and MCQs | Indian Economy (52) | 151 | Money & Money Supply: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 841 | `/pa/chapter-gk-economy-money-money-supply` | chapter-pa | ਮੁਦਰਾ ਅਤੇ ਮੁਦਰਾ ਦੀ ਪੂਰਤੀ (Money & Money Supply) ਨੋਟਸ ਅਤੇ MCQ (60) | 150 | ਮੁਦਰਾ ਅਤੇ ਮੁਦਰਾ ਦੀ ਪੂਰਤੀ (Money & Money Supply): ਨੋਟਸ ਅਤੇ MCQ | 10 | BreadcrumbList, FAQPage, WebPage |
+| 842 | `/chapter-gk-economy-banking-system-in-india` | chapter | Banking System in India Notes and MCQs | Indian Economy (55) | 140 | Banking System in India: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 843 | `/pa/chapter-gk-economy-banking-system-in-india` | chapter-pa | ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ ਨੋਟਸ ਅਤੇ MCQ (38) | 157 | ਭਾਰਤ ਵਿੱਚ ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 844 | `/chapter-gk-economy-reserve-bank-of-india` | chapter | Reserve Bank of India Notes and MCQs | Indian Economy (53) | 152 | Reserve Bank of India: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 845 | `/pa/chapter-gk-economy-reserve-bank-of-india` | chapter-pa | ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India) ਨੋਟਸ ਅਤੇ MCQ (54) | 159 | ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ (Reserve Bank of India): ਨੋਟਸ ਅਤੇ MCQ | 10 | BreadcrumbList, FAQPage, WebPage |
+| 846 | `/chapter-gk-history-of-punjab-guru-nanak-dev-ji-and-guru-angad-dev-ji` | chapter | Guru Nanak Dev Ji and Guru Angad Dev Ji Notes and MCQs (54) | 159 | Guru Nanak Dev Ji and Guru Angad Dev Ji: Notes and MCQs | 61 | BreadcrumbList, FAQPage, WebPage |
+| 847 | `/pa/chapter-gk-history-of-punjab-guru-nanak-dev-ji-and-guru-angad-dev-ji` | chapter-pa | ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੋਟਸ ਅਤੇ MCQ (50) | 155 | ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 848 | `/chapter-gk-history-of-punjab-guru-amar-das-ji-ram-das-ji-arjan-dev-ji` | chapter | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji Notes and MCQs (58) | 153 | Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji: Notes and MCQs | 63 | BreadcrumbList, FAQPage, WebPage |
+| 849 | `/pa/chapter-gk-history-of-punjab-guru-amar-das-ji-ram-das-ji-arjan-dev-ji` | chapter-pa | ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ, ਰਾਮਦਾਸ ਜੀ ਅਤੇ ਅਰਜਨ ਦੇਵ ਜੀ ਨੋਟਸ ਅਤੇ MCQ (54) | 159 | ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ, ਰਾਮਦਾਸ ਜੀ ਅਤੇ ਅਰਜਨ ਦੇਵ ਜੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 850 | `/chapter-gk-history-of-punjab-guru-hargobind-ji-har-rai-ji-har-krishan-ji` | chapter | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji Notes and (56) | 142 | Guru Hargobind Ji, Har Rai Ji & Har Krishan Ji: Notes and MCQs | 62 | BreadcrumbList, FAQPage, WebPage |
+| 851 | `/pa/chapter-gk-history-of-punjab-guru-hargobind-ji-har-rai-ji-har-krishan-ji` | chapter-pa | ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਜੀ, ਹਰਿਰਾਇ ਜੀ ਅਤੇ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੋਟਸ ਅਤੇ MCQ (58) | 148 | ਗੁਰੂ ਹਰਗੋਬਿੰਦ ਜੀ, ਹਰਿਰਾਇ ਜੀ ਅਤੇ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 852 | `/chapter-gk-history-of-punjab-guru-teg-bahadur-ji-and-guru-gobind-singh-ji` | chapter | Guru Teg Bahadur Ji and Guru Gobind Singh Ji Notes and MCQs (59) | 140 | Guru Teg Bahadur Ji and Guru Gobind Singh Ji: Notes and MCQs | 61 | BreadcrumbList, FAQPage, WebPage |
+| 853 | `/pa/chapter-gk-history-of-punjab-guru-teg-bahadur-ji-and-guru-gobind-singh-ji` | chapter-pa | ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਅਤੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੋਟਸ ਅਤੇ MCQ (54) | 159 | ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਅਤੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 854 | `/chapter-gk-history-of-punjab-guru-granth-sahib-ji-and-the-five-takhts` | chapter | Guru Granth Sahib Ji and the Five Takhts Notes and MCQs (55) | 160 | Guru Granth Sahib Ji and the Five Takhts: Notes and MCQs | 60 | BreadcrumbList, FAQPage, WebPage |
+| 855 | `/pa/chapter-gk-history-of-punjab-guru-granth-sahib-ji-and-the-five-takhts` | chapter-pa | ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਅਤੇ ਪੰਜ ਤਖ਼ਤ ਨੋਟਸ ਅਤੇ MCQ (50) | 155 | ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਅਤੇ ਪੰਜ ਤਖ਼ਤ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 856 | `/chapter-gk-history-of-punjab-baba-banda-singh-bahadur-and-the-dal-khalsa` | chapter | Baba Banda Singh Bahadur and the Dal Khalsa Notes and MCQs (58) | 153 | Baba Banda Singh Bahadur and the Dal Khalsa: Notes and MCQs | 60 | BreadcrumbList, FAQPage, WebPage |
+| 857 | `/pa/chapter-gk-history-of-punjab-baba-banda-singh-bahadur-and-the-dal-khalsa` | chapter-pa | ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਅਤੇ ਦਲ ਖ਼ਾਲਸਾ ਨੋਟਸ ਅਤੇ MCQ (47) | 152 | ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਅਤੇ ਦਲ ਖ਼ਾਲਸਾ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 858 | `/chapter-gk-history-of-punjab-maharaja-ranjit-singh` | chapter | Maharaja Ranjit Singh Notes and MCQs | History of Punjab (56) | 141 | Maharaja Ranjit Singh: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 859 | `/pa/chapter-gk-history-of-punjab-maharaja-ranjit-singh` | chapter-pa | ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੋਟਸ ਅਤੇ MCQ (31) | 150 | ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 860 | `/chapter-gk-culture-of-punjab-punjabi-language-script-and-calendar` | chapter | Punjabi Language, Script and Calendar Notes and MCQs (52) | 157 | Punjabi Language, Script and Calendar: Notes and MCQs | 57 | BreadcrumbList, FAQPage, WebPage |
+| 861 | `/pa/chapter-gk-culture-of-punjab-punjabi-language-script-and-calendar` | chapter-pa | ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ ਨੋਟਸ ਅਤੇ MCQ (42) | 149 | ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 862 | `/chapter-gk-culture-of-punjab-literature-of-punjab` | chapter | Literature of Punjab Notes and MCQs | Culture of Punjab (55) | 140 | Literature of Punjab: Notes and MCQs | 55 | BreadcrumbList, FAQPage, WebPage |
+| 863 | `/pa/chapter-gk-culture-of-punjab-literature-of-punjab` | chapter-pa | ਪੰਜਾਬੀ ਸਾਹਿਤ ਨੋਟਸ ਅਤੇ MCQ (25) | 146 | ਪੰਜਾਬੀ ਸਾਹਿਤ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 864 | `/chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab` | chapter | Literary Awards and Gharanas of Punjab Notes and MCQs (53) | 158 | Literary Awards and Gharanas of Punjab: Notes and MCQs | 58 | BreadcrumbList, FAQPage, WebPage |
+| 865 | `/pa/chapter-gk-culture-of-punjab-literary-awards-and-gharanas-of-punjab` | chapter-pa | ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ ਨੋਟਸ ਅਤੇ MCQ (46) | 153 | ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 866 | `/chapter-gk-geography-of-punjab-regions-administration-and-location-of-punjab` | chapter | Regions Administration and Location of Punjab Notes and MCQs (60) | 143 | Regions Administration and Location of Punjab: Notes and MCQs | 58 | BreadcrumbList, FAQPage, WebPage |
+| 867 | `/pa/chapter-gk-geography-of-punjab-regions-administration-and-location-of-punjab` | chapter-pa | ਪੰਜਾਬ ਦੇ ਖੇਤਰ ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸਥਿਤੀ ਨੋਟਸ ਅਤੇ MCQ (45) | 149 | ਪੰਜਾਬ ਦੇ ਖੇਤਰ ਪ੍ਰਸ਼ਾਸਨ ਅਤੇ ਸਥਿਤੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 868 | `/chapter-gk-geography-of-punjab-physical-features-and-rivers-of-punjab` | chapter | Physical Features and Rivers of Punjab Notes and MCQs (53) | 160 | Physical Features and Rivers of Punjab: Notes and MCQs | 58 | BreadcrumbList, FAQPage, WebPage |
+| 869 | `/pa/chapter-gk-geography-of-punjab-physical-features-and-rivers-of-punjab` | chapter-pa | ਪੰਜਾਬ ਦੇ ਭੌਤਿਕ ਲੱਛਣ ਅਤੇ ਦਰਿਆ ਨੋਟਸ ਅਤੇ MCQ (41) | 159 | ਪੰਜਾਬ ਦੇ ਭੌਤਿਕ ਲੱਛਣ ਅਤੇ ਦਰਿਆ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 870 | `/chapter-gk-economy-of-punjab-financial-position-and-agriculture-of-punjab` | chapter | Financial Position and Agriculture of Punjab Notes and MCQs (59) | 140 | Financial Position and Agriculture of Punjab: Notes and MCQs | 58 | BreadcrumbList, FAQPage, WebPage |
+| 871 | `/pa/chapter-gk-economy-of-punjab-financial-position-and-agriculture-of-punjab` | chapter-pa | ਪੰਜਾਬ ਦੀ ਵਿੱਤੀ ਸਥਿਤੀ ਅਤੇ ਖੇਤੀਬਾੜੀ ਨੋਟਸ ਅਤੇ MCQ (46) | 154 | ਪੰਜਾਬ ਦੀ ਵਿੱਤੀ ਸਥਿਤੀ ਅਤੇ ਖੇਤੀਬਾੜੀ: ਨੋਟਸ ਅਤੇ MCQ | 6 | BreadcrumbList, FAQPage, WebPage |
+| 872 | `/pa/subject-quant` | subject-pa | ਗਣਿਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Quantitative Aptitude MCQ in Punjabi (59) | 140 | ਗਣਿਤ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 873 | `/pa/subject-reasoning` | subject-pa | ਰੀਜ਼ਨਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Reasoning MCQ in Punjabi (51) | 144 | ਰੀਜ਼ਨਿੰਗ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 874 | `/pa/subject-punjabi` | subject-pa | ਪੰਜਾਬੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Punjabi MCQ in Punjabi (47) | 142 | ਪੰਜਾਬੀ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 875 | `/pa/subject-computer` | subject-pa | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | Computer MCQ in Punjabi (49) | 143 | ਕੰਪਿਊਟਰ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 876 | `/pa/subject-current-affairs` | subject-pa | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ (28) | 148 | ਕਰੰਟ ਅਫੇਅਰਜ਼ MCQ ਪੰਜਾਬੀ ਵਿੱਚ | 7 | BreadcrumbList, FAQPage, WebPage |
+| 877 | `/pa/expected-mcqs` | hub-pa | ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ | Expected MCQs in Punjabi (51) | 148 | ਸੰਭਾਵਿਤ MCQs ਪੰਜਾਬੀ ਵਿੱਚ | - | BreadcrumbList, FAQPage, WebPage |
+| 878 | `/exam-punjab-police-constable` | exam | Punjab Police Constable: Preparation, Subjects and MCQs (55) | 147 | Punjab Police Constable - Preparation and MCQs | 138 | BreadcrumbList, FAQPage, WebPage |
+| 879 | `/exam-punjab-police-asi` | exam | Punjab Police ASI: Preparation, Subjects and MCQs (49) | 141 | Punjab Police ASI - Preparation and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 880 | `/exam-punjab-police-sub-inspector` | exam | Punjab Police Sub-Inspector (SI): Preparation and MCQs (54) | 156 | Punjab Police Sub-Inspector (SI) - Preparation and MCQs | 139 | BreadcrumbList, FAQPage, WebPage |
+| 881 | `/exam-punjab-police-intelligence-assistant` | exam | Punjab Police Intelligence Assistant: Preparation and MCQs (58) | 160 | Punjab Police Intelligence Assistant - Preparation and MCQs | 124 | BreadcrumbList, FAQPage, WebPage |
+| 882 | `/exam-punjab-police-jail-warder` | exam | Punjab Police Jail Warder: Preparation, Subjects and MCQs (57) | 149 | Punjab Police Jail Warder - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 883 | `/exam-punjab-police` | exam | Punjab Police: Preparation, Subjects and MCQs (45) | 151 | Punjab Police - Preparation and MCQs | 142 | BreadcrumbList, FAQPage, WebPage |
+| 884 | `/exam-punjab-police-driver` | exam | Punjab Police Driver: Preparation, Subjects and MCQs (52) | 144 | Punjab Police Driver - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 885 | `/exam-punjab-police-wireless-operator` | exam | Punjab Police Wireless Operator: Preparation and MCQs (53) | 155 | Punjab Police Wireless Operator - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 886 | `/exam-punjab-police-it-cadre` | exam | Punjab Police IT Cadre: Preparation, Subjects and MCQs (54) | 146 | Punjab Police IT Cadre - Preparation and MCQs | 125 | BreadcrumbList, FAQPage, WebPage |
+| 887 | `/exam-patwari` | exam | Patwari: Preparation, Subjects and MCQs (39) | 158 | Patwari - Preparation and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
+| 888 | `/exam-excise-inspector` | exam | Excise Inspector: Preparation, Subjects and MCQs (48) | 140 | Excise Inspector - Preparation and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 889 | `/exam-forest-guard` | exam | Forest Guard: Preparation, Subjects and MCQs (44) | 150 | Forest Guard - Preparation and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 890 | `/exam-naib-tehsildar` | exam | Naib Tehsildar: Preparation, Subjects and MCQs (46) | 152 | Naib Tehsildar - Preparation and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 891 | `/exam-senior-assistant` | exam | Senior Assistant: Preparation, Subjects and MCQs (48) | 140 | Senior Assistant - Preparation and MCQs | 122 | BreadcrumbList, FAQPage, WebPage |
+| 892 | `/exam-clerk` | exam | Clerk: Preparation, Subjects and MCQs (37) | 160 | Clerk - Preparation and MCQs | 122 | BreadcrumbList, FAQPage, WebPage |
+| 893 | `/exam-revenue-officer` | exam | Revenue Officer: Preparation, Subjects and MCQs (47) | 153 | Revenue Officer - Preparation and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 894 | `/exam-food-supply-inspector` | exam | Food Supply Inspector: Preparation, Subjects and MCQs (53) | 145 | Food Supply Inspector - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
+| 895 | `/exam-lab-attendant` | exam | Lab Attendant: Preparation, Subjects and MCQs (45) | 151 | Lab Attendant - Preparation and MCQs | 123 | BreadcrumbList, FAQPage, WebPage |
+| 896 | `/exam-ppsc-posts` | exam | PPSC posts: Preparation, Subjects and MCQs (42) | 148 | PPSC posts - Preparation and MCQs | 111 | BreadcrumbList, FAQPage, WebPage |
+| 897 | `/exam-pspcl-jobs` | exam | PSPCL jobs: Preparation, Subjects and MCQs (42) | 148 | PSPCL jobs - Preparation and MCQs | 118 | BreadcrumbList, FAQPage, WebPage |
+| 898 | `/exam-psssb` | exam | PSSSB: Preparation, Subjects and MCQs (37) | 160 | PSSSB - Preparation and MCQs | 125 | BreadcrumbList, FAQPage, WebPage |
+| 899 | `/exam-punjab-police-head-constable` | exam | Punjab Police Head Constable: Preparation, Subjects and MCQs (60) | 152 | Punjab Police Head Constable - Preparation and MCQs | 140 | BreadcrumbList, FAQPage, WebPage |
+| 900 | `/exam-punjab-pcs` | exam | Punjab Civil Services: Preparation, Subjects and MCQs (53) | 145 | Punjab Civil Services - Preparation and MCQs | 137 | BreadcrumbList, FAQPage, WebPage |
+| 901 | `/exam-ssc` | exam | Staff Selection Commission: Preparation, Subjects and MCQs (58) | 150 | Staff Selection Commission - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
+| 902 | `/exam-railways` | exam | Railway Recruitment: Preparation, Subjects and MCQs (51) | 143 | Railway Recruitment - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
+| 903 | `/exam-banking` | exam | Banking Exams: Preparation, Subjects and MCQs (45) | 151 | Banking Exams - Preparation and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 904 | `/exam-upsc` | exam | Union Public Service Commission: Preparation and MCQs (53) | 155 | Union Public Service Commission - Preparation and MCQs | 138 | BreadcrumbList, FAQPage, WebPage |
+| 905 | `/exam-capf` | exam | Central Armed Police Forces: Preparation, Subjects and MCQs (59) | 151 | Central Armed Police Forces - Preparation and MCQs | 127 | BreadcrumbList, FAQPage, WebPage |
+| 906 | `/cluster-indian-polity` | cluster | Indian Polity: Syllabus, Topics and MCQs (40) | 152 | Indian Polity - Study Guide and MCQs | 140 | BreadcrumbList, FAQPage, WebPage |
+| 907 | `/cluster-indian-history` | cluster | Indian History: Syllabus, Topics and MCQs (41) | 153 | Indian History - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 908 | `/cluster-modern-history` | cluster | Modern History: Syllabus, Topics and MCQs (41) | 153 | Modern History - Study Guide and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 909 | `/cluster-ancient-history` | cluster | Ancient History: Syllabus, Topics and MCQs (42) | 140 | Ancient History - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
+| 910 | `/cluster-medieval-history` | cluster | Medieval History: Syllabus, Topics and MCQs (43) | 141 | Medieval History - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
+| 911 | `/cluster-geography` | cluster | Geography: Syllabus, Topics and MCQs (36) | 148 | Geography - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 912 | `/cluster-punjab-geography` | cluster | Punjab Geography: Syllabus, Topics and MCQs (43) | 141 | Punjab Geography - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 913 | `/cluster-punjab-history` | cluster | Punjab History: Syllabus, Topics and MCQs (41) | 153 | Punjab History - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
+| 914 | `/cluster-punjab-culture` | cluster | Punjab Culture: Syllabus, Topics and MCQs (41) | 153 | Punjab Culture - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 915 | `/cluster-punjab-art` | cluster | Punjab Art: Syllabus, Topics and MCQs (37) | 149 | Punjab Art - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 916 | `/cluster-economy` | cluster | Economy: Syllabus, Topics and MCQs (34) | 159 | Economy - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 917 | `/cluster-science` | cluster | Science: Syllabus, Topics and MCQs (34) | 159 | Science - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 918 | `/cluster-biology` | cluster | Biology: Syllabus, Topics and MCQs (34) | 159 | Biology - Study Guide and MCQs | 134 | BreadcrumbList, FAQPage, WebPage |
+| 919 | `/cluster-physics` | cluster | Physics: Syllabus, Topics and MCQs (34) | 159 | Physics - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 920 | `/cluster-chemistry` | cluster | Chemistry: Syllabus, Topics and MCQs (36) | 148 | Chemistry - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
+| 921 | `/cluster-environment` | cluster | Environment: Syllabus, Topics and MCQs (38) | 150 | Environment - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
+| 922 | `/cluster-computer` | cluster | Computer: Syllabus, Topics and MCQs (35) | 160 | Computer - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
+| 923 | `/cluster-reasoning` | cluster | Reasoning: Syllabus, Topics and MCQs (36) | 148 | Reasoning - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
+| 924 | `/cluster-english` | cluster | English: Syllabus, Topics and MCQs (34) | 159 | English - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 925 | `/cluster-punjabi` | cluster | Punjabi: Syllabus, Topics and MCQs (34) | 159 | Punjabi - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
+| 926 | `/cluster-current-affairs` | cluster | Current Affairs: Syllabus, Topics and MCQs (42) | 140 | Current Affairs - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
+| 927 | `/cluster-punjab-current-affairs` | cluster | Punjab Current Affairs: Syllabus, Topics and MCQs (49) | 147 | Punjab Current Affairs - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 928 | `/cluster-sports` | cluster | Sports: Syllabus, Topics and MCQs (33) | 158 | Sports - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
+| 929 | `/cluster-awards` | cluster | Awards and Honours: Syllabus, Topics and MCQs (45) | 143 | Awards and Honours - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
+| 930 | `/cluster-books-authors` | cluster | Books and Authors: Syllabus, Topics and MCQs (44) | 142 | Books and Authors - Study Guide and MCQs | 134 | BreadcrumbList, FAQPage, WebPage |
+| 931 | `/cluster-important-days` | cluster | Important Days and Dates: Syllabus, Topics and MCQs (51) | 149 | Important Days and Dates - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 932 | `/cluster-constitution` | cluster | Indian Constitution: Syllabus, Topics and MCQs (46) | 144 | Indian Constitution - Study Guide and MCQs | 136 | BreadcrumbList, FAQPage, WebPage |
+| 933 | `/cluster-fundamental-rights` | cluster | Fundamental Rights: Syllabus, Topics and MCQs (45) | 143 | Fundamental Rights - Study Guide and MCQs | 135 | BreadcrumbList, FAQPage, WebPage |
+| 934 | `/cluster-directive-principles` | cluster | Directive Principles of State Policy (DPSP): Topics and MCQs (60) | 156 | Directive Principles of State Policy (DPSP) - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
+| 935 | `/cluster-fundamental-duties` | cluster | Fundamental Duties: Syllabus, Topics and MCQs (45) | 143 | Fundamental Duties - Study Guide and MCQs | 131 | BreadcrumbList, FAQPage, WebPage |
+| 936 | `/cluster-parliament` | cluster | Parliament: Syllabus, Topics and MCQs (37) | 149 | Parliament - Study Guide and MCQs | 130 | BreadcrumbList, FAQPage, WebPage |
+| 937 | `/cluster-president` | cluster | President of India: Syllabus, Topics and MCQs (45) | 143 | President of India - Study Guide and MCQs | 129 | BreadcrumbList, FAQPage, WebPage |
+| 938 | `/cluster-prime-minister` | cluster | Prime Minister and Council of Ministers: Topics and MCQs (56) | 159 | Prime Minister and Council of Ministers - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
+| 939 | `/cluster-judiciary` | cluster | Judiciary: Syllabus, Topics and MCQs (36) | 148 | Judiciary - Study Guide and MCQs | 132 | BreadcrumbList, FAQPage, WebPage |
+| 940 | `/cluster-emergency-provisions` | cluster | Emergency Provisions: Syllabus, Topics and MCQs (47) | 145 | Emergency Provisions - Study Guide and MCQs | 128 | BreadcrumbList, FAQPage, WebPage |
+| 941 | `/cluster-panchayati-raj` | cluster | Panchayati Raj: Syllabus, Topics and MCQs (41) | 153 | Panchayati Raj - Study Guide and MCQs | 126 | BreadcrumbList, FAQPage, WebPage |
+| 942 | `/cluster-local-government` | cluster | Local Government: Syllabus, Topics and MCQs (43) | 141 | Local Government - Study Guide and MCQs | 119 | BreadcrumbList, FAQPage, WebPage |
+| 943 | `/cluster-static-gk` | cluster | Static GK: Syllabus, Topics and MCQs (36) | 148 | Static GK - Study Guide and MCQs | 133 | BreadcrumbList, FAQPage, WebPage |
 
 Intro word counts: min 5, max 367. Every subject page clears the 250-word intro target.
 
 ## 2. Metadata generated
 
-- **Unique titles:** 883/883 ✅
-- **Unique meta descriptions:** 883/883 ✅
-- **Unique canonical URLs:** 883/883 ✅
-- **Title length:** 26-60 chars (Google truncates at ~60)
+- **Unique titles:** 943/943 ✅
+- **Unique meta descriptions:** 943/943 ✅
+- **Unique canonical URLs:** 943/943 ✅
+- **Title length:** 25-60 chars (Google truncates at ~60)
 - **Description length:** 140-160 chars (target window 140-160)
 - **Robots:** `index, follow` on every landing page; canonical is the page's own extensionless URL (`https://houseofaspirants.in/<slug>`).
 
@@ -932,10 +992,10 @@ Title templates (entity name + real site data only, no invented facts):
 
 All landing metadata is **static HTML** - it is present before JavaScript runs, so crawlers never have to render the page to see the title, description, canonical or JSON-LD.
 
-## 3. Internal links created (20023)
+## 3. Internal links created (20621)
 
-- Links between generated entities: **20023**
-- Every internal anchor on the 883 generated pages: **32068** (includes links to site guides, `/faq`, `/mock` and the app views)
+- Links between generated entities: **20621**
+- Every internal anchor on the 943 generated pages: **33296** (includes links to site guides, `/faq`, `/mock` and the app views)
 - Counts are re-read from the shipped HTML, not from the generator's log, so this table cannot drift from the pages themselves.
 - Every link is a plain `<a href>` in static HTML (no JS-dependent navigation).
 
@@ -982,8 +1042,14 @@ Additional routes generated automatically:
 | Cluster → Subject | 128 |
 | Exam → Exam | 108 |
 | Subject → Exam | 93 |
+| Chapter → Quiz | 67 |
+| Chapter → Topic | 67 |
+| Chapter-pa → Quiz-pa | 67 |
+| Chapter-pa → Topic-pa | 67 |
 | Subject → Category | 63 |
 | Cluster → Category | 63 |
+| Chapter → Category | 60 |
+| Chapter-pa → Category-pa | 60 |
 | Subject → Subject | 42 |
 | Category → Category-pa | 36 |
 | Category-pa → Hub-pa | 36 |
@@ -991,6 +1057,13 @@ Additional routes generated automatically:
 | Category-pa → Category | 36 |
 | Subject-pa → Category-pa | 36 |
 | Category → Cluster | 32 |
+| Category → Chapter | 30 |
+| Category-pa → Chapter-pa | 30 |
+| Chapter → Subject | 30 |
+| Chapter → Chapter-pa | 30 |
+| Chapter-pa → Hub-pa | 30 |
+| Chapter-pa → Subject-pa | 30 |
+| Chapter-pa → Chapter | 30 |
 | Hub-pa → Quiz-pa | 24 |
 | Subject → Quiz | 21 |
 | Subject-pa → Category | 21 |

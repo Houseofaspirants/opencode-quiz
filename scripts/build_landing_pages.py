@@ -1327,10 +1327,22 @@ def build_category(s, c):
         section_head("About this category", f"All about {name}",
                      f"Where this lane sits inside {s['name']}.")
         + "\n" + intro_html))
+    ch_cards = cat_chapter_cards(s, c, "en", filename)
+    if ch_cards:
+        # First thing below the hero: one icon card per chapter.
+        body.insert(0, section_wrap(
+            section_head("Chapters", f"{name} chapter by chapter",
+                         "Open a chapter for its notes parts and its MCQ parts."
+                         ) + "\n" + ch_cards, pad_top=False))
     body.append(section_wrap(
         section_head("Structure", f"Topics in {name}",
                      "Each topic opens its own landing page, then the test itself.")
-        + "\n" + (chapter_topic_grid(sid, topics) if topics else
+        + "\n" + (card_grid([(t["name"], "", topic_file(sid, t["id"]),
+                               f"{t.get('count', 0)} MCQs"
+                               + ("" if t.get("available") else " - being written"))
+                              for t in topics], 3)
+                   if ch_cards and topics else
+                   chapter_topic_grid(sid, topics) if topics else
                    note_box(f"{name} topic sets are being published",
                             "No topic file lives in this folder yet. Add one and the build "
                             "detects it automatically - nothing else to touch.",
@@ -2054,6 +2066,11 @@ def build_category_pa(s, c):
 
     body = [section_wrap(section_head("ਜਾਣ-ਪਛਾਣ", f"{name} ਬਾਰੇ",
                                       "ਸੈੱਟ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ।") + "\n" + intro_html)]
+    ch_cards = cat_chapter_cards(s, c, "pa", filename)
+    if ch_cards:
+        body.insert(0, section_wrap(section_head(
+            "ਅਧਿਆਇ", f"{name}: ਅਧਿਆਇ ਅਨੁਸਾਰ", "ਅਧਿਆਇ ਖੋਲ੍ਹੋ - ਨੋਟਸ ਦੇ ਭਾਗ ਅਤੇ MCQ ਭਾਗ ਇੱਕ ਥਾਂ।")
+            + "\n" + ch_cards, pad_top=False))
     items = [(n, "", topic_pa_file(sid, t["id"]), f"{t.get('count', 0)} MCQ")
              for n, t in zip(set_names, sets)]
     pa_groups = topic_groups(sets, lang="pa", sid=sid)
@@ -3077,6 +3094,316 @@ def chapter_browser(s, lang="en", src=""):
     grid = ('        <div class="chx-grid" style="--chx:' + esc(color) + '">\n'
             + "\n".join(cards) + "\n        </div>") if cards else ""
     return section_wrap(head + "\n" + grid + ("\n" + soon_html if soon_html else ""), pad_top=False)
+
+
+# ------------------------------------------------- CATEGORY CHAPTERS -----
+# A category folder (GK "Culture of Punjab") holds several chapters. Each
+# chapter gets one icon card on the category page and a page of its own
+# (chapter-<subject>-<category>-<chapter>.html + pa/ twin) that lists the
+# chapter's notes parts and its MCQ parts together.
+# Study folder -> GK category id, where the two names differ.
+STUDY_TO_CATEGORY = {}
+_CAT_ICON_POOL = ["📘", "📗", "📙", "📕", "📒", "📓", "📔", "📚", "🗂️", "🧾", "🔖", "🪶",
+                  "🏵️", "🎯", "🧭", "🗝️", "💡", "🪔", "🏺", "🗺️"]
+_CH_NUM = re.compile(r"(?:^|/)\s*(?:chapter|ਅਧਿਆਇ)?\s*(\d{1,3})(?!\d)", re.I)
+_CAT_CH = {}
+
+
+def _notes_for_category(cid):
+    """Study-material items whose folder is this category: {lang: [items]}."""
+    try:
+        man = read_json(os.path.join(DATA, "content-manifest.json"))
+    except Exception:
+        return []
+    out = []
+    for r in man.get("items", []):
+        if r.get("collection") != "study-material" or not r.get("file"):
+            continue
+        folder = str(r.get("studySubcategory") or "") or str(r.get("studySubject") or "")
+        folder = STUDY_TO_CATEGORY.get(folder, folder)
+        if folder == cid:
+            out.append(r)
+    return out
+
+
+def _ch_toks(text):
+    text = re.sub(r"^.*/", "", str(text).lower())
+    text = re.sub(r"^\s*(chapter|ਅਧਿਆਇ)?\s*\d{1,3}\s*[:.\-–_ ]\s*", "", text)
+    stop = {"ji", "and", "the", "of", "in", "a", "an", "to", "notes", "english", "punjabi"}
+    return {w for w in re.split(r"[^a-z0-9]+", text) if w and w not in stop}
+
+
+def _notes_chapter_title(name):
+    """'Chapter 3: Literary Awards and Gharanas of Punjab Notes' -> 'Literary
+    Awards and Gharanas of Punjab'; same for 'ਅਧਿਆਇ 3: ...'."""
+    n = re.sub(r"^\s*(?:chapter|ਅਧਿਆਇ)\s*\d{1,3}\s*[:.\-–]?\s*", "", str(name), flags=re.I)
+    n = re.sub(r"\s+notes?(?:\s+(?:english|punjabi))?\s*$", "", n, flags=re.I).strip()
+    return clean_chapter_name(n) if n else str(name)
+
+
+def category_chapters(s, c):
+    """Chapters of one category folder: [{id, num, en, pa, icon, topics,
+    notes: {"en": [...], "pa": [...]}}] in syllabus order. MCQ sets are grouped
+    by title; notes join the chapter with the same number (else the closest
+    title)."""
+    key = (s["id"], c["id"])
+    if key in _CAT_CH:
+        return _CAT_CH[key]
+    chs = []
+    for i, g in enumerate(topic_groups(c.get("topics", []), sid=s["id"])):
+        ts = [t for _n, t in g["parts"]]
+        pa_g = topic_groups(ts, lang="pa", sid=s["id"])
+        chs.append({"num": g["num"], "order": i, "en": g["title"],
+                    "pa": pa_g[0]["title"] if pa_g else g["title"],
+                    "pa_named": bool(pa_g and re.search(r"[\u0A00-\u0A7F]", pa_g[0]["title"])),
+                    "toks": _ch_toks(g["title"]), "topics": ts,
+                    "notes": {"en": [], "pa": []}})
+    for r in sorted(_notes_for_category(c["id"]), key=lambda r: str(r.get("path", ""))):
+        lang = "pa" if str(r.get("studyLanguage") or r.get("language")) == "pa" else "en"
+        m = _CH_NUM.search(str(r.get("studyChapter") or "")) or \
+            _CH_NUM.search(str(r.get("studyChapterName") or ""))
+        num = int(m.group(1)) if m else 0
+        toks = _ch_toks(r.get("studyChapter") or r.get("studyChapterName") or "")
+        hit = next((ch for ch in chs if num and ch["num"] == num), None)
+        if hit is None and toks:
+            best = max(chs, key=lambda ch: len(ch["toks"] & toks), default=None)
+            if best and len(best["toks"] & toks) >= 2:
+                hit = best
+        if hit is None:
+            title = _notes_chapter_title(r.get("studyChapterName") or "")
+            hit = {"num": num, "order": 1000 + len(chs), "en": title, "pa": title,
+                   "pa_named": False, "toks": toks, "topics": [],
+                   "notes": {"en": [], "pa": []}}
+            chs.append(hit)
+        if not hit["num"] and num:
+            hit["num"] = num
+        title = _notes_chapter_title(r.get("studyChapterName") or "")
+        if lang == "en" and not hit["topics"] and not hit["notes"]["en"]:
+            hit["en"] = title
+            hit["toks"] = toks or hit["toks"]
+        if lang == "pa" and re.search(r"[਀-੿]", title) and not hit["pa_named"]:
+            hit["pa"] = title
+            hit["pa_named"] = True
+        hit["notes"][lang].append(r)
+    chs.sort(key=lambda ch: (0 if ch["num"] else 1, ch["num"], ch["order"]))
+    # A folder that is itself one chapter (Quant "Average", a CA month) and
+    # carries no notes already is the chapter page - nothing to split.
+    if len(chs) < 2 and not any(ch["notes"]["en"] or ch["notes"]["pa"] for ch in chs):
+        chs = []
+    used, seen = set(), set()
+    for i, ch in enumerate(chs, 1):
+        base = re.sub(r"[^a-z0-9]+", "-", ch["en"].lower()).strip("-")[:60].strip("-") \
+            or f"chapter-{ch['num'] or i:02d}"
+        slug = base
+        while slug in seen:
+            slug = f"{base}-{i}"
+        seen.add(slug)
+        ch["id"] = f"{c['id']}-{slug}"
+        ch["n"] = ch["num"] or i
+        icon = chapter_icon(ch["en"], fallback="")
+        if not icon or icon in used:
+            icon = next((x for x in _CAT_ICON_POOL if x not in used), "📘")
+        used.add(icon)
+        ch["icon"] = icon
+    _CAT_CH[key] = chs
+    return chs
+
+
+def cat_chapter_cards(s, c, lang="en", src=""):
+    """Icon card grid of a category's chapters, each linking its chapter page."""
+    sid = s["id"]
+    pa = lang == "pa"
+    cards = []
+    for ch in category_chapters(s, c):
+        sets = [t for t in ch["topics"] if t.get("available")]
+        n_notes = len(ch["notes"]["pa" if pa else "en"]) or \
+            len(ch["notes"]["en" if pa else "pa"])
+        href = chapter_pa_file(sid, ch["id"]) if pa else chapter_file(sid, ch["id"])
+        title = ch["pa"] if pa else ch["en"]
+        label = f"ਅਧਿਆਇ {ch['n']:02d}" if pa else f"Chapter {ch['n']:02d}"
+        bits = []
+        if n_notes:
+            bits.append(f"{n_notes} ਨੋਟਸ ਭਾਗ" if pa else
+                        f"{n_notes} notes part{'s' if n_notes != 1 else ''}")
+        if sets:
+            bits.append(f"{len(sets)} MCQ ਭਾਗ" if pa else
+                        f"{len(sets)} MCQ part{'s' if len(sets) != 1 else ''}")
+        meta = " · ".join(bits)
+        cards.append(
+            '          <article class="chx-card chx-link">\n'
+            '            <header class="chx-head">\n'
+            f'              <span class="chx-icon" aria-hidden="true">{esc(ch["icon"])}</span>\n'
+            f'              <div class="chx-title"><span class="chx-num">{esc(label)}</span>'
+            f'<h3><a href="{esc(href)}">{esc(title)}</a></h3>'
+            f'<p class="chx-meta">{esc(meta)}</p></div>\n'
+            '              <span class="chx-go" aria-hidden="true">&rarr;</span>\n'
+            '            </header>\n'
+            '          </article>')
+        if src:
+            link_record(src, "category-pa" if pa else "category", href,
+                        "chapter-pa" if pa else "chapter", title)
+    if not cards:
+        return ""
+    color = s.get("color") or "#4f46e5"
+    return ('        <div class="chx-grid" style="--chx:' + esc(color) + '">\n'
+            + "\n".join(cards) + "\n        </div>")
+
+
+def _notes_cards(items, lang_of_page):
+    """Notes parts as cards: (title, meta, href, en_only)."""
+    out = []
+    pa = lang_of_page == "pa"
+    order = ["pa", "en"] if pa else ["en", "pa"]
+    for lang in order:
+        rs = items.get(lang, [])
+        for k, r in enumerate(rs, 1):
+            part = (f"ਭਾਗ {k}" if pa else f"Part {k}") if len(rs) > 1 else ""
+            if lang == "pa":
+                title = "ਨੋਟਸ (ਪੰਜਾਬੀ)" if not part else f"ਨੋਟਸ {part} (ਪੰਜਾਬੀ)"
+                if not pa:
+                    title = f"Notes{(' ' + part) if part else ''} - ਪੰਜਾਬੀ"
+            else:
+                title = f"Notes{(' ' + part) if part else ''} (English)"
+                if pa:
+                    title = f"ਨੋਟਸ{(' ' + part) if part else ''} (English)"
+            mins = r.get("readingMinutes") or 1
+            meta = (f"{mins} ਮਿੰਟ ਪੜ੍ਹਾਈ" if pa else f"{mins} min read")
+            if r.get("sizeLabel"):
+                meta += f" · PDF {r['sizeLabel']}"
+            out.append((title, meta, r["file"], False))
+    return out
+
+
+def build_cat_chapter(s, c, ch, lang):
+    """chapter-<subject>-<category>-<chapter>.html and its pa/ twin: one
+    chapter of a category folder - its notes parts and its MCQ parts."""
+    sid = s["id"]
+    pa = lang == "pa"
+    filename = chapter_pa_file(sid, ch["id"]) if pa else chapter_file(sid, ch["id"])
+    url = u(filename)
+    sets = [t for t in ch["topics"] if t.get("available")]
+    q_total = sum(int(t.get("count") or 0) for t in sets)
+    n_notes = len(ch["notes"]["en"]) + len(ch["notes"]["pa"])
+    notes_items = _notes_cards(ch["notes"], lang)
+    cat_en = c["name"]
+    cat_pa = CATEGORY_PA.get(c["id"], c["name"])
+    if pa:
+        name = ch["pa"]
+        title = fit_title(f"{name} ਨੋਟਸ ਅਤੇ MCQ | {ch['en']} Notes in Punjabi",
+                          f"{name} ਨੋਟਸ ਅਤੇ MCQ")
+        description = pa_desc(f"{name} ({cat_pa}): ਅਧਿਆਇ {ch['n']} ਦੇ {n_notes} ਨੋਟਸ ਭਾਗ ਅਤੇ "
+                              f"{len(sets)} MCQ ਭਾਗ ({q_total} ਸਵਾਲ), ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ।")
+        kw = keywords(f"{name} ਨੋਟਸ", f"{ch['en']} notes in Punjabi", f"{name} MCQ",
+                      f"{cat_pa} ਨੋਟਸ")
+        h1 = f"{name}: ਨੋਟਸ ਅਤੇ MCQ"
+        lead = f"{cat_pa} ਦਾ ਅਧਿਆਇ {ch['n']} - ਪਹਿਲਾਂ ਨੋਟਸ ਪੜ੍ਹੋ, ਫਿਰ MCQ ਭਾਗ ਹੱਲ ਕਰੋ।"
+        answer = (f"ਇਸ ਪੰਨੇ ਉੱਤੇ {name} ਦੇ ਸਾਰੇ ਨੋਟਸ ਭਾਗ ਅਤੇ MCQ ਭਾਗ ਕ੍ਰਮ ਅਨੁਸਾਰ ਹਨ। "
+                  f"ਨੋਟਸ ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।")
+        intro = [f"{name} {cat_pa} ਦਾ ਅਧਿਆਇ {ch['n']} ਹੈ। ਇੱਥੇ ਇਸ ਦੇ {n_notes} ਨੋਟਸ ਭਾਗ"
+                 + (f" ਅਤੇ {len(sets)} MCQ ਭਾਗ ({q_total} ਸਵਾਲ)" if sets else "") + " ਹਨ।",
+                 "ਪਹਿਲਾਂ ਨੋਟਸ ਪੜ੍ਹੋ, ਫਿਰ ਹਰ MCQ ਭਾਗ ਬਿਨਾਂ ਟਾਈਮਰ ਹੱਲ ਕਰੋ ਅਤੇ ਗਲਤ ਸਵਾਲਾਂ ਦੀ "
+                 "ਵਿਆਖਿਆ ਪੜ੍ਹੋ।"]
+        notes_head = section_head("ਨੋਟਸ", f"{name}: ਨੋਟਸ ਦੇ ਭਾਗ",
+                                  "ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।")
+        mcq_head = section_head("MCQ", f"{name}: MCQ ਭਾਗ", "ਭਾਗ ਖੋਲ੍ਹੋ ਅਤੇ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ।")
+        mcq_items = pa_set_items(s, sets)
+        bank = [((pa_set_name(sid, t) if topic_pa_variant(t) else t["name"]) + " - ਸਵਾਲ ਬੈਂਕ",
+                 "", topic_pa_file(sid, t["id"]) if topic_pa_variant(t)
+                 else topic_file(sid, t["id"]), not topic_pa_variant(t)) for t in sets]
+        bank_head = section_head("ਸਵਾਲ ਬੈਂਕ", "ਉੱਤਰਾਂ ਸਮੇਤ ਸਾਰੇ ਸਵਾਲ",
+                                 "ਹਰ ਭਾਗ ਦੇ ਸਾਰੇ ਸਵਾਲ, ਸਹੀ ਉੱਤਰ ਅਤੇ ਵਿਆਖਿਆ।")
+        back = section_wrap(cta_card(
+            "ਅਧਿਆਇ", f"{cat_pa} ਦੇ ਹੋਰ ਅਧਿਆਇ", "ਸਾਰੇ ਅਧਿਆਇ ਇੱਕ ਥਾਂ ਵੇਖੋ।",
+            [(cat_pa, category_pa_file(sid, c["id"]) if category_pa_topics(c)
+              else category_file(sid, c["id"])),
+             ("English version", chapter_file(sid, ch["id"]))]), pad_top=False)
+        faqs = [(f"{name} ਦੇ ਨੋਟਸ ਕਿੱਥੇ ਹਨ?",
+                 f"ਇਸੇ ਪੰਨੇ ਉੱਤੇ - {n_notes} ਨੋਟਸ ਭਾਗ, ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ।"),
+                (f"{name} ਵਿੱਚ ਕਿੰਨੇ MCQ ਹਨ?",
+                 f"{len(sets)} ਭਾਗਾਂ ਵਿੱਚ ਕੁੱਲ {q_total} ਸਵਾਲ ਹਨ।" if sets else
+                 "ਇਸ ਅਧਿਆਇ ਦੇ MCQ ਭਾਗ ਜਲਦੀ ਆ ਰਹੇ ਹਨ।")]
+        crumbs = pa_trail(s, c) + [(name, None, None)]
+        kind, eyebrow = "chapter-pa", f"ਅਧਿਆਇ {ch['n']:02d}"
+        faq_t = ("ਸਵਾਲ", "ਆਮ ਸਵਾਲ", f"{name} ਬਾਰੇ।")
+    else:
+        name = ch["en"]
+        title = fit_title(f"{name} Notes and MCQs | {cat_en}", f"{name} Notes and MCQs")
+        description = fit_desc(
+            f"{name} notes and MCQs ({cat_en}, chapter {ch['n']}): {n_notes} notes parts and "
+            f"{len(sets)} MCQ parts with {q_total} questions, in English and Punjabi.")
+        kw = keywords(f"{name} notes", f"{name} MCQs", f"{cat_en} notes", f"{s['name']} notes")
+        h1 = f"{name}: Notes and MCQs"
+        lead = (f"Chapter {ch['n']} of {cat_en} - read the notes first, "
+                f"then work through the MCQ parts.")
+        answer = (f"Every notes part and every MCQ part of {name} is on this page, in order. "
+                  f"Read the notes online or download the PDF, then take the parts.")
+        intro = [f"{name} is chapter {ch['n']} of {cat_en} in {s['name']}. It has {n_notes} "
+                 f"notes part{'s' if n_notes != 1 else ''}"
+                 + (f" and {len(sets)} MCQ parts with {q_total} questions" if sets else "")
+                 + ", each in English and Punjabi where the edition exists.",
+                 "Read the notes once, run each MCQ part untimed, read the explanation behind "
+                 "every miss, then move to the next part."]
+        notes_head = section_head("Notes", f"{name}: notes parts",
+                                  "Read online or download the PDF.")
+        mcq_head = section_head("MCQs", f"{name}: MCQ parts", "Open a part and start straight away.")
+        mcq_items = [(t["name"], f"{t.get('count', 0)} MCQs", quiz_file(sid, t["id"]), False)
+                     for t in sets]
+        bank = [(f"{t['name']} - question bank", "", topic_file(sid, t["id"]), False)
+                for t in sets]
+        bank_head = section_head("Question bank", "Every question with its answer",
+                                 "All questions of each part, with the answer and explanation.")
+        back = section_wrap(cta_card(
+            "Chapters", f"More chapters in {cat_en}", "See every chapter of this lane.",
+            [(cat_en, category_file(sid, c["id"])), ("ਪੰਜਾਬੀ ਵਿੱਚ", chapter_pa_file(sid, ch["id"]))]),
+            pad_top=False)
+        faqs = [(f"Where are the {name} notes?",
+                 f"On this page - {n_notes} notes part{'s' if n_notes != 1 else ''} in English "
+                 f"and Punjabi." if n_notes else "The notes for this chapter are being written."),
+                (f"How many MCQs are in {name}?",
+                 f"{q_total} questions across {len(sets)} parts." if sets else
+                 "The MCQ parts of this chapter are being written.")]
+        crumbs = [("Home", "index.html", f"{BASE}/"),
+                  ("Subjects", "subject.html", f"{BASE}/subject"),
+                  (s["name"], subject_file(sid), u(subject_file(sid))),
+                  (cat_en, category_file(sid, c["id"]), u(category_file(sid, c["id"]))),
+                  (name, None, None)]
+        kind, eyebrow = "chapter", f"Chapter {ch['n']:02d}"
+        faq_t = ("Questions", "Common questions", f"About {name}.")
+    intro_attr = ' lang="pa"' if pa else ""
+    intro_html = (f'        <div class="landing-intro" data-landing="intro"{intro_attr}>\n'
+                  f'{join_paras(intro)}\n        </div>')
+    body = []
+    if notes_items:
+        body.append(section_wrap(notes_head + "\n" + edition_cards(notes_items)))
+    if mcq_items:
+        body.append(section_wrap(mcq_head + "\n" + edition_cards(mcq_items),
+                                 pad_top=not notes_items))
+    body.append(section_wrap(intro_html, pad_top=False))
+    if bank:
+        body.append(section_wrap(bank_head + "\n" + edition_cards(bank), pad_top=False))
+    body.append(back)
+    for _n, _m, href, _e in notes_items:
+        link_record(filename, kind, href, "study", _n)
+    for _n, _m, href, _e in mcq_items + bank:
+        link_record(filename, kind, href, "quiz", _n)
+    page_ld = webpage_ld(url, h1, description, f"{url}#breadcrumb",
+                         has_part=[{"@id": f"{url}#faq"}])
+    if pa:
+        page_ld["inLanguage"] = "pa-IN"
+    ld = [ld_script({"@context": "https://schema.org", "@graph": [
+        page_ld, crumb_ld(url, [(l, i) for l, _, i in crumbs]), faq_ld(url, faqs)]})]
+    html = render_page(
+        title=title, description=description, kw=kw, url=url, ld_blocks=ld,
+        crumbs=[(l, h) for l, h, _ in crumbs], eyebrow=eyebrow, h1=h1, lead=lead,
+        answer=answer, body="\n".join(body),
+        faq=faq_section(*faq_t, faqs, lang=lang), lang=lang,
+        alternates=pa_alternates(chapter_file(sid, ch["id"]), chapter_pa_file(sid, ch["id"])),
+        answer_label="ਛੋਟਾ ਜਵਾਬ" if pa else "")
+    write_page(filename, html)
+    register(filename, url, kind, f"{sid}/{ch['id']}", title, description, h1,
+             words(" ".join(intro)), {"WebPage", "BreadcrumbList", "FAQPage"})
+    info(f"{kind:<8} {filename}  notes={n_notes} parts={len(sets)}")
+    return filename
 
 
 # ------------------------------------------------------ PUNJABI SUBJECT ----
@@ -4265,6 +4592,10 @@ def main():
         for ch in flat_chapters(s):
             built.append(build_chapter(s, ch, "en"))
             built.append(build_chapter(s, ch, "pa"))
+        for c in s.get("categories", []):
+            for ch in category_chapters(s, c):
+                built.append(build_cat_chapter(s, c, ch, "en"))
+                built.append(build_cat_chapter(s, c, ch, "pa"))
     built.append(build_hub_pa())
     built.append(build_result_pa())
     for e in exams_cfg:
