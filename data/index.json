@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 63,
-    "topics": 177,
-    "quizzes": 177,
-    "questions": 4182,
+    "topics": 175,
+    "quizzes": 175,
+    "questions": 4152,
     "studentsPracticed": 12500
   },
   "site": {
@@ -1591,66 +1591,6 @@
             "pa": 25
           },
           "landing": "/quiz-gk-02-preamble-and-parts-of-the-constitution-part2"
-        },
-        {
-          "id": "01-punjabi-language-script-calendar-part-1",
-          "name": "Punjabi Language, Script and Calendar - Part 1",
-          "description": "",
-          "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
-          "count": 15,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1795954759692,
-          "category": "culture-of-punjab",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
-            "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.pa.json"
-          },
-          "availableLanguages": [
-            "en",
-            "pa"
-          ],
-          "titles": {
-            "en": "Punjabi Language, Script and Calendar - Part 1",
-            "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 1"
-          },
-          "counts": {
-            "en": 15,
-            "pa": 15
-          },
-          "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-1"
-        },
-        {
-          "id": "01-punjabi-language-script-calendar-part-2",
-          "name": "Punjabi Language, Script and Calendar - Part 2",
-          "description": "",
-          "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
-          "count": 15,
-          "empty": false,
-          "available": true,
-          "timeLimit": 0,
-          "updatedAt": 1795954759692,
-          "category": "culture-of-punjab",
-          "language": "en",
-          "variants": {
-            "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
-            "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.pa.json"
-          },
-          "availableLanguages": [
-            "en",
-            "pa"
-          ],
-          "titles": {
-            "en": "Punjabi Language, Script and Calendar - Part 2",
-            "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 2"
-          },
-          "counts": {
-            "en": 15,
-            "pa": 15
-          },
-          "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-2"
         },
         {
           "id": "regions-administration-and-location-of-punjab-part-1",
@@ -3685,68 +3625,7 @@
           "name": "Culture of Punjab",
           "folder": "culture-of-punjab",
           "icon": "📁",
-          "topics": [
-            {
-              "id": "01-punjabi-language-script-calendar-part-1",
-              "name": "Punjabi Language, Script and Calendar - Part 1",
-              "description": "",
-              "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
-              "count": 15,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1795954759692,
-              "category": "culture-of-punjab",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json",
-                "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.pa.json"
-              },
-              "availableLanguages": [
-                "en",
-                "pa"
-              ],
-              "titles": {
-                "en": "Punjabi Language, Script and Calendar - Part 1",
-                "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 1"
-              },
-              "counts": {
-                "en": 15,
-                "pa": 15
-              },
-              "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-1"
-            },
-            {
-              "id": "01-punjabi-language-script-calendar-part-2",
-              "name": "Punjabi Language, Script and Calendar - Part 2",
-              "description": "",
-              "file": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
-              "count": 15,
-              "empty": false,
-              "available": true,
-              "timeLimit": 0,
-              "updatedAt": 1795954759692,
-              "category": "culture-of-punjab",
-              "language": "en",
-              "variants": {
-                "en": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json",
-                "pa": "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.pa.json"
-              },
-              "availableLanguages": [
-                "en",
-                "pa"
-              ],
-              "titles": {
-                "en": "Punjabi Language, Script and Calendar - Part 2",
-                "pa": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਲਿਪੀ ਅਤੇ ਕੈਲੰਡਰ - Part 2"
-              },
-              "counts": {
-                "en": 15,
-                "pa": 15
-              },
-              "landing": "/quiz-gk-01-punjabi-language-script-calendar-part-2"
-            }
-          ],
+          "topics": [],
           "landing": "/category-gk-culture-of-punjab"
         },
         {
@@ -11294,14 +11173,6 @@
     "questions/english/07 - Parts of Speech Nouns and Pronouns/07-parts-of-speech-nouns-and-pronouns-part-3-en.json": [
       "cea16f5f555c28e3",
       1796059689705
-    ],
-    "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-1.en.json": [
-      "7aeedccb67a660fa",
-      1795954759692
-    ],
-    "questions/gk/culture-of-punjab/01-punjabi-language-script-calendar-part-2.en.json": [
-      "6cafa3ac6675a4cb",
-      1795954759692
     ],
     "questions/gk/economy-of-punjab/01-financial-position-and-agriculture-of-punjab-part-1.en.json": [
       "4a839dded5469642",

@@ -818,21 +818,21 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 58,
-      "newest": "2026-11-30",
-      "totalSize": 114590882,
-      "chapters": 53,
+      "count": 60,
+      "newest": "2026-12-01",
+      "totalSize": 118108304,
+      "chapters": 55,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 58,
-          "chapters": 53,
-          "pages": 290,
-          "totalSize": 114590882,
-          "newest": "2026-11-30",
+          "files": 60,
+          "chapters": 55,
+          "pages": 298,
+          "totalSize": 118108304,
+          "newest": "2026-12-01",
           "categories": 10,
           "regions": 2
         },
@@ -1630,11 +1630,11 @@
             "name": "Punjab GK",
             "description": "The state paper: Punjab's history, culture, literature, geography and economy.",
             "stats": {
-              "files": 24,
-              "chapters": 24,
-              "pages": 114,
-              "totalSize": 42400506,
-              "newest": "2026-11-16",
+              "files": 26,
+              "chapters": 26,
+              "pages": 122,
+              "totalSize": 45917928,
+              "newest": "2026-12-01",
               "categories": 5
             },
             "categories": [
@@ -1837,11 +1837,11 @@
                   "culture-of-punjab"
                 ],
                 "stats": {
-                  "files": 4,
-                  "chapters": 4,
-                  "pages": 18,
-                  "totalSize": 7044883,
-                  "newest": "2026-11-08"
+                  "files": 6,
+                  "chapters": 6,
+                  "pages": 26,
+                  "totalSize": 10562305,
+                  "newest": "2026-12-01"
                 },
                 "languages": [
                   {
@@ -1849,7 +1849,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 2,
+                    "count": 3,
                     "chapters": [
                       {
                         "id": "01-panjabi-bhasha-lipi-ate-kailandr",
@@ -1872,6 +1872,17 @@
                           }
                         ],
                         "pages": 5
+                      },
+                      {
+                        "id": "03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+                        "name": "ਅਧਿਆਇ 3: Literary Awards and Gharanas of Punjab",
+                        "parts": [
+                          {
+                            "file": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+                            "n": 3
+                          }
+                        ],
+                        "pages": 4
                       }
                     ]
                   },
@@ -1880,7 +1891,7 @@
                     "name": "English",
                     "native": "English",
                     "flag": "🇬🇧",
-                    "count": 2,
+                    "count": 3,
                     "chapters": [
                       {
                         "id": "01-punjabi-language-script-and-calendar",
@@ -1903,6 +1914,17 @@
                           }
                         ],
                         "pages": 5
+                      },
+                      {
+                        "id": "03-literary-awards-and-gharanas-of-punjab-notes-english",
+                        "name": "Chapter 3: Literary Awards and Gharanas of Punjab Notes",
+                        "parts": [
+                          {
+                            "file": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+                            "n": 3
+                          }
+                        ],
+                        "pages": 4
                       }
                     ]
                   }
@@ -2090,8 +2112,8 @@
         ]
       },
       "counts": {
-        "en": 29,
-        "pa": 29
+        "en": 30,
+        "pa": 30
       },
       "pages": {
         "en": "study-gk.html",
@@ -2882,16 +2904,16 @@
       "color": "#ec4899",
       "description": "Festivals, folk forms, gurdwaras, cuisine and the living customs of the state.",
       "order": 15,
-      "count": 4,
-      "newest": "2026-11-08",
-      "totalSize": 7044883,
+      "count": 6,
+      "newest": "2026-12-01",
+      "totalSize": 10562305,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 2,
+          "count": 3,
           "chapters": [
             {
               "id": "01-panjabi-bhasha-lipi-ate-kailandr",
@@ -2914,6 +2936,17 @@
                 }
               ],
               "pages": 5
+            },
+            {
+              "id": "03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+              "name": "ਅਧਿਆਇ 3: Literary Awards and Gharanas of Punjab",
+              "parts": [
+                {
+                  "file": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+                  "n": 3
+                }
+              ],
+              "pages": 4
             }
           ]
         },
@@ -2922,7 +2955,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 2,
+          "count": 3,
           "chapters": [
             {
               "id": "01-punjabi-language-script-and-calendar",
@@ -2945,15 +2978,26 @@
                 }
               ],
               "pages": 5
+            },
+            {
+              "id": "03-literary-awards-and-gharanas-of-punjab-notes-english",
+              "name": "Chapter 3: Literary Awards and Gharanas of Punjab Notes",
+              "parts": [
+                {
+                  "file": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+                  "n": 3
+                }
+              ],
+              "pages": 4
             }
           ]
         }
       ],
-      "chapters": 4,
+      "chapters": 6,
       "hidden": true,
       "counts": {
-        "en": 2,
-        "pa": 2
+        "en": 3,
+        "pa": 3
       },
       "pages": {
         "en": "study-culture-of-punjab.html",
@@ -3152,6 +3196,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 112,
+  "total": 114,
   "generatedBy": "scripts/study_material.py"
 }

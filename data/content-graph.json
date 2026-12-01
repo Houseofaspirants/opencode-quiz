@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1893,
-  "edges": 13694,
+  "nodes": 1896,
+  "edges": 13734,
   "silos": 35,
-  "clusters": 251,
+  "clusters": 249,
   "pillars": 34
  },
  "nodes": [
@@ -12191,6 +12191,54 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-03-literary-awards-and-gharanas-of-punjab-notes-english",
+   "url": "/material-03-literary-awards-and-gharanas-of-punjab-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "url": "/material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Literary Awards and Gharanas of Punjab - Part 3 (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+   "url": "/material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "url": "/material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Literary Awards and Gharanas of Punjab - ਭਾਗ 3",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-1857-revolt-notes-english",
    "url": "/material-1857-revolt-notes-english",
    "type": "document",
@@ -24281,18 +24329,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
-   "url": "/quiz-gk-01-punjabi-language-script-calendar-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-02-preamble-and-parts-of-the-constitution-part1.html",
    "url": "/quiz-gk-02-preamble-and-parts-of-the-constitution-part1.html",
    "type": "quiz",
@@ -26038,6 +26074,18 @@
   {
    "from": "archive-category-culture-of-punjab.html",
    "to": "material-02-panjab-da-sahit.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-culture-of-punjab.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-culture-of-punjab.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -40774,6 +40822,18 @@
   {
    "from": "archives.html",
    "to": "material-02-panjab-da-sahit.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68763,14 +68823,20 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "material-02-literature-of-punjab.html",
+   "to": "material-02-panjab-da-sahit.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
    "weight": 1
   },
   {
@@ -68805,7 +68871,7 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
+   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68853,8 +68919,14 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-01-punjabi-language-script-and-calendar.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
    "weight": 1
   },
   {
@@ -68937,8 +69009,14 @@
   },
   {
    "from": "material-02-literature-of-punjab.html",
-   "to": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-02-literature-of-punjab.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
    "weight": 1
   },
   {
@@ -69021,8 +69099,194 @@
   },
   {
    "from": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "exams/psssb-vdo.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "study-culture-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-01-punjabi-language-script-and-calendar.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "to": "material-02-literature-of-punjab.html",
    "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "exams/psssb-vdo.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "magazine.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "pa/study-culture-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-01-punjabi-language-script-and-calendar.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-02-panjab-da-sahit.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "related-study-material",
    "weight": 1
   },
   {
@@ -76251,13 +76515,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -76335,13 +76599,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-english.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reserve-bank-of-india-notes-punjabi.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -101241,7 +101505,13 @@
   },
   {
    "from": "pdfs.html",
-   "to": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pdfs.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101320,12 +101590,6 @@
   {
    "from": "pdfs.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pdfs.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -104859,6 +105123,18 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-1857-revolt-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -105543,7 +105819,13 @@
   },
   {
    "from": "study-notes.html",
-   "to": "material-02-panjab-da-sahit.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-notes.html",
+   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -105622,12 +105904,6 @@
   {
    "from": "study-notes.html",
    "to": "material-government-administration-after-1857-notes-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "study-notes.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108514,8 +108790,6 @@
     "topic-gk-01-financial-position-and-agriculture-of-punjab-part-2.html",
     "topic-gk-01-making-of-the-indian-constitution-part1.html",
     "topic-gk-01-making-of-the-indian-constitution-part2.html",
-    "topic-gk-01-punjabi-language-script-calendar-part-1.html",
-    "topic-gk-01-punjabi-language-script-calendar-part-2.html",
     "topic-gk-02-preamble-and-parts-of-the-constitution-part1.html",
     "topic-gk-02-preamble-and-parts-of-the-constitution-part2.html",
     "topic-gk-03-guru-hargobind-ji-guru-har-rai-ji-and-guru-har-krishan-ji-part-1.html",
