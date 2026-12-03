@@ -55,6 +55,58 @@
     {
       "glob": "pa/quiz-*.html",
       "reason": "Punjabi quiz shells; pa/topic-* is indexed"
+    },
+    {
+      "glob": "exam-punjab-police-constable.html",
+      "reason": "same exam as the indexed guide exams/punjab-police-constable; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-punjab-police-head-constable.html",
+      "reason": "same exam as the indexed guide exams/punjab-police-head-constable; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-punjab-police-sub-inspector.html",
+      "reason": "same exam as the indexed guide exams/punjab-police-sub-inspector; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-punjab-police-jail-warder.html",
+      "reason": "same exam as the indexed guide exams/psssb-jail-warder; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-patwari.html",
+      "reason": "same exam as the indexed guide exams/punjab-patwari; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-naib-tehsildar.html",
+      "reason": "same exam as the indexed guide exams/punjab-naib-tehsildar; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-punjab-pcs.html",
+      "reason": "same exam as the indexed guide exams/punjab-pcs; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-excise-inspector.html",
+      "reason": "same exam as the indexed guide exams/psssb-excise-inspector; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-forest-guard.html",
+      "reason": "same exam as the indexed guide exams/psssb-forest-guard; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-lab-attendant.html",
+      "reason": "same exam as the indexed guide exams/psssb-lab-attendant; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-clerk.html",
+      "reason": "same exam as the indexed guide exams/psssb-clerk; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-senior-assistant.html",
+      "reason": "same exam as the indexed guide exams/psssb-senior-assistant; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
+    },
+    {
+      "glob": "exam-upsc.html",
+      "reason": "same exam as the indexed guide exams/upsc-cse; the two competed in Google. Kept as a practice hub (linked both ways), not indexed"
     }
   ]
 }

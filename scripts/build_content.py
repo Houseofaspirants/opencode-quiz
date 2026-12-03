@@ -6009,9 +6009,12 @@ def study_section_plan(manifest, records):
                if row["pages"][lang] == study_page_file(row["id"], lang)]
         if row.get("hierarchy"):
             for lang in own:
+                # Subject hubs are link lists (50-350 words of their own):
+                # crawlable, but noindex - the notes they list are what
+                # Google should rank (AdSense "low-value content", Dec 2026).
                 pages.append({"kind": "gk", "row": row, "lang": lang,
                               "file": row["pages"][lang], "count": row["counts"][lang],
-                              "indexable": bool(row["counts"][lang])})
+                              "indexable": False})
             continue
         langs = {l["id"]: l for l in row.get("languages", [])}
         for lang in ("en", "pa"):
@@ -6020,7 +6023,7 @@ def study_section_plan(manifest, records):
                 pages.append({"kind": "subject", "row": row, "lang": lang,
                               "file": row["pages"][lang], "chapters": chapters,
                               "count": row["counts"][lang],
-                              "indexable": bool(chapters)})
+                              "indexable": False})   # link-list hub, see "gk" above
             for ch in chapters:
                 recs = [by_file[p["file"]] for p in ch["parts"] if p["file"] in by_file]
                 if len(recs) > 1 and recs[0].get("studyChapterPage"):
