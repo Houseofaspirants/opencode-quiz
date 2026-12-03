@@ -9168,4 +9168,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    if _rc == 0:
+        import index_policy          # thin page families -> noindex, follow
+        index_policy.apply()
+    sys.exit(_rc)

@@ -1173,6 +1173,18 @@ if (site.url) {
         .map((f) => `${base}/${String(f).slice(0, -5)}`)
     );
     for (let i = urls.length - 1; i >= 0; i--) if (skip.has(urls[i].loc)) urls.splice(i, 1);
+    // "patterns": whole families of thin template pages (same matcher as
+    // build_index.py and scripts/index_policy.py: * = any chars except "/").
+    const esc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const rxs = (JSON.parse(fs.readFileSync(noindexPath, "utf8")).patterns || []).map(
+      (g) => new RegExp("^" + String(typeof g === "object" ? g.glob : g).split("*").map(esc).join("[^/]*") + "$"));
+    const thin = (loc) => {
+      const rel = loc.slice(base.length).split("?")[0].replace(/^\/+|\/+$/g, "");
+      const f = !rel ? "index.html"
+        : fs.existsSync(path.join(ROOT, rel + ".html")) ? rel + ".html" : rel + "/index.html";
+      return rxs.some((r) => r.test(f));
+    };
+    for (let i = urls.length - 1; i >= 0; i--) if (thin(urls[i].loc)) urls.splice(i, 1);
   }
   const xml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +

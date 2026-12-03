@@ -1,5 +1,5 @@
 {
-  "$note": "Pages that stay crawlable (robots.txt allows them) but are kept OUT of Google's index and OUT of sitemap.xml: they only show something after a student acts (a score, saved questions, a search query), so to a crawler they are empty pages. Read by build_content.py (robots meta), build_index.py + build-index.mjs (sitemap filter) and seo_check.py (gate).",
+  "$note": "Pages that stay crawlable (robots.txt allows them) but are kept OUT of Google's index and OUT of sitemap.xml: they only show something after a student acts (a score, saved questions, a search query), so to a crawler they are empty pages. Read by build_content.py (robots meta), build_index.py + build-index.mjs (sitemap filter) and seo_check.py (gate). \"patterns\": whole families of thin template pages (glob, * = any chars except /), applied by scripts/index_policy.py.",
   "pages": [
     "result.html",
     "progress.html",
@@ -18,5 +18,43 @@
     "recruitment.html",
     "subject-guides.html",
     "success-stories.html"
+  ],
+  "patterns": [
+    {
+      "glob": "exams/*/*.html",
+      "reason": "per-exam sub-pages (salary, syllabus, eligibility...) repeat one template; the exam's main page is the indexed guide"
+    },
+    {
+      "glob": "pa/exams/*/*.html",
+      "reason": "Punjabi twins of the per-exam sub-pages"
+    },
+    {
+      "glob": "archive-*.html",
+      "reason": "tag/category archives are link lists with ~150 words"
+    },
+    {
+      "glob": "pa/archive-*.html",
+      "reason": "Punjabi archives"
+    },
+    {
+      "glob": "chapter-*.html",
+      "reason": "chapter pages only list their MCQ parts"
+    },
+    {
+      "glob": "pa/chapter-*.html",
+      "reason": "Punjabi chapter part-lists"
+    },
+    {
+      "glob": "current-affairs/*/*/index.html",
+      "reason": "month pages list a handful of documents; the language hub is indexed"
+    },
+    {
+      "glob": "quiz-*.html",
+      "reason": "interactive quiz shell; the same questions with explanations are on the indexed topic-* page"
+    },
+    {
+      "glob": "pa/quiz-*.html",
+      "reason": "Punjabi quiz shells; pa/topic-* is indexed"
+    }
   ]
 }

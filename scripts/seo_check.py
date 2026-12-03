@@ -75,6 +75,15 @@ try:
 except (OSError, ValueError):
     NOINDEX_PAGES = set()
     EMPTY_HUBS = set()
+# whole families of thin template pages (data/noindex.json -> "patterns",
+# applied by scripts/index_policy.py): noindex, follow and out of the sitemap
+try:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import index_policy
+    THIN_PAGES = set(index_policy.files())
+except Exception:  # pragma: no cover
+    THIN_PAGES = set()
+NOINDEX_PAGES |= THIN_PAGES
 # generated index pages the content builder flags noindex (thin archives)
 try:
     NOINDEX_PAGES |= {p.get("file") for p in json.loads(
@@ -863,7 +872,7 @@ if CONTENT_MANIFEST.exists():
             if hub and f'href="{hub}"' not in src:
                 errors.append(f"{f}: missing link back to its hub {hub}")
             want = f"{DOMAIN}/{f[:-5]}"
-            if want not in locs and f not in COPY_PAGES:
+            if want not in locs and f not in COPY_PAGES and f not in NOINDEX_PAGES:
                 errors.append(f"sitemap: missing content page {want}")
 
         # --- PDF drops: the scanner's inventory is the whole contract --------
@@ -1851,7 +1860,7 @@ if landing_pages:
             errors.append(f"{f}: manifest url {r.get('url')!r} != expected {want_url!r}")
         if canonical(h) != want_url:
             errors.append(f"{f}: canonical {canonical(h)!r} != manifest url {want_url!r}")
-        if want_url not in locs:
+        if want_url not in locs and f not in NOINDEX_PAGES:
             errors.append(f"{f}: landing URL missing from sitemap.xml ({want_url})")
         m = re.search(r"<title>(.*?)</title>", h, re.S)
         ship_title = html_mod.unescape(m.group(1).strip()) if m else ""
@@ -2281,7 +2290,10 @@ if landing_pages:
             if (r["source"], r["destination"], 301) not in live:
                 errors.append(f"vercel.json: missing 301 {r['source']} -> {r['destination']}")
             if f"{DOMAIN}{r['destination']}" not in locs:
-                errors.append(f"redirect target not in sitemap: {r['destination']}")
+                # a thin-family page (noindex, follow) is a live page: the
+                # 301 still lands somewhere real, it is just not indexed
+                if (r["destination"].lstrip("/") + ".html") not in THIN_PAGES:
+                    errors.append(f"redirect target not in sitemap: {r['destination']}")
             if (ROOT / (r["source"].lstrip("/") + ".html")).exists():
                 errors.append(f"renamed page still on disk: {r['source']}.html")
         notes.append(f"redirects: {len(owned)} exact 301(s) for renamed pages")

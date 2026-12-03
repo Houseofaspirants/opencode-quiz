@@ -2465,6 +2465,27 @@ def renamed_pairs():
     return sorted(pairs)
 
 
+def fill_home_stats():
+    """Print the live counts from data/index.json into index.html's stat cards
+    (data-stat="subjects|topics|quizzes|questions"). They used to ship as "0"
+    and only count up in the browser, so a crawler read an empty site.
+    home.js still animates them; this only fixes the served HTML."""
+    home = os.path.join(ROOT, "index.html")
+    try:
+        stats = read_json(os.path.join(ROOT, "data", "index.json")).get("stats", {})
+    except (OSError, ValueError):
+        return
+    with open(home, encoding="utf-8") as fh:
+        src = fh.read()
+    out = re.sub(r'(data-stat="(subjects|topics|quizzes|questions)">)[^<]*(<)',
+                 lambda m: f"{m.group(1)}{int(stats.get(m.group(2)) or 0)}{m.group(3)}", src)
+    if out != src:
+        with open(home, "w", encoding="utf-8") as fh:
+            fh.write(out)
+    info("index.html stat cards: " + ", ".join(
+        f"{k}={int(stats.get(k) or 0)}" for k in ("subjects", "topics", "quizzes", "questions")))
+
+
 def write_redirects():
     """Fold the exact old->new 301s into vercel.json. Each old path is listed
     twice - as typed (spaces) and percent-encoded (%20) - so it matches however
@@ -4490,6 +4511,7 @@ def main():
 
     manifest_path = write_manifest(PAGES)
     run_builder()          # fold landing paths into index.json + sitemap.xml
+    fill_home_stats()      # real counts in index.html's served HTML
     report_path, _dupes, link_stats = write_report(PAGES)
 
     print("=" * 60)
@@ -4509,7 +4531,12 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _rc = main()
+    if _rc == 0:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import index_policy          # thin page families -> noindex, follow
+        index_policy.apply()
+    sys.exit(_rc)
 
 
 

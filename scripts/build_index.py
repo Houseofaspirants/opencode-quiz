@@ -1252,6 +1252,24 @@ if site.get("url"):
                 for f in _ni.get("pages", []) + _ni.get("emptyHubs", [])
                 if str(f).endswith(".html")}
         urls = [x for x in urls if x["loc"] not in skip]
+        # "patterns": whole families of thin template pages (see
+        # scripts/index_policy.py). `*` matches any chars except "/";
+        # build-index.mjs carries the same matcher.
+        _rx = [re.compile("^" + "[^/]*".join(re.escape(part) for part in
+                                           str(g["glob"] if isinstance(g, dict) else g).split("*")) + "$")
+               for g in _ni.get("patterns", [])]
+
+        def _thin(loc):
+            rel = loc[len(base):].split("?", 1)[0].strip("/")
+            if not rel:
+                f = "index.html"
+            elif os.path.exists(os.path.join(ROOT, rel + ".html")):
+                f = rel + ".html"
+            else:
+                f = rel + "/index.html"
+            return any(r.match(f) for r in _rx)
+
+        urls = [x for x in urls if not _thin(x["loc"])]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',

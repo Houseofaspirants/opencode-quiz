@@ -844,9 +844,10 @@
     </section>
 
     <!-- ================================================= STATISTICS
-         Hidden until data/index.json reports real numbers, so a placeholder
-         "0" is never shown to a first-time visitor. -->
-    <section class="section" style="padding-top:0" data-stats-section hidden>
+         The numbers are printed into this HTML by
+         scripts/build_landing_pages.py (fill_home_stats) from data/index.json,
+         so crawlers read real counts; home.js animates them in the browser. -->
+    <section class="section" style="padding-top:0" data-stats-section>
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -858,22 +859,22 @@
         <div class="stats-grid reveal">
           <div class="stat-card">
             <div class="stat-emoji">🏛️</div>
-            <div class="stat-num" data-stat="subjects">0</div>
+            <div class="stat-num" data-stat="subjects">7</div>
             <div class="stat-label">Total Subjects</div>
           </div>
           <div class="stat-card">
             <div class="stat-emoji">📂</div>
-            <div class="stat-num" data-stat="topics">0</div>
+            <div class="stat-num" data-stat="topics">181</div>
             <div class="stat-label">Total Topics</div>
           </div>
           <div class="stat-card">
             <div class="stat-emoji">📝</div>
-            <div class="stat-num" data-stat="quizzes">0</div>
+            <div class="stat-num" data-stat="quizzes">181</div>
             <div class="stat-label">Total MCQ Sets</div>
           </div>
           <div class="stat-card">
             <div class="stat-emoji">❓</div>
-            <div class="stat-num" data-stat="questions">0</div>
+            <div class="stat-num" data-stat="questions">4260</div>
             <div class="stat-label">Total Questions</div>
           </div>
         </div>
