@@ -1011,7 +1011,6 @@ info(
 /* ----------------------------------------------------------- 6. SITEMAP */
 if (site.url) {
   const base = String(site.url).replace(/\/+$/, "");
-  const today = new Date().toISOString().slice(0, 10);
   // ONLY indexable URLs are listed. (bookmarks/progress/result are indexable
   // utility pages — the 404 page and runtime noindex modes stay out.)
   const urls = [
@@ -1151,7 +1150,17 @@ if (site.url) {
   // Landing pages with no query-string variant: topic guides, the Punjabi
   // editions under /pa/, exam pages and subject clusters. (Subject, category and quiz landing pages are covered
   // by the loops above.)
-  for (const [key, p] of [...LANDING.entries()].sort()) {
+  // Same order as Python's sorted(LANDING.items()): by (kind, entity), so
+  // "topic" sorts before "topic-pa" (a plain .sort() on "kind|entity" puts
+  // "topic-pa|" first, because "-" < "|").
+  const byKindEntity = ([a], [b]) => {
+    const [ka, ...ea] = a.split("|"), [kb, ...eb] = b.split("|");
+    const x = ka < kb ? -1 : ka > kb ? 1 : 0;
+    if (x) return x;
+    const ja = ea.join("|"), jb = eb.join("|");
+    return ja < jb ? -1 : ja > jb ? 1 : 0;
+  };
+  for (const [key, p] of [...LANDING.entries()].sort(byKindEntity)) {
     const kind = key.split("|")[0];
     const prio = {
       topic: "0.8", "topic-pa": "0.8", "category-pa": "0.8", "quiz-pa": "0.8",
@@ -1192,7 +1201,7 @@ if (site.url) {
     urls
       .map(
         (u) =>
-          `  <url><loc>${u.loc.replace(/&/g, "&amp;")}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>${u.p}</priority></url>`
+          `  <url><loc>${u.loc.replace(/&/g, "&amp;")}</loc><priority>${u.p}</priority></url>`
       )
       .join("\n") +
     `\n</urlset>\n`;

@@ -385,6 +385,9 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
         ex = exams.setdefault(key, {
             "key": key, "slug": g["slug"], "board": g["board"],
             "name": {"en": str(g.get("name") or ""), "pa": str(g.get("namePa") or g.get("name") or "")},
+            # optional hub <title> override, e.g. to match what people search
+            # ("... Recruitment 2027"); {y} = " <year>" when the guide has one
+            "hubTitle": {"en": str(g.get("hubTitle") or ""), "pa": str(g.get("hubTitlePa") or "")},
             "file": {}, "title": {}, "records": {}, "parts": {}, "practice": {},
         })
         ex["records"][rec["lang"]] = rec
@@ -436,7 +439,8 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
         for lang, rec in ex["records"].items():
             pre, buckets, practice, first = cut[lang]
             name = ex["name"][lang]
-            hub_title = fit_title(_TITLES[lang]["hub"], name, ex["year"])
+            hub_title = fit_title(([ex["hubTitle"][lang]] if ex["hubTitle"][lang] else [])
+                                  + _TITLES[lang]["hub"], name, ex["year"])
             ex["title"][lang] = hub_title
             head_txt = ("ਇਸ ਪ੍ਰੀਖਿਆ ਬਾਰੇ ਤੁਸੀਂ ਕੀ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹੋ?" if lang == "pa"
                         else "What do you want to know about this exam?")

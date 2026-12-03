@@ -1451,6 +1451,41 @@
       "statusCode": 301
     },
     {
+      "source": "/material-expansion-of-british-power-part-2-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-expansion-of-british-power-part-3-en",
+      "destination": "/material-east-india-company-expansion-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-english-04-simple-compound-and-complex-sentences-part-1-en",
+      "destination": "/topic-english-04-simple-compound-and-complex-sentences-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/quiz-english-04-simple-compound-and-complex-sentences-part-1-en",
+      "destination": "/quiz-english-04-simple-compound-and-complex-sentences-part-1",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/reasoning/english",
+      "destination": "/study-reasoning",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/computer/english/mobile",
+      "destination": "/study-computer",
+      "statusCode": 301
+    },
+    {
+      "source": "/content/study-material/computer/punjabi/06",
+      "destination": "/pa/study-computer",
+      "statusCode": 301
+    },
+    {
       "source": "/material-expansion-of-british-power-part-1-pa",
       "destination": "/material-east-india-company-expansion-notes-punjabi",
       "statusCode": 301
@@ -4727,6 +4762,15 @@
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "max-image-preview:large"
+        }
+      ]
+    },
     {
       "source": "/sw.js",
       "headers": [

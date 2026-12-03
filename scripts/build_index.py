@@ -1109,7 +1109,6 @@ except books_engine.BuildError as e:
 # ----------------------------------------------------------- 6. SITEMAP
 if site.get("url"):
     base = str(site["url"]).rstrip("/")
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     # ONLY indexable URLs are listed. (bookmarks/progress/result are indexable
     # utility pages — the 404 page and runtime noindex modes stay out.)
     urls = [
@@ -1277,8 +1276,10 @@ if site.get("url"):
     for u in urls:
         loc = u["loc"].replace("&", "&amp;")
         lines.append(
-            f'  <url><loc>{loc}</loc><lastmod>{today}</lastmod>'
-            f'<changefreq>daily</changefreq><priority>{u["p"]}</priority></url>'
+            # No <lastmod>/<changefreq>: every URL used to carry the build
+            # date, which Google learns to ignore. A wrong lastmod is worse
+            # than none (build-index.mjs emits the same bytes).
+            f'  <url><loc>{loc}</loc><priority>{u["p"]}</priority></url>'
         )
     lines.append("</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
