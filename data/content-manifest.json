@@ -66,7 +66,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 74
+      "count": 62
     },
     {
       "collection": "news",
@@ -550,7 +550,8 @@
       "file": "archive-tag-consistency.html",
       "url": "https://houseofaspirants.in/archive-tag-consistency",
       "title": "consistency | House of Aspirants",
-      "description": "Every document tagged consistency on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive"
+      "description": "Every document tagged consistency on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive",
+      "noindex": true
     },
     {
       "file": "archive-tag-constable.html",
@@ -846,7 +847,8 @@
       "file": "archive-tag-fitness.html",
       "url": "https://houseofaspirants.in/archive-tag-fitness",
       "title": "fitness | House of Aspirants",
-      "description": "Every document tagged fitness on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive Read"
+      "description": "Every document tagged fitness on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive Read",
+      "noindex": true
     },
     {
       "file": "archive-tag-folk-dances.html",
@@ -6867,39 +6869,6 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-ba-plus-self-study-plan-after-12th.html",
-      "url": "https://houseofaspirants.in/blog-ba-plus-self-study-plan-after-12th",
-      "title": "After 12th: A 3-Year BA + Self-Study Plan for Govt Exams",
-      "description": "Students ask me how to become a Sub Inspector after 12th. My answer: a BA plus self-study, so you are exam-ready the same year your degree ends.",
-      "published": "2026-11-19",
-      "updated": "2026-11-19",
-      "subjects": [],
-      "tags": [
-        "study plan",
-        "government job",
-        "eligibility",
-        "preparation strategy"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector",
-        "Punjab PCS",
-        "PSSSB"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/ba-plus-self-study-plan-after-12th.md",
-      "category": "study-plans",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-        "url": "https://houseofaspirants.in/pa/blog-ba-plus-self-study-plan-after-12th"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-campus-placement-vs-government-exam.html",
       "url": "https://houseofaspirants.in/blog-campus-placement-vs-government-exam",
       "title": "Campus Placement or Government Exam? Why I Said No",
@@ -6997,21 +6966,23 @@
       "collection": "blogs",
       "file": "blog-current-affairs-monthly-magazine-method.html",
       "url": "https://houseofaspirants.in/blog-current-affairs-monthly-magazine-method",
-      "title": "Stop Reading Daily Current Affairs: The Monthly Magazine Way",
-      "description": "Daily videos and websites waste your time. Finish one monthly magazine in a single day, keep everything in one place and revise it 4-5 times before the exam.",
+      "title": "Current Affairs for Punjab Exams: How Many Months and How",
+      "description": "Read 12 to 18 months of current affairs, from monthly magazines, not daily videos. My method for Punjab exams and a revision plan you can follow from today.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "current affairs",
         "monthly magazine",
         "revision",
-        "exam strategy"
+        "exam strategy",
+        "psssb",
+        "punjab police"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/current-affairs-monthly-magazine-method.md",
@@ -7088,37 +7059,6 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-discipline-and-consistency.html",
-      "url": "https://houseofaspirants.in/blog-discipline-and-consistency",
-      "title": "Discipline and Consistency: What Clears a Government Exam",
-      "description": "Clearing a government exam takes 6 months to a year. Discipline means studying properly every day; consistency means repeating it daily until the goal.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "discipline",
-        "consistency",
-        "mindset",
-        "study routine"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/discipline-and-consistency.md",
-      "category": "motivation",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-discipline-and-consistency.html",
-        "url": "https://houseofaspirants.in/pa/blog-discipline-and-consistency"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-failure-to-success.html",
       "url": "https://houseofaspirants.in/blog-failure-to-success",
       "title": "Failed a Government Exam? How to Turn Failure into Success",
@@ -7150,54 +7090,25 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-fitness-is-your-identity.html",
-      "url": "https://houseofaspirants.in/blog-fitness-is-your-identity",
-      "title": "Fitness Is Your Identity: Advice for Govt Job Aspirants",
-      "description": "A government job is the goal, but fitness stays with you long after it. Why your physical appearance is your identity, and your best source of motivation.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "fitness",
-        "exam motivation",
-        "government job",
-        "punjab police"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/fitness-is-your-identity.md",
-      "category": "motivation",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-fitness-is-your-identity.html",
-        "url": "https://houseofaspirants.in/pa/blog-fitness-is-your-identity"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-fitness-while-preparing-for-exams.html",
       "url": "https://houseofaspirants.in/blog-fitness-while-preparing-for-exams",
-      "title": "How I Stayed Fit While Studying 8-10 Hours a Day",
-      "description": "Diet first, then the gym every day. How I built real fitness during exam preparation, and how it helped me in the Punjab Police physical test later.",
+      "title": "Gym and Fitness During Exam Preparation: My Full Routine",
+      "description": "I studied 8-10 hours a day and still trained every evening. How the gym kept my mind fresh, how to fit fitness into your timetable, and why it matters later.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "fitness",
+        "gym",
         "diet",
-        "punjab police physical",
-        "gym"
+        "exam motivation",
+        "punjab police physical"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab Police Constable"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 5,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/fitness-while-preparing-for-exams.md",
@@ -7212,54 +7123,24 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-gym-during-exam-preparation.html",
-      "url": "https://houseofaspirants.in/blog-gym-during-exam-preparation",
-      "title": "Why I Never Skipped the Gym During Exam Preparation",
-      "description": "Studying 8-10 hours a day, I still went to the gym every evening. How physical activity kept me fresh, burned off frustration and kept demotivation away.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "fitness",
-        "gym",
-        "exam motivation",
-        "punjab police physical"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/gym-during-exam-preparation.md",
-      "category": "preparation-experience",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-gym-during-exam-preparation.html",
-        "url": "https://houseofaspirants.in/pa/blog-gym-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-how-many-hours-i-studied-daily.html",
       "url": "https://houseofaspirants.in/blog-how-many-hours-i-studied-daily",
-      "title": "How Many Hours I Studied Daily for SI Rank 2: My Timetable",
-      "description": "I studied 8 to 10 hours a day in six 1.5-hour shifts, with gym every evening and 8 hours of sleep. Here is my exact daily timetable for Punjab Police SI.",
+      "title": "How Many Hours I Studied Daily: Timetable and Shift Method",
+      "description": "I studied 8-10 hours a day in 1.5-hour shifts, but started with just 20 minutes. My full SI Rank 2 timetable and how to build your own, step by step.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study timetable",
         "study routine",
-        "punjab police si",
-        "study hours"
+        "study hours",
+        "time management",
+        "punjab police si"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 6,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/how-many-hours-i-studied-daily.md",
@@ -7274,54 +7155,24 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-how-many-months-current-affairs-punjab-exams.html",
-      "url": "https://houseofaspirants.in/blog-how-many-months-current-affairs-punjab-exams",
-      "title": "How Many Months of Current Affairs for Punjab Exams?",
-      "description": "Read at least 1 year of current affairs before your exam date, and 1.5 years if you have time. Why current affairs decide Punjab Police and PSSSB results.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "current affairs",
-        "psssb",
-        "punjab police",
-        "exam strategy"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/how-many-months-current-affairs-punjab-exams.md",
-      "category": "strategy-articles",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-        "url": "https://houseofaspirants.in/pa/blog-how-many-months-current-affairs-punjab-exams"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-how-to-stay-motivated.html",
       "url": "https://houseofaspirants.in/blog-how-to-stay-motivated",
-      "title": "How to Stay Motivated During Long Exam Preparation",
-      "description": "Preparation takes 6 months to a year and demotivation comes for everyone. The 6 things that kept me going: gym, Punjabi songs, one mantra and more.",
+      "title": "How to Stay Motivated: Why Discipline Beats Motivation",
+      "description": "Motivation comes and goes over months of preparation. What kept me studying on bad days, what discipline and consistency really mean, and a plan for low days.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
+        "discipline",
+        "consistency",
         "mindset",
-        "fitness",
-        "consistency"
+        "study routine"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/how-to-stay-motivated.md",
@@ -7592,7 +7443,7 @@
       "title": "After +2 to a Government Job: My 3-Year Roadmap (PDF)",
       "description": "Prepare for UPSC, PCS, Punjab Police SI, PSSSB and SSC alongside your BA after Class 12: a year-by-year plan, daily routine, the 1-7-30 rule and 6 mistakes.",
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study plan",
@@ -7609,7 +7460,7 @@
         "PSSSB",
         "SSC CGL"
       ],
-      "readingMinutes": 7,
+      "readingMinutes": 8,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/plus2-to-government-job-3-year-roadmap.md",
@@ -7844,37 +7695,6 @@
         "lang": "pa",
         "file": "pa/blog-sleep-during-exam-preparation.html",
         "url": "https://houseofaspirants.in/pa/blog-sleep-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
-      "file": "blog-study-in-90-minute-shifts.html",
-      "url": "https://houseofaspirants.in/blog-study-in-90-minute-shifts",
-      "title": "How to Study 8-10 Hours a Day: The 1.5-Hour Shift Method",
-      "description": "Study in 1.5-hour shifts with fixed breaks. The simple method I used to study 8-10 hours a day without getting tired, for Punjab Police and PSSSB exams.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "study routine",
-        "study hours",
-        "time management",
-        "punjab police si"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/study-in-90-minute-shifts.md",
-      "category": "time-management",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-study-in-90-minute-shifts.html",
-        "url": "https://houseofaspirants.in/pa/blog-study-in-90-minute-shifts"
       }
     },
     {
@@ -14777,39 +14597,6 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-      "url": "https://houseofaspirants.in/pa/blog-ba-plus-self-study-plan-after-12th",
-      "title": "12ਵੀਂ ਤੋਂ ਬਾਅਦ 3 ਸਾਲ ਦਾ ਪਲਾਨ: BA ਨਾਲ ਸਰਕਾਰੀ ਪੇਪਰਾਂ ਦੀ ਤਿਆਰੀ",
-      "description": "ਬੱਚੇ ਪੁੱਛਦੇ ਨੇ ਕਿ 12ਵੀਂ ਤੋਂ ਬਾਅਦ ਸਬ ਇੰਸਪੈਕਟਰ ਕਿਵੇਂ ਬਣੀਏ। ਮੇਰਾ ਜਵਾਬ: BA (ਰੈਗੂਲਰ ਜਾਂ ਓਪਨ) ਦੇ ਨਾਲ ਆਪ ਤਿਆਰੀ, ਤਾਂ ਜੋ ਡਿਗਰੀ ਖ਼ਤਮ ਹੁੰਦੇ ਹੀ ਤੁਸੀਂ ਪੇਪਰ ਲਈ ਤਿਆਰ ਹੋਵੋ।",
-      "published": "2026-11-19",
-      "updated": "2026-11-19",
-      "subjects": [],
-      "tags": [
-        "study plan",
-        "government job",
-        "eligibility",
-        "preparation strategy"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector",
-        "Punjab PCS",
-        "PSSSB"
-      ],
-      "readingMinutes": 3,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/ba-plus-self-study-plan-after-12th.pa.md",
-      "category": "study-plans",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-ba-plus-self-study-plan-after-12th.html",
-        "url": "https://houseofaspirants.in/blog-ba-plus-self-study-plan-after-12th"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-campus-placement-vs-government-exam.html",
       "url": "https://houseofaspirants.in/pa/blog-campus-placement-vs-government-exam",
       "title": "ਕੈਂਪਸ ਪਲੇਸਮੈਂਟ ਜਾਂ ਸਰਕਾਰੀ ਪੇਪਰ? ਮੈਂ ਨਾਂਹ ਕਿਉਂ ਕੀਤੀ",
@@ -14907,21 +14694,23 @@
       "collection": "blogs",
       "file": "pa/blog-current-affairs-monthly-magazine-method.html",
       "url": "https://houseofaspirants.in/pa/blog-current-affairs-monthly-magazine-method",
-      "title": "ਡੇਲੀ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਬੰਦ ਕਰੋ: ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਵਾਲਾ ਤਰੀਕਾ",
-      "description": "ਡੇਲੀ ਵੀਡੀਓਜ਼ ਅਤੇ ਵੈੱਬਸਾਈਟਾਂ ਤੁਹਾਡਾ ਸਮਾਂ ਖਾਂਦੀਆਂ ਨੇ। ਇੱਕ ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਇੱਕ ਦਿਨ ਵਿੱਚ ਪੂਰੀ ਕਰੋ, ਸਭ ਕੁਝ ਇੱਕ ਥਾਂ ਰੱਖੋ ਅਤੇ ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ 4-5 ਵਾਰ ਦੁਹਰਾਓ।",
+      "title": "ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਕਰੰਟ ਅਫੇਅਰਜ਼: ਕਿੰਨੇ ਮਹੀਨੇ ਅਤੇ ਕਿਵੇਂ",
+      "description": "12 ਤੋਂ 18 ਮਹੀਨਿਆਂ ਦੇ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਪੜ੍ਹੋ, ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਤੋਂ, ਡੇਲੀ ਵੀਡੀਓ ਤੋਂ ਨਹੀਂ। ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਮੇਰਾ ਤਰੀਕਾ ਅਤੇ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ ਰਿਵੀਜ਼ਨ ਪਲਾਨ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "current affairs",
         "monthly magazine",
         "revision",
-        "exam strategy"
+        "exam strategy",
+        "psssb",
+        "punjab police"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/current-affairs-monthly-magazine-method.pa.md",
@@ -14998,37 +14787,6 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-discipline-and-consistency.html",
-      "url": "https://houseofaspirants.in/pa/blog-discipline-and-consistency",
-      "title": "ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ: ਸਰਕਾਰੀ ਪੇਪਰ ਕਲੀਅਰ ਕਰਨ ਦੀ ਕੁੰਜੀ",
-      "description": "ਸਰਕਾਰੀ ਪੇਪਰ ਕਲੀਅਰ ਕਰਨ ਵਿੱਚ 6 ਮਹੀਨੇ ਤੋਂ ਸਾਲ ਲੱਗਦਾ ਹੈ। ਡਿਸਿਪਲਿਨ ਮਤਲਬ ਹਰ ਰੋਜ਼ ਸਹੀ ਤਰ੍ਹਾਂ ਪੜ੍ਹਨਾ; ਕੰਸਿਸਟੈਂਸੀ ਮਤਲਬ ਟੀਚੇ ਤੱਕ ਇਹ ਹਰ ਰੋਜ਼ ਲਗਾਤਾਰ ਦੁਹਰਾਉਣਾ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "discipline",
-        "consistency",
-        "mindset",
-        "study routine"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/discipline-and-consistency.pa.md",
-      "category": "motivation",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-discipline-and-consistency.html",
-        "url": "https://houseofaspirants.in/blog-discipline-and-consistency"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-failure-to-success.html",
       "url": "https://houseofaspirants.in/pa/blog-failure-to-success",
       "title": "ਫੇਲ ਹੋ ਗਏ? ਫੇਲੀਅਰ ਨੂੰ ਸਕਸੈਸ ਵਿੱਚ ਕਿਵੇਂ ਬਦਲੀਏ",
@@ -15060,54 +14818,25 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-fitness-is-your-identity.html",
-      "url": "https://houseofaspirants.in/pa/blog-fitness-is-your-identity",
-      "title": "ਫਿਟਨੈਸ ਤੁਹਾਡੀ ਪਹਿਚਾਣ ਹੈ: ਤਿਆਰੀ ਵਿੱਚ ਇਸ ਨੂੰ ਨਾ ਭੁੱਲੋ",
-      "description": "ਸਰਕਾਰੀ ਨੌਕਰੀ ਟੀਚਾ ਹੈ, ਪਰ ਫਿਟਨੈਸ ਉਸ ਤੋਂ ਬਾਅਦ ਵੀ ਨਾਲ ਰਹਿੰਦੀ ਹੈ। ਤੁਹਾਡੀ ਫਿਜ਼ੀਕਲ ਅਪੀਅਰੈਂਸ ਤੁਹਾਡੀ ਪਹਿਚਾਣ ਅਤੇ ਮੋਟੀਵੇਸ਼ਨ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਸਰੋਤ ਕਿਉਂ ਹੈ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "fitness",
-        "exam motivation",
-        "government job",
-        "punjab police"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/fitness-is-your-identity.pa.md",
-      "category": "motivation",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-fitness-is-your-identity.html",
-        "url": "https://houseofaspirants.in/blog-fitness-is-your-identity"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-fitness-while-preparing-for-exams.html",
       "url": "https://houseofaspirants.in/pa/blog-fitness-while-preparing-for-exams",
-      "title": "ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਿਆਂ ਫਿਟਨੈਸ ਕਿਵੇਂ ਮੇਨਟੇਨ ਕੀਤੀ",
-      "description": "ਪਹਿਲਾਂ ਡਾਈਟ, ਫਿਰ ਰੋਜ਼ ਜਿਮ। ਤਿਆਰੀ ਦੌਰਾਨ ਮੈਂ ਅਸਲੀ ਫਿਟਨੈਸ ਕਿਵੇਂ ਬਣਾਈ, ਅਤੇ ਲਿਖਤੀ ਪੇਪਰ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਪੁਲਿਸ ਦੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ ਵਿੱਚ ਇਸ ਨੇ ਕਿਵੇਂ ਮਦਦ ਕੀਤੀ।",
+      "title": "ਤਿਆਰੀ ਦੌਰਾਨ ਜਿਮ ਅਤੇ ਫਿਟਨੈਸ: ਮੇਰੀ ਪੂਰੀ ਰੁਟੀਨ",
+      "description": "ਮੈਂ ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ ਅਤੇ ਹਰ ਸ਼ਾਮ ਜਿਮ ਵੀ ਜਾਂਦਾ ਸੀ। ਜਿਮ ਨੇ ਦਿਮਾਗ਼ ਕਿਵੇਂ ਫਰੈਸ਼ ਰੱਖਿਆ, ਟਾਈਮ-ਟੇਬਲ ਵਿੱਚ ਫਿਟਨੈਸ ਕਿਵੇਂ ਫਿੱਟ ਕਰੀਏ, ਅਤੇ ਇਹ ਅੱਗੇ ਕਿਉਂ ਕੰਮ ਆਉਂਦੀ ਹੈ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "fitness",
+        "gym",
         "diet",
-        "punjab police physical",
-        "gym"
+        "exam motivation",
+        "punjab police physical"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab Police Constable"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 5,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/fitness-while-preparing-for-exams.pa.md",
@@ -15122,54 +14851,24 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-gym-during-exam-preparation.html",
-      "url": "https://houseofaspirants.in/pa/blog-gym-during-exam-preparation",
-      "title": "ਤਿਆਰੀ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਮੈਂ ਜਿਮ ਕਦੇ ਕਿਉਂ ਨਹੀਂ ਛੱਡਿਆ",
-      "description": "ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਿਆਂ ਵੀ ਮੈਂ ਹਰ ਸ਼ਾਮ ਜਿਮ ਜਾਂਦਾ ਸੀ। ਫਿਜ਼ੀਕਲ ਐਕਟੀਵਿਟੀ ਨੇ ਕਿਵੇਂ ਮੈਨੂੰ ਫਰੈਸ਼ ਰੱਖਿਆ, ਫਰਸਟ੍ਰੇਸ਼ਨ ਕੱਢੀ ਅਤੇ ਡੀਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਬਚਾਇਆ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "fitness",
-        "gym",
-        "exam motivation",
-        "punjab police physical"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/gym-during-exam-preparation.pa.md",
-      "category": "preparation-experience",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-gym-during-exam-preparation.html",
-        "url": "https://houseofaspirants.in/blog-gym-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-how-many-hours-i-studied-daily.html",
       "url": "https://houseofaspirants.in/pa/blog-how-many-hours-i-studied-daily",
-      "title": "SI ਰੈਂਕ 2: ਮੈਂ ਰੋਜ਼ ਕਿੰਨੇ ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ (ਪੂਰਾ ਟਾਈਮ-ਟੇਬਲ)",
-      "description": "ਮੈਂ ਰੋਜ਼ 1.5 ਘੰਟੇ ਦੀਆਂ 6 ਸ਼ਿਫਟਾਂ ਵਿੱਚ 8 ਤੋਂ 10 ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ, ਸ਼ਾਮ ਨੂੰ ਜਿਮ ਅਤੇ 8 ਘੰਟੇ ਨੀਂਦ ਨਾਲ। ਪੰਜਾਬ ਪੁਲਿਸ SI ਦੀ ਤਿਆਰੀ ਲਈ ਮੇਰਾ ਪੂਰਾ ਟਾਈਮ-ਟੇਬਲ।",
+      "title": "ਮੈਂ ਰੋਜ਼ ਕਿੰਨੇ ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ: ਟਾਈਮ-ਟੇਬਲ ਅਤੇ ਸ਼ਿਫਟ ਵਿਧੀ",
+      "description": "ਮੈਂ 1.5 ਘੰਟੇ ਦੀਆਂ ਸ਼ਿਫਟਾਂ ਵਿੱਚ ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ, ਪਰ ਸ਼ੁਰੂਆਤ ਸਿਰਫ਼ 20 ਮਿੰਟ ਤੋਂ ਕੀਤੀ ਸੀ। SI ਰੈਂਕ 2 ਦਾ ਪੂਰਾ ਟਾਈਮ-ਟੇਬਲ ਅਤੇ ਆਪਣਾ ਬਣਾਉਣ ਦਾ ਤਰੀਕਾ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study timetable",
         "study routine",
-        "punjab police si",
-        "study hours"
+        "study hours",
+        "time management",
+        "punjab police si"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 6,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/how-many-hours-i-studied-daily.pa.md",
@@ -15184,54 +14883,24 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-      "url": "https://houseofaspirants.in/pa/blog-how-many-months-current-affairs-punjab-exams",
-      "title": "ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਦੇ ਪੜ੍ਹੀਏ?",
-      "description": "ਪੇਪਰ ਦੀ ਤਾਰੀਖ ਤੋਂ ਘੱਟੋ-ਘੱਟ 1 ਸਾਲ ਪਹਿਲਾਂ ਦੇ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਪੜ੍ਹੋ, ਸਮਾਂ ਹੋਵੇ ਤਾਂ 1.5 ਸਾਲ। ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਵਿੱਚ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਇੰਨੇ ਜ਼ਰੂਰੀ ਕਿਉਂ ਨੇ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "current affairs",
-        "psssb",
-        "punjab police",
-        "exam strategy"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/how-many-months-current-affairs-punjab-exams.pa.md",
-      "category": "strategy-articles",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-how-many-months-current-affairs-punjab-exams.html",
-        "url": "https://houseofaspirants.in/blog-how-many-months-current-affairs-punjab-exams"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-how-to-stay-motivated.html",
       "url": "https://houseofaspirants.in/pa/blog-how-to-stay-motivated",
-      "title": "ਲੰਮੀ ਤਿਆਰੀ ਵਿੱਚ ਮੋਟੀਵੇਟ ਕਿਵੇਂ ਰਹੀਏ: ਮੇਰੇ 6 ਤਰੀਕੇ",
-      "description": "ਤਿਆਰੀ ਵਿੱਚ 6 ਮਹੀਨੇ ਤੋਂ ਸਾਲ ਲੱਗਦਾ ਹੈ ਅਤੇ ਡੀਮੋਟੀਵੇਸ਼ਨ ਸਭ ਨੂੰ ਆਉਂਦੀ ਹੈ। ਉਹ 6 ਚੀਜ਼ਾਂ ਜਿਨ੍ਹਾਂ ਨੇ ਮੈਨੂੰ ਟਿਕਾਈ ਰੱਖਿਆ: ਜਿਮ, ਪੰਜਾਬੀ ਗਾਣੇ, ਇੱਕ ਮੰਤਰ ਅਤੇ ਹੋਰ।",
+      "title": "ਮੋਟੀਵੇਟਿਡ ਕਿਵੇਂ ਰਹੀਏ: ਡਿਸਿਪਲਿਨ ਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਵੱਡਾ ਕਿਉਂ",
+      "description": "ਮਹੀਨਿਆਂ ਦੀ ਤਿਆਰੀ ਵਿੱਚ ਮੋਟੀਵੇਸ਼ਨ ਆਉਂਦੀ-ਜਾਂਦੀ ਰਹਿੰਦੀ ਹੈ। ਮਾੜੇ ਦਿਨਾਂ ਵਿੱਚ ਮੈਨੂੰ ਕਿਸ ਚੀਜ਼ ਨੇ ਪੜ੍ਹਦੇ ਰੱਖਿਆ, ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ ਦਾ ਮਤਲਬ, ਅਤੇ ਢਿੱਲੇ ਦਿਨ ਦਾ ਪਲਾਨ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
+        "discipline",
+        "consistency",
         "mindset",
-        "fitness",
-        "consistency"
+        "study routine"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/how-to-stay-motivated.pa.md",
@@ -15502,7 +15171,7 @@
       "title": "+2 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ: 3 ਸਾਲ ਦਾ Roadmap (PDF)",
       "description": "12ਵੀਂ ਤੋਂ ਬਾਅਦ BA ਦੇ ਨਾਲ-ਨਾਲ UPSC, PCS, ਪੰਜਾਬ ਪੁਲਿਸ SI, PSSSB ਅਤੇ SSC ਦੀ ਤਿਆਰੀ: ਸਾਲ-ਦਰ-ਸਾਲ ਪਲਾਨ, ਰੋਜ਼ਾਨਾ ਰੁਟੀਨ, 1-7-30 ਨਿਯਮ ਅਤੇ 6 ਗ਼ਲਤੀਆਂ, ਮੁਫ਼ਤ PDF।",
       "published": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study plan",
@@ -15519,7 +15188,7 @@
         "PSSSB",
         "SSC CGL"
       ],
-      "readingMinutes": 7,
+      "readingMinutes": 8,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/plus2-to-government-job-3-year-roadmap.pa.md",
@@ -15754,37 +15423,6 @@
         "lang": "en",
         "file": "blog-sleep-during-exam-preparation.html",
         "url": "https://houseofaspirants.in/blog-sleep-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
-      "file": "pa/blog-study-in-90-minute-shifts.html",
-      "url": "https://houseofaspirants.in/pa/blog-study-in-90-minute-shifts",
-      "title": "ਬਿਨਾਂ ਥੱਕੇ ਰੋਜ਼ 8-10 ਘੰਟੇ ਕਿਵੇਂ ਪੜ੍ਹੀਏ: 1.5 ਘੰਟੇ ਦੀ ਸ਼ਿਫਟ",
-      "description": "ਪੱਕੀਆਂ ਬ੍ਰੇਕਾਂ ਨਾਲ 1.5 ਘੰਟੇ ਦੀਆਂ ਸ਼ਿਫਟਾਂ ਵਿੱਚ ਪੜ੍ਹੋ। ਉਹ ਸੌਖਾ ਤਰੀਕਾ ਜਿਸ ਨਾਲ ਮੈਂ ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਲਈ ਬਿਨਾਂ ਥੱਕੇ ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "study routine",
-        "study hours",
-        "time management",
-        "punjab police si"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/study-in-90-minute-shifts.pa.md",
-      "category": "time-management",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-study-in-90-minute-shifts.html",
-        "url": "https://houseofaspirants.in/blog-study-in-90-minute-shifts"
       }
     },
     {
@@ -25722,7 +25360,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 0,
-    "blogs": 74,
+    "blogs": 62,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,

@@ -42,4 +42,4 @@ Whenever you get free time during your job, you can study on your phone. This ti
 - Keep the morning slot for new topics, because your mind is fresh then.
 - Do not cut your sleep. Both the job and studying need a fresh mind.
 
-**Also read:** [How to Study 8-10 Hours a Day: The 1.5-Hour Shift Method](blog-study-in-90-minute-shifts) · [Discipline and Consistency](blog-discipline-and-consistency)
+**Also read:** [How to Study 8-10 Hours a Day: The 1.5-Hour Shift Method](blog-how-many-hours-i-studied-daily) · [Why Discipline Beats Motivation](blog-how-to-stay-motivated)

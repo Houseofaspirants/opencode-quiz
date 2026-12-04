@@ -50,6 +50,6 @@ I myself took non-medical after class 10, mainly to prove teachers wrong. It wor
 
 Science and commerce students are not behind. Graduation in any stream is enough for most general exams. Just add history, polity, geography and economy to your daily reading. The chapter-wise notes on House of Aspirants are built for exactly that.
 
-**Next step:** read my [3-Year Plan After 12th](blog-ba-plus-self-study-plan-after-12th).
+**Next step:** read my [3-Year Plan After 12th](blog-plus2-to-government-job-3-year-roadmap).
 
 **Also read:** [Punjab Police SI Preparation Strategy](blog-punjab-police-si-preparation-strategy)

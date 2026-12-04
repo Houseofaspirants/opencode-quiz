@@ -51,4 +51,4 @@ About money and contacts, I will only say this: my first attempt was 613 and my 
 
 If you want to stay motivated for a long time and keep control of yourself, staying away from negative people matters most.
 
-**Also read:** [Why I Never Skipped the Gym During Exam Preparation](blog-gym-during-exam-preparation) · [From 613 to 713](blog-previous-year-papers-613-to-713)
+**Also read:** [Why I Never Skipped the Gym During Exam Preparation](blog-fitness-while-preparing-for-exams) · [From 613 to 713](blog-previous-year-papers-613-to-713)

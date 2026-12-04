@@ -22,16 +22,16 @@ In my first Sub Inspector exam, I scored 613 and the cut-off was 623. The next t
 | Area | My rule | Full blog |
 |---|---|---|
 | Daily hours | 8-10 hours a day, starting at 10 am | [How Many Hours I Studied Daily](blog-how-many-hours-i-studied-daily) |
-| Study method | 1.5-hour shifts with fixed breaks | [The 1.5-Hour Shift Method](blog-study-in-90-minute-shifts) |
+| Study method | 1.5-hour shifts with fixed breaks | [The 1.5-Hour Shift Method](blog-how-many-hours-i-studied-daily) |
 | Sleep | 8 hours every day, no compromise | [Why I Never Cut My 8 Hours](blog-sleep-during-exam-preparation) |
-| Exercise | Gym or ground every evening | [Why I Never Skipped the Gym](blog-gym-during-exam-preparation) |
+| Exercise | Gym or ground every evening | [Why I Never Skipped the Gym](blog-fitness-while-preparing-for-exams) |
 | Diet | Little roti, light food, no sluggishness | [What to Eat So You Don't Feel Sleepy](blog-diet-to-avoid-sleepiness-while-studying) |
-| Current affairs | 1-1.5 years before the exam, only from monthly magazines | [How Many Months of Current Affairs](blog-how-many-months-current-affairs-punjab-exams); [The Monthly Magazine Method](blog-current-affairs-monthly-magazine-method) |
+| Current affairs | 1-1.5 years before the exam, only from monthly magazines | [Current Affairs: How Many Months and How](blog-current-affairs-monthly-magazine-method) |
 | Revision | The 1-7-30 rule | [Forget Everything in the Exam?](blog-how-to-stop-forgetting-in-exams) |
 | Previous papers | Only PYQs in the last 3 months, +100 marks | [From 613 to 713](blog-previous-year-papers-613-to-713) |
 | Mock tests | At least 100, in exam conditions | [Why Mock Tests Matter Most](blog-importance-of-mock-tests) |
 | Negative people | Meet less, fewer functions | [How to Deal with Relatives](blog-dealing-with-relatives-during-preparation) |
-| Mindset | Discipline, consistency, no fear of failure | [Discipline and Consistency](blog-discipline-and-consistency); [Failed a Government Exam?](blog-failure-to-success) |
+| Mindset | Discipline, consistency, no fear of failure | [Why Discipline Beats Motivation](blog-how-to-stay-motivated); [Failed a Government Exam?](blog-failure-to-success) |
 | With a job | 2 hours morning + 2 hours night | [How to Study While Working a Job](blog-study-with-a-job) |
 
 ## If you remember only 3 things

@@ -18,7 +18,7 @@ faq:
     a: Restart the next day with the 10-minute rule instead of trying to make up all the missed hours. Never miss twice in a row if you can avoid it.
 ---
 
-[Discipline and Consistency](blog-discipline-and-consistency) explains why showing up every day matters. This blog is about the how: a small technique that made a habit automatic for me.
+[Why Discipline Beats Motivation](blog-how-to-stay-motivated) explains why showing up every day matters. This blog is about the how: a small technique that made a habit automatic for me.
 
 ## How the gym became automatic
 
@@ -58,4 +58,4 @@ Write the date on a calendar every day you do your 10 minutes. Do not judge the 
 
 Daily chapter MCQs on House of Aspirants are a good fixed task for your 10 minutes.
 
-**Also read:** [5 Non-Syllabus Books Every Aspirant Should Read](blog-non-syllabus-books-for-aspirants) · [Study 8–10 Hours Without Getting Tired](blog-study-in-90-minute-shifts)
+**Also read:** [5 Non-Syllabus Books Every Aspirant Should Read](blog-non-syllabus-books-for-aspirants) · [Study 8–10 Hours Without Getting Tired](blog-how-many-hours-i-studied-daily)

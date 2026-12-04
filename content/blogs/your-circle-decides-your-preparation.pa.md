@@ -55,4 +55,4 @@ faq:
 
 House of Aspirants ਦਾ Telegram ਚੈਨਲ ਅਤੇ ਰੋਜ਼ਾਨਾ MCQ, ਹਰ ਰੋਜ਼ ਪੜ੍ਹਨ ਵਾਲੇ ਲੋਕਾਂ ਵਿੱਚ ਰਹਿਣ ਦਾ ਇੱਕ ਸੌਖਾ ਤਰੀਕਾ ਹੈ।
 
-**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੀਆਂ ਗੱਲਾਂ ਤੋਂ ਕਿਵੇਂ ਬਚੀਏ](pa/blog-dealing-with-relatives-during-preparation) · [ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ](pa/blog-discipline-and-consistency)
+**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੀਆਂ ਗੱਲਾਂ ਤੋਂ ਕਿਵੇਂ ਬਚੀਏ](pa/blog-dealing-with-relatives-during-preparation) · [ਡਿਸਿਪਲਿਨ ਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਵੱਡਾ ਕਿਉਂ](pa/blog-how-to-stay-motivated)

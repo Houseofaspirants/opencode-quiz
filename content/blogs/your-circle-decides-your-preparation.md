@@ -55,4 +55,4 @@ The boy who was once called a bad influence is now asked for guidance by the sam
 
 Our Telegram channel and daily MCQs on House of Aspirants are one easy way to be around people who are studying every day.
 
-**Also read:** [How to Deal with Relatives](blog-dealing-with-relatives-during-preparation) · [Discipline and Consistency](blog-discipline-and-consistency)
+**Also read:** [How to Deal with Relatives](blog-dealing-with-relatives-during-preparation) · [Why Discipline Beats Motivation](blog-how-to-stay-motivated)

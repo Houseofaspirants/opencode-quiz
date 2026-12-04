@@ -56,4 +56,4 @@ More on these in [5 Non-Syllabus Books Every Aspirant Should Read](blog-non-syll
 
 Start learning this now. When the job comes, you will already have a plan for the first salary instead of learning from mistakes.
 
-**Also read:** [Fitness Is Your Identity](blog-fitness-is-your-identity) · [My Story](blog-my-story-false-fir-to-si-rank-2)
+**Also read:** [Fitness Is Your Identity](blog-fitness-while-preparing-for-exams) · [My Story](blog-my-story-false-fir-to-si-rank-2)

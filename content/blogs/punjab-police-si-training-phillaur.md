@@ -58,7 +58,7 @@ Getting the uniform needs hard work, and wearing it properly needs the same hard
 
 - **Fitness does not stop after the physical test.** Training is physical every single day. Read [How I Stayed Fit While Studying](blog-fitness-while-preparing-for-exams).
 - **Law and reasoning matter later too.** The indoor subjects build on what you studied for the exam.
-- **Discipline is the real training.** If you build a routine during preparation, training feels natural. See [Discipline and Consistency](blog-discipline-and-consistency).
+- **Discipline is the real training.** If you build a routine during preparation, training feels natural. See [Why Discipline Beats Motivation](blog-how-to-stay-motivated).
 
 **Also read:** [Punjab Police SI Preparation Strategy](blog-punjab-police-si-preparation-strategy)
 

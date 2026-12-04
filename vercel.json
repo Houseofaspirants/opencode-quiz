@@ -521,6 +521,66 @@
       "statusCode": 301
     },
     {
+      "source": "/blog-study-in-90-minute-shifts",
+      "destination": "/blog-how-many-hours-i-studied-daily",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-study-in-90-minute-shifts",
+      "destination": "/pa/blog-how-many-hours-i-studied-daily",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-fitness-is-your-identity",
+      "destination": "/blog-fitness-while-preparing-for-exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-fitness-is-your-identity",
+      "destination": "/pa/blog-fitness-while-preparing-for-exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-gym-during-exam-preparation",
+      "destination": "/blog-fitness-while-preparing-for-exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-gym-during-exam-preparation",
+      "destination": "/pa/blog-fitness-while-preparing-for-exams",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-discipline-and-consistency",
+      "destination": "/blog-how-to-stay-motivated",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-discipline-and-consistency",
+      "destination": "/pa/blog-how-to-stay-motivated",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-how-many-months-current-affairs-punjab-exams",
+      "destination": "/blog-current-affairs-monthly-magazine-method",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-how-many-months-current-affairs-punjab-exams",
+      "destination": "/pa/blog-current-affairs-monthly-magazine-method",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-ba-plus-self-study-plan-after-12th",
+      "destination": "/blog-plus2-to-government-job-3-year-roadmap",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-ba-plus-self-study-plan-after-12th",
+      "destination": "/pa/blog-plus2-to-government-job-3-year-roadmap",
+      "statusCode": 301
+    },
+    {
       "source": "/material-reasoning-number-series-notes-english",
       "destination": "/material-reasoning-number-series-notes-punjabi-english",
       "statusCode": 301

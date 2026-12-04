@@ -56,4 +56,4 @@ faq:
 
 ਇਹ ਹੁਣੇ ਸਿੱਖਣਾ ਸ਼ੁਰੂ ਕਰੋ। ਜਦੋਂ ਨੌਕਰੀ ਲੱਗੇਗੀ, ਤਾਂ ਗ਼ਲਤੀਆਂ ਤੋਂ ਸਿੱਖਣ ਦੀ ਥਾਂ ਪਹਿਲੀ ਤਨਖ਼ਾਹ ਦਾ ਪਲਾਨ ਪਹਿਲਾਂ ਹੀ ਤਿਆਰ ਹੋਵੇਗਾ।
 
-**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [ਫਿਟਨੈਸ ਤੁਹਾਡੀ ਪਹਿਚਾਣ ਹੈ](pa/blog-fitness-is-your-identity) · [ਮੇਰੀ ਕਹਾਣੀ](pa/blog-my-story-false-fir-to-si-rank-2)
+**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [ਫਿਟਨੈਸ ਤੁਹਾਡੀ ਪਹਿਚਾਣ ਹੈ](pa/blog-fitness-while-preparing-for-exams) · [ਮੇਰੀ ਕਹਾਣੀ](pa/blog-my-story-false-fir-to-si-rank-2)

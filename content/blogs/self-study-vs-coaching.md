@@ -54,7 +54,7 @@ My view today: offline is the best experience, but it is expensive. For most stu
 
 1. Fix one set of books or notes per subject and stop collecting more.
 2. Study one chapter, then do its MCQs the same day.
-3. Keep fixed study hours, like a class timetable ([my 1.5-hour shift method](blog-study-in-90-minute-shifts)).
+3. Keep fixed study hours, like a class timetable ([my 1.5-hour shift method](blog-how-many-hours-i-studied-daily)).
 4. Solve previous year papers from the start.
 5. Join one live doubt session or study group so you are not alone.
 

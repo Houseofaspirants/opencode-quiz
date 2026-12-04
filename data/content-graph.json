@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1946,
-  "edges": 13994,
+  "nodes": 1923,
+  "edges": 13614,
   "silos": 35,
   "clusters": 255,
   "pillars": 34
@@ -3806,39 +3806,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "blog-ba-plus-self-study-plan-after-12th",
-   "url": "/blog-ba-plus-self-study-plan-after-12th",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-ba-plus-self-study-plan-after-12th.html",
-   "url": "/blog-ba-plus-self-study-plan-after-12th.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "After 12th: A 3-Year BA + Self-Study Plan for Govt Exams",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector",
-    "Punjab PCS",
-    "PSSSB"
-   ],
-   "tags": [
-    "study plan",
-    "government job",
-    "eligibility",
-    "preparation strategy"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "blog-campus-placement-vs-government-exam",
    "url": "/blog-campus-placement-vs-government-exam",
    "type": "document",
@@ -3950,7 +3917,7 @@
    "url": "/blog-current-affairs-monthly-magazine-method.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "Stop Reading Daily Current Affairs: The Monthly Magazine Way",
+   "title": "Current Affairs for Punjab Exams: How Many Months and How",
    "lang": "en",
    "subjects": [],
    "exams": [
@@ -3960,7 +3927,9 @@
     "current affairs",
     "monthly magazine",
     "revision",
-    "exam strategy"
+    "exam strategy",
+    "psssb",
+    "punjab police"
    ],
    "hub": "blogs.html"
   },
@@ -4027,37 +3996,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "blog-discipline-and-consistency",
-   "url": "/blog-discipline-and-consistency",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-discipline-and-consistency.html",
-   "url": "/blog-discipline-and-consistency.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "Discipline and Consistency: What Clears a Government Exam",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "discipline",
-    "consistency",
-    "mindset",
-    "study routine"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "blog-failure-to-success",
    "url": "/blog-failure-to-success",
    "type": "document",
@@ -4089,37 +4027,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "blog-fitness-is-your-identity",
-   "url": "/blog-fitness-is-your-identity",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-fitness-is-your-identity.html",
-   "url": "/blog-fitness-is-your-identity.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "Fitness Is Your Identity: Advice for Govt Job Aspirants",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "fitness",
-    "exam motivation",
-    "government job",
-    "punjab police"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "blog-fitness-while-preparing-for-exams",
    "url": "/blog-fitness-while-preparing-for-exams",
    "type": "document",
@@ -4136,46 +4043,17 @@
    "url": "/blog-fitness-while-preparing-for-exams.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "How I Stayed Fit While Studying 8-10 Hours a Day",
+   "title": "Gym and Fitness During Exam Preparation: My Full Routine",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "fitness",
-    "diet",
-    "punjab police physical",
-    "gym"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "blog-gym-during-exam-preparation",
-   "url": "/blog-gym-during-exam-preparation",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-gym-during-exam-preparation.html",
-   "url": "/blog-gym-during-exam-preparation.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "Why I Never Skipped the Gym During Exam Preparation",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
+    "Punjab Police Sub Inspector",
+    "Punjab Police Constable"
    ],
    "tags": [
     "fitness",
     "gym",
+    "diet",
     "exam motivation",
     "punjab police physical"
    ],
@@ -4198,7 +4076,7 @@
    "url": "/blog-how-many-hours-i-studied-daily.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "How Many Hours I Studied Daily for SI Rank 2: My Timetable",
+   "title": "How Many Hours I Studied Daily: Timetable and Shift Method",
    "lang": "en",
    "subjects": [],
    "exams": [
@@ -4207,39 +4085,9 @@
    "tags": [
     "study timetable",
     "study routine",
-    "punjab police si",
-    "study hours"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "blog-how-many-months-current-affairs-punjab-exams",
-   "url": "/blog-how-many-months-current-affairs-punjab-exams",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "url": "/blog-how-many-months-current-affairs-punjab-exams.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "How Many Months of Current Affairs for Punjab Exams?",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "current affairs",
-    "psssb",
-    "punjab police",
-    "exam strategy"
+    "study hours",
+    "time management",
+    "punjab police si"
    ],
    "hub": "blogs.html"
   },
@@ -4260,7 +4108,7 @@
    "url": "/blog-how-to-stay-motivated.html",
    "type": "blogs",
    "template": "motivation",
-   "title": "How to Stay Motivated During Long Exam Preparation",
+   "title": "How to Stay Motivated: Why Discipline Beats Motivation",
    "lang": "en",
    "subjects": [],
    "exams": [
@@ -4268,9 +4116,10 @@
    ],
    "tags": [
     "exam motivation",
+    "discipline",
+    "consistency",
     "mindset",
-    "fitness",
-    "consistency"
+    "study routine"
    ],
    "hub": "blogs.html"
   },
@@ -4782,37 +4631,6 @@
     "study routine",
     "health",
     "memory"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "blog-study-in-90-minute-shifts",
-   "url": "/blog-study-in-90-minute-shifts",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-study-in-90-minute-shifts.html",
-   "url": "/blog-study-in-90-minute-shifts.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "How to Study 8-10 Hours a Day: The 1.5-Hour Shift Method",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "study routine",
-    "study hours",
-    "time management",
-    "punjab police si"
    ],
    "hub": "blogs.html"
   },
@@ -15423,39 +15241,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "pa/blog-ba-plus-self-study-plan-after-12th",
-   "url": "/pa/blog-ba-plus-self-study-plan-after-12th",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "url": "/pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "12ਵੀਂ ਤੋਂ ਬਾਅਦ 3 ਸਾਲ ਦਾ ਪਲਾਨ: BA ਨਾਲ ਸਰਕਾਰੀ ਪੇਪਰਾਂ ਦੀ ਤਿਆਰੀ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector",
-    "Punjab PCS",
-    "PSSSB"
-   ],
-   "tags": [
-    "study plan",
-    "government job",
-    "eligibility",
-    "preparation strategy"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "pa/blog-campus-placement-vs-government-exam",
    "url": "/pa/blog-campus-placement-vs-government-exam",
    "type": "page",
@@ -15567,7 +15352,7 @@
    "url": "/pa/blog-current-affairs-monthly-magazine-method.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "ਡੇਲੀ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਬੰਦ ਕਰੋ: ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਵਾਲਾ ਤਰੀਕਾ",
+   "title": "ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਕਰੰਟ ਅਫੇਅਰਜ਼: ਕਿੰਨੇ ਮਹੀਨੇ ਅਤੇ ਕਿਵੇਂ",
    "lang": "pa",
    "subjects": [],
    "exams": [
@@ -15577,7 +15362,9 @@
     "current affairs",
     "monthly magazine",
     "revision",
-    "exam strategy"
+    "exam strategy",
+    "psssb",
+    "punjab police"
    ],
    "hub": "blogs.html"
   },
@@ -15644,37 +15431,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "pa/blog-discipline-and-consistency",
-   "url": "/pa/blog-discipline-and-consistency",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-discipline-and-consistency.html",
-   "url": "/pa/blog-discipline-and-consistency.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ: ਸਰਕਾਰੀ ਪੇਪਰ ਕਲੀਅਰ ਕਰਨ ਦੀ ਕੁੰਜੀ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "discipline",
-    "consistency",
-    "mindset",
-    "study routine"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "pa/blog-failure-to-success",
    "url": "/pa/blog-failure-to-success",
    "type": "page",
@@ -15706,37 +15462,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "pa/blog-fitness-is-your-identity",
-   "url": "/pa/blog-fitness-is-your-identity",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-fitness-is-your-identity.html",
-   "url": "/pa/blog-fitness-is-your-identity.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "ਫਿਟਨੈਸ ਤੁਹਾਡੀ ਪਹਿਚਾਣ ਹੈ: ਤਿਆਰੀ ਵਿੱਚ ਇਸ ਨੂੰ ਨਾ ਭੁੱਲੋ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "fitness",
-    "exam motivation",
-    "government job",
-    "punjab police"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "pa/blog-fitness-while-preparing-for-exams",
    "url": "/pa/blog-fitness-while-preparing-for-exams",
    "type": "page",
@@ -15753,46 +15478,17 @@
    "url": "/pa/blog-fitness-while-preparing-for-exams.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਿਆਂ ਫਿਟਨੈਸ ਕਿਵੇਂ ਮੇਨਟੇਨ ਕੀਤੀ",
+   "title": "ਤਿਆਰੀ ਦੌਰਾਨ ਜਿਮ ਅਤੇ ਫਿਟਨੈਸ: ਮੇਰੀ ਪੂਰੀ ਰੁਟੀਨ",
    "lang": "pa",
    "subjects": [],
    "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "fitness",
-    "diet",
-    "punjab police physical",
-    "gym"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "pa/blog-gym-during-exam-preparation",
-   "url": "/pa/blog-gym-during-exam-preparation",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-gym-during-exam-preparation.html",
-   "url": "/pa/blog-gym-during-exam-preparation.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "ਤਿਆਰੀ ਦੇ ਦਿਨਾਂ ਵਿੱਚ ਮੈਂ ਜਿਮ ਕਦੇ ਕਿਉਂ ਨਹੀਂ ਛੱਡਿਆ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
+    "Punjab Police Sub Inspector",
+    "Punjab Police Constable"
    ],
    "tags": [
     "fitness",
     "gym",
+    "diet",
     "exam motivation",
     "punjab police physical"
    ],
@@ -15815,7 +15511,7 @@
    "url": "/pa/blog-how-many-hours-i-studied-daily.html",
    "type": "blogs",
    "template": "exam-analysis",
-   "title": "SI ਰੈਂਕ 2: ਮੈਂ ਰੋਜ਼ ਕਿੰਨੇ ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ (ਪੂਰਾ ਟਾਈਮ-ਟੇਬਲ)",
+   "title": "ਮੈਂ ਰੋਜ਼ ਕਿੰਨੇ ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ: ਟਾਈਮ-ਟੇਬਲ ਅਤੇ ਸ਼ਿਫਟ ਵਿਧੀ",
    "lang": "pa",
    "subjects": [],
    "exams": [
@@ -15824,39 +15520,9 @@
    "tags": [
     "study timetable",
     "study routine",
-    "punjab police si",
-    "study hours"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "pa/blog-how-many-months-current-affairs-punjab-exams",
-   "url": "/pa/blog-how-many-months-current-affairs-punjab-exams",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "url": "/pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਦੇ ਪੜ੍ਹੀਏ?",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "current affairs",
-    "psssb",
-    "punjab police",
-    "exam strategy"
+    "study hours",
+    "time management",
+    "punjab police si"
    ],
    "hub": "blogs.html"
   },
@@ -15877,7 +15543,7 @@
    "url": "/pa/blog-how-to-stay-motivated.html",
    "type": "blogs",
    "template": "motivation",
-   "title": "ਲੰਮੀ ਤਿਆਰੀ ਵਿੱਚ ਮੋਟੀਵੇਟ ਕਿਵੇਂ ਰਹੀਏ: ਮੇਰੇ 6 ਤਰੀਕੇ",
+   "title": "ਮੋਟੀਵੇਟਿਡ ਕਿਵੇਂ ਰਹੀਏ: ਡਿਸਿਪਲਿਨ ਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਵੱਡਾ ਕਿਉਂ",
    "lang": "pa",
    "subjects": [],
    "exams": [
@@ -15885,9 +15551,10 @@
    ],
    "tags": [
     "exam motivation",
+    "discipline",
+    "consistency",
     "mindset",
-    "fitness",
-    "consistency"
+    "study routine"
    ],
    "hub": "blogs.html"
   },
@@ -16399,37 +16066,6 @@
     "study routine",
     "health",
     "memory"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "pa/blog-study-in-90-minute-shifts",
-   "url": "/pa/blog-study-in-90-minute-shifts",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-study-in-90-minute-shifts.html",
-   "url": "/pa/blog-study-in-90-minute-shifts.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "ਬਿਨਾਂ ਥੱਕੇ ਰੋਜ਼ 8-10 ਘੰਟੇ ਕਿਵੇਂ ਪੜ੍ਹੀਏ: 1.5 ਘੰਟੇ ਦੀ ਸ਼ਿਫਟ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "study routine",
-    "study hours",
-    "time management",
-    "punjab police si"
    ],
    "hub": "blogs.html"
   },
@@ -25950,6 +25586,18 @@
    "hub": ""
   },
   {
+   "id": "subject-current-affairs",
+   "url": "/subject-current-affairs",
+   "type": "subject-hub",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "subject-current-affairs.html",
    "url": "/subject-current-affairs.html",
    "type": "subject-hub",
@@ -27211,19 +26859,7 @@
   },
   {
    "from": "archive-category-motivation.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-motivation.html",
    "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-motivation.html",
-   "to": "blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -27362,12 +26998,6 @@
   {
    "from": "archive-category-preparation-experience.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-preparation-experience.html",
-   "to": "blog-gym-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -28021,12 +27651,6 @@
   },
   {
    "from": "archive-category-strategy-articles.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-strategy-articles.html",
    "to": "blog-importance-of-mock-tests.html",
    "rel": "contextual",
    "weight": 1
@@ -28075,12 +27699,6 @@
   },
   {
    "from": "archive-category-study-plans.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-study-plans.html",
    "to": "blog-how-to-stop-forgetting-in-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -28118,12 +27736,6 @@
   {
    "from": "archive-category-time-management.html",
    "to": "blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-time-management.html",
-   "to": "blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29659,19 +29271,37 @@
   },
   {
    "from": "archive-tag-consistency.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-consistency.html",
    "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "archive-tag-consistency.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-consistency.html",
    "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-consistency.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-consistency.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-consistency.html",
+   "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29900,12 +29530,6 @@
   {
    "from": "archive-tag-current-affairs.html",
    "to": "blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-current-affairs.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30331,7 +29955,7 @@
   },
   {
    "from": "archive-tag-discipline.html",
-   "to": "blog-discipline-and-consistency.html",
+   "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30889,12 +30513,6 @@
   },
   {
    "from": "archive-tag-eligibility.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-eligibility.html",
    "to": "blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "contextual",
    "weight": 1
@@ -31087,13 +30705,7 @@
   },
   {
    "from": "archive-tag-exam-motivation.html",
-   "to": "blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-exam-motivation.html",
-   "to": "blog-gym-during-exam-preparation.html",
+   "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31496,12 +31108,6 @@
   {
    "from": "archive-tag-exam-strategy.html",
    "to": "blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-exam-strategy.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31921,31 +31527,37 @@
   },
   {
    "from": "archive-tag-fitness.html",
-   "to": "blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-fitness.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "archive-tag-fitness.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-fitness.html",
-   "to": "blog-how-to-stay-motivated.html",
+   "to": "current-affairs.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "archive-tag-fitness.html",
    "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-fitness.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-fitness.html",
+   "to": "quiz.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-fitness.html",
+   "to": "study-notes.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -32197,12 +31809,6 @@
   },
   {
    "from": "archive-tag-government-job.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-government-job.html",
    "to": "blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
@@ -32216,12 +31822,6 @@
   {
    "from": "archive-tag-government-job.html",
    "to": "blog-dealing-with-relatives-during-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-government-job.html",
-   "to": "blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -32504,12 +32104,6 @@
   {
    "from": "archive-tag-gym.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-gym.html",
-   "to": "blog-gym-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -34652,12 +34246,6 @@
   {
    "from": "archive-tag-mindset.html",
    "to": "blog-dealing-with-relatives-during-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-mindset.html",
-   "to": "blog-discipline-and-consistency.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -35653,12 +35241,6 @@
   },
   {
    "from": "archive-tag-preparation-strategy.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-preparation-strategy.html",
    "to": "blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
@@ -35989,7 +35571,7 @@
   },
   {
    "from": "archive-tag-psssb.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -36703,12 +36285,6 @@
   },
   {
    "from": "archive-tag-punjab-police-physical.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-punjab-police-physical.html",
    "to": "current-affairs.html",
    "rel": "contextual",
    "weight": 1
@@ -36793,12 +36369,6 @@
   },
   {
    "from": "archive-tag-punjab-police-si.html",
-   "to": "blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-punjab-police-si.html",
    "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
@@ -36835,13 +36405,7 @@
   },
   {
    "from": "archive-tag-punjab-police.html",
-   "to": "blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-punjab-police.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38227,12 +37791,6 @@
   },
   {
    "from": "archive-tag-study-hours.html",
-   "to": "blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-study-hours.html",
    "to": "current-affairs.html",
    "rel": "contextual",
    "weight": 1
@@ -38264,12 +37822,6 @@
   {
    "from": "archive-tag-study-plan.html",
    "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-study-plan.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38335,13 +37887,13 @@
   },
   {
    "from": "archive-tag-study-routine.html",
-   "to": "blog-discipline-and-consistency.html",
+   "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "archive-tag-study-routine.html",
-   "to": "blog-how-many-hours-i-studied-daily.html",
+   "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38366,12 +37918,6 @@
   {
    "from": "archive-tag-study-routine.html",
    "to": "blog-sleep-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-study-routine.html",
-   "to": "blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39115,7 +38661,7 @@
   },
   {
    "from": "archive-tag-time-management.html",
-   "to": "blog-study-in-90-minute-shifts.html",
+   "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41209,12 +40755,6 @@
   },
   {
    "from": "archives.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
@@ -41251,19 +40791,7 @@
   },
   {
    "from": "archives.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41275,19 +40803,7 @@
   },
   {
    "from": "archives.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41390,12 +40906,6 @@
   {
    "from": "archives.html",
    "to": "blog-sleep-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42535,12 +42045,6 @@
   },
   {
    "from": "archives.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "pa/blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
@@ -42577,19 +42081,7 @@
   },
   {
    "from": "archives.html",
-   "to": "pa/blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42601,19 +42093,7 @@
   },
   {
    "from": "archives.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42716,12 +42196,6 @@
   {
    "from": "archives.html",
    "to": "pa/blog-sleep-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43519,19 +42993,7 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-atomic-habits-10-minute-study-rule.html",
    "to": "blog-campus-placement-vs-government-exam.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-discipline-and-consistency",
    "rel": "contextual",
    "weight": 1
   },
@@ -43543,13 +43005,13 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-non-syllabus-books-for-aspirants",
+   "to": "blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-study-in-90-minute-shifts",
+   "to": "blog-non-syllabus-books-for-aspirants",
    "rel": "contextual",
    "weight": 1
   },
@@ -43603,7 +43065,7 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "blog-discipline-and-consistency.html",
+   "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -43651,180 +43113,6 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-eligibility.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-preparation-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-study-plan.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-current-affairs-monthly-magazine-method",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-importance-of-mock-tests",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-non-syllabus-books-for-aspirants.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-punjab-police-si-preparation-strategy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-which-stream-after-10th-for-government-jobs",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-self-study-vs-coaching.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/chandigarh-police-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-ba-plus-self-study-plan-after-12th.html",
    "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
@@ -44029,12 +43317,6 @@
   },
   {
    "from": "blog-common-preparation-mistakes.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-common-preparation-mistakes.html",
    "to": "blog-punjab-police-si-preparation-strategy",
    "rel": "contextual",
    "weight": 1
@@ -44095,7 +43377,7 @@
   },
   {
    "from": "blog-common-preparation-mistakes.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -44359,25 +43641,13 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams",
+   "to": "blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
    "to": "blog-how-to-stop-forgetting-in-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-punjab-police-si-preparation-strategy.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44390,6 +43660,12 @@
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-current-affairs-monthly-magazine-method.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44419,6 +43695,12 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
+   "to": "subject-current-affairs",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-current-affairs-monthly-magazine-method.html",
    "to": "index.html",
    "rel": "practice-quiz",
    "weight": 1
@@ -44437,13 +43719,19 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-common-preparation-mistakes.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-self-study-vs-coaching.html",
+   "to": "blog-importance-of-mock-tests.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-current-affairs-monthly-magazine-method.html",
+   "to": "blog-should-you-apply-for-every-government-exam.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -44473,13 +43761,13 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/punjab-police-sub-inspector.html",
+   "to": "exams/psssb-proof-reader-copy-holder.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "exams/upsc-cse.html",
+   "to": "exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -44521,7 +43809,7 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "blog-gym-during-exam-preparation",
+   "to": "blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
@@ -44683,12 +43971,6 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "blog-diet-to-avoid-sleepiness-while-studying",
    "rel": "contextual",
    "weight": 1
@@ -44696,6 +43978,18 @@
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "blog-fitness-while-preparing-for-exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
+   "to": "blog-importance-of-mock-tests.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
+   "to": "blog-punjab-police-si-preparation-strategy.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44755,13 +44049,13 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-fitness-while-preparing-for-exams.html",
+   "to": "blog-atomic-habits-10-minute-study-rule.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-gym-during-exam-preparation.html",
+   "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -44808,174 +44102,6 @@
    "weight": 1
   },
   {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "archive-tag-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "archive-tag-discipline.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "archive-tag-study-routine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-common-preparation-mistakes.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-discipline-and-consistency",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-how-many-hours-i-studied-daily",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-previous-year-papers-613-to-713",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "pa/blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-how-to-stay-motivated.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-discipline-and-consistency.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
-   "weight": 1
-  },
-  {
    "from": "blog-failure-to-success.html",
    "to": "archive-tag-exam-motivation.html",
    "rel": "contextual",
@@ -45007,13 +44133,7 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "blog-discipline-and-consistency",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-discipline-and-consistency.html",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45025,7 +44145,13 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "blog-fitness-is-your-identity.html",
+   "to": "blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-failure-to-success.html",
+   "to": "blog-how-to-stop-forgetting-in-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45144,176 +44270,14 @@
    "weight": 1
   },
   {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "archive-tag-exam-motivation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
+   "to": "archive-tag-diet.html",
    "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "archive-tag-fitness.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "archive-tag-punjab-police.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-fitness-is-your-identity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-fitness-while-preparing-for-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-gym-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-how-to-stop-forgetting-in-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-dealing-with-relatives-during-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-parents-guide-supporting-exam-aspirant.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "exams/punjab-police-intelligence-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-is-your-identity.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
    "weight": 1
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "archive-tag-diet.html",
+   "to": "archive-tag-exam-motivation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45326,12 +44290,6 @@
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "archive-tag-gym.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "archive-tag-punjab-police-physical.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45355,6 +44313,12 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
+   "to": "blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
@@ -45362,6 +44326,12 @@
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "blog-previous-year-papers-613-to-713.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-fitness-while-preparing-for-exams.html",
+   "to": "blog-sleep-during-exam-preparation",
    "rel": "contextual",
    "weight": 1
   },
@@ -45415,7 +44385,7 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "blog-campus-placement-vs-government-exam.html",
+   "to": "blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -45427,206 +44397,44 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-exam-motivation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-fitness.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-gym.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-punjab-police-physical.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-fitness-while-preparing-for-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-gym-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-importance-of-mock-tests.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-sleep-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "blog-fitness-while-preparing-for-exams.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-gym-during-exam-preparation.html",
    "to": "blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
-   "to": "exams/psssb-labour-inspector.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
+   "to": "exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
-   "from": "blog-gym-during-exam-preparation.html",
+   "from": "blog-fitness-while-preparing-for-exams.html",
    "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
    "weight": 1
   },
   {
@@ -45649,13 +44457,13 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "author-gurpreet-singh.html",
+   "to": "archive-tag-time-management.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "blog-current-affairs-monthly-magazine-method",
+   "to": "author-gurpreet-singh.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45673,19 +44481,25 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-hours-i-studied-daily.html",
    "to": "blog-how-to-stop-forgetting-in-exams",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "blog-study-in-90-minute-shifts",
+   "to": "blog-sleep-during-exam-preparation",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-many-hours-i-studied-daily.html",
+   "to": "blog-sleep-during-exam-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-many-hours-i-studied-daily.html",
+   "to": "blog-study-with-a-job",
    "rel": "contextual",
    "weight": 1
   },
@@ -45751,7 +44565,7 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "blog-study-in-90-minute-shifts.html",
+   "to": "blog-study-with-a-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -45792,168 +44606,6 @@
    "weight": 1
   },
   {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-current-affairs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-exam-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-psssb.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-punjab-police.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-current-affairs-monthly-magazine-method",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-sleep-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-common-preparation-mistakes.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-importance-of-mock-tests.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-should-you-apply-for-every-government-exam.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/psssb-proof-reader-copy-holder.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/psssb-vdo.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
    "from": "blog-how-to-stay-motivated.html",
    "to": "archive-tag-consistency.html",
    "rel": "contextual",
@@ -45961,13 +44613,13 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "archive-tag-exam-motivation.html",
+   "to": "archive-tag-discipline.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "archive-tag-fitness.html",
+   "to": "archive-tag-exam-motivation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45991,13 +44643,25 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
+   "to": "blog-dealing-with-relatives-during-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-to-stay-motivated.html",
    "to": "blog-failure-to-success",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-gym-during-exam-preparation",
+   "to": "blog-fitness-while-preparing-for-exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-to-stay-motivated.html",
+   "to": "blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
@@ -46009,7 +44673,7 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-study-in-90-minute-shifts.html",
+   "to": "blog-study-with-a-job.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46063,13 +44727,13 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-dealing-with-relatives-during-preparation.html",
+   "to": "blog-atomic-habits-10-minute-study-rule.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -46153,7 +44817,7 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-fitness-is-your-identity.html",
+   "to": "blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46178,12 +44842,6 @@
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
    "to": "blog-previous-year-papers-613-to-713.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -46243,7 +44901,7 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -46327,7 +44985,7 @@
   },
   {
    "from": "blog-importance-of-mock-tests.html",
-   "to": "blog-gym-during-exam-preparation.html",
+   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46417,7 +45075,7 @@
   },
   {
    "from": "blog-importance-of-mock-tests.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -46657,7 +45315,7 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "blog-fitness-is-your-identity",
+   "to": "blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
@@ -46987,12 +45645,6 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-non-syllabus-books-for-aspirants.html",
    "to": "blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
@@ -47437,7 +46089,7 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -47510,6 +46162,12 @@
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "blog-plus2-to-government-job-3-year-roadmap",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-self-study-vs-coaching",
    "rel": "contextual",
    "weight": 1
   },
@@ -47623,7 +46281,7 @@
   },
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -47875,12 +46533,6 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-punjab-police-si-preparation-strategy.html",
    "to": "blog-dealing-with-relatives-during-preparation",
    "rel": "contextual",
    "weight": 1
@@ -47893,7 +46545,7 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "blog-discipline-and-consistency",
+   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47905,7 +46557,7 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "blog-gym-during-exam-preparation",
+   "to": "blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
@@ -47917,7 +46569,7 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams",
+   "to": "blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -47954,12 +46606,6 @@
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
    "to": "blog-sleep-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -48097,13 +46743,13 @@
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "blog-discipline-and-consistency",
+   "to": "blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "blog-fitness-while-preparing-for-exams",
+   "to": "blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -48349,13 +46995,13 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "blog-non-syllabus-books-for-aspirants.html",
+   "to": "blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -48439,6 +47085,12 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
+   "to": "blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-self-study-vs-coaching.html",
    "to": "blog-importance-of-mock-tests",
    "rel": "contextual",
    "weight": 1
@@ -48458,12 +47110,6 @@
   {
    "from": "blog-self-study-vs-coaching.html",
    "to": "blog-should-you-apply-for-every-government-exam.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-self-study-vs-coaching.html",
-   "to": "blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -48529,13 +47175,13 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -48787,7 +47433,7 @@
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48900,156 +47546,6 @@
    "weight": 1
   },
   {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-study-hours.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-study-routine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-time-management.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-how-many-hours-i-studied-daily",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-how-to-stay-motivated.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-study-in-90-minute-shifts",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-how-many-hours-i-studied-daily.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-study-with-a-job.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-in-90-minute-shifts.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
    "from": "blog-study-with-a-job.html",
    "to": "archive-tag-punjab-police.html",
    "rel": "contextual",
@@ -49081,19 +47577,25 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "blog-discipline-and-consistency",
+   "to": "blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-study-with-a-job.html",
+   "to": "blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-study-with-a-job.html",
+   "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-study-with-a-job.html",
    "to": "blog-last-3-months-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-study-with-a-job.html",
-   "to": "blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -49159,13 +47661,13 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "blog-how-many-hours-i-studied-daily.html",
+   "to": "blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "blog-study-in-90-minute-shifts.html",
+   "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -49327,13 +47829,13 @@
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-convince-family-for-police-job.html",
+   "to": "blog-money-lessons-for-new-government-employees.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -49411,7 +47913,7 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th",
+   "to": "blog-plus2-to-government-job-3-year-roadmap",
    "rel": "contextual",
    "weight": 1
   },
@@ -49483,13 +47985,13 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "blog-self-study-vs-coaching.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "blog-self-study-vs-coaching.html",
+   "to": "blog-should-you-apply-for-every-government-exam.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -49567,7 +48069,7 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "blog-discipline-and-consistency",
+   "to": "blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -49711,12 +48213,6 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
@@ -49753,19 +48249,7 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49777,19 +48261,7 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49897,12 +48369,6 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-study-with-a-job.html",
    "rel": "contextual",
    "weight": 1
@@ -49934,12 +48400,6 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49981,19 +48441,7 @@
   },
   {
    "from": "blogs.html",
-   "to": "pa/blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50005,19 +48453,7 @@
   },
   {
    "from": "blogs.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50120,12 +48556,6 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-sleep-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81997,13 +80427,13 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-discipline-and-consistency",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -82022,12 +80452,6 @@
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
    "to": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -82057,7 +80481,7 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/blog-discipline-and-consistency.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -82105,186 +80529,6 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-eligibility.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-preparation-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "archive-tag-study-plan.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-current-affairs-monthly-magazine-method",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-importance-of-mock-tests",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-punjab-police-si-preparation-strategy",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-self-study-vs-coaching.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/exams/chandigarh-police-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
@@ -82525,12 +80769,6 @@
   },
   {
    "from": "pa/blog-common-preparation-mistakes.html",
-   "to": "pa/blog-how-to-stay-motivated.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-common-preparation-mistakes.html",
    "to": "pa/blog-punjab-police-si-preparation-strategy",
    "rel": "contextual",
    "weight": 1
@@ -82561,7 +80799,7 @@
   },
   {
    "from": "pa/blog-common-preparation-mistakes.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -82867,19 +81105,7 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams",
+   "to": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82891,7 +81117,19 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
+   "to": "pa/blog-punjab-police-si-preparation-strategy.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-current-affairs-monthly-magazine-method.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-current-affairs-monthly-magazine-method.html",
+   "to": "subject-current-affairs",
    "rel": "contextual",
    "weight": 1
   },
@@ -82915,19 +81153,19 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "pa/blog-common-preparation-mistakes.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-plan-b-for-government-job-aspirants.html",
+   "to": "pa/blog-importance-of-mock-tests.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/blog-self-study-vs-coaching.html",
+   "to": "pa/blog-should-you-apply-for-every-government-exam.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -82957,13 +81195,13 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
+   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "pa/exams/upsc-cse.html",
+   "to": "pa/exams/psssb-vdo.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83041,19 +81279,19 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-gym-during-exam-preparation",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-dealing-with-relatives-during-preparation.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
    "to": "pa/blog-previous-year-papers-613-to-713",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-sleep-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83209,6 +81447,12 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
+   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "pa/blog-diet-to-avoid-sleepiness-while-studying",
    "rel": "contextual",
    "weight": 1
@@ -83222,12 +81466,6 @@
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "pa/blog-fitness-while-preparing-for-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83269,13 +81507,13 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -83319,186 +81557,6 @@
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "archive-tag-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "archive-tag-discipline.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "archive-tag-study-routine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-discipline-and-consistency",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-discipline-and-consistency.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-previous-year-papers-613-to-713",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-how-to-stay-motivated.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-discipline-and-consistency.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
    "weight": 1
   },
   {
@@ -83563,12 +81621,6 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-discipline-and-consistency",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
    "to": "pa/blog-failure-to-success",
    "rel": "contextual",
    "weight": 1
@@ -83581,7 +81633,13 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-failure-to-success.html",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -83593,7 +81651,7 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
+   "to": "pa/blog-punjab-police-si-preparation-strategy.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83682,188 +81740,14 @@
    "weight": 1
   },
   {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "archive-tag-exam-motivation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "archive-tag-diet.html",
    "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "archive-tag-fitness.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "archive-tag-punjab-police.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-fitness-is-your-identity",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-gym-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/exams/punjab-police-intelligence-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
    "weight": 1
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "archive-tag-diet.html",
+   "to": "archive-tag-exam-motivation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83876,12 +81760,6 @@
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "archive-tag-gym.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "archive-tag-punjab-police-physical.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83923,6 +81801,12 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-dealing-with-relatives-during-preparation.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-diet-to-avoid-sleepiness-while-studying",
    "rel": "contextual",
    "weight": 1
@@ -83941,272 +81825,98 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-importance-of-mock-tests.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-campus-placement-vs-government-exam.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-exam-motivation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-fitness.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-gym.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "archive-tag-punjab-police-physical.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-gym-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
    "to": "pa/blog-sleep-during-exam-preparation",
    "rel": "contextual",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-sleep-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "index.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "mock.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "quiz.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-convince-family-for-police-job.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/exams/punjab-police-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
-   "from": "pa/blog-gym-during-exam-preparation.html",
+   "from": "pa/blog-fitness-while-preparing-for-exams.html",
    "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
    "weight": 1
   },
   {
@@ -84224,6 +81934,12 @@
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
    "to": "archive-tag-study-timetable.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-many-hours-i-studied-daily.html",
+   "to": "archive-tag-time-management.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84265,13 +81981,7 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-current-affairs-monthly-magazine-method",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-discipline-and-consistency.html",
+   "to": "pa/blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84289,19 +81999,25 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
+   "to": "pa/blog-how-to-stay-motivated.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-many-hours-i-studied-daily.html",
    "to": "pa/blog-how-to-stop-forgetting-in-exams",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-previous-year-papers-613-to-713.html",
+   "to": "pa/blog-sleep-during-exam-preparation",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
+   "to": "pa/blog-study-with-a-job",
    "rel": "contextual",
    "weight": 1
   },
@@ -84343,7 +82059,7 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
+   "to": "pa/blog-study-with-a-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -84384,174 +82100,6 @@
    "weight": 1
   },
   {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-current-affairs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-exam-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-psssb.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "archive-tag-punjab-police.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-current-affairs-monthly-magazine-method",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-common-preparation-mistakes.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-importance-of-mock-tests.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "pa/exams/psssb-vdo.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
    "from": "pa/blog-how-to-stay-motivated.html",
    "to": "archive-tag-consistency.html",
    "rel": "contextual",
@@ -84559,13 +82107,13 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "archive-tag-exam-motivation.html",
+   "to": "archive-tag-discipline.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "archive-tag-fitness.html",
+   "to": "archive-tag-exam-motivation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84613,12 +82161,6 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-common-preparation-mistakes.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-to-stay-motivated.html",
    "to": "pa/blog-dealing-with-relatives-during-preparation",
    "rel": "contextual",
    "weight": 1
@@ -84631,19 +82173,37 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-gym-during-exam-preparation",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
    "to": "pa/blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-how-to-stay-motivated.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-importance-of-mock-tests.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84673,13 +82233,13 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-dealing-with-relatives-during-preparation.html",
+   "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -84829,12 +82389,6 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
    "to": "practice.html",
    "rel": "contextual",
    "weight": 1
@@ -84865,7 +82419,7 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -84979,13 +82533,13 @@
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "to": "pa/blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85004,12 +82558,6 @@
   {
    "from": "pa/blog-importance-of-mock-tests.html",
    "to": "pa/blog-importance-of-mock-tests.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85045,7 +82593,7 @@
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -85321,7 +82869,7 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "pa/blog-fitness-is-your-identity",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
@@ -85496,12 +83044,6 @@
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86245,6 +83787,12 @@
   },
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-self-study-vs-coaching",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "pa/blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
@@ -86299,6 +83847,12 @@
   },
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "pa/blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
@@ -86317,7 +83871,7 @@
   },
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -86407,12 +83961,6 @@
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-previous-year-papers-613-to-713.html",
    "to": "pa/blog-how-to-stop-forgetting-in-exams",
    "rel": "contextual",
    "weight": 1
@@ -86432,6 +83980,12 @@
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
    "to": "pa/blog-previous-year-papers-613-to-713.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-previous-year-papers-613-to-713.html",
+   "to": "pa/blog-sleep-during-exam-preparation.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86587,6 +84141,12 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
+   "to": "pa/blog-current-affairs-monthly-magazine-method.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "pa/blog-dealing-with-relatives-during-preparation",
    "rel": "contextual",
    "weight": 1
@@ -86599,25 +84159,19 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-discipline-and-consistency",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "pa/blog-failure-to-success",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-fitness-is-your-identity.html",
+   "to": "pa/blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-gym-during-exam-preparation",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
@@ -86629,13 +84183,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -86666,12 +84214,6 @@
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "pa/blog-sleep-during-exam-preparation",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -86821,13 +84363,13 @@
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "pa/blog-discipline-and-consistency",
+   "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "pa/blog-fitness-while-preparing-for-exams",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -87007,12 +84549,6 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-read-in-your-mother-tongue.html",
    "to": "pa/blog-punjab-police-si-training-phillaur.html",
    "rel": "contextual",
    "weight": 1
@@ -87055,13 +84591,13 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -87169,6 +84705,12 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-self-study-vs-coaching.html",
    "to": "pa/blog-importance-of-mock-tests",
    "rel": "contextual",
    "weight": 1
@@ -87188,12 +84730,6 @@
   {
    "from": "pa/blog-self-study-vs-coaching.html",
    "to": "pa/blog-self-study-vs-coaching.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -87225,12 +84761,6 @@
    "from": "pa/blog-self-study-vs-coaching.html",
    "to": "quiz.html",
    "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "rel": "related-blogs",
    "weight": 1
   },
   {
@@ -87511,25 +85041,25 @@
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-sleep-during-exam-preparation.html",
    "to": "pa/blog-diet-to-avoid-sleepiness-while-studying",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "pa/blog-gym-during-exam-preparation.html",
+   "to": "pa/blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
    "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-sleep-during-exam-preparation.html",
+   "to": "pa/blog-previous-year-papers-613-to-713.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87624,174 +85154,6 @@
    "weight": 1
   },
   {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-study-hours.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-study-routine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "archive-tag-time-management.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-importance-of-mock-tests.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-study-with-a-job.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
    "from": "pa/blog-study-with-a-job.html",
    "to": "archive-tag-punjab-police.html",
    "rel": "contextual",
@@ -87859,19 +85221,19 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/blog-discipline-and-consistency",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-study-with-a-job.html",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-study-with-a-job.html",
    "to": "pa/blog-last-3-months-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/blog-study-in-90-minute-shifts",
    "rel": "contextual",
    "weight": 1
   },
@@ -87919,13 +85281,13 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
+   "to": "pa/blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "pa/blog-study-in-90-minute-shifts.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -88087,13 +85449,13 @@
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-convince-family-for-police-job.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-money-lessons-for-new-government-employees.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -88195,13 +85557,13 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th",
+   "to": "pa/blog-common-preparation-mistakes.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/blog-common-preparation-mistakes.html",
+   "to": "pa/blog-plus2-to-government-job-3-year-roadmap",
    "rel": "contextual",
    "weight": 1
   },
@@ -88261,13 +85623,19 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
+   "to": "pa/blog-should-you-apply-for-every-government-exam.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "pa/blog-ba-plus-self-study-plan-after-12th.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -88375,7 +85743,7 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "pa/blog-discipline-and-consistency",
+   "to": "pa/blog-how-to-stay-motivated",
    "rel": "contextual",
    "weight": 1
   },
@@ -110638,7 +108006,6 @@
    "clusters": [],
    "leaves": [
     "blog-atomic-habits-10-minute-study-rule.html",
-    "blog-ba-plus-self-study-plan-after-12th.html",
     "blog-money-lessons-for-new-government-employees.html",
     "blog-non-syllabus-books-for-aspirants.html",
     "blog-parents-guide-supporting-exam-aspirant.html",
@@ -110696,6 +108063,7 @@
    ],
    "leaves": [
     "blog-convince-family-for-police-job.html",
+    "blog-fitness-while-preparing-for-exams.html",
     "blog-should-you-apply-for-every-government-exam.html",
     "exams/punjab-police-constable.html",
     "tguide-anglo-sikh-wars-annexation-of-punjab.html",

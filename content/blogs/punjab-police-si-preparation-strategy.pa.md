@@ -22,16 +22,16 @@ faq:
 | ਹਿੱਸਾ | ਮੇਰਾ ਨਿਯਮ | ਪੂਰਾ ਬਲੌਗ |
 |---|---|---|
 | ਰੋਜ਼ ਦੇ ਘੰਟੇ | ਰੋਜ਼ 8-10 ਘੰਟੇ, ਸਵੇਰੇ 10 ਵਜੇ ਸ਼ੁਰੂ | [ਮੈਂ ਰੋਜ਼ ਕਿੰਨੇ ਘੰਟੇ ਪੜ੍ਹਦਾ ਸੀ](pa/blog-how-many-hours-i-studied-daily) |
-| ਪੜ੍ਹਨ ਦਾ ਤਰੀਕਾ | 1.5 ਘੰਟੇ ਦੀਆਂ ਸ਼ਿਫਟਾਂ, ਪੱਕੀਆਂ ਬ੍ਰੇਕਾਂ | [1.5 ਘੰਟੇ ਦੀ ਸ਼ਿਫਟ ਵਾਲਾ ਤਰੀਕਾ](pa/blog-study-in-90-minute-shifts) |
+| ਪੜ੍ਹਨ ਦਾ ਤਰੀਕਾ | 1.5 ਘੰਟੇ ਦੀਆਂ ਸ਼ਿਫਟਾਂ, ਪੱਕੀਆਂ ਬ੍ਰੇਕਾਂ | [1.5 ਘੰਟੇ ਦੀ ਸ਼ਿਫਟ ਵਾਲਾ ਤਰੀਕਾ](pa/blog-how-many-hours-i-studied-daily) |
 | ਨੀਂਦ | ਰੋਜ਼ 8 ਘੰਟੇ, ਕਦੇ ਸਮਝੌਤਾ ਨਹੀਂ | [8 ਘੰਟੇ ਦੀ ਨੀਂਦ](pa/blog-sleep-during-exam-preparation) |
-| ਕਸਰਤ | ਹਰ ਸ਼ਾਮ ਜਿਮ ਜਾਂ ਗਰਾਊਂਡ | [ਤਿਆਰੀ ਦੇ ਨਾਲ ਜਿਮ](pa/blog-gym-during-exam-preparation) |
+| ਕਸਰਤ | ਹਰ ਸ਼ਾਮ ਜਿਮ ਜਾਂ ਗਰਾਊਂਡ | [ਤਿਆਰੀ ਦੇ ਨਾਲ ਜਿਮ](pa/blog-fitness-while-preparing-for-exams) |
 | ਡਾਈਟ | ਰੋਟੀ ਘੱਟ, ਹਲਕਾ ਖਾਣਾ, ਸੁਸਤੀ ਨਹੀਂ | [ਕੀ ਖਾ ਕੇ ਪੜ੍ਹੀਏ ਕਿ ਸੁਸਤੀ ਨਾ ਪਵੇ](pa/blog-diet-to-avoid-sleepiness-while-studying) |
-| ਕਰੰਟ ਅਫੇਅਰਜ਼ | ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ 1-1.5 ਸਾਲ, ਸਿਰਫ਼ ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਤੋਂ | [ਕਰੰਟ ਅਫੇਅਰਜ਼ ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਦੇ ਪੜ੍ਹੀਏ](pa/blog-how-many-months-current-affairs-punjab-exams); [ਡੇਲੀ ਨਹੀਂ, ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ](pa/blog-current-affairs-monthly-magazine-method) |
+| ਕਰੰਟ ਅਫੇਅਰਜ਼ | ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ 1-1.5 ਸਾਲ, ਸਿਰਫ਼ ਮੰਥਲੀ ਮੈਗਜ਼ੀਨ ਤੋਂ | [ਕਰੰਟ ਅਫੇਅਰਜ਼: ਕਿੰਨੇ ਮਹੀਨੇ ਅਤੇ ਕਿਵੇਂ](pa/blog-current-affairs-monthly-magazine-method) |
 | ਰਿਵੀਜ਼ਨ | 1-7-30 ਦਾ ਰੂਲ | [ਪੇਪਰ ਵਿੱਚ ਪੜ੍ਹਿਆ ਭੁੱਲ ਜਾਂਦਾ ਹੈ?](pa/blog-how-to-stop-forgetting-in-exams) |
 | ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ | ਆਖਰੀ 3 ਮਹੀਨੇ ਸਿਰਫ਼ PYQ, ਜਿਸ ਨਾਲ 100 ਨੰਬਰ ਵਧੇ | [613 ਤੋਂ 713](pa/blog-previous-year-papers-613-to-713) |
 | ਮੌਕ ਟੈਸਟ | ਘੱਟੋ-ਘੱਟ 100, ਪੇਪਰ ਵਾਲੇ ਮਾਹੌਲ ਵਿੱਚ | [ਮੌਕ ਟੈਸਟ ਸਭ ਤੋਂ ਜ਼ਰੂਰੀ](pa/blog-importance-of-mock-tests) |
 | ਨੈਗੇਟਿਵ ਲੋਕ | ਘੱਟ ਮਿਲਣਾ, ਘੱਟ ਫੰਕਸ਼ਨ | [ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੀਆਂ ਗੱਲਾਂ ਤੋਂ ਕਿਵੇਂ ਬਚੀਏ](pa/blog-dealing-with-relatives-during-preparation) |
-| ਮਾਈਂਡਸੈੱਟ | ਡਿਸਿਪਲਿਨ, ਕੰਸਿਸਟੈਂਸੀ, ਫੇਲੀਅਰ ਤੋਂ ਨਾ ਡਰਨਾ | [ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ](pa/blog-discipline-and-consistency); [ਫੇਲੀਅਰ ਨੂੰ ਕਿਵੇਂ ਸਵੀਕਾਰ ਕਰੀਏ](pa/blog-failure-to-success) |
+| ਮਾਈਂਡਸੈੱਟ | ਡਿਸਿਪਲਿਨ, ਕੰਸਿਸਟੈਂਸੀ, ਫੇਲੀਅਰ ਤੋਂ ਨਾ ਡਰਨਾ | [ਡਿਸਿਪਲਿਨ ਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਵੱਡਾ ਕਿਉਂ](pa/blog-how-to-stay-motivated); [ਫੇਲੀਅਰ ਨੂੰ ਕਿਵੇਂ ਸਵੀਕਾਰ ਕਰੀਏ](pa/blog-failure-to-success) |
 | ਨੌਕਰੀ ਦੇ ਨਾਲ | ਸਵੇਰੇ 2 ਘੰਟੇ + ਰਾਤ ਨੂੰ 2 ਘੰਟੇ | [ਨੌਕਰੀ ਦੇ ਨਾਲ ਪੜ੍ਹਾਈ ਕਿਵੇਂ ਕਰੀਏ](pa/blog-study-with-a-job) |
 
 ## ਜੇ ਤੁਸੀਂ ਸਿਰਫ਼ 3 ਗੱਲਾਂ ਯਾਦ ਰੱਖਣੀਆਂ ਹਨ

@@ -2,6 +2,7 @@
 title: "+2 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ: 3 ਸਾਲ ਦਾ Roadmap (PDF)"
 description: "12ਵੀਂ ਤੋਂ ਬਾਅਦ BA ਦੇ ਨਾਲ-ਨਾਲ UPSC, PCS, ਪੰਜਾਬ ਪੁਲਿਸ SI, PSSSB ਅਤੇ SSC ਦੀ ਤਿਆਰੀ: ਸਾਲ-ਦਰ-ਸਾਲ ਪਲਾਨ, ਰੋਜ਼ਾਨਾ ਰੁਟੀਨ, 1-7-30 ਨਿਯਮ ਅਤੇ 6 ਗ਼ਲਤੀਆਂ, ਮੁਫ਼ਤ PDF।"
 published: 2026-12-01
+updated: 2026-12-04
 language: pa
 author: Gurpreet Singh
 category: study-plans
@@ -14,7 +15,7 @@ subtitle: ਗ੍ਰੈਜੂਏਸ਼ਨ ਪੂਰੀ ਹੋਣ ਦੇ ਨਾਲ
 seoTitle: +2 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ ਦੀ ਤਿਆਰੀ - 3 ਸਾਲ ਦਾ Roadmap PDF
 keywords: [12ਵੀਂ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ, +2 ਤੋਂ ਬਾਅਦ ਕੀ ਕਰੀਏ, ias ਕਿਵੇਂ ਬਣੀਏ, sub inspector kaise bane, ਆਰਟਸ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ, ba ਦੇ ਨਾਲ ਤਿਆਰੀ, government job roadmap punjabi, 3 year study plan]
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [pa/exams/upsc-cse/syllabus.html, pa/blog-ba-plus-self-study-plan-after-12th.html, pa/blog-which-stream-after-10th-for-government-jobs.html]
+relatedContent: [pa/exams/upsc-cse/syllabus.html, pa/blog-which-stream-after-10th-for-government-jobs.html]
 faq:
   - q: 12ਵੀਂ ਤੋਂ ਬਾਅਦ IAS, IPS ਜਾਂ ਪੰਜਾਬ ਪੁਲਿਸ SI ਬਣਨ ਲਈ ਕੀ ਕਰੀਏ?
     a: BA (ਕਾਲਜ ਜਾਂ ਓਪਨ) ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ ਨਾਲ-ਨਾਲ ਸਿਲੇਬਸ ਦੀ ਤਿਆਰੀ ਕਰੋ। ਇਹਨਾਂ ਸਾਰੇ ਪੇਪਰਾਂ ਲਈ ਗ੍ਰੈਜੂਏਸ਼ਨ ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ 3 ਸਾਲਾਂ ਵਿੱਚ ਡਿਗਰੀ ਪੂਰੀ ਹੋਣ ਤੱਕ ਤੁਸੀਂ ਪੇਪਰ ਲਈ ਵੀ ਤਿਆਰ ਹੋਵੋਗੇ।
@@ -67,6 +68,12 @@ faq:
 - **ਮੇਰਾ ਤਜਰਬਾ:** ਮੈਂ ਕੋਚਿੰਗ 'ਤੇ ਬਹੁਤ ਪੈਸੇ ਲਾਏ, ਪਰ ਅਸਲ ਕੰਮ ਸੈਲਫ ਸਟੱਡੀ ਅਤੇ ਰਿਵੀਜ਼ਨ ਨੇ ਕੀਤਾ। ਇੰਸਟੀਟਿਊਟ ਰਸਤਾ ਦੱਸਦਾ ਹੈ, ਤੁਰਨਾ ਤੁਹਾਨੂੰ ਆਪ ਪੈਂਦਾ ਹੈ। (ਪੂਰੀ ਗੱਲ: [ਸੈਲਫ਼ ਸਟੱਡੀ ਜਾਂ ਕੋਚਿੰਗ?](pa/blog-self-study-vs-coaching.html))
 
 ## 4. ਸਾਲ-ਦਰ-ਸਾਲ ਪਲਾਨ
+
+### ਸਾਲ 1 ਤੋਂ ਪਹਿਲਾਂ: +2 ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਛੁੱਟੀਆਂ
+
+- **ਆਪਣੇ ਟੀਚੇ ਵਾਲੇ ਪੇਪਰ ਦਾ ਸਿਲੇਬਸ ਅਤੇ ਦੋ ਪੁਰਾਣੇ ਪੇਪਰ ਡਾਊਨਲੋਡ ਕਰੋ।** ਅਸਲ ਵਿੱਚ ਕੀ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ, ਇਹ ਦੇਖ ਕੇ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕਾਲਜ ਵਿੱਚ ਕੀ ਖ਼ਾਸ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹਨਾ ਹੈ।
+- **ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਯੂਨੀਵਰਸਿਟੀ ਤੋਂ BA ਵਿੱਚ ਦਾਖ਼ਲਾ ਲਓ,** ਰੈਗੂਲਰ ਜਾਂ ਓਪਨ। ਫ਼ੀਸ ਭਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮਾਨਤਾ ਚੈੱਕ ਕਰੋ।
+- **ਕਲਾਸਾਂ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਤੈਅ ਕਰੋ: ਸੈਲਫ ਸਟੱਡੀ ਜਾਂ ਇੰਸਟੀਟਿਊਟ,** ਤਾਂ ਜੋ ਪਹਿਲਾ ਸਾਲ ਸੋਚਣ ਵਿੱਚ ਨਾ ਨਿਕਲੇ। ([ਸੈਲਫ ਸਟੱਡੀ ਜਾਂ ਕੋਚਿੰਗ](pa/blog-self-study-vs-coaching))
 
 ### ਸਾਲ 1 (BA ਪਹਿਲਾ ਸਾਲ) — ਨੀਂਹ
 

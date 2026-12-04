@@ -2,6 +2,7 @@
 title: "After +2 to a Government Job: My 3-Year Roadmap (PDF)"
 description: "Prepare for UPSC, PCS, Punjab Police SI, PSSSB and SSC alongside your BA after Class 12: a year-by-year plan, daily routine, the 1-7-30 rule and 6 mistakes."
 published: 2026-12-01
+updated: 2026-12-04
 language: en
 author: Gurpreet Singh
 category: study-plans
@@ -14,7 +15,7 @@ subtitle: Finish your graduation and your preparation together - SI Gurpreet Sin
 seoTitle: Government Job After 12th - 3-Year Preparation Roadmap
 keywords: [government job after 12th, what to do after 12th, how to become ias after 12th, how to become sub inspector, arts after 12th government job, ba with exam preparation, 3 year study plan, government job roadmap]
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exams/upsc-cse/syllabus.html, blog-ba-plus-self-study-plan-after-12th.html, blog-which-stream-after-10th-for-government-jobs.html]
+relatedContent: [exams/upsc-cse/syllabus.html, blog-which-stream-after-10th-for-government-jobs.html]
 faq:
   - q: What should I do after Class 12 to become an IAS, IPS or Punjab Police SI?
     a: Start a BA (regular college or open) and prepare for the syllabus alongside it. All these exams need a graduate degree, so by the time your degree is done in 3 years you are ready for the exam too.
@@ -67,6 +68,12 @@ Both give the same eligibility for the exams. Decide by your family situation an
 - **My experience:** I spent a lot on coaching, but self-study and revision did the real work. An institute shows you the road; you still have to walk it yourself. (Full story: [self-study vs coaching](blog-self-study-vs-coaching.html).)
 
 ## 4. The year-by-year plan
+
+### Before Year 1: the summer after Class 12
+
+- **Download the syllabus and two previous papers** of your target exam. Seeing what is actually asked tells you what to read in college with extra care.
+- **Join a BA at a recognised university,** regular or open. Check the recognition before you pay any fee.
+- **Decide self-study or an institute** before classes start, so the first year is not lost deciding. ([Self-study vs coaching](blog-self-study-vs-coaching))
 
 ### Year 1 (BA first year) — the foundation
 

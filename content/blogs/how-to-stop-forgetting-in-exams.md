@@ -133,4 +133,4 @@ Don't panic, and don't skip it. Just do it the next day you can, and count the n
 
 Start today: pick the topic you studied yesterday and revise it before anything else.
 
-**Also read:** [How to Study 8-10 Hours a Day: The 1.5-Hour Shift Method](blog-study-in-90-minute-shifts) · [How Many Hours I Studied Daily](blog-how-many-hours-i-studied-daily) · [Why Mock Tests Matter](blog-importance-of-mock-tests)
+**Also read:** [How Many Hours I Studied Daily: Timetable and Shift Method](blog-how-many-hours-i-studied-daily) · [Why Mock Tests Matter](blog-importance-of-mock-tests)

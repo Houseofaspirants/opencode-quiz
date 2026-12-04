@@ -42,4 +42,4 @@ My only job was to fight, which meant to study. Whether I got the job or not, I 
 
 You will reach success through failure.
 
-**Also read:** [From 613 to 713](blog-previous-year-papers-613-to-713) · [Discipline and Consistency](blog-discipline-and-consistency)
+**Also read:** [From 613 to 713](blog-previous-year-papers-613-to-713) · [Why Discipline Beats Motivation](blog-how-to-stay-motivated)

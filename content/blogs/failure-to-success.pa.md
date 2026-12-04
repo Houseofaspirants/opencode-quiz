@@ -42,4 +42,4 @@ faq:
 
 ਫੇਲ ਹੋ ਕੇ ਹੀ ਸਕਸੈਸ ਮਿਲੇਗੀ।
 
-**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [613 ਤੋਂ 713: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ](pa/blog-previous-year-papers-613-to-713) · [ਡਿਸਿਪਲਿਨ ਅਤੇ ਕੰਸਿਸਟੈਂਸੀ](pa/blog-discipline-and-consistency)
+**ਇਹ ਵੀ ਪੜ੍ਹੋ:** [613 ਤੋਂ 713: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ](pa/blog-previous-year-papers-613-to-713) · [ਡਿਸਿਪਲਿਨ ਮੋਟੀਵੇਸ਼ਨ ਤੋਂ ਵੱਡਾ ਕਿਉਂ](pa/blog-how-to-stay-motivated)
