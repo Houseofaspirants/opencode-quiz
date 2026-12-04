@@ -91,5 +91,5 @@ Before paying any fee, do a one-week self-study test. Pick one chapter of a subj
 
 ## Read next
 
-- [Weak in Studies? From Not Knowing ABC to Rank 2](blog-weak-student-to-rank-2): how a weak base can still be built up.
+- [My Story: From the Bottom of My Class to Rank 2](blog-my-story-false-fir-to-si-rank-2): how a weak base can still be built up.
 - [Last 3 Months Strategy](blog-last-3-months-strategy): how I used 100 mock tests, which no course replaces.

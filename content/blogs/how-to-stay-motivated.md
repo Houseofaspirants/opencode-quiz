@@ -44,7 +44,7 @@ Whatever you did today, do it again tomorrow. If you studied 9 hours today, stud
 1. **A fixed routine.** At my study table at 10 am every day, in 1.5-hour shifts with fixed breaks. When the time and place were fixed, I did not have to decide every morning. ([My full timetable](blog-how-many-hours-i-studied-daily).)
 2. **The gym every evening.** The day's frustration went out there. Even on days I did not want to study, the mood changed after the gym. ([Why I never skipped it](blog-fitness-while-preparing-for-exams).)
 3. **Distance from negative people.** I met relatives and negative people less and went to fewer functions. A few comments can undo a week of focus. ([How I handled it](blog-dealing-with-relatives-during-preparation).)
-4. **One mantra.** "Yudh karo, phal ki chinta mat karo" (fight the battle; don't worry about the result). My only job was to study, not to worry about the result. ([More on this](blog-failure-to-success).)
+4. **One mantra.** "Yudh karo, phal ki chinta mat karo" (fight the battle; don't worry about the result). My only job was to study, not to worry about the result. ([More on this](blog-my-story-false-fir-to-si-rank-2).)
 5. **Seeing progress.** Each subject I finished and each revision cycle I completed was proof that the work was adding up.
 
 ## A plan for a low day
@@ -76,5 +76,5 @@ Write down your fixed start time and place. For 7 days, mark each day you sat do
 
 ## Read next
 
-- [Failed a government exam?](blog-failure-to-success): what I did after missing the cut-off by 10 marks.
+- [Failed a government exam?](blog-my-story-false-fir-to-si-rank-2): what I did after missing the cut-off by 10 marks.
 - [How many hours I studied daily](blog-how-many-hours-i-studied-daily): the routine that did the work on days motivation didn't.

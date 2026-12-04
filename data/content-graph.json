@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1917,
-  "edges": 13508,
+  "nodes": 1909,
+  "edges": 13379,
   "silos": 35,
   "clusters": 255,
   "pillars": 34
@@ -3996,37 +3996,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "blog-failure-to-success",
-   "url": "/blog-failure-to-success",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-failure-to-success.html",
-   "url": "/blog-failure-to-success.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "Failed a Government Exam? How to Turn Failure into Success",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "failure",
-    "exam motivation",
-    "mindset",
-    "punjab police si"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "blog-fitness-while-preparing-for-exams",
    "url": "/blog-fitness-while-preparing-for-exams",
    "type": "document",
@@ -4237,13 +4206,15 @@
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Punjab Police Sub Inspector"
+    "Punjab Police Sub Inspector",
+    "PSSSB"
    ],
    "tags": [
     "punjab police si",
     "mindset",
     "exam motivation",
-    "failure"
+    "failure",
+    "study plan"
    ],
    "hub": "blogs.html"
   },
@@ -4604,38 +4575,6 @@
     "study with job",
     "time management",
     "study routine",
-    "government job"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "blog-weak-student-to-rank-2",
-   "url": "/blog-weak-student-to-rank-2",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "blog-weak-student-to-rank-2.html",
-   "url": "/blog-weak-student-to-rank-2.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "Weak in Studies? From Not Knowing ABC to SI Rank 2",
-   "lang": "en",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector",
-    "PSSSB"
-   ],
-   "tags": [
-    "punjab police si",
-    "mindset",
-    "study plan",
     "government job"
    ],
    "hub": "blogs.html"
@@ -15386,37 +15325,6 @@
    "hub": "blogs.html"
   },
   {
-   "id": "pa/blog-failure-to-success",
-   "url": "/pa/blog-failure-to-success",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-failure-to-success.html",
-   "url": "/pa/blog-failure-to-success.html",
-   "type": "blogs",
-   "template": "motivation",
-   "title": "ਫੇਲ ਹੋ ਗਏ? ਫੇਲੀਅਰ ਨੂੰ ਸਕਸੈਸ ਵਿੱਚ ਕਿਵੇਂ ਬਦਲੀਏ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector"
-   ],
-   "tags": [
-    "failure",
-    "exam motivation",
-    "mindset",
-    "punjab police si"
-   ],
-   "hub": "blogs.html"
-  },
-  {
    "id": "pa/blog-fitness-while-preparing-for-exams",
    "url": "/pa/blog-fitness-while-preparing-for-exams",
    "type": "page",
@@ -15627,13 +15535,15 @@
    "lang": "pa",
    "subjects": [],
    "exams": [
-    "Punjab Police Sub Inspector"
+    "Punjab Police Sub Inspector",
+    "PSSSB"
    ],
    "tags": [
     "punjab police si",
     "mindset",
     "exam motivation",
-    "failure"
+    "failure",
+    "study plan"
    ],
    "hub": "blogs.html"
   },
@@ -15994,38 +15904,6 @@
     "study with job",
     "time management",
     "study routine",
-    "government job"
-   ],
-   "hub": "blogs.html"
-  },
-  {
-   "id": "pa/blog-weak-student-to-rank-2",
-   "url": "/pa/blog-weak-student-to-rank-2",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/blog-weak-student-to-rank-2.html",
-   "url": "/pa/blog-weak-student-to-rank-2.html",
-   "type": "blogs",
-   "template": "exam-analysis",
-   "title": "ਪੜ੍ਹਾਈ 'ਚ ਕਮਜ਼ੋਰ? ABC ਨਹੀਂ ਆਉਂਦੀ ਸੀ, ਫਿਰ ਵੀ SI ਰੈਂਕ 2",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [
-    "Punjab Police Sub Inspector",
-    "PSSSB"
-   ],
-   "tags": [
-    "punjab police si",
-    "mindset",
-    "study plan",
     "government job"
    ],
    "hub": "blogs.html"
@@ -26769,12 +26647,6 @@
   },
   {
    "from": "archive-category-motivation.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-motivation.html",
    "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
@@ -26926,12 +26798,6 @@
   {
    "from": "archive-category-preparation-experience.html",
    "to": "blog-punjab-police-si-training-phillaur.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-category-preparation-experience.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -30597,12 +30463,6 @@
   },
   {
    "from": "archive-tag-exam-motivation.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-exam-motivation.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -31144,12 +31004,6 @@
   {
    "from": "archive-tag-failure.html",
    "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-failure.html",
-   "to": "blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -31750,12 +31604,6 @@
   {
    "from": "archive-tag-government-job.html",
    "to": "blog-study-with-a-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-government-job.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -34155,12 +34003,6 @@
   },
   {
    "from": "archive-tag-mindset.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-mindset.html",
    "to": "blog-how-to-stay-motivated.html",
    "rel": "contextual",
    "weight": 1
@@ -34192,12 +34034,6 @@
   {
    "from": "archive-tag-mindset.html",
    "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-mindset.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -36225,12 +36061,6 @@
   },
   {
    "from": "archive-tag-punjab-police-si.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-punjab-police-si.html",
    "to": "blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
@@ -36262,12 +36092,6 @@
   {
    "from": "archive-tag-punjab-police-si.html",
    "to": "blog-punjab-police-si-training-phillaur.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-punjab-police-si.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -37719,6 +37543,12 @@
   },
   {
    "from": "archive-tag-study-plan.html",
+   "to": "blog-my-story-false-fir-to-si-rank-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-tag-study-plan.html",
    "to": "blog-plus2-to-government-job-3-year-roadmap.html",
    "rel": "contextual",
    "weight": 1
@@ -37726,12 +37556,6 @@
   {
    "from": "archive-tag-study-plan.html",
    "to": "blog-self-study-vs-coaching.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archive-tag-study-plan.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -40677,12 +40501,6 @@
   },
   {
    "from": "archives.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -40786,12 +40604,6 @@
   {
    "from": "archives.html",
    "to": "blog-study-with-a-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41955,12 +41767,6 @@
   },
   {
    "from": "archives.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
    "to": "pa/blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -42064,12 +41870,6 @@
   {
    "from": "archives.html",
    "to": "pa/blog-study-with-a-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "archives.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43473,6 +43273,12 @@
   },
   {
    "from": "blog-convince-family-for-police-job.html",
+   "to": "blog-campus-placement-vs-government-exam.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "blog-convince-family-for-police-job.html",
    "to": "blog-previous-year-papers-613-to-713.html",
    "rel": "related-blogs",
    "weight": 1
@@ -43480,12 +43286,6 @@
   {
    "from": "blog-convince-family-for-police-job.html",
    "to": "blog-should-you-apply-for-every-government-exam.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-convince-family-for-police-job.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -43563,7 +43363,7 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "blog-failure-to-success.html",
+   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43731,12 +43531,6 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "blog-how-to-stay-motivated.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-dealing-with-relatives-during-preparation.html",
    "to": "blog-previous-year-papers-613-to-713",
    "rel": "contextual",
    "weight": 1
@@ -43797,7 +43591,7 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "blog-failure-to-success.html",
+   "to": "blog-how-to-stay-motivated.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -43887,13 +43681,13 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-diet-to-avoid-sleepiness-while-studying",
+   "to": "blog-current-affairs-monthly-magazine-method.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "blog-failure-to-success.html",
+   "to": "blog-diet-to-avoid-sleepiness-while-studying",
    "rel": "contextual",
    "weight": 1
   },
@@ -44015,174 +43809,6 @@
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "archive-tag-exam-motivation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "archive-tag-failure.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-current-affairs-monthly-magazine-method.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-failure-to-success",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-how-to-stay-motivated",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-previous-year-papers-613-to-713",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-my-story-false-fir-to-si-rank-2.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-parents-guide-supporting-exam-aspirant.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-failure-to-success.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
    "weight": 1
   },
   {
@@ -44553,12 +44179,6 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "blog-failure-to-success",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-how-to-stay-motivated.html",
    "to": "blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
@@ -44572,6 +44192,12 @@
   {
    "from": "blog-how-to-stay-motivated.html",
    "to": "blog-how-to-stay-motivated",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-how-to-stay-motivated.html",
+   "to": "blog-my-story-false-fir-to-si-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -45219,13 +44845,19 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "blog-campus-placement-vs-government-exam",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-my-story-false-fir-to-si-rank-2.html",
    "to": "blog-campus-placement-vs-government-exam.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-failure-to-success",
+   "to": "blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
@@ -45249,7 +44881,19 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-punjab-police-si-preparation-strategy",
+   "to": "blog-self-study-vs-coaching",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "blog-which-stream-after-10th-for-government-jobs",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "blog-your-circle-decides-your-preparation",
    "rel": "contextual",
    "weight": 1
   },
@@ -45262,6 +44906,12 @@
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45303,19 +44953,19 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-convince-family-for-police-job.html",
+   "to": "blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-failure-to-success.html",
+   "to": "blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "blog-weak-student-to-rank-2.html",
+   "to": "blog-your-circle-decides-your-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -45339,19 +44989,19 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/psssb-labour-inspector.html",
+   "to": "exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "exams/punjab-police-head-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
    "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -45729,7 +45379,7 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "blog-failure-to-success",
+   "to": "blog-my-story-false-fir-to-si-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -45909,6 +45559,12 @@
   },
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
+   "to": "blog-my-story-false-fir-to-si-rank-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "blog-plus2-to-government-job-3-year-roadmap",
    "rel": "contextual",
    "weight": 1
@@ -45916,12 +45572,6 @@
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46593,7 +46243,7 @@
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "blog-weak-student-to-rank-2.html",
+   "to": "blog-previous-year-papers-613-to-713.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -46845,6 +46495,12 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
+   "to": "blog-my-story-false-fir-to-si-rank-2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "blog-self-study-vs-coaching.html",
    "to": "blog-read-in-your-mother-tongue.html",
    "rel": "contextual",
    "weight": 1
@@ -46858,12 +46514,6 @@
   {
    "from": "blog-self-study-vs-coaching.html",
    "to": "blog-should-you-apply-for-every-government-exam.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-self-study-vs-coaching.html",
-   "to": "blog-weak-student-to-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -47020,12 +46670,6 @@
   {
    "from": "blog-should-you-apply-for-every-government-exam.html",
    "to": "blog-should-you-apply-for-every-government-exam",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-should-you-apply-for-every-government-exam.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47294,180 +46938,6 @@
    "weight": 1
   },
   {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-study-plan.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-common-preparation-mistakes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-my-story-false-fir-to-si-rank-2",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-should-you-apply-for-every-government-exam.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-weak-student-to-rank-2",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-convince-family-for-police-job.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-money-lessons-for-new-government-employees.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "exams/punjab-police-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "exams/punjab-police-head-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "blog-weak-student-to-rank-2.html",
-   "to": "exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
    "to": "archive-tag-eligibility.html",
    "rel": "contextual",
@@ -47506,12 +46976,6 @@
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
    "to": "blog-plus2-to-government-job-3-year-roadmap",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47835,12 +47299,6 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-fitness-while-preparing-for-exams.html",
    "rel": "contextual",
    "weight": 1
@@ -47949,12 +47407,6 @@
   },
   {
    "from": "blogs.html",
-   "to": "blog-weak-student-to-rank-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
    "to": "blog-which-stream-after-10th-for-government-jobs.html",
    "rel": "contextual",
    "weight": 1
@@ -48010,12 +47462,6 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-failure-to-success.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48124,12 +47570,6 @@
   {
    "from": "blogs.html",
    "to": "pa/blog-study-with-a-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "blogs.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80571,6 +80011,12 @@
   },
   {
    "from": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-punjab-police-si-training-phillaur.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-convince-family-for-police-job.html",
    "to": "pa/blog-should-you-apply-for-every-government-exam",
    "rel": "contextual",
    "weight": 1
@@ -80607,6 +80053,12 @@
   },
   {
    "from": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-campus-placement-vs-government-exam.html",
+   "rel": "related-blogs",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-convince-family-for-police-job.html",
    "to": "pa/blog-previous-year-papers-613-to-713.html",
    "rel": "related-blogs",
    "weight": 1
@@ -80614,12 +80066,6 @@
   {
    "from": "pa/blog-convince-family-for-police-job.html",
    "to": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-convince-family-for-police-job.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -80955,7 +80401,7 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "pa/blog-failure-to-success.html",
+   "to": "pa/blog-how-to-stay-motivated.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -81185,186 +80631,6 @@
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
    "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "archive-tag-exam-motivation.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "archive-tag-failure.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-failure-to-success",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-how-many-hours-i-studied-daily.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-how-to-stay-motivated",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-previous-year-papers-613-to-713",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-your-circle-decides-your-preparation.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-failure-to-success.html",
-   "to": "live-sessions.html",
-   "rel": "section-sessions",
    "weight": 1
   },
   {
@@ -81603,12 +80869,6 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-many-hours-i-studied-daily.html",
    "to": "pa/blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
@@ -81783,12 +81043,6 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "pa/blog-failure-to-success",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-how-to-stay-motivated.html",
    "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
@@ -81814,6 +81068,12 @@
   {
    "from": "pa/blog-how-to-stay-motivated.html",
    "to": "pa/blog-how-to-stay-motivated.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-how-to-stay-motivated.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -82491,7 +81751,13 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-failure-to-success",
+   "to": "pa/blog-campus-placement-vs-government-exam",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily",
    "rel": "contextual",
    "weight": 1
   },
@@ -82515,7 +81781,19 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-punjab-police-si-preparation-strategy",
+   "to": "pa/blog-self-study-vs-coaching",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-which-stream-after-10th-for-government-jobs",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/blog-your-circle-decides-your-preparation",
    "rel": "contextual",
    "weight": 1
   },
@@ -82545,19 +81823,19 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-convince-family-for-police-job.html",
+   "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-failure-to-success.html",
+   "to": "pa/blog-parents-guide-supporting-exam-aspirant.html",
    "rel": "related-blogs",
    "weight": 1
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
+   "to": "pa/blog-your-circle-decides-your-preparation.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -82581,19 +81859,19 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/exams/psssb-labour-inspector.html",
+   "to": "pa/exams/punjab-police-constable.html",
+   "rel": "related-strategy",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
+   "to": "pa/exams/punjab-police-head-constable.html",
    "rel": "related-strategy",
    "weight": 1
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "pa/exams/upsc-cse.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -83025,13 +82303,13 @@
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/blog-failure-to-success",
+   "to": "pa/blog-money-lessons-for-new-government-employees.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "pa/blog-money-lessons-for-new-government-employees.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -83236,12 +82514,6 @@
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
    "to": "pa/blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83613,12 +82885,6 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "pa/blog-failure-to-success.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "pa/blog-fitness-while-preparing-for-exams",
    "rel": "contextual",
    "weight": 1
@@ -83626,6 +82892,12 @@
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
    "to": "pa/blog-how-many-hours-i-studied-daily",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-punjab-police-si-preparation-strategy.html",
+   "to": "pa/blog-how-many-hours-i-studied-daily.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83889,7 +83161,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
+   "to": "pa/blog-previous-year-papers-613-to-713.html",
    "rel": "related-blogs",
    "weight": 1
   },
@@ -84171,6 +83443,12 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
+   "to": "pa/blog-my-story-false-fir-to-si-rank-2",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pa/blog-self-study-vs-coaching.html",
    "to": "pa/blog-non-syllabus-books-for-aspirants.html",
    "rel": "contextual",
    "weight": 1
@@ -84184,12 +83462,6 @@
   {
    "from": "pa/blog-self-study-vs-coaching.html",
    "to": "pa/blog-self-study-vs-coaching.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "pa/blog-weak-student-to-rank-2",
    "rel": "contextual",
    "weight": 1
   },
@@ -84598,174 +83870,6 @@
   {
    "from": "pa/blog-study-with-a-job.html",
    "to": "pa/exams/upsc-cse.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-government-job.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-mindset.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-punjab-police-si.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "archive-tag-study-plan.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "author-gurpreet-singh.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "blog-weak-student-to-rank-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "blogs.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "magazine.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-common-preparation-mistakes",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-my-story-false-fir-to-si-rank-2",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-punjab-police-si-training-phillaur.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-self-study-vs-coaching",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-weak-student-to-rank-2",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-weak-student-to-rank-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "index.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "mock.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "quiz.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-convince-family-for-police-job.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-money-lessons-for-new-government-employees.html",
-   "rel": "related-blogs",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "blog-plan-b-for-government-job-aspirants.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/exams/punjab-police-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/exams/punjab-police-head-constable.html",
-   "rel": "related-strategy",
-   "weight": 1
-  },
-  {
-   "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "related-strategy",
    "weight": 1
   },
@@ -107281,6 +106385,7 @@
    "leaves": [
     "blog-atomic-habits-10-minute-study-rule.html",
     "blog-money-lessons-for-new-government-employees.html",
+    "blog-my-story-false-fir-to-si-rank-2.html",
     "blog-non-syllabus-books-for-aspirants.html",
     "blog-parents-guide-supporting-exam-aspirant.html",
     "blog-plan-b-for-government-job-aspirants.html",
@@ -107288,7 +106393,6 @@
     "blog-read-in-your-mother-tongue.html",
     "blog-self-study-vs-coaching.html",
     "blog-should-you-apply-for-every-government-exam.html",
-    "blog-weak-student-to-rank-2.html",
     "blog-which-stream-after-10th-for-government-jobs.html",
     "blog-your-circle-decides-your-preparation.html"
    ]

@@ -601,6 +601,26 @@
       "statusCode": 301
     },
     {
+      "source": "/blog-weak-student-to-rank-2",
+      "destination": "/blog-my-story-false-fir-to-si-rank-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-weak-student-to-rank-2",
+      "destination": "/pa/blog-my-story-false-fir-to-si-rank-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-failure-to-success",
+      "destination": "/blog-my-story-false-fir-to-si-rank-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-failure-to-success",
+      "destination": "/pa/blog-my-story-false-fir-to-si-rank-2",
+      "statusCode": 301
+    },
+    {
       "source": "/material-reasoning-number-series-notes-english",
       "destination": "/material-reasoning-number-series-notes-punjabi-english",
       "statusCode": 301

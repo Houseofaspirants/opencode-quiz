@@ -158,7 +158,7 @@ This keeps what you read in memory for a long time. I used this rule myself.
 
 ## One last thing
 
-At school I was one of the weakest students in my class. People called me "useless" too. But with solid preparation, daily hard work and revision, I got **Rank 2** in Punjab Police SI. ([My full story](blog-weak-student-to-rank-2.html))
+At school I was one of the weakest students in my class. People called me "useless" too. But with solid preparation, daily hard work and revision, I got **Rank 2** in Punjab Police SI. ([My full story](blog-my-story-false-fir-to-si-rank-2.html))
 
 **It takes only one second to change — all it takes is a mindset.**
 

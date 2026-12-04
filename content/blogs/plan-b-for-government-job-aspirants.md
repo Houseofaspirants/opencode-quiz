@@ -86,4 +86,4 @@ On one page, write three lines: "My target exam is ___. I will give it until ___
 ## Read next
 
 - [Campus Placement or Government Exam?](blog-campus-placement-vs-government-exam): the five questions to ask before you turn down a job.
-- [How to Accept Failure and Turn It into Success](blog-failure-to-success): what to do with the result when it does not come.
+- [My Story: How I Handled a 10-Mark Miss](blog-my-story-false-fir-to-si-rank-2): what to do with the result when it does not come.
