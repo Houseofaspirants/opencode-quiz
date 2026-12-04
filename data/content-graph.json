@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1931,
-  "edges": 13971,
+  "nodes": 1946,
+  "edges": 13994,
   "silos": 35,
   "clusters": 255,
   "pillars": 34
@@ -5210,6 +5210,54 @@
    "hub": "current-affairs.html"
   },
   {
+   "id": "category-computer-01-fundamentals-of-computers",
+   "url": "/category-computer-01-fundamentals-of-computers",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-computer-05-output-devices",
+   "url": "/category-computer-05-output-devices",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-english-06-subject-verb-agreement",
+   "url": "/category-english-06-subject-verb-agreement",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-culture-of-punjab",
+   "url": "/category-gk-culture-of-punjab",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "category-gk-economy.html",
    "url": "/category-gk-economy.html",
    "type": "landing",
@@ -5224,6 +5272,18 @@
   {
    "id": "category-gk-geography-environment.html",
    "url": "/category-gk-geography-environment.html",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-gk-history-of-punjab",
+   "url": "/category-gk-history-of-punjab",
    "type": "landing",
    "template": "",
    "title": "",
@@ -5261,6 +5321,126 @@
    "id": "category-gk-punjab-gk.html",
    "url": "/category-gk-punjab-gk.html",
    "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-punjabi-08-parnaanv-pronoun",
+   "url": "/category-punjabi-08-parnaanv-pronoun",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-punjabi-10-kiriya-visheshan-adverb",
+   "url": "/category-punjabi-10-kiriya-visheshan-adverb",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-punjabi-11-sambandhak-postposition",
+   "url": "/category-punjabi-11-sambandhak-postposition",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-punjabi-15-vaak-bodh-sentence",
+   "url": "/category-punjabi-15-vaak-bodh-sentence",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-punjabi-16-shudh-ashudh-spelling",
+   "url": "/category-punjabi-16-shudh-ashudh-spelling",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-quant-01-number-system",
+   "url": "/category-quant-01-number-system",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-reasoning-01-number-series",
+   "url": "/category-reasoning-01-number-series",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "chapter-gk-history-of-punjab-guru-nanak-dev-ji-and-guru-angad-dev-ji",
+   "url": "/chapter-gk-history-of-punjab-guru-nanak-dev-ji-and-guru-angad-dev-ji",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "chapter-gk-polity-making-of-the-indian-constitution",
+   "url": "/chapter-gk-polity-making-of-the-indian-constitution",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "chapter-gk-polity-preamble-and-parts-of-the-constitution",
+   "url": "/chapter-gk-polity-preamble-and-parts-of-the-constitution",
+   "type": "page",
    "template": "",
    "title": "",
    "lang": "en",
@@ -72247,6 +72427,12 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
+   "to": "category-computer-01-fundamentals-of-computers",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -72650,6 +72836,12 @@
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-punjabi.html",
+   "to": "category-computer-05-output-devices",
    "rel": "contextual",
    "weight": 1
   },
@@ -75607,6 +75799,12 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
+   "to": "chapter-gk-history-of-punjab-guru-nanak-dev-ji-and-guru-angad-dev-ji",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -76520,6 +76718,12 @@
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-making-of-indian-constitution-notes-punjabi.html",
+   "to": "chapter-gk-polity-making-of-the-indian-constitution",
    "rel": "contextual",
    "weight": 1
   },
@@ -77881,6 +78085,12 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
+   "to": "chapter-gk-polity-preamble-and-parts-of-the-constitution",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -78559,6 +78769,12 @@
   },
   {
    "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
+   "to": "category-punjabi-10-kiriya-visheshan-adverb",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -78962,6 +79178,12 @@
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
+   "to": "category-punjabi-08-parnaanv-pronoun",
    "rel": "contextual",
    "weight": 1
   },
@@ -79375,6 +79597,12 @@
   },
   {
    "from": "material-punjabi-grammar-sambandhak-preposition-notes.html",
+   "to": "category-punjabi-11-sambandhak-postposition",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-sambandhak-preposition-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -79681,6 +79909,12 @@
   },
   {
    "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
+   "to": "category-punjabi-16-shudh-ashudh-spelling",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
@@ -79880,6 +80114,12 @@
   {
    "from": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
+   "to": "category-punjabi-15-vaak-bodh-sentence",
    "rel": "contextual",
    "weight": 1
   },
@@ -104653,6 +104893,36 @@
   },
   {
    "from": "pyq/psssb-anganwadi-supervisor/index.html",
+   "to": "category-computer-01-fundamentals-of-computers",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-anganwadi-supervisor/index.html",
+   "to": "category-gk-culture-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-anganwadi-supervisor/index.html",
+   "to": "category-gk-history-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-anganwadi-supervisor/index.html",
+   "to": "category-quant-01-number-system",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-anganwadi-supervisor/index.html",
+   "to": "category-reasoning-01-number-series",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-anganwadi-supervisor/index.html",
    "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
@@ -104702,6 +104972,24 @@
   {
    "from": "pyq/psssb-clerk-accounts/index.html",
    "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-clerk-accounts/index.html",
+   "to": "category-english-06-subject-verb-agreement",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-clerk-accounts/index.html",
+   "to": "category-punjabi-16-shudh-ashudh-spelling",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-clerk-accounts/index.html",
+   "to": "category-reasoning-01-number-series",
    "rel": "contextual",
    "weight": 1
   },
@@ -105056,6 +105344,18 @@
   {
    "from": "pyq/psssb-driver/index.html",
    "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-driver/index.html",
+   "to": "category-gk-history-of-punjab",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-driver/index.html",
+   "to": "category-punjabi-16-shudh-ashudh-spelling",
    "rel": "contextual",
    "weight": 1
   },
@@ -105896,6 +106196,24 @@
   {
    "from": "pyq/psssb-school-librarian/index.html",
    "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-school-librarian/index.html",
+   "to": "category-english-06-subject-verb-agreement",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-school-librarian/index.html",
+   "to": "category-punjabi-16-shudh-ashudh-spelling",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-school-librarian/index.html",
+   "to": "category-reasoning-01-number-series",
    "rel": "contextual",
    "weight": 1
   },

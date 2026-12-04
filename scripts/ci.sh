@@ -8,7 +8,8 @@
 #   3. rebuild the SEO landing set
 #   4. type-check the browser scripts (tsc --noEmit over jsconfig.json)
 #   5. run scripts/seo_check.py
-#   6. run scripts/rich_results_check.py and scripts/site_check.py
+#   6. run scripts/rich_results_check.py, scripts/site_check.py and
+#      scripts/url_ledger.py --check (no published URL ever 404s)
 #   7. prove the committed tree is exactly what those builders emit
 #
 # Step 7 is what makes "the gates passed" meaningful: a green seo_check on a
@@ -121,6 +122,7 @@ step "6/7 gates"
 python3 scripts/seo_check.py
 python3 scripts/rich_results_check.py
 python3 scripts/site_check.py           # no 404 link, no empty study edition, no Devanagari in Gurmukhi
+python3 scripts/url_ledger.py --check   # no published URL ever stops answering (config/published-urls.txt)
 
 step "7/7 committed tree matches the builders"
 python3 - <<'PY'

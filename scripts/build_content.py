@@ -2027,11 +2027,29 @@ STUDY_LANG_ALIAS = {"punjabi": "pa", "panjabi": "pa", "gurmukhi": "pa",
 
 
 def _is_material(path):
-    """A publishable material file: never a README, never a metadata.json."""
+    """A publishable material file: never a README, never a metadata.json,
+    never a hand-written `<file>.summary.md` (that is part of its file)."""
     return (path.is_file()
             and not path.name.lower().startswith("readme")
             and path.name != "metadata.json"
+            and not path.name.lower().endswith(SUMMARY_SUFFIX)
             and path.suffix.lower() in (".pdf",) + STUDY_EXTS)
+
+
+SUMMARY_SUFFIX = ".summary.md"
+
+
+def hand_summary(rel):
+    """The author's own summary of a file: `<stem>.summary.md` beside it.
+
+    The scanner's first-page text is a fallback; a summary somebody wrote
+    after reading the whole file is the page's real Summary, so it replaces
+    the scanned one. Markdown, rendered as written (lists, bold, tables)."""
+    path = ROOT / rel
+    side = path.with_name(path.stem + SUMMARY_SUFFIX)
+    if not side.is_file():
+        return ""
+    return side.read_text(encoding="utf-8").strip()
 
 
 def study_subcategory_folders(subject):
@@ -3307,7 +3325,7 @@ def pdf_body_text(title, rel, published, label, record=None):
     href = pdf_href(rel)
     size = file_size_label(ROOT / rel)
     pages = int(rec.get("pdfPages") or 0)
-    summary = pdf_summary_md(rec.get("summary"))
+    summary = hand_summary(rel) or pdf_summary_md(rec.get("summary"))
     facts = ", ".join(x for x in (size, f"{pages} pages" if pages else "")
                       if x)
     date_line = (f"- **Published:** {fmt_date(published)}\n"
@@ -3351,6 +3369,9 @@ def study_pdf_body(title, rel, published, label, record=None):
     lang_name = lang.get("name") or study_language_label(
         study_lang_id(lang_folder) or "en")
     where = Path(rel).parent.as_posix()
+    own = hand_summary(rel)
+    if own:
+        summary = own
     if rec.get("pageLang") == "pa":
         facts = ", ".join(x for x in (size, f"{pages} ਪੰਨੇ" if pages else "") if x)
         return (
@@ -3371,8 +3392,10 @@ def study_pdf_body(title, rel, published, label, record=None):
             + (f"- **ਅਧਿਆਇ:** {rec.get('studyChapterName') or study_title_pa(study_nice_name(chapter))}\n" if chapter else "")
             + (f"- **ਭਾਗ:** {total} ਵਿੱਚੋਂ {position}\n" if total > 1 else "")
             + f"\nਇਹ ਪੰਨਾ `{where}/` ਤੋਂ ਆਪਣੇ-ਆਪ ਬਣਿਆ ਹੈ। ਵਿਸ਼ਾ, ਭਾਸ਼ਾ ਅਤੇ ਅਧਿਆਇ "
-            "ਫ਼ਾਈਲ ਦੇ ਫੋਲਡਰਾਂ ਤੋਂ ਲਏ ਗਏ ਹਨ, ਅਤੇ ਪੰਨਿਆਂ ਦੀ ਗਿਣਤੀ ਤੇ ਸਾਰ ਖ਼ੁਦ PDF "
-            "ਵਿੱਚੋਂ ਪੜ੍ਹੇ ਗਏ ਹਨ।"
+            + ("ਫ਼ਾਈਲ ਦੇ ਫੋਲਡਰਾਂ ਤੋਂ ਲਏ ਗਏ ਹਨ ਅਤੇ ਪੰਨਿਆਂ ਦੀ ਗਿਣਤੀ PDF ਵਿੱਚੋਂ। "
+               "ਉੱਪਰਲਾ ਸਾਰ ਪੂਰੇ ਨੋਟਸ ਪੜ੍ਹ ਕੇ ਹੱਥੀਂ ਲਿਖਿਆ ਗਿਆ ਹੈ।" if own else
+               "ਫ਼ਾਈਲ ਦੇ ਫੋਲਡਰਾਂ ਤੋਂ ਲਏ ਗਏ ਹਨ, ਅਤੇ ਪੰਨਿਆਂ ਦੀ ਗਿਣਤੀ ਤੇ ਸਾਰ ਖ਼ੁਦ PDF "
+               "ਵਿੱਚੋਂ ਪੜ੍ਹੇ ਗਏ ਹਨ।")
         )
     return (
         (f"## Summary\n{summary}\n\n" if summary else "")
@@ -3397,8 +3420,11 @@ def study_pdf_body(title, rel, published, label, record=None):
         + f"\nThis page was generated automatically from `{where}/`. Its "
         f"subject, language and chapter come from the folders the file sits "
         f"in, its part number from its place among the files beside it, and "
-        f"its title, slug and description from those. The page count and the "
-        f"summary were read out of the PDF itself - the file is the document."
+        f"its title, slug and description from those. "
+        + ("The page count was read out of the PDF; the summary above was "
+           "written by hand after reading the whole file." if own else
+           "The page count and the summary were read out of the PDF itself - "
+           "the file is the document.")
     )
 
 

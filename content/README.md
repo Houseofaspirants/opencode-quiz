@@ -293,6 +293,12 @@ Rules worth knowing:
   (`ਪੰਜਾਬੀ ਨੋਟ.pdf` → `language: pa`, `scripts: gurmukhi`).
 * **Drafts are not a PDF concept** — anything in a collection folder is
   published; `content/_drafts/` is still never read.
+* **Never rename a published file** — the page URL comes from the file name
+  (or `slug`), so renaming `mobile phone.pdf` moves its page and Google starts
+  that page from zero. `scripts/ci.sh` fails when a URL listed in
+  `config/published-urls.txt` stops answering. To fix a title, set `title:` in
+  the sidecar `.md` and keep the file name. If a page truly must move, add a
+  301 in `vercel.json` from the old URL to the new one.
 
 ## Study material — the folders *are* the hierarchy
 

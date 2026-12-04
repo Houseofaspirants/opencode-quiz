@@ -50,6 +50,7 @@ Hand-written pages are the app shells (`index.html`, `quiz.html`, `subject.html`
 1. **Twin builders must agree.** `build_index.py` and `build-index.mjs` must emit identical `data/index.json`, `data/quiz-manifest.json` (byte-for-byte) and `sitemap.xml`. Any change to quiz indexing logic must be made in **both** files.
 2. **Filename derivation parity.** `build_content_manifest.ts` and `build_content.py` (`pdf_title_from_name` / `pdf_slug_from_name` / `pdf_date_from_name`) must derive the same title/slug/date from a PDF file name, including Gurmukhi names. Change both together; the fixtures live in `ci.sh`.
 3. **Committed tree == builder output.** After rebuilding, `git diff` must be empty. Only the timestamps in `data/index.json`, `data/landing-manifest.json`, `SEO-LANDING-REPORT.md` and `sitemap.xml` are normalised. That `VOLATILE` table is duplicated in `publish.sh` and `scripts/ci.sh`; keep them in sync. So after any source or builder change, run the builders and commit their output along with it.
+4. **A published URL never changes.** `config/published-urls.txt` lists every URL the site has ever published (append-only; `publish.sh` runs `scripts/url_ledger.py --update`). `url_ledger.py --check` fails if any of them stops answering. Never rename or delete a page or a content slug to tidy up: Google ranks the URL, and a rename sends it back to zero. If a page truly must move, add a 301 in `vercel.json` from the old URL to the new one in the same commit. Never remove a line from the ledger or a redirect from `vercel.json`.
 
 ### Front end
 

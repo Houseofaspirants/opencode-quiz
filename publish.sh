@@ -31,6 +31,9 @@ if python3 scripts/build_og_images.py; then
   python3 scripts/build_landing_pages.py >/dev/null
 fi
 node scripts/clean-links.mjs
+# Record every page in the append-only URL ledger (config/published-urls.txt);
+# ci.sh then fails if any URL in it ever stops answering.
+python3 scripts/url_ledger.py --update
 
 # PDFs on Cloudflare R2 (data/site.json -> files.pdfBase, set by
 # scripts/r2_switch.py): upload new or changed PDFs BEFORE the pages that link
