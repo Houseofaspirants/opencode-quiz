@@ -730,13 +730,10 @@ const HOA = (() => {
                 <span class="nav-col-head" data-i18n="Study material">Study material</span>
                 <!-- HOA-NAV:menu -->
                 <a data-nav="notes" href="study-material"><span data-i18n="Study Material">Study Material</span></a>
-                <a data-nav="notes" href="study-notes"><span data-i18n="Study Notes">Study Notes</span></a>
-                <a data-nav="topic-guides" href="topic-guides"><span data-i18n="Topic Guides">Topic Guides</span></a>
                 <a data-nav="ca" href="current-affairs"><span data-i18n="Monthly Current Affairs">Monthly Current Affairs</span></a>
                 <a data-nav="sessions" href="live-sessions"><span data-i18n="Live Sessions">Live Sessions</span></a>
                 <a data-nav="expected-mcqs" href="expected-mcqs"><span data-i18n="Expected MCQs">Expected MCQs</span></a>
                 <a data-nav="previous-year-questions" href="previous-year-questions"><span data-i18n="Previous Year Questions">Previous Year Questions</span></a>
-                <a data-nav="pdfs" href="pdfs"><span data-i18n="PDFs">PDFs</span></a>
                 <a data-nav="blogs" href="blogs"><span data-i18n="Topper's Diary">Topper's Diary</span></a>
                 <a data-nav="archives" href="archives"><span data-i18n="Archives">Archives</span></a>
                 <!-- /HOA-NAV:menu -->
@@ -868,7 +865,6 @@ const HOA = (() => {
     <a class="mm-link" data-nav="about" href="about"><span class="mm-emoji">🧑‍🏫</span> <span data-i18n="Meet Your Mentor">Meet Your Mentor</span></a>
 
     <p class="mm-group" data-i18n="Updates">Updates</p>
-    <a class="mm-link" data-nav="announcements" href="announcements"><span class="mm-emoji">🔔</span> <span data-i18n="Notifications">Notifications</span></a>
     <a class="mm-link" href="https://instagram.com/si.gurpreetsingh.pp" target="_blank" rel="noopener"><span class="mm-emoji">📸</span> <span data-i18n="Instagram">Instagram</span></a>
     <button class="mm-link" data-action="toggle-theme"><span data-theme-icon>🌙</span> <span data-i18n="Toggle theme">Toggle theme</span></button>
     <a class="mm-link mm-tg" href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener"><span aria-hidden="true">✈</span> <span data-i18n="Join Telegram">Join Telegram</span></a>
@@ -953,14 +949,11 @@ const HOA = (() => {
           <h2 data-i18n="Study">Study</h2>
           <!-- HOA-NAV:footer -->
           <a href="study-material" data-i18n="Study Material">Study Material</a>
-          <a href="study-notes" data-i18n="Study Notes">Study Notes</a>
-          <a href="topic-guides" data-i18n="Topic Guides">Topic Guides</a>
           <a href="current-affairs" data-i18n="Monthly Current Affairs">Monthly Current Affairs</a>
           <a href="exams" data-i18n="Exams">Exams</a>
           <a href="live-sessions" data-i18n="Live Sessions">Live Sessions</a>
           <a href="expected-mcqs" data-i18n="Expected MCQs">Expected MCQs</a>
           <a href="previous-year-questions" data-i18n="Previous Year Questions">Previous Year Questions</a>
-          <a href="pdfs" data-i18n="PDFs">PDFs</a>
           <a href="blogs" data-i18n="Topper's Diary">Topper's Diary</a>
           <a href="archives" data-i18n="Archives">Archives</a>
           <a href="search" data-i18n="Search">Search</a>
@@ -1224,9 +1217,9 @@ const HOA = (() => {
    * send you. An entry is skipped when a real subject, category or set
    * already owns the same name, so a hub can never shadow live content. */
   const SEARCH_DESTINATIONS = [
-    { type: "hub", label: "Study Notes",
-      sub: "Concept notes, in Punjabi and English",
-      href: "study-notes.html", icon: "📝" },
+    { type: "hub", label: "Study Material",
+      sub: "Chapter notes and PDFs, in Punjabi and English",
+      href: "study-material.html", icon: "📝" },
     { type: "hub", label: "Expected MCQs",
       sub: "Topic-wise expected question sets",
       href: "expected-mcqs.html", icon: "🎯" },
@@ -1236,9 +1229,6 @@ const HOA = (() => {
     { type: "hub", label: "Previous Year Questions",
       sub: "Solved papers by exam — Punjab Police, PSSSB, SSC",
       href: "previous-year-questions.html", icon: "📚" },
-    { type: "hub", label: "Download Centre",
-      sub: "PDFs, notes and papers in one place",
-      href: "pdfs.html", icon: "📥" },
   ];
 
   /**

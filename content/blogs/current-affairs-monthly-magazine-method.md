@@ -44,7 +44,7 @@ The good thing about current affairs is that the syllabus is fixed: a set period
 
 ## The monthly magazine method
 
-1. **Pick one reliable monthly magazine,** such as the [House of Aspirants monthly magazine](magazine). One source only.
+1. **Pick one reliable monthly magazine,** such as the [House of Aspirants monthly current affairs](current-affairs). One source only.
 2. **Finish it in one day as soon as it comes out.** I gave one full study day to each month's magazine and covered all of it. One day is enough for one month of current affairs.
 3. **Keep everything in one place.** 12 magazines for 1 year, 18 for 1.5 years. Your whole current affairs syllabus is in your hands.
 4. **Revise 4 to 5 times before the exam.** The more you revise the same magazines, the lower the chance of forgetting in the exam.
@@ -82,4 +82,4 @@ Current affairs then take one day a month, and every other day is free for other
 ## Read next
 
 - [The 1-7-30 revision rule](blog-how-to-stop-forgetting-in-exams): how I made sure revised material stayed in memory.
-- [The monthly magazine](magazine): this month's issue in Punjabi and English.
+- [Monthly current affairs](current-affairs): this month's issue in Punjabi and English.

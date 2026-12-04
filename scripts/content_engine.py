@@ -2,7 +2,7 @@
 
 Three jobs, standard library only:
 
-1. **TEMPLATES** - the eleven reusable content templates. Each template maps an
+1. **TEMPLATES** - the reusable content templates. Each template maps an
    editorial format onto the collection that publishes it and carries its
    front-matter contract, a body outline (used by ``scripts/new_content.py``
    to scaffold a draft) and the *recommendation plan* the builder renders on
@@ -41,39 +41,6 @@ import re
 #   page:<anchor>       an anchor on this page (rendered only if present)
 #   coll:<c>?tag=<t>    documents of <c> whose tags contain <t>
 TEMPLATES = {
-    "study-note": {
-        "label": "Study Note",
-        "collection": "notes",
-        "schema": "Article",
-        "chaptered": True,
-        "summary": "One subject, one idea, one read. Carries reading time, "
-                   "difficulty, exam tags, a table of contents and the test "
-                   "that tests it.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["difficulty", "exams", "tags", "quiz", "pdf", "updated"],
-        "outline": [
-            "## What this covers",
-            "## The concept, explained simply",
-            "## How it is asked in the exam",
-            "## Points to remember",
-        ],
-        "plan": [
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Test yourself on this", "limit": 3},
-            {"src": "subject", "eyebrow": "Related subject",
-             "title": "Keep going in this subject", "limit": 3},
-            {"src": "coll:current-affairs", "eyebrow": "Related current affairs",
-             "title": "What is moving in this area", "limit": 3},
-            {"src": "coll:expected-mcqs", "eyebrow": "Practice set",
-             "title": "Expected MCQs", "limit": 3,
-             "reserved": "Expected MCQs are published only after they are "
-                         "reviewed - this slot stays empty until then."},
-            {"src": "coll:previous-year-questions", "eyebrow": "Past papers",
-             "title": "Previous Year Questions", "limit": 3,
-             "reserved": "Previous year papers are listed only once the "
-                         "official paper exists to link."},
-        ],
-    },
     "current-affairs": {
         "label": "Current Affairs",
         "collection": "current-affairs",
@@ -91,13 +58,6 @@ TEMPLATES = {
         "plan": [
             {"src": "quiz", "eyebrow": "Quiz",
              "title": "Attempt the set that tests this", "limit": 3},
-            {"src": "coll:magazine?latest=1", "eyebrow": "Monthly magazine",
-             "title": "Read the issue that covers this period", "limit": 1,
-             "fallback": "magazine.html", "fallback_title": "Magazine archive"},
-            {"src": "coll:news", "eyebrow": "Related news",
-             "title": "Other notices from the same bodies", "limit": 3,
-             "reserved": "News items are published only when an official "
-                         "notification exists to link."},
             {"src": "coll:current-affairs?tag=scheme", "eyebrow": "Government schemes",
              "title": "Schemes worth remembering", "limit": 3,
              "reserved": "Scheme explainers appear here as they are published."},
@@ -105,30 +65,6 @@ TEMPLATES = {
              "title": "The static side of this event", "limit": 1,
              "fallback": "category-gk-punjab-gk.html",
              "fallback_title": "Punjab GK practice"},
-        ],
-    },
-    "monthly-magazine": {
-        "label": "Monthly Magazine",
-        "collection": "magazine",
-        "schema": "Article",
-        "summary": "One issue per month: cover, PDF, highlights and the test "
-                   "built from the events that matter to Punjab exams.",
-        "required": ["title", "description", "published", "month"],
-        "optional": ["pdf", "quiz", "highlights", "cover", "expected_mcqs"],
-        "outline": [
-            "## Highlights of the issue",
-            "## In this issue",
-            "## What to revise",
-        ],
-        "plan": [
-            {"src": "quiz", "eyebrow": "Quiz",
-             "title": "Related current affairs sets", "limit": 3},
-            {"src": "coll:current-affairs", "eyebrow": "Related current affairs",
-             "title": "The articles this issue is built from", "limit": 3},
-            {"src": "coll:previous-year-questions", "eyebrow": "Past papers",
-             "title": "Previous Year Questions", "limit": 3,
-             "reserved": "Previous year papers are listed only once the "
-                         "official paper exists to link."},
         ],
     },
     "preparation-strategy": {
@@ -148,13 +84,12 @@ TEMPLATES = {
         "plan": [
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Put the method to work", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "Study notes to run the plan on", "limit": 3},
-            {"src": "hub:pdfs", "eyebrow": "Books & PDFs",
+            {"src": "hub:study-material", "eyebrow": "Books & PDFs",
              "title": "Material to study from", "limit": 1},
-            {"src": "coll:magazine?latest=1", "eyebrow": "Monthly magazine",
-             "title": "Current affairs, already revised", "limit": 1,
-             "fallback": "magazine.html", "fallback_title": "Magazine archive"},
+            {"src": "hub:current-affairs", "eyebrow": "Current affairs",
+             "title": "Current affairs, already revised", "limit": 1},
         ],
     },
     "motivation": {
@@ -194,9 +129,9 @@ TEMPLATES = {
             "## What to use instead",
         ],
         "plan": [
-            {"src": "hub:pdfs", "eyebrow": "PDFs",
+            {"src": "hub:study-material", "eyebrow": "PDFs",
              "title": "What you can download here instead", "limit": 1},
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "The same ground, in note form", "limit": 3},
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Check what stuck", "limit": 3},
@@ -218,7 +153,7 @@ TEMPLATES = {
             "## What to do next",
         ],
         "plan": [
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "Read what the session taught", "limit": 3},
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Practise the same topic", "limit": 3},
@@ -251,7 +186,7 @@ TEMPLATES = {
              "title": "Syllabus", "limit": 1},
             {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
              "title": "How to prepare for this post", "limit": 3},
-            {"src": "hub:pdfs", "eyebrow": "Books",
+            {"src": "hub:study-material", "eyebrow": "Books",
              "title": "PDFs for this exam", "limit": 1},
             {"src": "coll:previous-year-questions", "eyebrow": "Previous papers",
              "title": "Previous Papers", "limit": 3,
@@ -281,12 +216,8 @@ TEMPLATES = {
         "plan": [
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Try the same difficulty", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "Close the gaps the paper exposed", "limit": 3},
-            {"src": "coll:news", "eyebrow": "Related news",
-             "title": "Official notices behind this", "limit": 3,
-             "reserved": "News items are published only when an official "
-                         "notification exists to link."},
         ],
     },
     "expected-mcq": {
@@ -306,7 +237,7 @@ TEMPLATES = {
         "plan": [
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Drill the same area now", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "Study the concept first", "limit": 3},
             {"src": "coll:previous-year-questions", "eyebrow": "Past papers",
              "title": "Check it against the real paper", "limit": 3,
@@ -330,7 +261,7 @@ TEMPLATES = {
         "plan": [
             {"src": "quiz", "eyebrow": "MCQ test",
              "title": "Attempt the same topic", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Related notes",
+            {"src": "coll:study-material", "eyebrow": "Related notes",
              "title": "Revise before you attempt", "limit": 3},
             {"src": "coll:expected-mcqs", "eyebrow": "Forecast",
              "title": "Expected MCQs for the next attempt", "limit": 3,
@@ -339,174 +270,19 @@ TEMPLATES = {
         ],
     },
     # ---- Phase 4: the remaining content collections of the platform -------
-    "personal-note": {
-        "label": "Personal Note",
-        "collection": "personal-notes",
-        "schema": "Article",
-        "summary": "A note that is already working: what changed in the "
-                   "method, what to repeat and where to practise it next.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["difficulty", "exams", "tags", "updated"],
-        "outline": [
-            "## What I changed",
-            "## What worked",
-            "## What to repeat next week",
-        ],
-        "plan": [
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Prove it on a set", "limit": 3},
-            {"src": "subject", "eyebrow": "Related subject",
-             "title": "Keep going in this subject", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Related notes",
-             "title": "The concept behind the note", "limit": 3},
-            {"src": "coll:strategy", "eyebrow": "Related articles",
-             "title": "Turn it into a plan", "limit": 3},
-        ],
-    },
-    "subject-guide": {
-        "label": "Subject Guide",
-        "collection": "subject-guides",
-        "schema": "Article",
-        "summary": "One subject end to end: what the syllabus asks, how to "
-                   "study it and where to practise it on this portal.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["difficulty", "exams", "tags", "updated"],
-        "outline": [
-            "## What the syllabus asks",
-            "## How to study this subject",
-            "## What to practise",
-        ],
-        "plan": [
-            {"src": "subject", "eyebrow": "Subject hub",
-             "title": "Everything for this subject", "limit": 1},
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Drill the syllabus", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Study notes",
-             "title": "Read the concept first", "limit": 3},
-            {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
-             "title": "Fit it into your week", "limit": 3},
-        ],
-    },
-    "topic-guide": {
-        "label": "Topic Guide",
-        "collection": "topic-guides",
-        "schema": "Article",
-        "summary": "One topic inside a subject: what it covers, how the exam "
-                   "asks it and the set that proves you know it.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["topic", "difficulty", "exams", "tags", "updated"],
-        "outline": [
-            "## What this topic covers",
-            "## How it is asked in the exam",
-            "## Points to remember",
-        ],
-        "plan": [
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Test this topic now", "limit": 3},
-            {"src": "subject", "eyebrow": "Related subject",
-             "title": "The subject it belongs to", "limit": 1},
-            {"src": "coll:notes", "eyebrow": "Study notes",
-             "title": "Notes around this topic", "limit": 3},
-            {"src": "coll:expected-mcqs", "eyebrow": "Practice set",
-             "title": "Expected MCQs", "limit": 3,
-             "reserved": "Expected MCQs are published only after they are "
-                         "reviewed - this slot stays empty until then."},
-        ],
-    },
-    "daily-practice": {
-        "label": "Daily Practice",
-        "collection": "daily-practice",
-        "schema": "Article",
-        "summary": "The day's practice written down: the set, why each "
-                   "answer is what it is, and what to revise from it.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["difficulty", "exams", "tags", "quiz", "updated"],
-        "outline": [
-            "## Today's focus",
-            "## The questions",
-            "## Why these answers",
-        ],
-        "plan": [
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Attempt the set", "limit": 3},
-            {"src": "coll:daily-practice", "eyebrow": "Yesterday's practice",
-             "title": "Keep the streak going", "limit": 3},
-            {"src": "subject", "eyebrow": "Related subject",
-             "title": "Keep going in this subject", "limit": 1},
-            {"src": "coll:notes", "eyebrow": "Study notes",
-             "title": "Read what you got wrong", "limit": 3},
-        ],
-    },
-    "success-story": {
-        "label": "Success Story",
-        "collection": "success-stories",
-        "schema": "Article",
-        "summary": "A real attempt, described honestly: what was tried, what "
-                   "changed and the part of the method worth copying.",
-        "required": ["title", "description", "published", "exam"],
-        "optional": ["post", "difficulty", "tags", "updated"],
-        "outline": [
-            "## The attempt",
-            "## What changed in the preparation",
-            "## What is worth copying",
-        ],
-        "plan": [
-            {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
-             "title": "The method behind it", "limit": 3},
-            {"src": "coll:notes", "eyebrow": "Study notes",
-             "title": "Study the material they used", "limit": 3},
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Start the same drill", "limit": 3},
-        ],
-    },
-    "book-recommend": {
-        "label": "Book Recommendation",
-        "collection": "book-recommendations",
-        "schema": "Article",
-        "summary": "One book, one subject: what it covers, who it is for and "
-                   "which chapters are actually worth the hours.",
-        "required": ["title", "description", "published", "subject"],
-        "optional": ["book", "book_author", "publisher", "exams", "tags",
-                     "difficulty", "updated"],
-        "outline": [
-            "## What the book covers",
-            "## Who it is for",
-            "## How to use it with this portal",
-        ],
-        "plan": [
-            {"src": "coll:notes", "eyebrow": "Study notes",
-             "title": "The notes to read alongside it", "limit": 3},
-            {"src": "hub:pdfs", "eyebrow": "PDFs",
-             "title": "Sheets to practise from", "limit": 1},
-            {"src": "quiz", "eyebrow": "MCQ test",
-             "title": "Test what you read", "limit": 3},
-            {"src": "coll:strategy", "eyebrow": "Exam pattern & syllabus",
-             "title": "Fit reading into the week", "limit": 3},
-        ],
-    },
 }
 
 # Collection -> default template when a document does not name one. The
 # strategy and blog collections are split by category so one folder can carry
 # several editorial formats without inventing new directories.
 _DEFAULT_TEMPLATE = {
-    "notes": "study-note",
     "current-affairs": "current-affairs",
-    "magazine": "monthly-magazine",
     "strategy": "preparation-strategy",
     "sessions": "live-session-summary",
     "recruitment": "recruitment-notification",
     "blogs": "exam-analysis",
-    "news": "exam-analysis",
     "expected-mcqs": "expected-mcq",
     "previous-year-questions": "previous-year-question",
-    # Phase 4 collections - one template each, no category branching.
-    "personal-notes": "personal-note",
-    "subject-guides": "subject-guide",
-    "topic-guides": "topic-guide",
-    "daily-practice": "daily-practice",
-    "success-stories": "success-story",
-    "book-recommendations": "book-recommend",
 }
 
 # Collections with no dedicated template fall back to this generic plan, so
@@ -514,7 +290,7 @@ _DEFAULT_TEMPLATE = {
 GENERIC_PLAN = [
     {"src": "quiz", "eyebrow": "MCQ test", "title": "Practise this topic",
      "limit": 3},
-    {"src": "coll:notes", "eyebrow": "Related notes", "title": "Study notes",
+    {"src": "coll:study-material", "eyebrow": "Related notes", "title": "Study notes",
      "limit": 3},
     {"src": "coll:current-affairs", "eyebrow": "Related current affairs",
      "title": "Current affairs", "limit": 3},

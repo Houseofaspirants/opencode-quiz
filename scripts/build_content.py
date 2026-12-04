@@ -1162,12 +1162,39 @@ NAV_ENTRY = {                        # collection -> (English label, emoji)
 # Publication order of the Study menu (drives the header menu, the drawer
 # group and the footer column - one table, three surfaces). Phase 4 inserts the
 # new collections where an aspirant would look for them, not at the end.
-NAV_ORDER = ["study-material",
-             "notes", "subject-guides", "topic-guides", "personal-notes",
-             "current-affairs", "magazine", "strategy", "sessions",
-             "daily-practice", "recruitment", "expected-mcqs",
-             "previous-year-questions", "success-stories",
-             "book-recommendations", "pdfs", "blogs", "news", "announcements"]
+# Collections retired on 4 Dec 2026 (owner's decision, "better content, fewer
+# pages"): Study Notes and PDFs only re-listed the Study Material chapters,
+# the rest never published a document. Their hub and pages are no longer
+# written; every old URL keeps answering through a 301 in vercel.json.
+# Publishing into one of them again means taking it out of this set.
+RETIRED = {"notes", "magazine", "pdfs", "topic-guides", "news",
+           "announcements", "daily-practice", "success-stories",
+           "book-recommendations", "personal-notes", "subject-guides"}
+# Where a link to a retired hub goes instead (the same target as its 301).
+RETIRED_FILE = {"study-notes.html": "study-material.html",
+                "pdfs.html": "study-material.html",
+                "topic-guides.html": "study-material.html",
+                "subject-guides.html": "study-material.html",
+                "personal-notes.html": "study-material.html",
+                "magazine.html": "current-affairs.html",
+                "news.html": "current-affairs.html",
+                "announcements.html": "live-sessions.html",
+                "daily-practice.html": "practice.html",
+                "success-stories.html": "blogs.html",
+                "book-recommendations.html": "books.html"}
+
+
+def live_href(href):
+    """A retired hub's file -> the page that replaced it; anything else as is."""
+    return RETIRED_FILE.get(href, href)
+NAV_ORDER = [c for c in
+             ["study-material",
+              "notes", "subject-guides", "topic-guides", "personal-notes",
+              "current-affairs", "magazine", "strategy", "sessions",
+              "daily-practice", "recruitment", "expected-mcqs",
+              "previous-year-questions", "success-stories",
+              "book-recommendations", "pdfs", "blogs", "news", "announcements"]
+             if c not in RETIRED]
 NAV_EXTRA = [("archives.html", "Archives", "\U0001f5c2️")]
 # Hubs with nothing published yet. Filled in by main() while the hubs are
 # written: an empty hub ("No ... published yet") is thin content, so until its
@@ -3964,7 +3991,6 @@ def content_chain(record, quizzes):
         else:
             steps.append((HUBS[coll]["schema_hub"], "", "reserved"))
     for coll, label in (("current-affairs", "Current affairs"),
-                        ("magazine", "Monthly magazine"),
                         ("strategy", "Exam pattern & syllabus")):
         if coll == record["collection"]:
             continue
@@ -4041,8 +4067,8 @@ EXPLORE_BY_COLL = {
     ],
     "current-affairs": [
         ("subject-current-affairs.html", "Practice", "Current affairs MCQ sets"),
-        ("magazine.html", "Monthly magazine", "The issue covering this month"),
-        ("news.html", "Exam news", "Official notices behind the events"),
+        ("expected-mcqs.html", "Expected MCQs", "What this month could bring in the paper"),
+        ("exams.html", "Exams: syllabus & eligibility", "Where current affairs sits in the paper"),
     ],
     "magazine": [
         ("current-affairs.html", "Current affairs", "The articles each issue draws from"),
@@ -4051,33 +4077,33 @@ EXPLORE_BY_COLL = {
     ],
     "strategy": [
         ("articles.html", "Study guides", "Long-form preparation guides"),
-        ("pdfs.html", "PDFs", "Notes and sheets to study from"),
+        ("study-material.html", "Study material", "Chapter notes and PDFs to study from"),
         ("live-sessions.html", "Live sessions", "Bring the doubts live"),
     ],
     "sessions": [
         ("exams.html", "Exams: syllabus & eligibility", "Know the paper you are preparing for"),
-        ("announcements.html", "Announcements", "Schedule changes land first"),
+        ("previous-year-questions.html", "Past papers", "Practise before the session"),
         ("blogs.html", "Topper's Diary", "How an SI Rank 2 prepared"),
     ],
     "recruitment": [
         ("punjab-exams.html", "Exam guides", "Preparation guide for every post"),
         ("exams.html", "Exams: syllabus & eligibility", "Pattern and syllabus for the post"),
-        ("news.html", "Exam news", "Pattern and date updates"),
+        ("previous-year-questions.html", "Past papers", "The papers this post has asked"),
     ],
     "expected-mcqs": [
         ("previous-year-questions.html", "Past papers", "The official papers these follow"),
-        ("study-notes.html", "Study notes", "Revise the concept before you attempt"),
+        ("study-material.html", "Study material", "Revise the concept before you attempt"),
         ("quiz.html?mode=daily", "Practice", "Today's daily challenge"),
     ],
     "previous-year-questions": [
         ("expected-mcqs.html", "Forecast", "Expected MCQs for the next attempt"),
-        ("study-notes.html", "Study notes", "Revise before you attempt"),
+        ("study-material.html", "Study material", "Revise before you attempt"),
         ("punjab-exams.html", "Exam guides", "Syllabus and pattern for every exam"),
     ],
     "blogs": [
         ("articles.html", "Study guides", "The long-form guides"),
         ("exams.html", "Exams: syllabus & eligibility", "Pattern and syllabus for every post"),
-        ("study-notes.html", "Study notes", "One idea per read"),
+        ("study-material.html", "Study material", "One idea per read"),
     ],
     "news": [
         ("recruitment.html", "Recruitment", "The notifications behind this"),
@@ -4090,19 +4116,19 @@ EXPLORE_BY_COLL = {
         ("news.html", "Exam news", "Official updates"),
     ],
     "pdfs": [
-        ("study-notes.html", "Study notes", "The pages these sheets come from"),
+        ("study-material.html", "Study material", "The pages these sheets come from"),
         ("quiz.html?mode=daily", "Practice", "Test what you revised"),
         ("punjab-exams.html", "Exam guides", "Syllabus for every exam"),
     ],
     "archives": [
-        ("study-notes.html", "Study notes", "Newest first"),
+        ("study-material.html", "Study material", "Newest first"),
         ("current-affairs.html", "Current affairs", "This month"),
         ("punjab-exams.html", "Exam guides", "Every Punjab exam"),
     ],
     # Generated index pages (Phase 4): a profile and the search page both need
     # a floor of their own - they list no documents on their own.
     "author": [
-        ("magazine.html", "Monthly magazine", "The issues this byline writes"),
+        ("blogs.html", "Topper's Diary", "The posts this byline writes"),
         ("live-sessions.html", "Live sessions", "Where the mentor appears"),
         ("exams.html", "Exams: syllabus & eligibility", "Guides to every Punjab post"),
     ],
@@ -4110,28 +4136,28 @@ EXPLORE_BY_COLL = {
         ("archives.html", "Archive", "Everything published, by subject"),
         ("punjab-exams.html", "Exam guides", "Syllabus for every exam"),
         ("quiz.html?mode=daily", "Practice", "Today's daily challenge"),
-        ("study-notes.html", "Study notes", "Browse by subject and tag"),
+        ("study-material.html", "Study material", "Browse by subject and tag"),
     ],
     # Phase 4 collections - the links that make each new hub contextual
     # rather than generic, on top of the common trio below.
     "personal-notes": [
         ("exams.html", "Exams: syllabus & eligibility", "What the exam asks for"),
-        ("study-notes.html", "Study notes", "The concept it recorded"),
+        ("study-material.html", "Study material", "The concept it recorded"),
         ("quiz.html?mode=daily", "Practice", "Today's daily challenge"),
     ],
     "subject-guides": [
-        ("study-notes.html", "Study notes", "One idea per read"),
+        ("study-material.html", "Study material", "One idea per read"),
         ("quiz.html?mode=daily", "Practice", "Test the syllabus"),
         ("pdfs.html", "PDFs", "Sheets to study from"),
     ],
     "topic-guides": [
-        ("study-notes.html", "Study notes", "The concepts around it"),
+        ("study-material.html", "Study material", "The concepts around it"),
         ("subject-gk.html", "Subject hub", "Where this topic sits"),
         ("current-affairs.html", "Current affairs", "The topic in the news"),
     ],
     "daily-practice": [
         ("quiz.html?mode=daily", "Daily test", "A fresh set every day"),
-        ("study-notes.html", "Study notes", "Read what you got wrong"),
+        ("study-material.html", "Study material", "Read what you got wrong"),
         ("progress.html", "Progress", "Your streak and accuracy"),
     ],
     "success-stories": [
@@ -4141,7 +4167,7 @@ EXPLORE_BY_COLL = {
     ],
     "book-recommendations": [
         ("pdfs.html", "PDFs", "Start here"),
-        ("study-notes.html", "Study notes", "The same syllabus, no cost"),
+        ("study-material.html", "Study material", "The same syllabus, no cost"),
         ("exams.html", "Exams: syllabus & eligibility", "The syllabus a book has to cover"),
     ],
 }
@@ -4241,11 +4267,11 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
             keep(r["file"], "related-" + coll)
         if not cards:
             if spec.get("fallback"):
-                cards.append({"href": spec["fallback"], "eyebrow": "Section",
+                cards.append({"href": live_href(spec["fallback"]), "eyebrow": "Section",
                               "title": spec.get("fallback_title")
                               or (hub or {}).get("schema_hub", "Section"),
                               "sub": "", "meta": "Open the section →"})
-                keep(spec["fallback"], "related-" + coll)
+                keep(live_href(spec["fallback"]), "related-" + coll)
             elif spec.get("reserved"):
                 reserved.append({"title": spec["title"],
                                  "note": spec["reserved"]})
@@ -4254,10 +4280,13 @@ def resolve_slot(record, spec, ctx, quizzes, anchors):
         coll = src.split(":", 1)[1]
         hub = HUBS.get(coll)
         if hub:
-            cards.append({"href": hub["file"], "eyebrow": "Section",
+            href = live_href(hub["file"])
+            if href in {c["href"] for c in cards}:
+                return cards, reserved, edges
+            cards.append({"href": href, "eyebrow": "Section",
                           "title": spec.get("title") or hub["schema_hub"],
                           "sub": "", "meta": "Open the section →"})
-            keep(hub["file"], "section-" + coll)
+            keep(href, "section-" + coll)
 
     elif src.startswith("page:"):
         anchor = src.split(":", 1)[1]
@@ -6406,7 +6435,9 @@ def study_redirects(redirects, moved=None):
     kept = [r for r in cfg.get("redirects", [])
             if not (r.get("source") in ("/study", "/study.html") and r.get("has"))
             and not (re.match(r"/(pa/)?study-", str(r.get("source") or ""))
-                     and not r.get("has"))]
+                     and not r.get("has")
+                     # a retired hub's 301 (/study-notes) is hand-kept
+                     and str(r.get("source"))[1:] + ".html" not in RETIRED_FILE)]
     kept = [{"source": "/" + src[:-5], "destination": "/" + dst[:-5],
              "statusCode": 301}
             for src, dst in sorted((moved or {}).items())] + kept
@@ -8814,6 +8845,8 @@ def main():
     hubs_out = []
     STUDY_RECORDS[:] = all_records[STUDY_DIR] + punjabi[STUDY_DIR]
     for coll, cfg in HUBS.items():
+        if coll in RETIRED:
+            continue
         pool = all_records[coll] + punjabi[coll]
         html_out, live = hub_page(coll, cfg, pool, index, exams, pyq_exams,
                                   ca_section)

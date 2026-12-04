@@ -546,7 +546,7 @@ def related_for(book: dict, seed: dict, pool: list, quizzes: list):
     # Hubs are real pages, so an empty collection still lands the reader
     # somewhere honest instead of on an empty box.
     if not notes:
-        notes = [{"href": "study-notes.html", "label": "Study notes",
+        notes = [{"href": "study-material.html", "label": "Study material",
                   "eyebrow": "Study"},
                  {"href": "articles.html", "label": "Study guides",
                   "eyebrow": "Study"},
@@ -555,7 +555,7 @@ def related_for(book: dict, seed: dict, pool: list, quizzes: list):
     if not mcqs:
         mcqs = [{"href": "expected-mcqs.html", "label": "Topic-wise expected MCQs",
                  "eyebrow": "Practice"},
-                {"href": "daily-practice.html", "label": "Daily practice sets",
+                {"href": "practice.html", "label": "Daily practice sets",
                  "eyebrow": "Practice"}]
     if not pyq:
         pyq = [{"href": "previous-year-questions.html",
@@ -565,7 +565,7 @@ def related_for(book: dict, seed: dict, pool: list, quizzes: list):
     if not ca:
         ca = [{"href": "current-affairs.html", "label": "Current affairs",
                "eyebrow": "Current affairs"},
-              {"href": "magazine.html", "label": "Monthly magazine",
+              {"href": "subject-current-affairs.html", "label": "Current affairs MCQs",
                "eyebrow": "Current affairs"}]
 
     self_file = f'book-{book["id"]}.html'

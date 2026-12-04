@@ -1422,7 +1422,7 @@
     },
     {
       "source": "/book-india-year-book",
-      "destination": "/book-recommendations",
+      "destination": "/books",
       "statusCode": 301
     },
     {
@@ -1442,7 +1442,7 @@
     },
     {
       "source": "/book-pratiyogita-darpan",
-      "destination": "/book-recommendations",
+      "destination": "/books",
       "statusCode": 301
     },
     {
@@ -2303,6 +2303,476 @@
     {
       "source": "/content/study-material/computer/punjabi/06%20-%20%E0%A8%95%E0%A9%87%E0%A8%82%E0%A8%A6%E0%A8%B0%E0%A9%80%20%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A9%8B%E0%A8%B8%E0%A9%88%E0%A8%B8%E0%A8%BF%E0%A9%B0%E0%A8%97%20%E0%A8%AF%E0%A9%82%E0%A8%A8%E0%A8%BF%E0%A8%9F%20%28Processor%29/computer-pa-ch06.pdf",
       "destination": "/material-cpu-central-processing-unit-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-notes",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/pdfs",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/topic-guides",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/subject-guides",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/personal-notes",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/magazine",
+      "destination": "/current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/news",
+      "destination": "/current-affairs",
+      "statusCode": 301
+    },
+    {
+      "source": "/announcements",
+      "destination": "/live-sessions",
+      "statusCode": 301
+    },
+    {
+      "source": "/daily-practice",
+      "destination": "/practice",
+      "statusCode": 301
+    },
+    {
+      "source": "/success-stories",
+      "destination": "/blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-recommendations",
+      "destination": "/books",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-anglo-sikh-wars-annexation-of-punjab",
+      "destination": "/material-maharaja-ranjit-singh-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-anglo-sikh-wars-annexation-of-punjab",
+      "destination": "/material-maharaja-ranjit-singh-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-blood-relations-reasoning",
+      "destination": "/material-reasoning-blood-relations-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-blood-relations-reasoning",
+      "destination": "/material-reasoning-blood-relations-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-coding-decoding-reasoning",
+      "destination": "/material-reasoning-coding-and-decoding-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-coding-decoding-reasoning",
+      "destination": "/material-reasoning-coding-and-decoding-notes-punjabi-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-computer-shortcuts-ms-office-basics",
+      "destination": "/material-computer-fundamentals-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-computer-shortcuts-ms-office-basics",
+      "destination": "/material-computer-fundamentals-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-english-error-spotting-rules",
+      "destination": "/material-english-grammar-subject-verb-agreement-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-english-error-spotting-rules",
+      "destination": "/material-english-grammar-subject-verb-agreement-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-fundamental-rights",
+      "destination": "/material-fundamental-rights-and-writs-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-fundamental-rights",
+      "destination": "/material-fundamental-rights-and-writs-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-geography-of-punjab-rivers-regions",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-geography-of-punjab-rivers-regions",
+      "destination": "/material-physical-features-and-rivers-of-punjab-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-parliament-vs-state-legislature",
+      "destination": "/material-system-of-government-in-india-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-parliament-vs-state-legislature",
+      "destination": "/material-system-of-government-in-india-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-percentage-profit-and-loss",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-percentage-profit-and-loss",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-punjab-fairs-festivals-folk-dances",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-punjab-fairs-festivals-folk-dances",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-punjabi-grammar-muhavare-akhan-samas",
+      "destination": "/material-punjabi-grammar-muhavre-idioms-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-punjabi-grammar-muhavare-akhan-samas",
+      "destination": "/material-punjabi-grammar-muhavre-idioms-notes",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-sikh-misls-maharaja-ranjit-singh",
+      "destination": "/material-maharaja-ranjit-singh-notes-english",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-sikh-misls-maharaja-ranjit-singh",
+      "destination": "/material-maharaja-ranjit-singh-notes-punjabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/tguide-time-work-speed-distance",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/tguide-time-work-speed-distance",
+      "destination": "/study-material",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-akhan",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-alphabet-series",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-anglo-sikh-wars",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-articles",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-blood-relations",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-boats-and-streams",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-coded-relations",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-coding-decoding",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-computer-awareness",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-constitution",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-dal-khalsa",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-discount",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-doab",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ejoty",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-error-spotting",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-fairs-of-punjab",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-family-tree",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-folk-dances",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-fundamental-rights",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-grammar",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-indian-polity",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-keyboard-shortcuts",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-laxmikanth",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-letter-shift",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-lok-sabha",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-maharaja-duleep-singh",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-maharaja-ranjit-singh",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-majha-doaba-malwa",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-maths",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-memory-units",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-modern-history",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ms-office",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-muhavare",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-networking",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-one-word-substitution",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-parliament",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-percentage",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-phulkari",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-prepositions",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-profit-and-loss",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjab-gk",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-punjabi-vyakaran",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-rajya-sabha",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-ramsar-sites",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-rivers-of-punjab",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-rs-aggarwal",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-samas",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sikh-empire",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sikh-misls",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-sikh-takhts",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-speed-distance",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-subject-verb-agreement",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-time-and-work",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-trains",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-verbal-reasoning",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-vidhan-sabha",
+      "destination": "/archives",
+      "statusCode": 301
+    },
+    {
+      "source": "/archive-tag-writs",
+      "destination": "/archives",
       "statusCode": 301
     },
     {
