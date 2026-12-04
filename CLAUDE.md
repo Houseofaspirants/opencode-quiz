@@ -52,6 +52,20 @@ Hand-written pages are the app shells (`index.html`, `quiz.html`, `subject.html`
 3. **Committed tree == builder output.** After rebuilding, `git diff` must be empty. Only the timestamps in `data/index.json`, `data/landing-manifest.json`, `SEO-LANDING-REPORT.md` and `sitemap.xml` are normalised. That `VOLATILE` table is duplicated in `publish.sh` and `scripts/ci.sh`; keep them in sync. So after any source or builder change, run the builders and commit their output along with it.
 4. **A published URL never changes.** `config/published-urls.txt` lists every URL the site has ever published (append-only; `publish.sh` runs `scripts/url_ledger.py --update`). `url_ledger.py --check` fails if any of them stops answering. Never rename or delete a page or a content slug to tidy up: Google ranks the URL, and a rename sends it back to zero. If a page truly must move, add a 301 in `vercel.json` from the old URL to the new one in the same commit. Never remove a line from the ledger or a redirect from `vercel.json`.
 
+### Content quality rules (the owner's standing rules for every new page)
+
+Gurpreet set these rules on 4 Dec 2026. Follow them whenever anything is added or rewritten: a chapter, MCQs, notes, a PYQ overview, a blog or vlog page, a landing page. They sit on top of every rule above.
+
+1. **Unique and valuable.** Every page must give a visitor something they cannot get elsewhere: our own explanation, our own analysis, our own experience. No page exists only to rank.
+2. **Better content, fewer pages.** Improve an existing page before you add a new one. Never split one topic across thin pages.
+3. **Enough content.** A page must answer its question fully. No stub pages, no "coming soon", no page that is only a title and a download link.
+4. **One version only.** Never publish two pages (or two languages' pages that say different things) for the same content. If a near-copy exists, merge into the stronger page and 301 the other (rule 4 above: the old URL keeps answering).
+5. **Not too much linked content.** Do not pad a page with long blocks of text pulled in from other pages of the site. Link to the other page instead, with one line on why.
+6. **No replicated content.** Do not repeat the same paragraphs across pages with only the exam name or topic swapped.
+7. **No scraped content.** Never copy text from other websites, books or PDFs. Write it in our own words; quote at most a line, with credit.
+8. **No duplicate content.** Before adding, search the repo for the same topic (`grep -ril`, `data/search-index.json`). If it exists, improve that page.
+9. **Check before you publish.** For every new page, ask: is it unique, is it enough, is there already a page for this? If any answer fails, fix it first.
+
 ### Front end
 
 - Every page has `<div data-site-header>` / `<div data-site-footer>`; `assets/js/core.js` injects the shared chrome, search, storage and offline handling, and exposes `window.HOA` (the API other page scripts call). Page-specific logic goes in `assets/js/<page>.js`.
