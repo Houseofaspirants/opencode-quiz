@@ -64,6 +64,40 @@ for (const f of tracked) {
   copied++; bytes += size;
 }
 
+/* ------------------------------------------------------------ minify ---- */
+/** Shrink assets/js/*.js and assets/css/*.css in dist/ only: the committed
+    sources stay readable (and keep the HOA-NAV markers the builders rewrite).
+    Whitespace + syntax only - identifiers are NOT renamed, so the globals the
+    page scripts share (window.HOA, top-level functions) keep their names.
+    Best effort: if esbuild cannot run (offline build), the unminified copies
+    already in dist/ are deployed unchanged. HOA_NO_MINIFY=1 skips it. */
+let minified = "";
+if (!process.env.HOA_NO_MINIFY) {
+  const assets = ["assets/js", "assets/css"].flatMap((d) => {
+    const dir = path.join(DIST, d);
+    return fs.existsSync(dir)
+      ? fs.readdirSync(dir).filter((n) => /\.(js|css)$/.test(n)).map((n) => path.join(d, n))
+      : [];
+  });
+  const before = assets.reduce((s, f) => s + fs.statSync(path.join(DIST, f)).size, 0);
+  try {
+    for (const d of ["assets/js", "assets/css"]) {
+      const files = assets.filter((f) => f.startsWith(d + "/")).map((f) => path.join(DIST, f));
+      if (!files.length) continue;
+      execFileSync("npx", ["--yes", "esbuild@0.24.2", ...files, "--minify-whitespace",
+        "--minify-syntax", "--charset=utf8", "--log-level=warning",
+        `--outdir=${path.join(DIST, d)}`, "--allow-overwrite"],
+        { cwd: ROOT, stdio: ["ignore", "inherit", "inherit"], timeout: 120000 });
+    }
+    const after = assets.reduce((s, f) => s + fs.statSync(path.join(DIST, f)).size, 0);
+    bytes += after - before;
+    minified = `; minified ${assets.length} JS/CSS ${(before / 1024).toFixed(0)} -> ${(after / 1024).toFixed(0)} KB`;
+  } catch (e) {
+    console.warn(`  minify skipped (${e.message.split("\n")[0]}); deploying unminified assets`);
+    for (const f of assets) fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
+  }
+}
+
 /* ------------------------------------------------------------ headers --- */
 /** Vercel source pattern -> Cloudflare _headers paths. Handles the forms
     vercel.json uses: literal paths, "(.*)" and "(a|b|c)" alternations. */
@@ -156,4 +190,4 @@ fs.writeFileSync(path.join(ROOT, "wrangler.json"), JSON.stringify(wrangler, null
 
 console.log(`build_cf: ${copied} files (${(bytes / 1048576).toFixed(1)} MB) -> dist/; ` +
   `${Object.keys(literal).length} redirects + ${patterns.length} patterns; ` +
-  `${shadowing.length} redirect(s) shadow a page; ${headerLines.filter((l) => !l.startsWith(" ")).length} header paths`);
+  `${shadowing.length} redirect(s) shadow a page; ${headerLines.filter((l) => !l.startsWith(" ")).length} header paths${minified}`);
