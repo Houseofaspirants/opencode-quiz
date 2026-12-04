@@ -95,7 +95,7 @@ Studying subject by subject does not mean forgetting the old ones. Topics you ha
 
 - **10 hours in week one.** Studying 10 hours in week one and quitting in week three is worse than 5 hours a day for months.
 - **Thinking sitting and studying are the same.** At the end of every shift, ask yourself what you learned. If you cannot answer, that shift does not count.
-- **Cutting sleep to add hours.** I never slept less than 8 hours. Without sleep, the next day's shifts do not happen. (More in my blog on [sleep during preparation](blog-sleep-during-exam-preparation).)
+- **Cutting sleep to add hours.** I never slept less than 8 hours. Without sleep, the next day's shifts do not happen. (More in my blog on [my sleep and diet routine](blog-diet-to-avoid-sleepiness-while-studying).)
 - **Copying someone's timetable exactly.** My day started at 9 because I slept at 1. Change the times to fit your sleep and your home. Keep the structure: shift, fixed break, shift.
 - **Jumping between subjects.** Starting Quant on Monday, Punjabi on Tuesday and Reasoning on Wednesday leaves all three half done.
 

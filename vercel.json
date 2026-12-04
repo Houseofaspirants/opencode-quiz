@@ -581,6 +581,26 @@
       "statusCode": 301
     },
     {
+      "source": "/blog-importance-of-mock-tests",
+      "destination": "/blog-last-3-months-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-importance-of-mock-tests",
+      "destination": "/pa/blog-last-3-months-strategy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-sleep-during-exam-preparation",
+      "destination": "/blog-diet-to-avoid-sleepiness-while-studying",
+      "statusCode": 301
+    },
+    {
+      "source": "/pa/blog-sleep-during-exam-preparation",
+      "destination": "/pa/blog-diet-to-avoid-sleepiness-while-studying",
+      "statusCode": 301
+    },
+    {
       "source": "/material-reasoning-number-series-notes-english",
       "destination": "/material-reasoning-number-series-notes-punjabi-english",
       "statusCode": 301

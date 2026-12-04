@@ -1,48 +1,87 @@
 ---
-title: What to Eat So You Don't Feel Sleepy While Studying
-description: Parathas and a full stomach made me sleepy at the study table. Here is the light diet that kept me energetic through 8-10 hours of study every single day.
+title: Feeling Sleepy While Studying? My Sleep and Diet Routine
+description: I studied 8-10 hours a day without feeling sleepy because of two things: a full 8 hours of sleep and light food. My sleep timing, my diet, and how to fix it.
 published: 2026-11-18
+updated: 2026-12-04
 language: en
 author: Gurpreet Singh
 category: preparation-experience
 difficulty: Beginner
 draft: false
 schemaType: BlogPosting
-tags: [diet, health, study routine, fitness]
+tags: [sleep, diet, study routine, health]
 exams: [Punjab Police Sub Inspector]
 faq:
+  - q: How much sleep do I need during exam preparation?
+    a: I slept a full 8 hours every night, whether I went to bed at 12 or at 1. Without full sleep, the next day's study hours simply do not happen.
+  - q: Is it good to cut sleep to study more?
+    a: No. Cutting sleep makes the next day slow and you forget more of what you read. Take extra study time from your day shifts, never from your sleep.
   - q: Why do I feel sleepy while studying after eating?
-    a: A heavy meal, such as parathas or a very full stomach, makes the body slow and the mind sleepy. Lighter meals keep you alert at the study table.
+    a: A heavy meal, such as parathas or a very full stomach, makes the body slow and the mind sleepy. Lighter meals kept me alert at the study table.
   - q: What should students eat during exam preparation?
     a: I kept roti low and meals light, so I never felt sluggish during study shifts. This is my own experience, not medical advice; talk to a doctor if you have a health problem.
 ---
 
-Have you noticed that if you sit down to study after parathas, your eyes get heavy within half an hour? Or if you eat a full meal and sit down, the book is in front of you but nothing goes in? That is not your fault. It is the food. The same happened to me until I changed my diet.
+> **Who this is for:** students whose eyes get heavy in the afternoon shift, or who sit with a book open but nothing goes in.
+> **What you get:** the two things that kept me alert through 8-10 hours a day (sleep and food), exactly what I did, and a one-week check to find what is making you sleepy.
 
-## As the food, so the brain
+Have you noticed that if you sit down to study after parathas, your eyes get heavy within half an hour? Or after a short night, the book is in front of you but the mind is somewhere else? That is usually not a willpower problem. It is sleep and food. Both happened to me until I fixed them.
 
-My belief was that your brain works the way your food is. In my experience, our everyday food is full of carbs and fat, and it brings sluggishness. So my first step was to change my food so that I would not feel sluggish.
+## Part 1: Sleep came first
 
-## What my diet looked like
+The first thing students cut during preparation is sleep. In my routine it had the highest priority. I studied 8-10 hours a day and **slept 8 hours every single day.**
+
+After my last night shift, I planned the next day from 12 to 1 am, so I usually slept around 1. But whenever I slept, I woke up 8 hours later. That is why my day started at 10 am, not at 5 or 6. I took my study hours from the day's shifts, never from my sleep. ([My full timetable](blog-how-many-hours-i-studied-daily))
+
+Why it mattered:
+
+- **The next day depends on it.** With half sleep, the shifts break by the afternoon.
+- **What you study stays.** What I studied came back much better when my sleep was full.
+- **Hours squeezed from sleep are mostly wasted.** Do not believe "toppers sleep only 4-5 hours". A tired brain does not remember what it reads.
+
+## Part 2: Food decided the afternoon
+
+My belief was that the brain works the way your food is. In my experience, our everyday home food is heavy on carbs and fat, and it brings sluggishness. So I changed what I ate:
 
 - **Very little roti:** barely half a roti in a whole day.
-- **Oats**
-- **Shakes**
-- **Boiled eggs**
-- **Chicken breast**
+- **Oats and shakes**
+- **Boiled eggs and chicken breast**
 
-This food was light but kept me full. I felt energetic all day, did not feel sluggish and did not get sleepy while studying. A 1.5-hour sitting went by without getting bored.
+This food was light but kept me full. I felt energetic all day, and a 1.5-hour sitting went by without getting sleepy or bored.
 
-## If you are vegetarian
+**If you are vegetarian,** look at foods like paneer, dal, curd or soya instead of eggs and chicken. The only point is that the food should be light and should not make you sluggish.
 
-Instead of eggs and chicken, you can look at foods like paneer, dal, curd or soya. The only point is that the food should be light and should not make you sluggish.
+## Find what makes you sleepy: a one-week check
 
-## Small things that work
+Every body is different, so do not copy my plate. Find your own pattern:
 
-- Do not eat a full stomach right before sitting down to study.
-- Cut down on heavy foods like parathas on study days.
-- Notice which foods make you sleepy. Every body is different.
+| For 7 days, note | What it tells you |
+|---|---|
+| Hours slept last night | Whether sleep is the problem |
+| What you ate before each shift | Which meals make you heavy |
+| In which shift you felt sleepy | Your weak time of day |
 
-*Note: This is my own experience. I am not a doctor or dietitian. If you have any health problem, talk to a doctor before changing your diet.*
+At the end of the week, cut down the one meal or habit that shows up most often before your sleepy shifts.
 
-**Also read:** [How I Stayed Fit While Studying 8-10 Hours a Day](blog-fitness-while-preparing-for-exams) · [How Much Sleep During Exam Preparation? Why I Slept 8 Hours](blog-sleep-during-exam-preparation)
+## How to fix it, step by step
+
+1. **Fix your wake-up time first.** Count 8 hours back from it; that is your bedtime.
+2. **No reels in bed.** One "last video" costs half an hour of sleep.
+3. **Exercise in the evening.** I slept better on gym days. ([My gym routine](blog-fitness-while-preparing-for-exams))
+4. **Eat light before study shifts.** Keep heavy food, if any, for the evening break.
+5. **Do not eat to a full stomach right before sitting down.**
+6. **Put your hardest subject in the shift where you are most alert,** not right after lunch.
+
+## Common mistakes
+
+- **Cutting sleep in the last weeks before the exam.** Revision done tired does not stay.
+- **Sleeping late and waking early "to make up".** Keep the 8 hours, move the clock.
+- **Fighting sleepiness with tea after tea** instead of fixing the meal before it.
+- **Copying someone else's diet exactly.** Watch your own body.
+
+*Note: This is my own experience. I am not a doctor or dietitian. If you have any health problem, talk to a doctor before changing your diet or sleep.*
+
+## Read next
+
+- [Gym and fitness during preparation](blog-fitness-while-preparing-for-exams): the third part of staying alert.
+- [How many hours I studied daily](blog-how-many-hours-i-studied-daily): where sleep fits in the full day.

@@ -85,5 +85,4 @@ The job is your post, but your body is your identity. It goes with you everywher
 
 ## Read next
 
-- [What to eat so you don't feel sleepy while studying](blog-diet-to-avoid-sleepiness-while-studying): the diet behind my fitness.
-- [How much sleep during preparation](blog-sleep-during-exam-preparation): the other half of recovery.
+- [My sleep and diet routine](blog-diet-to-avoid-sleepiness-while-studying): the diet behind my fitness, and the sleep that made recovery possible.

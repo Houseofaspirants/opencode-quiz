@@ -85,5 +85,4 @@ faq:
 
 ## ਅੱਗੇ ਪੜ੍ਹੋ
 
-- [ਪੜ੍ਹਦੇ ਸਮੇਂ ਨੀਂਦ ਨਾ ਆਵੇ ਤਾਂ ਕੀ ਖਾਈਏ](pa/blog-diet-to-avoid-sleepiness-while-studying): ਮੇਰੀ ਫਿਟਨੈਸ ਪਿੱਛੇ ਦੀ ਡਾਈਟ।
-- [ਤਿਆਰੀ ਦੌਰਾਨ ਕਿੰਨੀ ਨੀਂਦ](pa/blog-sleep-during-exam-preparation): ਰਿਕਵਰੀ ਦਾ ਦੂਜਾ ਅੱਧ।
+- [ਮੇਰੀ ਨੀਂਦ ਅਤੇ ਡਾਈਟ ਰੂਟੀਨ](pa/blog-diet-to-avoid-sleepiness-while-studying): ਮੇਰੀ ਫਿਟਨੈਸ ਪਿੱਛੇ ਦੀ ਡਾਈਟ, ਅਤੇ ਉਹ ਨੀਂਦ ਜਿਸ ਨਾਲ ਰਿਕਵਰੀ ਹੁੰਦੀ ਸੀ।

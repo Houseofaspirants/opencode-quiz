@@ -133,4 +133,4 @@ Don't panic, and don't skip it. Just do it the next day you can, and count the n
 
 Start today: pick the topic you studied yesterday and revise it before anything else.
 
-**Also read:** [How Many Hours I Studied Daily: Timetable and Shift Method](blog-how-many-hours-i-studied-daily) · [Why Mock Tests Matter](blog-importance-of-mock-tests)
+**Also read:** [How Many Hours I Studied Daily: Timetable and Shift Method](blog-how-many-hours-i-studied-daily) · [How to use mock tests](blog-last-3-months-strategy)

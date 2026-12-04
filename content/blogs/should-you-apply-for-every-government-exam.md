@@ -2,6 +2,7 @@
 title: "Should You Apply for Every Government Exam?"
 description: "I never filled clerk or constable forms because I did not want those posts. Why a seat you will not join hurts someone else, and how to practise instead."
 published: 2026-11-19
+updated: 2026-12-04
 language: en
 author: Gurpreet Singh
 category: strategy-articles
@@ -16,7 +17,12 @@ faq:
     a: For practice, mock tests and test series do the same job. If you clear a post you never planned to join, a candidate who really needed it may lose the seat, especially in recruitments where the vacancy is not passed on.
   - q: Which exams should I apply for?
     a: Apply for the posts you would actually join, plus close fallbacks you are genuinely happy to take. Use mock tests for everything else.
+  - q: "Does appearing in many exams improve my chances?"
+    a: "Only if you would join those posts. For practice, timed mock tests and previous papers at home give the same exam feel without taking a seat someone else needs."
 ---
+
+> **Who this is for:** aspirants who fill every form that comes out "just to see", and those who feel guilty for not doing so.
+> **What you get:** why I filled only UPSC, PCS and SI forms, what happens to seats nobody joins, how to practise without a real seat, and a quick check for every form.
 
 Before the SI exam, I gave one attempt of UPSC and one of PCS. Apart from these I did not fill any other form, no clerk, no constable, no head constable. On the podcast I explained why, and many people did not like it. Here is the full reasoning.
 
@@ -34,7 +40,7 @@ Now think about the person who was just below the merit line. For him it may hav
 
 ## The practice argument
 
-Practice matters; I wrote a whole blog on [why mock tests matter most](blog-importance-of-mock-tests). But you do not need a real seat for practice:
+Practice matters; my [last 3 months plan](blog-last-3-months-strategy) is built around 100 mock tests. But you do not need a real seat for practice:
 
 - Online mock tests and test series give you real exam conditions.
 - Previous year papers with a timer give you the real level.
@@ -48,10 +54,33 @@ Practice matters; I wrote a whole blog on [why mock tests matter most](blog-impo
 
 This is my personal view, not a rule. Some students genuinely need any job first, and that is completely fair. Just be honest with yourself about whether you would join.
 
+## A quick check before every form
+
+Ask these three questions. If the answer to the first one is no, skip the form:
+
+| Question | If yes | If no |
+|---|---|---|
+| Would I really join this post if selected? | Go to the next question | Skip it and take a mock test that day instead |
+| Does its exam date clash with my main exam's preparation? | Think twice; protect your main target | Fill it |
+| Does its syllabus overlap with my main exam? | Good, preparation helps both | Fill it only if you truly want the job |
+
+## Common mistakes
+
+- **Filling forms to feel productive.** Filling a form is not preparation; an hour of study is.
+- **Spending months on an exam you will not join.** That time could have gone to your real target.
+- **Judging others who need any job.** If someone's family needs income, their choice is different and fair.
+
 ## A small thing that adds up
 
 If thousands of aspirants thought this way, more seats would reach people who need them. I can't change the system, but I can decide not to take a seat I don't want.
 
 Mock tests, chapter MCQs and previous papers are on House of Aspirants for exactly this kind of practice.
 
-**Also read:** [From 613 to 713: Previous Year Papers](blog-previous-year-papers-613-to-713) · [Why Every Aspirant Needs a Plan B](blog-plan-b-for-government-job-aspirants)
+## Your task for this week
+
+Make a list of every form you plan to fill this year. Next to each one, write "I would join" or "I would not join". Cross out the second group, and put a Sunday mock test in your calendar for each exam date you freed.
+
+## Read next
+
+- [From 613 to 713: Previous Year Papers](blog-previous-year-papers-613-to-713): how to practise the real level without taking anyone's seat.
+- [Why Every Aspirant Needs a Plan B](blog-plan-b-for-government-job-aspirants): how to choose an honest fallback.

@@ -66,7 +66,7 @@
       "url": "https://houseofaspirants.in/blogs",
       "title": "Topper's Diary - Punjab Police SI Tips | House of Aspirants",
       "description": "Topper's Diary by Punjab Police SI Rank 2 (713/800): timetable, revision, current affairs, mock tests, fitness and mindset that took me from 613 to 713.",
-      "count": 62
+      "count": 58
     },
     {
       "collection": "news",
@@ -1271,7 +1271,8 @@
       "file": "archive-tag-memory.html",
       "url": "https://houseofaspirants.in/archive-tag-memory",
       "title": "memory | House of Aspirants",
-      "description": "Every document tagged memory on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive Read"
+      "description": "Every document tagged memory on House of Aspirants - study notes, current affairs, magazine issues, MCQ sets and preparation guides for Punjab competitive Read",
+      "noindex": true
     },
     {
       "file": "archive-tag-memory-units.html",
@@ -6842,7 +6843,7 @@
       "title": "Build a Study Habit with Atomic Habits: The 10-Minute Rule",
       "description": "How one idea from Atomic Habits made the gym a daily habit for me, and how the same 10-minute rule and the right place can make studying automatic.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study routine",
@@ -6854,7 +6855,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/atomic-habits-10-minute-study-rule.md",
@@ -6874,7 +6875,7 @@
       "title": "Campus Placement or Government Exam? Why I Said No",
       "description": "In my last semester at LPU I took my name out of campus placement to prepare for civil services. How I convinced my teachers and family, and how you can decide.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -6886,7 +6887,7 @@
         "Punjab PCS",
         "UPSC"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/campus-placement-vs-government-exam.md",
@@ -6904,9 +6905,9 @@
       "file": "blog-common-preparation-mistakes.html",
       "url": "https://houseofaspirants.in/blog-common-preparation-mistakes",
       "title": "9 Common Mistakes in Punjab Govt Exam Preparation",
-      "description": "Skipping previous papers, daily current affairs on YouTube, cutting sleep, mocks in an AC room: 9 mistakes that cost aspirants marks, and the fix for each.",
+      "description": "Skipping previous papers, daily current affairs on YouTube, cutting sleep, mocks in an AC room: 9 mistakes that cost marks, how to spot each one and the fix.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "preparation mistakes",
@@ -6917,7 +6918,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 5,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/common-preparation-mistakes.md",
@@ -6937,7 +6938,7 @@
       "title": "How to Convince Your Family for a Police Job",
       "description": "My mother feared police work and still suggests civil jobs. How I convinced my family for Punjab Police when nobody at home had worn a uniform.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police",
@@ -6949,7 +6950,7 @@
         "Punjab Police Sub Inspector",
         "Punjab Police Constable"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/convince-family-for-police-job.md",
@@ -7002,7 +7003,7 @@
       "title": "How to Deal with Relatives During Exam Preparation",
       "description": "\"Still nothing?\" \"Go abroad.\" \"Jobs need money and contacts.\" How I protected my government exam preparation from relatives' taunts and negative people.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
@@ -7013,7 +7014,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 3,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/dealing-with-relatives-during-preparation.md",
@@ -7030,21 +7031,21 @@
       "collection": "blogs",
       "file": "blog-diet-to-avoid-sleepiness-while-studying.html",
       "url": "https://houseofaspirants.in/blog-diet-to-avoid-sleepiness-while-studying",
-      "title": "What to Eat So You Don't Feel Sleepy While Studying",
-      "description": "Parathas and a full stomach made me sleepy at the study table. Here is the light diet that kept me energetic through 8-10 hours of study every single day.",
+      "title": "Feeling Sleepy While Studying? My Sleep and Diet Routine",
+      "description": "I studied 8-10 hours a day without feeling sleepy because of two things: a full 8 hours of sleep and light food. My sleep timing, my diet, and how to fix it.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
+        "sleep",
         "diet",
-        "health",
         "study routine",
-        "fitness"
+        "health"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/diet-to-avoid-sleepiness-while-studying.md",
@@ -7218,54 +7219,24 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-importance-of-mock-tests.html",
-      "url": "https://houseofaspirants.in/blog-importance-of-mock-tests",
-      "title": "Why Mock Tests Matter Most: Attempt 100 Before Your Exam",
-      "description": "Attempt at least 100 mock tests before the final exam, in the same pattern, time and conditions as the real paper. Why it gets your mind and body exam-ready.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "mock tests",
-        "exam strategy",
-        "punjab police",
-        "psssb"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/importance-of-mock-tests.md",
-      "category": "strategy-articles",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-importance-of-mock-tests.html",
-        "url": "https://houseofaspirants.in/pa/blog-importance-of-mock-tests"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-last-3-months-strategy.html",
       "url": "https://houseofaspirants.in/blog-last-3-months-strategy",
-      "title": "Last 3 Months Before the Exam: The Plan That Added 100 Marks",
-      "description": "What to do in the last 3 months before a Punjab government exam: previous year papers, 100 mock tests in exam conditions, and current affairs revised 4-5 times.",
+      "title": "Last 3 Months Before the Exam: Papers, 100 Mocks, Revision",
+      "description": "The last 3 months turned my 613 into 713. A week-by-week plan: previous papers, 100 mock tests in real exam conditions, current affairs revision and routine.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "last 3 months",
         "exam strategy",
         "mock tests",
-        "previous year papers"
+        "previous year papers",
+        "revision"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/last-3-months-strategy.md",
@@ -7285,7 +7256,7 @@
       "title": "Got a Government Job? Money Lessons for New Employees",
       "description": "Most of us are financially illiterate and spend more than we earn. Simple money habits every new government employee should build from salary one.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -7295,7 +7266,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/money-lessons-for-new-government-employees.md",
@@ -7346,7 +7317,7 @@
       "title": "5 Non-Syllabus Books Every Exam Aspirant Should Read",
       "description": "Books on money and habits helped me as much as syllabus books. The five I recommend to every aspirant, what each taught me, and how to fit them in.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mindset",
@@ -7357,7 +7328,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/non-syllabus-books-for-aspirants.md",
@@ -7377,7 +7348,7 @@
       "title": "Parents' Guide: Supporting a Child Preparing for an Exam",
       "description": "Comparing marks, criticism and doubting a closed door hurt more than parents know. What helped me, and what parents can do for an aspirant at home.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
@@ -7390,7 +7361,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/parents-guide-supporting-exam-aspirant.md",
@@ -7410,7 +7381,7 @@
       "title": "1 Lakh Candidates, a Few Hundred Posts: You Need a Plan B",
       "description": "In my SI exam over a lakh candidates competed for a few hundred posts. Why every aspirant needs a Plan B and how to build one without losing focus.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -7423,7 +7394,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/plan-b-for-government-job-aspirants.md",
@@ -7479,9 +7450,9 @@
       "file": "blog-previous-year-papers-613-to-713.html",
       "url": "https://houseofaspirants.in/blog-previous-year-papers-613-to-713",
       "title": "From 613 to 713: How Previous Year Papers Added 100 Marks",
-      "description": "I missed the Punjab Police SI cut-off by 10 marks. The next year, I spent the last 3 months only on previous year papers and scored 713. Here is exactly how.",
+      "description": "I missed the Punjab Police SI cut-off by 10 marks. Next time I spent the last 3 months on previous papers and scored 713. My exact method and a plan to copy.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "previous year papers",
@@ -7490,9 +7461,11 @@
         "exam strategy"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab Police Constable",
+        "Punjab Police Head Constable"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/previous-year-papers-613-to-713.md",
@@ -7510,20 +7483,21 @@
       "file": "blog-punjab-police-si-preparation-strategy.html",
       "url": "https://houseofaspirants.in/blog-punjab-police-si-preparation-strategy",
       "title": "Punjab Police SI Preparation Strategy: My 613 to 713 Plan",
-      "description": "Everything I did to go from 613 to 713 in the Punjab Police SI exam: daily routine, fitness, current affairs, revision, previous papers and mock tests.",
+      "description": "The phase-by-phase plan that took me from 613 to 713 in Punjab Police SI: what to study first, how to revise, the last 3 months, and rules for the exam hall.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police si",
         "exam strategy",
         "study routine",
-        "previous year papers"
+        "previous year papers",
+        "mock tests"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 5,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/punjab-police-si-preparation-strategy.md",
@@ -7543,7 +7517,7 @@
       "title": "Punjab Police SI Training at PPA Phillaur: A Day Inside",
       "description": "A day of Punjab Police Sub Inspector training at the Phillaur academy: PT, weapons, 17 indoor subjects, parade, games, swimming and horse riding.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police si",
@@ -7554,7 +7528,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 3,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/punjab-police-si-training-phillaur.md",
@@ -7574,7 +7548,7 @@
       "title": "Read in Your Mother Tongue: Why I Read Books in Punjabi",
       "description": "I read Atomic Habits in English, Hindi and then Punjabi, and connected most with Punjabi. Why studying in your own language helps you understand more.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mother tongue",
@@ -7587,7 +7561,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 3,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/read-in-your-mother-tongue.md",
@@ -7607,7 +7581,7 @@
       "title": "Self Study vs Coaching: I Spent ₹4–5 Lakh. Do You Need To?",
       "description": "I spent 4 to 5 lakh rupees on a year of UPSC coaching in Chandigarh. Who needs coaching, who can self-study, and when online is enough for Punjab exams.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "preparation strategy",
@@ -7620,7 +7594,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/self-study-vs-coaching.md",
@@ -7640,7 +7614,7 @@
       "title": "Should You Apply for Every Government Exam?",
       "description": "I never filled clerk or constable forms because I did not want those posts. Why a seat you will not join hurts someone else, and how to practise instead.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam strategy",
@@ -7653,7 +7627,7 @@
         "Punjab Police Constable",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/should-you-apply-for-every-government-exam.md",
@@ -7668,54 +7642,24 @@
     },
     {
       "collection": "blogs",
-      "file": "blog-sleep-during-exam-preparation.html",
-      "url": "https://houseofaspirants.in/blog-sleep-during-exam-preparation",
-      "title": "How Much Sleep During Exam Preparation? Why I Slept 8 Hours",
-      "description": "Studying 8-10 hours a day for Punjab Police and PSSSB, I still slept a full 8 hours every night. Here is why sleep helped me study better and remember more.",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "sleep",
-        "study routine",
-        "health",
-        "memory"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "en",
-      "featured": false,
-      "path": "content/blogs/sleep-during-exam-preparation.md",
-      "category": "preparation-experience",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "pa",
-        "file": "pa/blog-sleep-during-exam-preparation.html",
-        "url": "https://houseofaspirants.in/pa/blog-sleep-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "blog-study-with-a-job.html",
       "url": "https://houseofaspirants.in/blog-study-with-a-job",
       "title": "How to Study for a Government Exam While Working a Job",
-      "description": "Got a constable or lower post and want a higher one? I work as a Sub Inspector and prepare for PCS and UPSC. Here is the simple time plan that works with a job.",
+      "description": "I work as a Sub Inspector and prepare for PCS and UPSC. My plan with a job: 2 hours before work, 2 after, phone revision in gaps, and a sample week.",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study with job",
         "time management",
         "study routine",
-        "punjab police"
+        "government job"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab PCS"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/study-with-a-job.md",
@@ -7767,7 +7711,7 @@
       "title": "Which Stream After 10th for Government Jobs?",
       "description": "Arts students are called weak, but most of the IAS, PCS and Punjab exam syllabus is arts subjects. How to pick arts, commerce or science for a government job.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -7781,7 +7725,7 @@
         "PSSSB",
         "UPSC"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/which-stream-after-10th-for-government-jobs.md",
@@ -7801,7 +7745,7 @@
       "title": "Your Circle Decides Your Preparation: Why I Left My Village",
       "description": "The people you sit with shape how you think. Why I asked my parents to send me out of my village, and how to change your study circle without leaving home.",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mindset",
@@ -7813,7 +7757,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "en",
       "featured": false,
       "path": "content/blogs/your-circle-decides-your-preparation.md",
@@ -14570,7 +14514,7 @@
       "title": "Atomic Habits ਨਾਲ ਪੜ੍ਹਾਈ ਦੀ ਆਦਤ: 10 ਮਿੰਟ ਵਾਲਾ ਨਿਯਮ",
       "description": "Atomic Habits ਦੀ ਇੱਕ ਗੱਲ ਨਾਲ ਮੈਂ ਜਿਮ ਨੂੰ ਰੋਜ਼ ਦੀ ਆਦਤ ਬਣਾਇਆ। ਉਹੀ 10 ਮਿੰਟ ਵਾਲਾ ਨਿਯਮ ਅਤੇ ਸਹੀ ਮਾਹੌਲ ਤੁਹਾਡੀ ਪੜ੍ਹਾਈ ਨੂੰ ਵੀ ਆਪਣੇ ਆਪ ਚੱਲਣ ਵਾਲੀ ਆਦਤ ਕਿਵੇਂ ਬਣਾ ਸਕਦਾ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study routine",
@@ -14602,7 +14546,7 @@
       "title": "ਕੈਂਪਸ ਪਲੇਸਮੈਂਟ ਜਾਂ ਸਰਕਾਰੀ ਪੇਪਰ? ਮੈਂ ਨਾਂਹ ਕਿਉਂ ਕੀਤੀ",
       "description": "LPU ਦੇ ਆਖ਼ਰੀ ਸਮੈਸਟਰ ਵਿੱਚ ਮੈਂ ਸਿਵਲ ਸਰਵਿਸ ਦੀ ਤਿਆਰੀ ਲਈ ਕੈਂਪਸ ਪਲੇਸਮੈਂਟ ਤੋਂ ਨਾਂ ਕਟਵਾਇਆ। ਟੀਚਰਾਂ ਅਤੇ ਘਰਦਿਆਂ ਨੂੰ ਕਿਵੇਂ ਮਨਾਇਆ, ਅਤੇ ਤੁਸੀਂ ਆਪਣਾ ਫ਼ੈਸਲਾ ਕਿਵੇਂ ਕਰੋ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -14614,7 +14558,7 @@
         "Punjab PCS",
         "UPSC"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/campus-placement-vs-government-exam.pa.md",
@@ -14631,10 +14575,10 @@
       "collection": "blogs",
       "file": "pa/blog-common-preparation-mistakes.html",
       "url": "https://houseofaspirants.in/pa/blog-common-preparation-mistakes",
-      "title": "ਸਰਕਾਰੀ ਪੇਪਰਾਂ ਦੀ ਤਿਆਰੀ ਵਿੱਚ 9 ਆਮ ਗਲਤੀਆਂ ਅਤੇ ਉਹਨਾਂ ਦਾ ਹੱਲ",
-      "description": "ਪੁਰਾਣੇ ਪੇਪਰ ਛੱਡਣਾ, YouTube ਤੋਂ ਡੇਲੀ ਕਰੰਟ ਅਫੇਅਰਜ਼, ਨੀਂਦ ਘਟਾਉਣਾ, AC ਕਮਰੇ ਵਿੱਚ ਮੌਕ: 9 ਗਲਤੀਆਂ ਜੋ ਪੰਜਾਬ ਦੇ ਸਟੂਡੈਂਟਾਂ ਦੇ ਨੰਬਰ ਕੱਟਦੀਆਂ ਨੇ, ਅਤੇ ਹਰ ਇੱਕ ਦਾ ਹੱਲ।",
+      "title": "ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਪੇਪਰਾਂ ਦੀ ਤਿਆਰੀ ਦੀਆਂ 9 ਆਮ ਗਲਤੀਆਂ",
+      "description": "ਪੁਰਾਣੇ ਪੇਪਰ ਛੱਡਣਾ, YouTube ਤੇ ਡੇਲੀ ਕਰੰਟ ਅਫੇਅਰਜ਼, ਨੀਂਦ ਕੱਟਣਾ, AC ਕਮਰੇ ਵਿੱਚ ਮੌਕ: 9 ਗਲਤੀਆਂ ਜੋ ਨੰਬਰ ਘਟਾਉਂਦੀਆਂ ਨੇ, ਹਰ ਇੱਕ ਨੂੰ ਕਿਵੇਂ ਪਛਾਣੀਏ ਅਤੇ ਹੱਲ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "preparation mistakes",
@@ -14645,7 +14589,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/common-preparation-mistakes.pa.md",
@@ -14665,7 +14609,7 @@
       "title": "ਪਰਿਵਾਰ ਨੂੰ ਪੁਲਿਸ ਦੀ ਨੌਕਰੀ ਲਈ ਕਿਵੇਂ ਮਨਾਈਏ",
       "description": "ਮੇਰੇ ਮੰਮੀ ਪੁਲਿਸ ਦੀ ਨੌਕਰੀ ਤੋਂ ਡਰਦੇ ਸਨ ਅਤੇ ਹਾਲੇ ਵੀ ਸਿਵਲ ਨੌਕਰੀ ਲਈ ਕਹਿੰਦੇ ਨੇ। ਜਦੋਂ ਘਰ ਵਿੱਚ ਕਿਸੇ ਨੇ ਵਰਦੀ ਨਾ ਪਾਈ ਹੋਵੇ, ਤਾਂ ਪਰਿਵਾਰ ਨੂੰ ਪੰਜਾਬ ਪੁਲਿਸ ਲਈ ਕਿਵੇਂ ਮਨਾਇਆ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police",
@@ -14677,7 +14621,7 @@
         "Punjab Police Sub Inspector",
         "Punjab Police Constable"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/convince-family-for-police-job.pa.md",
@@ -14730,7 +14674,7 @@
       "title": "ਤਿਆਰੀ ਦੌਰਾਨ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੀਆਂ ਗੱਲਾਂ ਤੋਂ ਕਿਵੇਂ ਬਚੀਏ",
       "description": "\"ਤੇਰਾ ਕੁਝ ਬਣਿਆ ਨਹੀਂ?\" \"ਬਾਹਰ ਚਲਾ ਜਾ।\" \"ਨੌਕਰੀ ਪੈਸੇ ਅਤੇ ਸਿਫ਼ਾਰਸ਼ ਨਾਲ ਮਿਲਦੀ ਹੈ।\" ਮੈਂ ਆਪਣੀ ਤਿਆਰੀ ਨੂੰ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੇ ਤਾਅਨਿਆਂ ਅਤੇ ਨੈਗੇਟਿਵ ਲੋਕਾਂ ਤੋਂ ਕਿਵੇਂ ਬਚਾਇਆ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
@@ -14741,7 +14685,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/dealing-with-relatives-during-preparation.pa.md",
@@ -14758,21 +14702,21 @@
       "collection": "blogs",
       "file": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
       "url": "https://houseofaspirants.in/pa/blog-diet-to-avoid-sleepiness-while-studying",
-      "title": "ਪੜ੍ਹਦਿਆਂ ਸੁਸਤੀ ਕਿਉਂ ਪੈਂਦੀ ਹੈ? ਤਿਆਰੀ ਵਿੱਚ ਮੇਰੀ ਡਾਈਟ",
-      "description": "ਪਰਾਂਠੇ ਅਤੇ ਭਰੇ ਪੇਟ ਨਾਲ ਸਟੱਡੀ ਟੇਬਲ 'ਤੇ ਮੈਨੂੰ ਨੀਂਦ ਆਉਂਦੀ ਸੀ। ਇਹ ਹੈ ਉਹ ਹਲਕੀ ਡਾਈਟ ਜਿਸ ਨੇ ਮੈਨੂੰ ਰੋਜ਼ 8-10 ਘੰਟੇ ਦੀ ਪੜ੍ਹਾਈ ਦੌਰਾਨ ਪੂਰਾ ਐਨਰਜੈਟਿਕ ਰੱਖਿਆ।",
+      "title": "ਪੜ੍ਹਦਿਆਂ ਨੀਂਦ ਆਉਂਦੀ ਹੈ? ਮੇਰੀ ਨੀਂਦ ਅਤੇ ਡਾਈਟ ਰੂਟੀਨ",
+      "description": "ਮੈਂ ਰੋਜ਼ 8-10 ਘੰਟੇ ਬਿਨਾਂ ਸੁਸਤੀ ਦੇ ਪੜ੍ਹਦਾ ਸੀ, ਕਿਉਂਕਿ ਨੀਂਦ ਪੂਰੀ 8 ਘੰਟੇ ਅਤੇ ਖਾਣਾ ਹਲਕਾ ਸੀ। ਮੇਰਾ ਸੌਣ ਦਾ ਸਮਾਂ, ਮੇਰੀ ਡਾਈਟ, ਅਤੇ ਆਪਣੀ ਸੁਸਤੀ ਠੀਕ ਕਰਨ ਦਾ ਤਰੀਕਾ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
+        "sleep",
         "diet",
-        "health",
         "study routine",
-        "fitness"
+        "health"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/diet-to-avoid-sleepiness-while-studying.pa.md",
@@ -14946,54 +14890,24 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-importance-of-mock-tests.html",
-      "url": "https://houseofaspirants.in/pa/blog-importance-of-mock-tests",
-      "title": "ਮੌਕ ਟੈਸਟ ਸਭ ਤੋਂ ਜ਼ਰੂਰੀ ਕਿਉਂ: ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ 100 ਮੌਕ",
-      "description": "ਫਾਈਨਲ ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ ਘੱਟੋ-ਘੱਟ 100 ਮੌਕ ਟੈਸਟ ਦਿਓ, ਅਸਲੀ ਪੇਪਰ ਵਾਲੇ ਪੈਟਰਨ, ਸਮੇਂ ਅਤੇ ਮਾਹੌਲ ਵਿੱਚ। ਇਸ ਨਾਲ ਦਿਮਾਗ਼ ਅਤੇ ਸਰੀਰ ਪੇਪਰ ਲਈ ਕਿਵੇਂ ਤਿਆਰ ਹੁੰਦੇ ਨੇ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "mock tests",
-        "exam strategy",
-        "punjab police",
-        "psssb"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/importance-of-mock-tests.pa.md",
-      "category": "strategy-articles",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-importance-of-mock-tests.html",
-        "url": "https://houseofaspirants.in/blog-importance-of-mock-tests"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-last-3-months-strategy.html",
       "url": "https://houseofaspirants.in/pa/blog-last-3-months-strategy",
-      "title": "ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ ਆਖਰੀ 3 ਮਹੀਨੇ ਕੀ ਕਰੀਏ: ਮੇਰੀ ਸਟ੍ਰੈਟਜੀ",
-      "description": "ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ ਆਖਰੀ 3 ਮਹੀਨਿਆਂ ਵਿੱਚ ਕੀ ਕਰੀਏ: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ, ਪੇਪਰ ਵਾਲੇ ਮਾਹੌਲ ਵਿੱਚ 100 ਮੌਕ ਟੈਸਟ, ਅਤੇ ਕਰੰਟ ਅਫੇਅਰਜ਼ 4-5 ਵਾਰ।",
+      "title": "ਪੇਪਰ ਤੋਂ ਪਹਿਲਾਂ ਆਖ਼ਰੀ 3 ਮਹੀਨੇ: ਪੁਰਾਣੇ ਪੇਪਰ, 100 ਮੌਕ, ਰਿਵੀਜ਼ਨ",
+      "description": "ਆਖ਼ਰੀ 3 ਮਹੀਨਿਆਂ ਨੇ ਮੇਰੇ 613 ਨੂੰ 713 ਬਣਾਇਆ। ਹਫ਼ਤਾ-ਦਰ-ਹਫ਼ਤਾ ਪਲਾਨ: ਪੁਰਾਣੇ ਪੇਪਰ, ਅਸਲ ਪੇਪਰ ਵਰਗੇ ਹਾਲਾਤ ਵਿੱਚ 100 ਮੌਕ ਟੈਸਟ, ਕਰੰਟ ਅਫੇਅਰਜ਼ ਰਿਵੀਜ਼ਨ ਅਤੇ ਰੁਟੀਨ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "last 3 months",
         "exam strategy",
         "mock tests",
-        "previous year papers"
+        "previous year papers",
+        "revision"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/last-3-months-strategy.pa.md",
@@ -15013,7 +14927,7 @@
       "title": "ਸਰਕਾਰੀ ਨੌਕਰੀ ਲੱਗ ਗਈ? ਨਵੇਂ ਮੁਲਾਜ਼ਮਾਂ ਲਈ ਪੈਸੇ ਦੇ ਸਬਕ",
       "description": "ਸਾਡੇ ਵਿੱਚੋਂ ਜ਼ਿਆਦਾਤਰ ਪੈਸੇ ਦੇ ਮਾਮਲੇ ਵਿੱਚ ਅਨਪੜ੍ਹ ਨੇ ਅਤੇ ਤਨਖ਼ਾਹ ਤੋਂ ਵੱਧ ਖ਼ਰਚ ਕਰ ਲੈਂਦੇ ਨੇ। ਪੈਸੇ ਦੀਆਂ ਸੌਖੀਆਂ ਆਦਤਾਂ ਜੋ ਹਰ ਨਵਾਂ ਸਰਕਾਰੀ ਮੁਲਾਜ਼ਮ ਪਹਿਲੀ ਤਨਖ਼ਾਹ ਤੋਂ ਪਾਵੇ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -15023,7 +14937,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/money-lessons-for-new-government-employees.pa.md",
@@ -15074,7 +14988,7 @@
       "title": "ਸਿਲੇਬਸ ਤੋਂ ਬਾਹਰ ਦੀਆਂ 5 ਕਿਤਾਬਾਂ ਜੋ ਹਰ Aspirant ਪੜ੍ਹੇ",
       "description": "ਪੈਸੇ ਅਤੇ ਆਦਤਾਂ ਵਾਲੀਆਂ ਕਿਤਾਬਾਂ ਨੇ ਮੇਰੀ ਓਨੀ ਹੀ ਮਦਦ ਕੀਤੀ ਜਿੰਨੀ ਸਿਲੇਬਸ ਦੀਆਂ ਕਿਤਾਬਾਂ ਨੇ। ਉਹ 5 ਕਿਤਾਬਾਂ, ਹਰ ਇੱਕ ਤੋਂ ਕੀ ਸਿੱਖਿਆ, ਅਤੇ ਤਿਆਰੀ ਵਿੱਚ ਸਮਾਂ ਕਿਵੇਂ ਕੱਢੀਏ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mindset",
@@ -15085,7 +14999,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/non-syllabus-books-for-aspirants.pa.md",
@@ -15105,7 +15019,7 @@
       "title": "ਮਾਪਿਆਂ ਲਈ: ਤਿਆਰੀ ਕਰ ਰਹੇ ਬੱਚੇ ਦਾ ਸਾਥ ਕਿਵੇਂ ਦੇਈਏ",
       "description": "ਨੰਬਰਾਂ ਦੀ ਤੁਲਨਾ, ਨੁਕਤਾਚੀਨੀ ਅਤੇ ਬੰਦ ਦਰਵਾਜ਼ੇ 'ਤੇ ਸ਼ੱਕ, ਮਾਪਿਆਂ ਦੀ ਸੋਚ ਤੋਂ ਵੱਧ ਦੁੱਖ ਦਿੰਦੇ ਨੇ। ਮੇਰੀ ਕਿਸ ਚੀਜ਼ ਨੇ ਮਦਦ ਕੀਤੀ, ਅਤੇ ਮਾਪੇ ਘਰ ਵਿੱਚ ਤਿਆਰੀ ਕਰਦੇ ਬੱਚੇ ਲਈ ਕੀ ਕਰਨ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam motivation",
@@ -15118,7 +15032,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/parents-guide-supporting-exam-aspirant.pa.md",
@@ -15138,7 +15052,7 @@
       "title": "ਲੱਖ ਉਮੀਦਵਾਰ, ਕੁਝ ਸੌ ਪੋਸਟਾਂ: ਤੁਹਾਨੂੰ Plan B ਚਾਹੀਦਾ",
       "description": "ਮੇਰੇ SI ਪੇਪਰ ਵਿੱਚ ਲੱਖ ਤੋਂ ਵੱਧ ਉਮੀਦਵਾਰ ਕੁਝ ਸੌ ਪੋਸਟਾਂ ਲਈ ਬੈਠੇ। ਹਰ aspirant ਨੂੰ Plan B ਕਿਉਂ ਚਾਹੀਦਾ, ਧਿਆਨ ਗੁਆਏ ਬਿਨਾਂ ਇਹ ਕਿਵੇਂ ਬਣਾਈਏ, ਅਤੇ Plan B ਕਿਹੋ ਜਿਹਾ ਹੋ ਸਕਦਾ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -15151,7 +15065,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/plan-b-for-government-job-aspirants.pa.md",
@@ -15206,10 +15120,10 @@
       "collection": "blogs",
       "file": "pa/blog-previous-year-papers-613-to-713.html",
       "url": "https://houseofaspirants.in/pa/blog-previous-year-papers-613-to-713",
-      "title": "613 ਤੋਂ 713: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰਾਂ ਨੇ 100 ਨੰਬਰ ਵਧਾਏ",
-      "description": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਵਿੱਚ ਮੈਂ 10 ਨੰਬਰਾਂ ਨਾਲ ਰਹਿ ਗਿਆ। ਅਗਲੀ ਵਾਰ ਆਖਰੀ 3 ਮਹੀਨੇ ਸਿਰਫ਼ ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ ਲਾਏ ਅਤੇ 713 ਨੰਬਰ ਆਏ। ਮੈਂ ਇਹ ਪੇਪਰ ਕਿਵੇਂ ਵਰਤੇ, ਪੂਰਾ ਤਰੀਕਾ।",
+      "title": "613 ਤੋਂ 713: ਪੁਰਾਣੇ ਪੇਪਰਾਂ ਨੇ 100 ਨੰਬਰ ਕਿਵੇਂ ਵਧਾਏ",
+      "description": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਵਿੱਚ ਮੈਂ 10 ਨੰਬਰਾਂ ਨਾਲ ਰਹਿ ਗਿਆ ਸੀ। ਅਗਲੀ ਵਾਰ ਆਖ਼ਰੀ 3 ਮਹੀਨੇ ਪੁਰਾਣੇ ਪੇਪਰਾਂ ਨੂੰ ਦਿੱਤੇ ਅਤੇ 713 ਆਏ। ਮੇਰਾ ਪੂਰਾ ਤਰੀਕਾ ਅਤੇ ਤੁਹਾਡੇ ਲਈ ਪਲਾਨ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "previous year papers",
@@ -15218,9 +15132,11 @@
         "exam strategy"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab Police Constable",
+        "Punjab Police Head Constable"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/previous-year-papers-613-to-713.pa.md",
@@ -15237,21 +15153,22 @@
       "collection": "blogs",
       "file": "pa/blog-punjab-police-si-preparation-strategy.html",
       "url": "https://houseofaspirants.in/pa/blog-punjab-police-si-preparation-strategy",
-      "title": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਦੀ ਤਿਆਰੀ: 613 ਤੋਂ 713 ਤੱਕ ਮੇਰੀ ਸਟ੍ਰੈਟਜੀ",
-      "description": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਵਿੱਚ 613 ਤੋਂ 713 ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਮੈਂ ਜੋ ਕੀਤਾ: ਰੋਜ਼ਾਨਾ ਰੁਟੀਨ, ਫਿਟਨੈਸ, ਕਰੰਟ ਅਫੇਅਰਜ਼, ਰਿਵੀਜ਼ਨ, ਪੁਰਾਣੇ ਪੇਪਰ ਅਤੇ ਮੌਕ ਟੈਸਟ, ਸਭ ਇੱਕ ਥਾਂ।",
+      "title": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਦੀ ਤਿਆਰੀ: ਮੇਰਾ 613 ਤੋਂ 713 ਵਾਲਾ ਪਲਾਨ",
+      "description": "ਪੰਜਾਬ ਪੁਲਿਸ SI ਵਿੱਚ 613 ਤੋਂ 713 ਤੱਕ ਪਹੁੰਚਾਉਣ ਵਾਲਾ ਪੜਾਅ-ਦਰ-ਪੜਾਅ ਪਲਾਨ: ਪਹਿਲਾਂ ਕੀ ਪੜ੍ਹੀਏ, ਰਿਵੀਜ਼ਨ ਕਿਵੇਂ, ਆਖ਼ਰੀ 3 ਮਹੀਨੇ, ਅਤੇ ਪੇਪਰ ਵਾਲੇ ਦਿਨ ਦੇ ਨਿਯਮ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police si",
         "exam strategy",
         "study routine",
-        "previous year papers"
+        "previous year papers",
+        "mock tests"
       ],
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/punjab-police-si-preparation-strategy.pa.md",
@@ -15271,7 +15188,7 @@
       "title": "ਪੰਜਾਬ ਪੁਲਿਸ ਅਕੈਡਮੀ ਫਿਲੌਰ ਵਿੱਚ SI ਦੀ ਟ੍ਰੇਨਿੰਗ ਦਾ ਇੱਕ ਦਿਨ",
       "description": "ਫਿਲੌਰ ਅਕੈਡਮੀ ਵਿੱਚ ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ ਇੰਸਪੈਕਟਰ ਦੀ ਟ੍ਰੇਨਿੰਗ ਦਾ ਇੱਕ ਦਿਨ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ: PT, ਹਥਿਆਰ, 17 ਇਨਡੋਰ ਵਿਸ਼ੇ, ਪਰੇਡ, ਗੇਮਾਂ, ਤੈਰਾਕੀ ਅਤੇ ਘੋੜਸਵਾਰੀ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "punjab police si",
@@ -15282,7 +15199,7 @@
       "exams": [
         "Punjab Police Sub Inspector"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 3,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/punjab-police-si-training-phillaur.pa.md",
@@ -15302,7 +15219,7 @@
       "title": "ਮਾਂ-ਬੋਲੀ ਵਿੱਚ ਪੜ੍ਹੋ: ਮੈਂ ਕਿਤਾਬਾਂ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਉਂ ਪੜ੍ਹਦਾ ਹਾਂ",
       "description": "ਮੈਂ Atomic Habits ਪਹਿਲਾਂ English, ਫਿਰ ਹਿੰਦੀ, ਫਿਰ ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੀ, ਅਤੇ ਪੰਜਾਬੀ ਨਾਲ ਸਭ ਤੋਂ ਜ਼ਿਆਦਾ ਜੁੜਿਆ। ਆਪਣੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪੜ੍ਹਨ ਨਾਲ ਸਮਝ ਅਤੇ ਯਾਦ ਕਿਉਂ ਵਧਦੇ ਨੇ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mother tongue",
@@ -15315,7 +15232,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 3,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/read-in-your-mother-tongue.pa.md",
@@ -15335,7 +15252,7 @@
       "title": "ਸੈਲਫ਼ ਸਟੱਡੀ ਜਾਂ ਕੋਚਿੰਗ? ਮੈਂ ₹4–5 ਲੱਖ ਲਾਏ, ਕੀ ਤੁਹਾਨੂੰ ਲੋੜ ਹੈ?",
       "description": "ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਇੱਕ ਸਾਲ ਦੀ UPSC ਕੋਚਿੰਗ 'ਤੇ ਮੇਰੇ 4 ਤੋਂ 5 ਲੱਖ ਲੱਗੇ। ਕਿਸਨੂੰ ਸੱਚਮੁੱਚ ਕੋਚਿੰਗ ਚਾਹੀਦੀ, ਕੌਣ ਆਪ ਪੜ੍ਹ ਸਕਦਾ, ਅਤੇ ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਲਈ ਆਨਲਾਈਨ ਕਦੋਂ ਕਾਫ਼ੀ ਹੈ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "preparation strategy",
@@ -15348,7 +15265,7 @@
         "PSSSB",
         "Punjab PCS"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/self-study-vs-coaching.pa.md",
@@ -15368,7 +15285,7 @@
       "title": "ਕੀ ਹਰ ਸਰਕਾਰੀ ਪੇਪਰ ਦਾ ਫ਼ਾਰਮ ਭਰਨਾ ਚਾਹੀਦਾ?",
       "description": "ਮੈਂ ਕਲਰਕ ਜਾਂ ਕਾਂਸਟੇਬਲ ਦੇ ਫ਼ਾਰਮ ਕਦੇ ਨਹੀਂ ਭਰੇ, ਕਿਉਂਕਿ ਉਹ ਨੌਕਰੀ ਕਰਨੀ ਨਹੀਂ ਸੀ। ਜਿਹੜੀ ਸੀਟ ਜੁਆਇਨ ਨਹੀਂ ਕਰਨੀ, ਉਹ ਲੈਣ ਨਾਲ ਕਿਸੇ ਦਾ ਨੁਕਸਾਨ ਕਿਉਂ, ਅਤੇ ਪ੍ਰੈਕਟਿਸ ਕਿਵੇਂ ਕਰੀਏ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "exam strategy",
@@ -15381,7 +15298,7 @@
         "Punjab Police Constable",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/should-you-apply-for-every-government-exam.pa.md",
@@ -15396,54 +15313,24 @@
     },
     {
       "collection": "blogs",
-      "file": "pa/blog-sleep-during-exam-preparation.html",
-      "url": "https://houseofaspirants.in/pa/blog-sleep-during-exam-preparation",
-      "title": "ਤਿਆਰੀ ਦੌਰਾਨ ਕਿੰਨੀ ਨੀਂਦ? ਮੈਂ 8 ਘੰਟੇ ਕਿਉਂ ਸੌਂਦਾ ਸੀ",
-      "description": "ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਲਈ ਰੋਜ਼ 8-10 ਘੰਟੇ ਪੜ੍ਹਦਿਆਂ ਵੀ ਮੈਂ ਹਰ ਰਾਤ ਪੂਰੇ 8 ਘੰਟੇ ਸੌਂਦਾ ਸੀ। ਨੀਂਦ ਨੇ ਮੈਨੂੰ ਵਧੀਆ ਪੜ੍ਹਨ ਅਤੇ ਵੱਧ ਯਾਦ ਰੱਖਣ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕੀਤੀ।",
-      "published": "2026-11-18",
-      "updated": "2026-11-18",
-      "subjects": [],
-      "tags": [
-        "sleep",
-        "study routine",
-        "health",
-        "memory"
-      ],
-      "exams": [
-        "Punjab Police Sub Inspector"
-      ],
-      "readingMinutes": 2,
-      "lang": "pa",
-      "featured": false,
-      "path": "content/blogs/sleep-during-exam-preparation.pa.md",
-      "category": "preparation-experience",
-      "author": "Gurpreet Singh",
-      "difficulty": "Beginner",
-      "alt": {
-        "lang": "en",
-        "file": "blog-sleep-during-exam-preparation.html",
-        "url": "https://houseofaspirants.in/blog-sleep-during-exam-preparation"
-      }
-    },
-    {
-      "collection": "blogs",
       "file": "pa/blog-study-with-a-job.html",
       "url": "https://houseofaspirants.in/pa/blog-study-with-a-job",
       "title": "ਨੌਕਰੀ ਦੇ ਨਾਲ ਪੜ੍ਹਾਈ ਕਿਵੇਂ ਕਰੀਏ: ਸਵੇਰੇ 2, ਰਾਤ 2 ਘੰਟੇ",
-      "description": "ਕਾਂਸਟੇਬਲ ਜਾਂ ਕੋਈ ਹੋਰ ਛੋਟੀ ਪੋਸਟ ਮਿਲ ਗਈ ਅਤੇ ਹੁਣ ਵੱਡੀ ਚਾਹੀਦੀ ਹੈ? ਮੈਂ SI ਦੀ ਨੌਕਰੀ ਦੇ ਨਾਲ PCS ਅਤੇ UPSC ਦੀ ਤਿਆਰੀ ਕਰਦਾ ਹਾਂ। ਨੌਕਰੀ ਨਾਲ ਚੱਲਣ ਵਾਲਾ ਸੌਖਾ ਪਲਾਨ।",
+      "description": "ਮੈਂ SI ਦੀ ਨੌਕਰੀ ਦੇ ਨਾਲ PCS ਅਤੇ UPSC ਦੀ ਤਿਆਰੀ ਕਰਦਾ ਹਾਂ। ਮੇਰਾ ਪਲਾਨ: ਕੰਮ ਤੋਂ ਪਹਿਲਾਂ 2 ਘੰਟੇ, ਬਾਅਦ ਵਿੱਚ 2, ਵਿਹਲੇ ਸਮੇਂ ਫ਼ੋਨ ਤੇ ਰਿਵੀਜ਼ਨ, ਅਤੇ ਇੱਕ ਨਮੂਨਾ ਹਫ਼ਤਾ।",
       "published": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "study with job",
         "time management",
         "study routine",
-        "punjab police"
+        "government job"
       ],
       "exams": [
-        "Punjab Police Sub Inspector"
+        "Punjab Police Sub Inspector",
+        "Punjab PCS"
       ],
-      "readingMinutes": 2,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/study-with-a-job.pa.md",
@@ -15495,7 +15382,7 @@
       "title": "10ਵੀਂ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ ਲਈ ਕਿਹੜੀ Stream ਲਈਏ?",
       "description": "ਆਰਟਸ ਵਾਲਿਆਂ ਨੂੰ ਨਲਾਇਕ ਸਮਝਿਆ ਜਾਂਦਾ, ਪਰ IAS, PCS ਅਤੇ ਪੰਜਾਬ ਦੇ ਪੇਪਰਾਂ ਦਾ ਵੱਡਾ ਸਿਲੇਬਸ ਆਰਟਸ ਦੇ ਵਿਸ਼ਿਆਂ ਦਾ ਹੈ। ਸਰਕਾਰੀ ਨੌਕਰੀ ਲਈ ਆਰਟਸ, ਕਾਮਰਸ ਜਾਂ ਸਾਇੰਸ ਕਿਵੇਂ ਚੁਣੀਏ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "government job",
@@ -15509,7 +15396,7 @@
         "PSSSB",
         "UPSC"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/which-stream-after-10th-for-government-jobs.pa.md",
@@ -15529,7 +15416,7 @@
       "title": "ਤੁਹਾਡਾ ਸਰਕਲ ਹੀ ਤੁਹਾਡੀ ਤਿਆਰੀ ਤੈਅ ਕਰਦਾ: ਮੈਂ ਪਿੰਡ ਕਿਉਂ ਛੱਡਿਆ",
       "description": "ਜਿਨ੍ਹਾਂ ਨਾਲ ਤੁਸੀਂ ਬੈਠਦੇ ਹੋ, ਉਹੀ ਤੁਹਾਡੀ ਸੋਚ ਬਣਾਉਂਦੇ ਨੇ। ਮੈਂ ਘਰਦਿਆਂ ਨੂੰ ਪਿੰਡੋਂ ਬਾਹਰ ਭੇਜਣ ਲਈ ਕਿਉਂ ਕਿਹਾ, ਅਤੇ ਘਰ ਛੱਡੇ ਬਿਨਾਂ ਆਪਣਾ ਸਰਕਲ ਕਿਵੇਂ ਬਦਲੀਏ।",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "subjects": [],
       "tags": [
         "mindset",
@@ -15541,7 +15428,7 @@
         "Punjab Police Sub Inspector",
         "PSSSB"
       ],
-      "readingMinutes": 3,
+      "readingMinutes": 4,
       "lang": "pa",
       "featured": false,
       "path": "content/blogs/your-circle-decides-your-preparation.pa.md",
@@ -25360,7 +25247,7 @@
     "strategy": 118,
     "sessions": 2,
     "recruitment": 0,
-    "blogs": 62,
+    "blogs": 58,
     "news": 0,
     "announcements": 0,
     "expected-mcqs": 0,
