@@ -7357,9 +7357,11 @@ def feed_html(kind, items, index):
         # into [data-next-sunday] in the reader's own browser.
         if not items:
             return ""
+        # No "Join on Telegram" button here: the homepage carries exactly one
+        # Telegram call-to-action (the community block) besides the header,
+        # so visitors are not sent off-site from every section. The join
+        # link stays on live-sessions.html and each session page.
         r = items[0]
-        join = f'<a class="btn btn-primary" href="{esc(str(r.get("join", "")))}" target="_blank" rel="noopener">Join on Telegram</a>' \
-            if r.get("join") else ""
         return f"""    <section class="section" style="padding-top:0">
       <div class="container">
         <div class="section-head reveal">
@@ -7370,7 +7372,6 @@ def feed_html(kind, items, index):
           </div>
           <a class="btn btn-soft" href="live-sessions.html">All sessions</a>
         </div>
-        <div class="btn-row reveal">{join}</div>
       </div>
     </section>"""
 

@@ -2557,14 +2557,16 @@ idx_html = read_audit_source(ROOT / "index.html", encoding="utf-8")
 for marker in (
     "Prepare Smarter", "Join Telegram", "Start Expected MCQs",
     "Learn from Someone Who Cleared the Exam", "Gurpreet Singh",
-    "tg-value-grid", "subjects-layout", 'class="tg-rail"',
+    "tg-value-grid",
 ):
     if marker not in idx_html:
         errors.append(f"index.html: missing Telegram growth marker {marker!r}")
-# The homepage no longer carries rotator slots (mobile-first de-cluttering);
-# it must instead expose enough Telegram entry points to stay discoverable.
-if idx_html.count('href="https://t.me/HouseOfAspirant"') < 3:
-    errors.append("index.html: expected >=3 Telegram entry points")
+# Homepage audit (Dec 2026): every Telegram button sends a visitor off-site,
+# so the page body carries ONE Telegram call-to-action (the community block,
+# tg-value-grid) - the header chrome adds the other. At least 1, at most 2.
+_tg = idx_html.count('href="https://t.me/HouseOfAspirant"')
+if not 1 <= _tg <= 2:
+    errors.append(f"index.html: expected 1-2 Telegram entry points in the page body, found {_tg}")
 
 core_js = read_audit_source(ROOT / "assets/js" / "core.js", encoding="utf-8")
 for marker in (
