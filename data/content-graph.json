@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1928,
-  "edges": 13947,
+  "nodes": 1931,
+  "edges": 13971,
   "silos": 35,
   "clusters": 255,
   "pillars": 34
@@ -5090,6 +5090,30 @@
    "hub": "current-affairs.html"
   },
   {
+   "id": "ca-current-affairs-november-2026-punjabi",
+   "url": "/ca-current-affairs-november-2026-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "ca-current-affairs-november-2026-punjabi.html",
+   "url": "/ca-current-affairs-november-2026-punjabi.html",
+   "type": "current-affairs",
+   "template": "current-affairs",
+   "title": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 PDF (ਪੰਜਾਬੀ)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "current-affairs.html"
+  },
+  {
    "id": "ca-current-affairs-september-2026-english",
    "url": "/ca-current-affairs-september-2026-english",
    "type": "document",
@@ -5395,6 +5419,18 @@
    "type": "page",
    "template": "",
    "title": "July 2026 Punjabi Current Affairs | House of Aspirants",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "current-affairs.html"
+  },
+  {
+   "id": "current-affairs/punjabi/november-2026/index.html",
+   "url": "/current-affairs/punjabi/november-2026/index.html",
+   "type": "page",
+   "template": "",
+   "title": "November 2026 Punjabi Current Affairs | House of Aspirants",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -41239,6 +41275,12 @@
   },
   {
    "from": "archives.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
    "to": "ca-current-affairs-september-2026-english.html",
    "rel": "contextual",
    "weight": 1
@@ -43339,7 +43381,7 @@
   },
   {
    "from": "blog-atomic-habits-10-minute-study-rule.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43519,7 +43561,7 @@
   },
   {
    "from": "blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43681,7 +43723,7 @@
   },
   {
    "from": "blog-campus-placement-vs-government-exam.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43825,7 +43867,7 @@
   },
   {
    "from": "blog-common-preparation-mistakes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43999,7 +44041,7 @@
   },
   {
    "from": "blog-convince-family-for-police-job.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44167,7 +44209,7 @@
   },
   {
    "from": "blog-current-affairs-monthly-magazine-method.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44329,7 +44371,7 @@
   },
   {
    "from": "blog-dealing-with-relatives-during-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44491,7 +44533,7 @@
   },
   {
    "from": "blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44653,7 +44695,7 @@
   },
   {
    "from": "blog-discipline-and-consistency.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44821,7 +44863,7 @@
   },
   {
    "from": "blog-failure-to-success.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44989,7 +45031,7 @@
   },
   {
    "from": "blog-fitness-is-your-identity.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45151,7 +45193,7 @@
   },
   {
    "from": "blog-fitness-while-preparing-for-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45307,7 +45349,7 @@
   },
   {
    "from": "blog-gym-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45475,7 +45517,7 @@
   },
   {
    "from": "blog-how-many-hours-i-studied-daily.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45631,7 +45673,7 @@
   },
   {
    "from": "blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45799,7 +45841,7 @@
   },
   {
    "from": "blog-how-to-stay-motivated.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45973,7 +46015,7 @@
   },
   {
    "from": "blog-how-to-stop-forgetting-in-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46135,7 +46177,7 @@
   },
   {
    "from": "blog-importance-of-mock-tests.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46315,7 +46357,7 @@
   },
   {
    "from": "blog-last-3-months-strategy.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46471,7 +46513,7 @@
   },
   {
    "from": "blog-money-lessons-for-new-government-employees.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46639,7 +46681,7 @@
   },
   {
    "from": "blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46807,7 +46849,7 @@
   },
   {
    "from": "blog-non-syllabus-books-for-aspirants.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46981,7 +47023,7 @@
   },
   {
    "from": "blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47155,7 +47197,7 @@
   },
   {
    "from": "blog-plan-b-for-government-job-aspirants.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47317,7 +47359,7 @@
   },
   {
    "from": "blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47515,7 +47557,7 @@
   },
   {
    "from": "blog-previous-year-papers-613-to-713.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47755,7 +47797,7 @@
   },
   {
    "from": "blog-punjab-police-si-preparation-strategy.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47917,7 +47959,7 @@
   },
   {
    "from": "blog-punjab-police-si-training-phillaur.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48085,7 +48127,7 @@
   },
   {
    "from": "blog-read-in-your-mother-tongue.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48259,7 +48301,7 @@
   },
   {
    "from": "blog-self-study-vs-coaching.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48421,7 +48463,7 @@
   },
   {
    "from": "blog-should-you-apply-for-every-government-exam.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48583,7 +48625,7 @@
   },
   {
    "from": "blog-sleep-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48733,7 +48775,7 @@
   },
   {
    "from": "blog-study-in-90-minute-shifts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48889,7 +48931,7 @@
   },
   {
    "from": "blog-study-with-a-job.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49057,7 +49099,7 @@
   },
   {
    "from": "blog-weak-student-to-rank-2.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49225,7 +49267,7 @@
   },
   {
    "from": "blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49381,7 +49423,7 @@
   },
   {
    "from": "blog-your-circle-decides-your-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50029,13 +50071,13 @@
   },
   {
    "from": "ca-current-affairs-august-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-august-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50125,13 +50167,13 @@
   },
   {
    "from": "ca-current-affairs-august-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-august-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50215,13 +50257,13 @@
   },
   {
    "from": "ca-current-affairs-july-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-july-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50305,13 +50347,13 @@
   },
   {
    "from": "ca-current-affairs-july-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-july-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50425,12 +50467,102 @@
   },
   {
    "from": "ca-current-affairs-november-2026-english.html",
-   "to": "ca-current-affairs-september-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-november-2026-english.html",
+   "to": "subject-gk.html",
+   "rel": "subject-hub",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "subject-current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "rel": "related-current-affairs",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "rel": "related-current-affairs",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "magazine.html",
+   "rel": "related-magazine",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-current-affairs-august-2026-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-current-affairs-july-2026-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
+   "to": "ca-current-affairs-november-2026-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "ca-current-affairs-november-2026-punjabi.html",
    "to": "subject-gk.html",
    "rel": "subject-hub",
    "weight": 1
@@ -50497,13 +50629,13 @@
   },
   {
    "from": "ca-current-affairs-september-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-september-2026-english.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50593,13 +50725,13 @@
   },
   {
    "from": "ca-current-affairs-september-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
   {
    "from": "ca-current-affairs-september-2026-punjabi.html",
-   "to": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
+   "to": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50695,7 +50827,7 @@
   },
   {
    "from": "ca-house-of-aspirants-current-affairs-october-2026-english.html",
-   "to": "ca-current-affairs-september-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50785,7 +50917,7 @@
   },
   {
    "from": "ca-house-of-aspirants-current-affairs-october-2026-punjabi.html",
-   "to": "ca-current-affairs-september-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "related-current-affairs",
    "weight": 1
   },
@@ -50846,6 +50978,12 @@
   {
    "from": "current-affairs.html",
    "to": "ca-current-affairs-november-2026-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -50924,6 +51062,12 @@
   {
    "from": "current-affairs.html",
    "to": "current-affairs/punjabi/july-2026/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
+   "to": "current-affairs/punjabi/november-2026/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -51379,6 +51523,12 @@
   },
   {
    "from": "current-affairs/punjabi/index.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
    "to": "ca-current-affairs-september-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
@@ -51416,6 +51566,12 @@
   {
    "from": "current-affairs/punjabi/index.html",
    "to": "current-affairs/punjabi/july-2026/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
+   "to": "current-affairs/punjabi/november-2026/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -51553,6 +51709,30 @@
   },
   {
    "from": "current-affairs/punjabi/july-2026/index.html",
+   "to": "index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/november-2026/index.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/november-2026/index.html",
+   "to": "current-affairs.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/november-2026/index.html",
+   "to": "current-affairs/punjabi/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/november-2026/index.html",
    "to": "index.html",
    "rel": "contextual",
    "weight": 1
@@ -56011,7 +56191,7 @@
   },
   {
    "from": "exams/chandigarh-police-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56251,7 +56431,7 @@
   },
   {
    "from": "exams/ppsc-building-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56461,7 +56641,7 @@
   },
   {
    "from": "exams/ppsc-cooperative-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56701,7 +56881,7 @@
   },
   {
    "from": "exams/ppsc-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56923,7 +57103,7 @@
   },
   {
    "from": "exams/ppsc-functional-manager.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57127,7 +57307,7 @@
   },
   {
    "from": "exams/ppsc-junior-auditor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57349,7 +57529,7 @@
   },
   {
    "from": "exams/psssb-anganwadi-supervisor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57595,7 +57775,7 @@
   },
   {
    "from": "exams/psssb-bijli-saz-junior-technician.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -57823,7 +58003,7 @@
   },
   {
    "from": "exams/psssb-clerk-accounts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58057,7 +58237,7 @@
   },
   {
    "from": "exams/psssb-clerk-data-entry-operator.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58285,7 +58465,7 @@
   },
   {
    "from": "exams/psssb-clerk-it.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58519,7 +58699,7 @@
   },
   {
    "from": "exams/psssb-clerk-legal.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58759,7 +58939,7 @@
   },
   {
    "from": "exams/psssb-clerk.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -58993,7 +59173,7 @@
   },
   {
    "from": "exams/psssb-craft-instructor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59215,7 +59395,7 @@
   },
   {
    "from": "exams/psssb-dairy-development-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59461,7 +59641,7 @@
   },
   {
    "from": "exams/psssb-deputy-ranger.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59689,7 +59869,7 @@
   },
   {
    "from": "exams/psssb-district-treasurer.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59917,7 +60097,7 @@
   },
   {
    "from": "exams/psssb-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -60145,7 +60325,7 @@
   },
   {
    "from": "exams/psssb-driver.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -60385,7 +60565,7 @@
   },
   {
    "from": "exams/psssb-excise-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -60625,7 +60805,7 @@
   },
   {
    "from": "exams/psssb-fireman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -60859,7 +61039,7 @@
   },
   {
    "from": "exams/psssb-forest-guard.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61105,7 +61285,7 @@
   },
   {
    "from": "exams/psssb-forester.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61339,7 +61519,7 @@
   },
   {
    "from": "exams/psssb-group-d.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61567,7 +61747,7 @@
   },
   {
    "from": "exams/psssb-horticulture-supervisor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61813,7 +61993,7 @@
   },
   {
    "from": "exams/psssb-hostel-superintendent.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62047,7 +62227,7 @@
   },
   {
    "from": "exams/psssb-jail-warder.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62293,7 +62473,7 @@
   },
   {
    "from": "exams/psssb-junior-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62527,7 +62707,7 @@
   },
   {
    "from": "exams/psssb-lab-attendant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62761,7 +62941,7 @@
   },
   {
    "from": "exams/psssb-labour-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62989,7 +63169,7 @@
   },
   {
    "from": "exams/psssb-librarian.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63229,7 +63409,7 @@
   },
   {
    "from": "exams/psssb-line-superintendent.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63451,7 +63631,7 @@
   },
   {
    "from": "exams/psssb-personal-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63685,7 +63865,7 @@
   },
   {
    "from": "exams/psssb-proof-reader-copy-holder.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63919,7 +64099,7 @@
   },
   {
    "from": "exams/psssb-restorer-lab-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64165,7 +64345,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant-accounts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64381,7 +64561,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant-it.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64591,7 +64771,7 @@
   },
   {
    "from": "exams/psssb-senior-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64831,7 +65011,7 @@
   },
   {
    "from": "exams/psssb-senior-technical-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65059,7 +65239,7 @@
   },
   {
    "from": "exams/psssb-steno-typist.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65299,7 +65479,7 @@
   },
   {
    "from": "exams/psssb-surveyor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65539,7 +65719,7 @@
   },
   {
    "from": "exams/psssb-technical-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -65767,7 +65947,7 @@
   },
   {
    "from": "exams/psssb-technician-technical-officer.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66001,7 +66181,7 @@
   },
   {
    "from": "exams/psssb-vdo.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66229,7 +66409,7 @@
   },
   {
    "from": "exams/psssb-veterinary-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66457,7 +66637,7 @@
   },
   {
    "from": "exams/pstet.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66673,7 +66853,7 @@
   },
   {
    "from": "exams/punjab-ett-teacher.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66907,7 +67087,7 @@
   },
   {
    "from": "exams/punjab-haryana-high-court-clerk.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67141,7 +67321,7 @@
   },
   {
    "from": "exams/punjab-master-cadre.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67363,7 +67543,7 @@
   },
   {
    "from": "exams/punjab-naib-tehsildar.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67597,7 +67777,7 @@
   },
   {
    "from": "exams/punjab-panchayat-secretary.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67837,7 +68017,7 @@
   },
   {
    "from": "exams/punjab-patwari.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68089,7 +68269,7 @@
   },
   {
    "from": "exams/punjab-pcs-judicial.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68317,7 +68497,7 @@
   },
   {
    "from": "exams/punjab-pcs.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68575,7 +68755,7 @@
   },
   {
    "from": "exams/punjab-police-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68839,7 +69019,7 @@
   },
   {
    "from": "exams/punjab-police-head-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69085,7 +69265,7 @@
   },
   {
    "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69319,7 +69499,7 @@
   },
   {
    "from": "exams/punjab-police-sub-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69565,7 +69745,7 @@
   },
   {
    "from": "exams/upsc-cse.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70105,7 +70285,7 @@
   },
   {
    "from": "material-01-panjabi-bhasha-lipi-ate-kailandr.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70195,7 +70375,7 @@
   },
   {
    "from": "material-01-punjabi-language-script-and-calendar.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70285,7 +70465,7 @@
   },
   {
    "from": "material-02-literature-of-punjab.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70375,7 +70555,7 @@
   },
   {
    "from": "material-02-panjab-da-sahit.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70465,7 +70645,7 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70555,7 +70735,7 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70645,7 +70825,7 @@
   },
   {
    "from": "material-1857-revolt-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70747,7 +70927,7 @@
   },
   {
    "from": "material-1857-revolt-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70849,7 +71029,7 @@
   },
   {
    "from": "material-adhiai-05-raj-di-niti-de-nirdeshk-sidhant-ate-maulik-krtv.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70951,7 +71131,7 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71047,7 +71227,7 @@
   },
   {
    "from": "material-arrival-of-europeans-in-india-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71149,7 +71329,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71251,7 +71431,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71353,7 +71533,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71455,7 +71635,7 @@
   },
   {
    "from": "material-banking-system-in-india-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71557,7 +71737,7 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71653,7 +71833,7 @@
   },
   {
    "from": "material-british-paramountcy-administrative-policy-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71755,7 +71935,7 @@
   },
   {
    "from": "material-chapter-05-dpsp-and-fundamental-duties.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71857,7 +72037,7 @@
   },
   {
    "from": "material-computer-en-ch07.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71959,7 +72139,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72061,7 +72241,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72163,7 +72343,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72265,7 +72445,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72367,7 +72547,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72469,7 +72649,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72571,7 +72751,7 @@
   },
   {
    "from": "material-computer-pa-ch07.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72673,7 +72853,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72775,7 +72955,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72877,7 +73057,7 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72973,7 +73153,7 @@
   },
   {
    "from": "material-east-india-company-expansion-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73075,7 +73255,7 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73177,7 +73357,7 @@
   },
   {
    "from": "material-economic-planning-and-five-year-plans-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73279,7 +73459,7 @@
   },
   {
    "from": "material-english-grammar-clauses-and-phrases-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73381,7 +73561,7 @@
   },
   {
    "from": "material-english-grammar-parts-of-speech-nouns-and-pronouns-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73483,7 +73663,7 @@
   },
   {
    "from": "material-english-grammar-simple-compound-complex-sentences-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73585,7 +73765,7 @@
   },
   {
    "from": "material-english-grammar-subject-and-predicate-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73687,7 +73867,7 @@
   },
   {
    "from": "material-english-grammar-subject-predicate-complete-simple-forms-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73789,7 +73969,7 @@
   },
   {
    "from": "material-english-grammar-subject-verb-agreement-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73891,7 +74071,7 @@
   },
   {
    "from": "material-english-grammar-types-of-sentences-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73993,7 +74173,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74095,7 +74275,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74197,7 +74377,7 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74299,7 +74479,7 @@
   },
   {
    "from": "material-fundamental-rights-and-writs-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74401,7 +74581,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74503,7 +74683,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74605,7 +74785,7 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74707,7 +74887,7 @@
   },
   {
    "from": "material-government-administration-after-1857-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74809,7 +74989,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74911,7 +75091,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75013,7 +75193,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75115,7 +75295,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75217,7 +75397,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75319,7 +75499,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75421,7 +75601,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75523,7 +75703,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75625,7 +75805,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75727,7 +75907,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75829,7 +76009,7 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75931,7 +76111,7 @@
   },
   {
    "from": "material-indian-economy-basic-concepts-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76033,7 +76213,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76135,7 +76315,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76237,7 +76417,7 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76339,7 +76519,7 @@
   },
   {
    "from": "material-making-of-indian-constitution-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76441,7 +76621,7 @@
   },
   {
    "from": "material-maths-average-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76537,7 +76717,7 @@
   },
   {
    "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76633,7 +76813,7 @@
   },
   {
    "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76729,7 +76909,7 @@
   },
   {
    "from": "material-maths-number-system-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76825,7 +77005,7 @@
   },
   {
    "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76921,7 +77101,7 @@
   },
   {
    "from": "material-maths-simplification-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77017,7 +77197,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77119,7 +77299,7 @@
   },
   {
    "from": "material-money-and-money-supply-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77221,7 +77401,7 @@
   },
   {
    "from": "material-national-income-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77323,7 +77503,7 @@
   },
   {
    "from": "material-national-income-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77425,7 +77605,7 @@
   },
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77509,7 +77689,7 @@
   },
   {
    "from": "material-physical-features-and-rivers-of-punjab-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77593,7 +77773,7 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77695,7 +77875,7 @@
   },
   {
    "from": "material-preamble-and-parts-of-the-constitution-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77797,7 +77977,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77881,7 +78061,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77965,7 +78145,7 @@
   },
   {
    "from": "material-punjabi-grammar-akhan-proverbs-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78067,7 +78247,7 @@
   },
   {
    "from": "material-punjabi-grammar-english-to-punjabi-translation-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78169,7 +78349,7 @@
   },
   {
    "from": "material-punjabi-grammar-gurmukhi-lipi-bodh-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78271,7 +78451,7 @@
   },
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78373,7 +78553,7 @@
   },
   {
    "from": "material-punjabi-grammar-kiriya-visheshan-adverb-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78475,7 +78655,7 @@
   },
   {
    "from": "material-punjabi-grammar-ling-gender-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78577,7 +78757,7 @@
   },
   {
    "from": "material-punjabi-grammar-muhavre-idioms-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78679,7 +78859,7 @@
   },
   {
    "from": "material-punjabi-grammar-nanv-noun-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78781,7 +78961,7 @@
   },
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78883,7 +79063,7 @@
   },
   {
    "from": "material-punjabi-grammar-punjabi-bhasha-language-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78985,7 +79165,7 @@
   },
   {
    "from": "material-punjabi-grammar-samanarthak-virodhi-shabad-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79087,7 +79267,7 @@
   },
   {
    "from": "material-punjabi-grammar-samas-compound-words-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79189,7 +79369,7 @@
   },
   {
    "from": "material-punjabi-grammar-sambandhak-preposition-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79291,7 +79471,7 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-badal-one-word-substitution-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79393,7 +79573,7 @@
   },
   {
    "from": "material-punjabi-grammar-shabad-bodh-words-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79495,7 +79675,7 @@
   },
   {
    "from": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79597,7 +79777,7 @@
   },
   {
    "from": "material-punjabi-grammar-vachan-number-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79699,7 +79879,7 @@
   },
   {
    "from": "material-punjabi-grammar-vak-bodh-sentence-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79801,7 +79981,7 @@
   },
   {
    "from": "material-punjabi-grammar-visheshan-adjective-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79903,7 +80083,7 @@
   },
   {
    "from": "material-punjabi-grammar-vismik-interjection-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80005,7 +80185,7 @@
   },
   {
    "from": "material-punjabi-grammar-yojak-conjunction-notes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80107,7 +80287,7 @@
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80203,7 +80383,7 @@
   },
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80299,7 +80479,7 @@
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80395,7 +80575,7 @@
   },
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80491,7 +80671,7 @@
   },
   {
    "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80587,7 +80767,7 @@
   },
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80683,7 +80863,7 @@
   },
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80767,7 +80947,7 @@
   },
   {
    "from": "material-regions-administration-and-location-of-punjab-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80851,7 +81031,7 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80953,7 +81133,7 @@
   },
   {
    "from": "material-reserve-bank-of-india-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81055,7 +81235,7 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81157,7 +81337,7 @@
   },
   {
    "from": "material-system-of-government-in-india-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81259,7 +81439,7 @@
   },
   {
    "from": "material-union-and-its-territory-notes-english.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81361,7 +81541,7 @@
   },
   {
    "from": "material-union-and-its-territory-notes-punjabi.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81547,7 +81727,7 @@
   },
   {
    "from": "pa/blog-atomic-habits-10-minute-study-rule.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81733,7 +81913,7 @@
   },
   {
    "from": "pa/blog-ba-plus-self-study-plan-after-12th.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81907,7 +82087,7 @@
   },
   {
    "from": "pa/blog-campus-placement-vs-government-exam.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82081,7 +82261,7 @@
   },
   {
    "from": "pa/blog-common-preparation-mistakes.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82237,7 +82417,7 @@
   },
   {
    "from": "pa/blog-convince-family-for-police-job.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82411,7 +82591,7 @@
   },
   {
    "from": "pa/blog-current-affairs-monthly-magazine-method.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82591,7 +82771,7 @@
   },
   {
    "from": "pa/blog-dealing-with-relatives-during-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82771,7 +82951,7 @@
   },
   {
    "from": "pa/blog-diet-to-avoid-sleepiness-while-studying.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82945,7 +83125,7 @@
   },
   {
    "from": "pa/blog-discipline-and-consistency.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83125,7 +83305,7 @@
   },
   {
    "from": "pa/blog-failure-to-success.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83305,7 +83485,7 @@
   },
   {
    "from": "pa/blog-fitness-is-your-identity.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83485,7 +83665,7 @@
   },
   {
    "from": "pa/blog-fitness-while-preparing-for-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83653,7 +83833,7 @@
   },
   {
    "from": "pa/blog-gym-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -83827,7 +84007,7 @@
   },
   {
    "from": "pa/blog-how-many-hours-i-studied-daily.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84007,7 +84187,7 @@
   },
   {
    "from": "pa/blog-how-many-months-current-affairs-punjab-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84175,7 +84355,7 @@
   },
   {
    "from": "pa/blog-how-to-stay-motivated.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84355,7 +84535,7 @@
   },
   {
    "from": "pa/blog-how-to-stop-forgetting-in-exams.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84535,7 +84715,7 @@
   },
   {
    "from": "pa/blog-importance-of-mock-tests.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84715,7 +84895,7 @@
   },
   {
    "from": "pa/blog-last-3-months-strategy.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -84883,7 +85063,7 @@
   },
   {
    "from": "pa/blog-money-lessons-for-new-government-employees.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85057,7 +85237,7 @@
   },
   {
    "from": "pa/blog-my-story-false-fir-to-si-rank-2.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85231,7 +85411,7 @@
   },
   {
    "from": "pa/blog-non-syllabus-books-for-aspirants.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85423,7 +85603,7 @@
   },
   {
    "from": "pa/blog-parents-guide-supporting-exam-aspirant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85597,7 +85777,7 @@
   },
   {
    "from": "pa/blog-plan-b-for-government-job-aspirants.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85771,7 +85951,7 @@
   },
   {
    "from": "pa/blog-plus2-to-government-job-3-year-roadmap.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -85969,7 +86149,7 @@
   },
   {
    "from": "pa/blog-previous-year-papers-613-to-713.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86143,7 +86323,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-preparation-strategy.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86383,7 +86563,7 @@
   },
   {
    "from": "pa/blog-punjab-police-si-training-phillaur.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86557,7 +86737,7 @@
   },
   {
    "from": "pa/blog-read-in-your-mother-tongue.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86731,7 +86911,7 @@
   },
   {
    "from": "pa/blog-self-study-vs-coaching.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -86899,7 +87079,7 @@
   },
   {
    "from": "pa/blog-should-you-apply-for-every-government-exam.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87073,7 +87253,7 @@
   },
   {
    "from": "pa/blog-sleep-during-exam-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87247,7 +87427,7 @@
   },
   {
    "from": "pa/blog-study-in-90-minute-shifts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87415,7 +87595,7 @@
   },
   {
    "from": "pa/blog-study-with-a-job.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87589,7 +87769,7 @@
   },
   {
    "from": "pa/blog-weak-student-to-rank-2.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87757,7 +87937,7 @@
   },
   {
    "from": "pa/blog-which-stream-after-10th-for-government-jobs.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -87919,7 +88099,7 @@
   },
   {
    "from": "pa/blog-your-circle-decides-your-preparation.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88099,7 +88279,7 @@
   },
   {
    "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88321,7 +88501,7 @@
   },
   {
    "from": "pa/exams/ppsc-building-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88531,7 +88711,7 @@
   },
   {
    "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88747,7 +88927,7 @@
   },
   {
    "from": "pa/exams/ppsc-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -88969,7 +89149,7 @@
   },
   {
    "from": "pa/exams/ppsc-functional-manager.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -89161,7 +89341,7 @@
   },
   {
    "from": "pa/exams/ppsc-junior-auditor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -89371,7 +89551,7 @@
   },
   {
    "from": "pa/exams/psssb-anganwadi-supervisor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -89593,7 +89773,7 @@
   },
   {
    "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -89803,7 +89983,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-accounts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90025,7 +90205,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90247,7 +90427,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-it.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90469,7 +90649,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk-legal.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90691,7 +90871,7 @@
   },
   {
    "from": "pa/exams/psssb-clerk.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -90913,7 +91093,7 @@
   },
   {
    "from": "pa/exams/psssb-craft-instructor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -91129,7 +91309,7 @@
   },
   {
    "from": "pa/exams/psssb-dairy-development-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -91351,7 +91531,7 @@
   },
   {
    "from": "pa/exams/psssb-deputy-ranger.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -91573,7 +91753,7 @@
   },
   {
    "from": "pa/exams/psssb-district-treasurer.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -91789,7 +91969,7 @@
   },
   {
    "from": "pa/exams/psssb-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -92005,7 +92185,7 @@
   },
   {
    "from": "pa/exams/psssb-driver.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -92227,7 +92407,7 @@
   },
   {
    "from": "pa/exams/psssb-excise-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -92443,7 +92623,7 @@
   },
   {
    "from": "pa/exams/psssb-fireman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -92665,7 +92845,7 @@
   },
   {
    "from": "pa/exams/psssb-forest-guard.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -92893,7 +93073,7 @@
   },
   {
    "from": "pa/exams/psssb-forester.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -93115,7 +93295,7 @@
   },
   {
    "from": "pa/exams/psssb-group-d.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -93337,7 +93517,7 @@
   },
   {
    "from": "pa/exams/psssb-horticulture-supervisor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -93559,7 +93739,7 @@
   },
   {
    "from": "pa/exams/psssb-hostel-superintendent.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -93781,7 +93961,7 @@
   },
   {
    "from": "pa/exams/psssb-jail-warder.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -94009,7 +94189,7 @@
   },
   {
    "from": "pa/exams/psssb-junior-draftsman.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -94231,7 +94411,7 @@
   },
   {
    "from": "pa/exams/psssb-lab-attendant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -94435,7 +94615,7 @@
   },
   {
    "from": "pa/exams/psssb-labour-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -94651,7 +94831,7 @@
   },
   {
    "from": "pa/exams/psssb-librarian.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -94873,7 +95053,7 @@
   },
   {
    "from": "pa/exams/psssb-line-superintendent.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -95083,7 +95263,7 @@
   },
   {
    "from": "pa/exams/psssb-personal-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -95299,7 +95479,7 @@
   },
   {
    "from": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -95515,7 +95695,7 @@
   },
   {
    "from": "pa/exams/psssb-restorer-lab-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -95737,7 +95917,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-accounts.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -95947,7 +96127,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-it.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -96157,7 +96337,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -96373,7 +96553,7 @@
   },
   {
    "from": "pa/exams/psssb-senior-technical-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -96583,7 +96763,7 @@
   },
   {
    "from": "pa/exams/psssb-steno-typist.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -96805,7 +96985,7 @@
   },
   {
    "from": "pa/exams/psssb-surveyor.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97027,7 +97207,7 @@
   },
   {
    "from": "pa/exams/psssb-technical-assistant.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97243,7 +97423,7 @@
   },
   {
    "from": "pa/exams/psssb-technician-technical-officer.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97465,7 +97645,7 @@
   },
   {
    "from": "pa/exams/psssb-vdo.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97681,7 +97861,7 @@
   },
   {
    "from": "pa/exams/psssb-veterinary-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97903,7 +98083,7 @@
   },
   {
    "from": "pa/exams/pstet.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -98113,7 +98293,7 @@
   },
   {
    "from": "pa/exams/punjab-ett-teacher.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -98335,7 +98515,7 @@
   },
   {
    "from": "pa/exams/punjab-haryana-high-court-clerk.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -98563,7 +98743,7 @@
   },
   {
    "from": "pa/exams/punjab-master-cadre.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -98785,7 +98965,7 @@
   },
   {
    "from": "pa/exams/punjab-naib-tehsildar.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99007,7 +99187,7 @@
   },
   {
    "from": "pa/exams/punjab-panchayat-secretary.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99223,7 +99403,7 @@
   },
   {
    "from": "pa/exams/punjab-patwari.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99445,7 +99625,7 @@
   },
   {
    "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99673,7 +99853,7 @@
   },
   {
    "from": "pa/exams/punjab-pcs.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -99907,7 +100087,7 @@
   },
   {
    "from": "pa/exams/punjab-police-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100123,7 +100303,7 @@
   },
   {
    "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100345,7 +100525,7 @@
   },
   {
    "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100573,7 +100753,7 @@
   },
   {
    "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100795,7 +100975,7 @@
   },
   {
    "from": "pa/exams/upsc-cse.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -100981,7 +101161,7 @@
   },
   {
    "from": "pa/session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101113,7 +101293,7 @@
   },
   {
    "from": "pa/tguide-anglo-sikh-wars-annexation-of-punjab.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101275,7 +101455,7 @@
   },
   {
    "from": "pa/tguide-blood-relations-reasoning.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101443,7 +101623,7 @@
   },
   {
    "from": "pa/tguide-coding-decoding-reasoning.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101599,7 +101779,7 @@
   },
   {
    "from": "pa/tguide-computer-shortcuts-ms-office-basics.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101761,7 +101941,7 @@
   },
   {
    "from": "pa/tguide-english-error-spotting-rules.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -101929,7 +102109,7 @@
   },
   {
    "from": "pa/tguide-fundamental-rights.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102103,7 +102283,7 @@
   },
   {
    "from": "pa/tguide-geography-of-punjab-rivers-regions.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102271,7 +102451,7 @@
   },
   {
    "from": "pa/tguide-parliament-vs-state-legislature.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102433,7 +102613,7 @@
   },
   {
    "from": "pa/tguide-percentage-profit-and-loss.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102607,7 +102787,7 @@
   },
   {
    "from": "pa/tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102775,7 +102955,7 @@
   },
   {
    "from": "pa/tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -102949,7 +103129,7 @@
   },
   {
    "from": "pa/tguide-sikh-misls-maharaja-ranjit-singh.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -103123,7 +103303,7 @@
   },
   {
    "from": "pa/tguide-time-work-speed-distance.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -103795,7 +103975,7 @@
   },
   {
    "from": "pyq-ppsc-naib-tehsildar-syllabus-and-information.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -103867,7 +104047,7 @@
   },
   {
    "from": "pyq-ppsc-pcs-2020-syllabus-and-information.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -103939,7 +104119,7 @@
   },
   {
    "from": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -106777,7 +106957,7 @@
   },
   {
    "from": "session-sunday-live-doubt-session-2026-10-04.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -107893,7 +108073,7 @@
   },
   {
    "from": "tguide-anglo-sikh-wars-annexation-of-punjab.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108049,7 +108229,7 @@
   },
   {
    "from": "tguide-blood-relations-reasoning.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108193,7 +108373,7 @@
   },
   {
    "from": "tguide-coding-decoding-reasoning.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108337,7 +108517,7 @@
   },
   {
    "from": "tguide-computer-shortcuts-ms-office-basics.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108487,7 +108667,7 @@
   },
   {
    "from": "tguide-english-error-spotting-rules.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108637,7 +108817,7 @@
   },
   {
    "from": "tguide-fundamental-rights.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108793,7 +108973,7 @@
   },
   {
    "from": "tguide-geography-of-punjab-rivers-regions.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -108949,7 +109129,7 @@
   },
   {
    "from": "tguide-parliament-vs-state-legislature.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -109111,7 +109291,7 @@
   },
   {
    "from": "tguide-percentage-profit-and-loss.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -109261,7 +109441,7 @@
   },
   {
    "from": "tguide-punjab-fairs-festivals-folk-dances.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -109411,7 +109591,7 @@
   },
   {
    "from": "tguide-punjabi-grammar-muhavare-akhan-samas.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -109567,7 +109747,7 @@
   },
   {
    "from": "tguide-sikh-misls-maharaja-ranjit-singh.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -109729,7 +109909,7 @@
   },
   {
    "from": "tguide-time-work-speed-distance.html",
-   "to": "ca-current-affairs-november-2026-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
