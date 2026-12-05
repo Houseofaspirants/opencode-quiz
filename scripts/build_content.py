@@ -2060,10 +2060,41 @@ def _is_material(path):
             and not path.name.lower().startswith("readme")
             and path.name != "metadata.json"
             and not path.name.lower().endswith(SUMMARY_SUFFIX)
+            and not path.name.lower().endswith(PAGE_SUFFIX)
             and path.suffix.lower() in (".pdf",) + STUDY_EXTS)
 
 
 SUMMARY_SUFFIX = ".summary.md"
+PAGE_SUFFIX = ".page.md"
+
+
+def hand_page(rel):
+    """The whole chapter written out as a web page: `<stem>.page.md` beside
+    the PDF. When it exists the page *is* the chapter - read on the page,
+    no PDF preview anywhere - and the PDF is offered once, as a download
+    at the very end. Markdown, rendered as written."""
+    path = ROOT / rel
+    side = path.with_name(path.stem + PAGE_SUFFIX)
+    if not side.is_file():
+        return ""
+    return side.read_text(encoding="utf-8").strip()
+
+
+def full_page_download(title, href, facts, pa):
+    """The one download at the foot of a written-out chapter."""
+    if pa:
+        return ("\n\n## ਪੂਰੇ ਨੋਟਸ PDF ਵਿੱਚ\n"
+                "ਉੱਪਰ ਲਿਖਿਆ ਸਾਰਾ ਅਧਿਆਇ ਛਪਣਯੋਗ PDF ਵਿੱਚ ਵੀ ਹੈ, ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ "
+                "ਦੁਹਰਾਈ ਲਈ।\n\n"
+                f"[⬇ {title} (PDF) ਡਾਊਨਲੋਡ ਕਰੋ]({href})"
+                + (f" - {facts}" if facts else "")
+                + ". ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।\n")
+    return ("\n\n## Full notes as PDF\n"
+            "Everything above is also available as a printable PDF for "
+            "offline revision.\n\n"
+            f"[⬇ Download {title} (PDF)]({href})"
+            + (f" - {facts}" if facts else "")
+            + ". No sign-up.\n")
 
 
 def hand_summary(rel):
@@ -3396,6 +3427,12 @@ def study_pdf_body(title, rel, published, label, record=None):
     lang_name = lang.get("name") or study_language_label(
         study_lang_id(lang_folder) or "en")
     where = Path(rel).parent.as_posix()
+    page = hand_page(rel)
+    if page:
+        pa = rec.get("pageLang") == "pa"
+        if pa:
+            facts = ", ".join(x for x in (size, f"{pages} ਪੰਨੇ" if pages else "") if x)
+        return page + full_page_download(title, href, facts, pa)
     own = hand_summary(rel)
     if own:
         summary = own
@@ -3459,6 +3496,8 @@ def pdf_preview_html(record):
     """The scanner's first-page preview, if it drew one: the same box the
     issue covers use, sized by the pixels that were actually written so the
     page never shifts while the image decodes."""
+    if record.get("fullPage"):
+        return ""                       # the chapter is on the page: no preview
     src = str(record.get("pdfPreview") or "")
     w, h = int(record.get("pdfPreviewW") or 0), int(record.get("pdfPreviewH") or 0)
     if not src or w <= 0 or h <= 0 or not (ROOT / src).is_file():
@@ -3659,6 +3698,7 @@ def build_pdf_record(coll, cfg, path, slug, published, updated, fname_date,
         record["pdfPreview"] = str(drop.get("thumbnail") or "")
         record["pdfPreviewW"] = int(drop.get("thumbW") or 0)
         record["pdfPreviewH"] = int(drop.get("thumbH") or 0)
+        record["fullPage"] = coll == STUDY_DIR and bool(hand_page(rel))
         record["bodyHtml"] = pdf_preview_html(record) + record["bodyHtml"]
     return record
 
@@ -4608,7 +4648,12 @@ def render_item(record, cfg, pool, index, landing, ctx=None):
 
     pdf_html = ""
     reader_html = ""
-    if record.get("pdf"):
+    if record.get("pdf") and record.get("fullPage"):
+        # The chapter is written out below; the PDF is one download at its
+        # foot. Only the practice link stays up here.
+        pdf_html = (f'<a class="btn btn-soft" href="{esc(practice_link(record, index, landing))}" '
+                    f'data-practice-link>📝 Practice MCQs</a>')
+    elif record.get("pdf"):
         # Read it here first, then practise; the file itself comes last.
         src = esc(pdf_href(record["pdf"]))
         read_href = (f'/{record["file"]}#read'
