@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-04T12:58:23.778Z",
   "stats": {
     "subjects": 7,
-    "categories": 63,
-    "topics": 181,
-    "quizzes": 181,
-    "questions": 4260,
+    "categories": 64,
+    "topics": 185,
+    "quizzes": 185,
+    "questions": 4360,
     "studentsPracticed": 12500
   },
   "site": {
@@ -10381,6 +10381,126 @@
       "order": 7,
       "topics": [
         {
+          "id": "current-affairs-november-2026-part1-punjab-national-states",
+          "name": "Current Affairs November 2026 - Part 1",
+          "description": "",
+          "file": "questions/current-affairs/november/current-affairs-november-2026-part1-punjab-national-states-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796461506133,
+          "category": "november",
+          "language": "en",
+          "variants": {
+            "en": "questions/current-affairs/november/current-affairs-november-2026-part1-punjab-national-states-en.json",
+            "pa": "questions/current-affairs/november/current-affairs-november-2026-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Current Affairs November 2026 - Part 1",
+            "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states"
+        },
+        {
+          "id": "current-affairs-november-2026-part2-international-economy-banking",
+          "name": "Current Affairs November 2026 - Part 2",
+          "description": "",
+          "file": "questions/current-affairs/november/current-affairs-november-2026-part2-international-economy-banking-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796461506133,
+          "category": "november",
+          "language": "en",
+          "variants": {
+            "en": "questions/current-affairs/november/current-affairs-november-2026-part2-international-economy-banking-en.json",
+            "pa": "questions/current-affairs/november/current-affairs-november-2026-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Current Affairs November 2026 - Part 2",
+            "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking"
+        },
+        {
+          "id": "current-affairs-november-2026-part3-defence-science-environment",
+          "name": "Current Affairs November 2026 - Part 3",
+          "description": "",
+          "file": "questions/current-affairs/november/current-affairs-november-2026-part3-defence-science-environment-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796461506133,
+          "category": "november",
+          "language": "en",
+          "variants": {
+            "en": "questions/current-affairs/november/current-affairs-november-2026-part3-defence-science-environment-en.json",
+            "pa": "questions/current-affairs/november/current-affairs-november-2026-part3-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Current Affairs November 2026 - Part 3",
+            "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment"
+        },
+        {
+          "id": "current-affairs-november-2026-part4-awards-sports-rankings-static-gk",
+          "name": "Current Affairs November 2026 - Part 4",
+          "description": "",
+          "file": "questions/current-affairs/november/current-affairs-november-2026-part4-awards-sports-rankings-static-gk-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796461506133,
+          "category": "november",
+          "language": "en",
+          "variants": {
+            "en": "questions/current-affairs/november/current-affairs-november-2026-part4-awards-sports-rankings-static-gk-en.json",
+            "pa": "questions/current-affairs/november/current-affairs-november-2026-part4-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Current Affairs November 2026 - Part 4",
+            "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk"
+        },
+        {
           "id": "current-affairs-october-2026-part1-punjab-national-states",
           "name": "Current Affairs October 2026 - Part 1",
           "description": "",
@@ -10862,6 +10982,135 @@
         }
       ],
       "categories": [
+        {
+          "id": "november",
+          "name": "November 2026",
+          "folder": "november",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "current-affairs-november-2026-part1-punjab-national-states",
+              "name": "Current Affairs November 2026 - Part 1",
+              "description": "",
+              "file": "questions/current-affairs/november/current-affairs-november-2026-part1-punjab-national-states-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796461506133,
+              "category": "november",
+              "language": "en",
+              "variants": {
+                "en": "questions/current-affairs/november/current-affairs-november-2026-part1-punjab-national-states-en.json",
+                "pa": "questions/current-affairs/november/current-affairs-november-2026-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Current Affairs November 2026 - Part 1",
+                "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states"
+            },
+            {
+              "id": "current-affairs-november-2026-part2-international-economy-banking",
+              "name": "Current Affairs November 2026 - Part 2",
+              "description": "",
+              "file": "questions/current-affairs/november/current-affairs-november-2026-part2-international-economy-banking-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796461506133,
+              "category": "november",
+              "language": "en",
+              "variants": {
+                "en": "questions/current-affairs/november/current-affairs-november-2026-part2-international-economy-banking-en.json",
+                "pa": "questions/current-affairs/november/current-affairs-november-2026-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Current Affairs November 2026 - Part 2",
+                "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking"
+            },
+            {
+              "id": "current-affairs-november-2026-part3-defence-science-environment",
+              "name": "Current Affairs November 2026 - Part 3",
+              "description": "",
+              "file": "questions/current-affairs/november/current-affairs-november-2026-part3-defence-science-environment-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796461506133,
+              "category": "november",
+              "language": "en",
+              "variants": {
+                "en": "questions/current-affairs/november/current-affairs-november-2026-part3-defence-science-environment-en.json",
+                "pa": "questions/current-affairs/november/current-affairs-november-2026-part3-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Current Affairs November 2026 - Part 3",
+                "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment"
+            },
+            {
+              "id": "current-affairs-november-2026-part4-awards-sports-rankings-static-gk",
+              "name": "Current Affairs November 2026 - Part 4",
+              "description": "",
+              "file": "questions/current-affairs/november/current-affairs-november-2026-part4-awards-sports-rankings-static-gk-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796461506133,
+              "category": "november",
+              "language": "en",
+              "variants": {
+                "en": "questions/current-affairs/november/current-affairs-november-2026-part4-awards-sports-rankings-static-gk-en.json",
+                "pa": "questions/current-affairs/november/current-affairs-november-2026-part4-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Current Affairs November 2026 - Part 4",
+                "pa": "ਕਰੰਟ ਅਫੇਅਰਜ਼ ਨਵੰਬਰ 2026 - Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk"
+            }
+          ],
+          "landing": "/category-current-affairs-november"
+        },
         {
           "id": "october",
           "name": "October 2026",
@@ -11462,6 +11711,22 @@
     "questions/current-affairs/july/current-affairs-july-2026-part4-awards-sports-rankings-static-gk-en.json": [
       "3451fa8c6f6b1693",
       1793647706415
+    ],
+    "questions/current-affairs/november/current-affairs-november-2026-part1-punjab-national-states-en.json": [
+      "e6d073478f2fda71",
+      1796461506133
+    ],
+    "questions/current-affairs/november/current-affairs-november-2026-part2-international-economy-banking-en.json": [
+      "473e6c890b121a98",
+      1796461506133
+    ],
+    "questions/current-affairs/november/current-affairs-november-2026-part3-defence-science-environment-en.json": [
+      "a58daccdf0a9e9c1",
+      1796461506133
+    ],
+    "questions/current-affairs/november/current-affairs-november-2026-part4-awards-sports-rankings-static-gk-en.json": [
+      "e0d997addbdb3235",
+      1796461506133
     ],
     "questions/current-affairs/october/current-affairs-october-2026-part1-punjab-national-states-en.json": [
       "34c59ba2f6fffd5a",

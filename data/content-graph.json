@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1817,
-  "edges": 12071,
+  "nodes": 1819,
+  "edges": 12083,
   "silos": 35,
-  "clusters": 255,
+  "clusters": 260,
   "pillars": 34
  },
  "nodes": [
@@ -23213,6 +23213,54 @@
    "hub": ""
   },
   {
+   "id": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "url": "/quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "url": "/quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "url": "/quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
+   "url": "/quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-current-affairs-current-affairs-october-2026-part1-punjab-national-states.html",
    "url": "/quiz-current-affairs-current-affairs-october-2026-part1-punjab-national-states.html",
    "type": "quiz",
@@ -23621,18 +23669,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-arrival-of-european-in-india-part-2.html",
-   "url": "/quiz-gk-arrival-of-european-in-india-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "url": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-1.html",
    "type": "quiz",
@@ -23659,18 +23695,6 @@
   {
    "id": "quiz-gk-basic-concepts-of-economy-part-1.html",
    "url": "/quiz-gk-basic-concepts-of-economy-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-basic-concepts-of-economy-part-2.html",
-   "url": "/quiz-gk-basic-concepts-of-economy-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -43325,7 +43349,7 @@
   },
   {
    "from": "ca-current-affairs-november-2026-english.html",
-   "to": "subject-current-affairs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44015,6 +44039,30 @@
   },
   {
    "from": "current-affairs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs.html",
    "to": "quiz-current-affairs-current-affairs-october-2026-part1-punjab-national-states.html",
    "rel": "contextual",
    "weight": 1
@@ -44214,6 +44262,30 @@
   {
    "from": "current-affairs/english/index.html",
    "to": "quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/english/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/english/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/english/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/english/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44514,6 +44586,30 @@
   {
    "from": "current-affairs/punjabi/index.html",
    "to": "quiz-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "current-affairs/punjabi/index.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62435,6 +62531,30 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-english-01-subject-and-predicate-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -62520,30 +62640,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-basic-concepts-of-economy-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-basic-concepts-of-economy-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-expansion-of-english-east-india-company-in-india-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -97261,6 +97357,7 @@
    "clusters": [
     "category-current-affairs-august.html",
     "category-current-affairs-july.html",
+    "category-current-affairs-november.html",
     "category-current-affairs-october.html",
     "category-current-affairs-september.html",
     "topic-current-affairs-current-affairs-august-2026-part1-punjab-national-states.html",
@@ -97271,6 +97368,10 @@
     "topic-current-affairs-current-affairs-july-2026-part2-international-economy-banking.html",
     "topic-current-affairs-current-affairs-july-2026-part3-defence-science-environment.html",
     "topic-current-affairs-current-affairs-july-2026-part4-awards-sports-rankings-static-gk.html",
+    "topic-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
+    "topic-current-affairs-current-affairs-november-2026-part2-international-economy-banking.html",
+    "topic-current-affairs-current-affairs-november-2026-part3-defence-science-environment.html",
+    "topic-current-affairs-current-affairs-november-2026-part4-awards-sports-rankings-static-gk.html",
     "topic-current-affairs-current-affairs-october-2026-part1-punjab-national-states.html",
     "topic-current-affairs-current-affairs-october-2026-part2-international-economy-banking.html",
     "topic-current-affairs-current-affairs-october-2026-part3-defence-science-environment.html",
