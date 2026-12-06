@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1819,
-  "edges": 12083,
+  "nodes": 1821,
+  "edges": 12102,
   "silos": 35,
   "clusters": 260,
   "pillars": 34
@@ -12589,6 +12589,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english",
+   "url": "/material-decline-of-sikh-empire-anglo-sikh-wars-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "url": "/material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Decline of the Sikh Empire and the Anglo Sikh (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-east-india-company-expansion-notes-english",
    "url": "/material-east-india-company-expansion-notes-english",
    "type": "document",
@@ -24905,6 +24929,12 @@
   },
   {
    "from": "archive-category-history-of-punjab.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-history-of-punjab.html",
    "to": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -36912,6 +36942,12 @@
   {
    "from": "archives.html",
    "to": "material-cpu-central-processing-unit-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -63995,7 +64031,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -64109,7 +64145,7 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -65766,6 +65802,102 @@
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
    "to": "material-cpu-central-processing-unit-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "study-history-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68021,7 +68153,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68135,7 +68267,7 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68249,7 +68381,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68363,7 +68495,7 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68477,7 +68609,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68591,7 +68723,7 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68699,7 +68831,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68807,7 +68939,7 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68921,7 +69053,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69035,7 +69167,7 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69365,7 +69497,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69473,7 +69605,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71291,7 +71423,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71381,7 +71513,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -96462,6 +96594,12 @@
   {
    "from": "study-material.html",
    "to": "material-cpu-central-processing-unit-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "contextual",
    "weight": 1
   },
