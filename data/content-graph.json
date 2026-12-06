@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1821,
-  "edges": 12102,
+  "nodes": 1823,
+  "edges": 12121,
   "silos": 35,
   "clusters": 260,
   "pillars": 34
@@ -12613,6 +12613,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi",
+   "url": "/material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "url": "/material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 8: ਸਿੱਖ ਰਾਜ ਦਾ ਪਤਨ ਅਤੇ ਐਂਗਲੋ ਸਿੱਖ ਯੁੱਧ",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-east-india-company-expansion-notes-english",
    "url": "/material-east-india-company-expansion-notes-english",
    "type": "document",
@@ -24935,6 +24959,12 @@
   },
   {
    "from": "archive-category-history-of-punjab.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-history-of-punjab.html",
    "to": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -36948,6 +36978,12 @@
   {
    "from": "archives.html",
    "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64037,13 +64073,13 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -64151,13 +64187,13 @@
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-banda-singh-bahadur-dal-khalsa-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -65885,7 +65921,7 @@
   },
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -65897,6 +65933,102 @@
   },
   {
    "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "pa/study-history-of-punjab.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "practice.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
@@ -68159,13 +68291,13 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68273,13 +68405,13 @@
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-amar-das-ram-das-arjan-dev-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68387,13 +68519,13 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68501,13 +68633,13 @@
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-granth-sahib-ji-five-takhts-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68615,13 +68747,13 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68729,13 +68861,13 @@
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-hargobind-har-rai-har-krishan-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68837,13 +68969,13 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -68945,13 +69077,13 @@
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-nanak-dev-ji-guru-angad-dev-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69059,13 +69191,13 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-english.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69173,13 +69305,13 @@
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-guru-teg-bahadur-guru-gobind-singh-ji-notes-punjabi.html",
-   "to": "material-maharaja-ranjit-singh-notes-punjabi.html",
+   "to": "material-maharaja-ranjit-singh-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69491,13 +69623,13 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -69599,13 +69731,13 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "material-banda-singh-bahadur-dal-khalsa-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-punjabi.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71417,13 +71549,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -71507,13 +71639,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-03-literary-awards-and-gharanas-of-punjab-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -96600,6 +96732,12 @@
   {
    "from": "study-material.html",
    "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },

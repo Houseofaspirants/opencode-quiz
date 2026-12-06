@@ -818,20 +818,20 @@
       "color": "#6366f1",
       "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
       "order": 6,
-      "count": 61,
+      "count": 62,
       "newest": "2026-12-06",
-      "totalSize": 119961747,
-      "chapters": 56,
+      "totalSize": 121681969,
+      "chapters": 57,
       "languages": [],
       "hierarchy": {
         "id": "gk",
         "name": "General Knowledge",
         "description": "India GK and Punjab GK, filed the way the papers actually ask them.",
         "stats": {
-          "files": 61,
-          "chapters": 56,
-          "pages": 368,
-          "totalSize": 119961747,
+          "files": 62,
+          "chapters": 57,
+          "pages": 373,
+          "totalSize": 121681969,
           "newest": "2026-12-06",
           "categories": 10,
           "regions": 2
@@ -1630,10 +1630,10 @@
             "name": "Punjab GK",
             "description": "The state paper: Punjab's history, culture, literature, geography and economy.",
             "stats": {
-              "files": 27,
-              "chapters": 27,
-              "pages": 127,
-              "totalSize": 47771371,
+              "files": 28,
+              "chapters": 28,
+              "pages": 132,
+              "totalSize": 49491593,
               "newest": "2026-12-06",
               "categories": 5
             },
@@ -1646,10 +1646,10 @@
                   "history-of-punjab"
                 ],
                 "stats": {
-                  "files": 15,
-                  "chapters": 15,
-                  "pages": 73,
-                  "totalSize": 26589235,
+                  "files": 16,
+                  "chapters": 16,
+                  "pages": 78,
+                  "totalSize": 28309457,
                   "newest": "2026-12-06"
                 },
                 "languages": [
@@ -1658,7 +1658,7 @@
                     "name": "Punjabi",
                     "native": "ਪੰਜਾਬੀ",
                     "flag": "🇵🇺",
-                    "count": 7,
+                    "count": 8,
                     "chapters": [
                       {
                         "id": "01 - ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ",
@@ -1736,6 +1736,17 @@
                           }
                         ],
                         "pages": 7
+                      },
+                      {
+                        "id": "08 - ਸਿੱਖ ਰਾਜ ਦਾ ਪਤਨ ਅਤੇ ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ",
+                        "name": "ਅਧਿਆਇ 8: ਸਿੱਖ ਰਾਜ ਦਾ ਪਤਨ ਅਤੇ ਐਂਗਲੋ ਸਿੱਖ ਯੁੱਧ",
+                        "parts": [
+                          {
+                            "file": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+                            "n": 1
+                          }
+                        ],
+                        "pages": 5
                       }
                     ]
                   },
@@ -2124,7 +2135,7 @@
       },
       "counts": {
         "en": 31,
-        "pa": 30
+        "pa": 31
       },
       "pages": {
         "en": "study-gk.html",
@@ -2719,16 +2730,16 @@
       "color": "#f59e0b",
       "description": "The Sikh period, the princely states, the merger and the rest of Punjab's past.",
       "order": 14,
-      "count": 15,
+      "count": 16,
       "newest": "2026-12-06",
-      "totalSize": 26589235,
+      "totalSize": 28309457,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "01 - ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ",
@@ -2806,6 +2817,17 @@
                 }
               ],
               "pages": 7
+            },
+            {
+              "id": "08 - ਸਿੱਖ ਰਾਜ ਦਾ ਪਤਨ ਅਤੇ ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ",
+              "name": "ਅਧਿਆਇ 8: ਸਿੱਖ ਰਾਜ ਦਾ ਪਤਨ ਅਤੇ ਐਂਗਲੋ ਸਿੱਖ ਯੁੱਧ",
+              "parts": [
+                {
+                  "file": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 5
             }
           ]
         },
@@ -2907,11 +2929,11 @@
           ]
         }
       ],
-      "chapters": 15,
+      "chapters": 16,
       "hidden": true,
       "counts": {
         "en": 8,
-        "pa": 7
+        "pa": 8
       },
       "pages": {
         "en": "study-history-of-punjab.html",
@@ -3218,6 +3240,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 115,
+  "total": 116,
   "generatedBy": "scripts/study_material.py"
 }
