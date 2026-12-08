@@ -2061,11 +2061,23 @@ def _is_material(path):
             and path.name != "metadata.json"
             and not path.name.lower().endswith(SUMMARY_SUFFIX)
             and not path.name.lower().endswith(PAGE_SUFFIX)
+            and path.name.lower() not in STUDY_ABOUT_FILES.values()
             and path.suffix.lower() in (".pdf",) + STUDY_EXTS)
 
 
 SUMMARY_SUFFIX = ".summary.md"
 PAGE_SUFFIX = ".page.md"
+# A subject's own introduction, hand-written per language and sitting in the
+# subject folder (content/study-material/<subject>/about.md, about.pa.md):
+# what the subject covers and what it is worth in each government exam. The
+# subject page shows it above the chapter list. It is never a note itself.
+STUDY_ABOUT_FILES = {"en": "about.md", "pa": "about.pa.md"}
+
+
+def study_subject_about(subject, lang):
+    """The subject's hand-written introduction in `lang` (Markdown), or ""."""
+    side = CONTENT / STUDY_DIR / subject / STUDY_ABOUT_FILES[lang]
+    return side.read_text(encoding="utf-8").strip() if side.is_file() else ""
 
 
 def hand_page(rel):
@@ -6162,10 +6174,12 @@ def study_section_plan(manifest, records):
         for lang in ("en", "pa"):
             chapters = (langs.get(lang) or {}).get("chapters", [])
             if lang in own:
+                # A bare link list stays noindex (see "gk" above); with the
+                # subject's own introduction it is a page worth ranking.
                 pages.append({"kind": "subject", "row": row, "lang": lang,
                               "file": row["pages"][lang], "chapters": chapters,
                               "count": row["counts"][lang],
-                              "indexable": False})   # link-list hub, see "gk" above
+                              "indexable": bool(study_subject_about(row["id"], lang))})
             for ch in chapters:
                 recs = [by_file[p["file"]] for p in ch["parts"] if p["file"] in by_file]
                 if len(recs) > 1 and recs[0].get("studyChapterPage"):
@@ -6373,11 +6387,27 @@ def study_section_page(p, by_file, rows_by_id):
             <h2>{t["empty_h"]}</h2>
             <p>{t["empty_p"]}</p>
           </div>"""
-            sections = [f"""    <section class="section" style="padding-top:0">
+            about = study_subject_about(row["id"], lang)
+            sections = [f"""    <section class="section" id="chapters" style="padding-top:0">
       <div class="container">
         {listing}
       </div>
     </section>"""]
+            if about:
+                about_html, about_toc = md_to_html(about)
+                jump = ("ਸਿੱਧੇ ਅਧਿਆਇ ਵੇਖੋ ↓" if lang == "pa" else "Jump to the chapters ↓")
+                # <base href="/"> would send a bare "#x" to the home page.
+                nav = (f'<a class="btn btn-sm btn-primary" href="{esc(file)}#chapters">{jump}</a>'
+                       + "".join(f'<a class="btn btn-sm btn-soft" href="{esc(file)}#{esc(a)}">'
+                                 f'{esc(txt)}</a>' for a, txt in about_toc))
+                sections.insert(0, f"""    <section class="section study-about" style="padding-top:0">
+      <div class="container">
+        <nav class="btn-row" aria-label="{"ਇਸ ਪੰਨੇ ਵਿੱਚ" if lang == "pa" else "On this page"}">{nav}</nav>
+        <div class="prose" style="margin-top:1.4rem">
+{about_html}
+        </div>
+      </div>
+    </section>""")
             count_line = f'{n_notes} {t["notes"] if n_notes != 1 else t["note"]} &middot; {t["lang"]}'
             desc_base = (f"{of} ਪੜ੍ਹਾਈ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ, ਅਧਿਆਇ-ਵਾਰ।"
                          if lang == "pa" else
@@ -9121,6 +9151,12 @@ def main():
         _path.write_text(_html, encoding="utf-8")
         expected.add(_p["file"])
         study_page_entries.append(_entry)
+    _no_about = sorted({f'{_p["row"]["id"]} ({STUDY_ABOUT_FILES[_p["lang"]]})'
+                        for _p in study_pages if _p["kind"] == "subject"
+                        and not study_subject_about(_p["row"]["id"], _p["lang"])})
+    if _no_about:
+        warn(f"study subject(s) with no introduction yet - the page stays a "
+             f"noindex link list until one is written: {', '.join(_no_about)}")
     _n_redirects = len(study_redirects(study_old_urls, study_moved))
     info(f"study pages: {len(study_page_entries)} written "
          f"({sum(1 for e in study_page_entries if not e.get('noindex'))} indexable), "
