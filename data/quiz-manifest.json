@@ -2884,6 +2884,42 @@
       }
     },
     {
+      "id": "07-karak-case-mcq-part-1",
+      "subject": "punjabi",
+      "category": "07-case",
+      "availableLanguages": [
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "pa": 25
+      },
+      "titles": {
+        "pa": "ਕਾਰਕ (Case) MCQ – Part 1"
+      },
+      "variants": {
+        "pa": "questions/punjabi/07 - ਕਾਰਕ (Case)/07-karak-case-mcq-part-1.pa.json"
+      }
+    },
+    {
+      "id": "07-karak-case-mcq-part-2",
+      "subject": "punjabi",
+      "category": "07-case",
+      "availableLanguages": [
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "pa": 25
+      },
+      "titles": {
+        "pa": "ਕਾਰਕ (Case) MCQ – Part 2"
+      },
+      "variants": {
+        "pa": "questions/punjabi/07 - ਕਾਰਕ (Case)/07-karak-case-mcq-part-2.pa.json"
+      }
+    },
+    {
       "id": "04-naanv-noun-mcq-part-1",
       "subject": "punjabi",
       "category": "04-naanv-noun",
@@ -2917,6 +2953,42 @@
       },
       "variants": {
         "pa": "questions/punjabi/04-naanv-noun/04-naanv-noun-mcq-part-2.pa.json"
+      }
+    },
+    {
+      "id": "08-parnaanv-pronoun-mcq-part-1",
+      "subject": "punjabi",
+      "category": "08-pronoun",
+      "availableLanguages": [
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "pa": 25
+      },
+      "titles": {
+        "pa": "ਪੜਨਾਂਵ (Pronoun) MCQ – Part 1"
+      },
+      "variants": {
+        "pa": "questions/punjabi/08 - ਪੜਨਾਂਵ (Pronoun)/08-parnaanv-pronoun-mcq-part-1.pa.json"
+      }
+    },
+    {
+      "id": "08-parnaanv-pronoun-mcq-part-2",
+      "subject": "punjabi",
+      "category": "08-pronoun",
+      "availableLanguages": [
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "pa": 25
+      },
+      "titles": {
+        "pa": "ਪੜਨਾਂਵ (Pronoun) MCQ – Part 2"
+      },
+      "variants": {
+        "pa": "questions/punjabi/08 - ਪੜਨਾਂਵ (Pronoun)/08-parnaanv-pronoun-mcq-part-2.pa.json"
       }
     },
     {

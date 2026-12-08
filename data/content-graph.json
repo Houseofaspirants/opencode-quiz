@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1823,
+  "nodes": 1824,
   "edges": 12121,
   "silos": 35,
-  "clusters": 260,
+  "clusters": 266,
   "pillars": 34
  },
  "nodes": [
@@ -23933,30 +23933,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-reserve-bank-of-india-part-2.html",
-   "url": "/quiz-gk-reserve-bank-of-india-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-reserve-bank-of-india-part-3.html",
-   "url": "/quiz-gk-reserve-bank-of-india-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
    "url": "/quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
    "type": "quiz",
@@ -24005,18 +23981,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
-   "url": "/quiz-punjabi-04-naanv-noun-mcq-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-punjabi-05-ling-gender-mcq-part-1.html",
    "url": "/quiz-punjabi-05-ling-gender-mcq-part-1.html",
    "type": "quiz",
@@ -24031,6 +23995,54 @@
   {
    "id": "quiz-punjabi-06-vachan-number-mcq-part-1.html",
    "url": "/quiz-punjabi-06-vachan-number-mcq-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "url": "/quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-07-karak-case-mcq-part-2.html",
+   "url": "/quiz-punjabi-07-karak-case-mcq-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
+   "url": "/quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
+   "url": "/quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -50639,19 +50651,19 @@
   },
   {
    "from": "exams/psssb-anganwadi-supervisor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-anganwadi-supervisor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-anganwadi-supervisor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-anganwadi-supervisor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -52217,19 +52229,19 @@
   },
   {
    "from": "exams/psssb-craft-instructor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-craft-instructor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-craft-instructor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-craft-instructor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -52457,19 +52469,19 @@
   },
   {
    "from": "exams/psssb-dairy-development-inspector.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-dairy-development-inspector.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-dairy-development-inspector.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-dairy-development-inspector.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -53363,19 +53375,19 @@
   },
   {
    "from": "exams/psssb-driver.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-driver.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-driver.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-driver.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -53825,19 +53837,19 @@
   },
   {
    "from": "exams/psssb-fireman.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-fireman.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-fireman.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-fireman.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -54293,19 +54305,19 @@
   },
   {
    "from": "exams/psssb-forester.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-forester.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-forester.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-forester.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -54515,19 +54527,19 @@
   },
   {
    "from": "exams/psssb-group-d.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-group-d.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-group-d.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-group-d.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -54755,19 +54767,19 @@
   },
   {
    "from": "exams/psssb-horticulture-supervisor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-horticulture-supervisor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-horticulture-supervisor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-horticulture-supervisor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -55679,19 +55691,19 @@
   },
   {
    "from": "exams/psssb-lab-attendant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-lab-attendant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-lab-attendant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-lab-attendant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -57047,19 +57059,19 @@
   },
   {
    "from": "exams/psssb-restorer-lab-assistant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-restorer-lab-assistant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-restorer-lab-assistant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-restorer-lab-assistant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -57917,19 +57929,19 @@
   },
   {
    "from": "exams/psssb-senior-technical-assistant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-technical-assistant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-senior-technical-assistant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-senior-technical-assistant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -58151,19 +58163,19 @@
   },
   {
    "from": "exams/psssb-steno-typist.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-steno-typist.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/psssb-steno-typist.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/psssb-steno-typist.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -59489,19 +59501,19 @@
   },
   {
    "from": "exams/pstet.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/pstet.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/pstet.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/pstet.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -59717,19 +59729,19 @@
   },
   {
    "from": "exams/punjab-ett-teacher.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-ett-teacher.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/punjab-ett-teacher.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/punjab-ett-teacher.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -60161,19 +60173,19 @@
   },
   {
    "from": "exams/punjab-master-cadre.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-master-cadre.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/punjab-master-cadre.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/punjab-master-cadre.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -60623,19 +60635,19 @@
   },
   {
    "from": "exams/punjab-panchayat-secretary.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-panchayat-secretary.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "exams/punjab-panchayat-secretary.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "exams/punjab-panchayat-secretary.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -62711,12 +62723,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-arrival-of-european-in-india-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -62729,19 +62735,25 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-1.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-reserve-bank-of-india-part-3.html",
+   "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72083,13 +72095,13 @@
   },
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "study-material.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-punjabi-grammar-karak-case-notes.html",
-   "to": "subject-punjabi.html",
+   "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72683,13 +72695,13 @@
   },
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-   "to": "study-material.html",
+   "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-punjabi-grammar-parnanv-pronoun-notes.html",
-   "to": "subject-punjabi.html",
+   "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81845,19 +81857,19 @@
   },
   {
    "from": "pa/exams/psssb-anganwadi-supervisor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-anganwadi-supervisor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-anganwadi-supervisor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-anganwadi-supervisor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -83339,19 +83351,19 @@
   },
   {
    "from": "pa/exams/psssb-craft-instructor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-craft-instructor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-craft-instructor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-craft-instructor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -83555,19 +83567,19 @@
   },
   {
    "from": "pa/exams/psssb-dairy-development-inspector.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-dairy-development-inspector.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-dairy-development-inspector.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-dairy-development-inspector.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -84413,19 +84425,19 @@
   },
   {
    "from": "pa/exams/psssb-driver.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-driver.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-driver.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-driver.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -84839,19 +84851,19 @@
   },
   {
    "from": "pa/exams/psssb-fireman.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-fireman.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-fireman.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-fireman.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -85277,19 +85289,19 @@
   },
   {
    "from": "pa/exams/psssb-forester.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-forester.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-forester.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-forester.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -85493,19 +85505,19 @@
   },
   {
    "from": "pa/exams/psssb-group-d.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-group-d.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-group-d.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-group-d.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -85709,19 +85721,19 @@
   },
   {
    "from": "pa/exams/psssb-horticulture-supervisor.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-horticulture-supervisor.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-horticulture-supervisor.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-horticulture-supervisor.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -86561,19 +86573,19 @@
   },
   {
    "from": "pa/exams/psssb-lab-attendant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-lab-attendant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-lab-attendant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-lab-attendant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -87827,19 +87839,19 @@
   },
   {
    "from": "pa/exams/psssb-restorer-lab-assistant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-restorer-lab-assistant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-restorer-lab-assistant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-restorer-lab-assistant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -88649,19 +88661,19 @@
   },
   {
    "from": "pa/exams/psssb-senior-technical-assistant.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-technical-assistant.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-senior-technical-assistant.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-senior-technical-assistant.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -88865,19 +88877,19 @@
   },
   {
    "from": "pa/exams/psssb-steno-typist.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-steno-typist.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/psssb-steno-typist.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/psssb-steno-typist.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -90137,19 +90149,19 @@
   },
   {
    "from": "pa/exams/pstet.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/pstet.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/pstet.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/pstet.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -90353,19 +90365,19 @@
   },
   {
    "from": "pa/exams/punjab-ett-teacher.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-ett-teacher.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-ett-teacher.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/punjab-ett-teacher.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -90791,19 +90803,19 @@
   },
   {
    "from": "pa/exams/punjab-master-cadre.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-master-cadre.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-master-cadre.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/punjab-master-cadre.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -91217,19 +91229,19 @@
   },
   {
    "from": "pa/exams/punjab-panchayat-secretary.html",
-   "to": "quiz-punjabi-01-punjabi-bhasha-language-mcq-part-1.html",
-   "rel": "practice-quiz",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-panchayat-secretary.html",
    "to": "quiz-punjabi-04-naanv-noun-mcq-part-1.html",
    "rel": "practice-quiz",
    "weight": 1
   },
   {
    "from": "pa/exams/punjab-panchayat-secretary.html",
-   "to": "quiz-punjabi-04-naanv-noun-mcq-part-2.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-1.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "pa/exams/punjab-panchayat-secretary.html",
+   "to": "quiz-punjabi-07-karak-case-mcq-part-2.html",
    "rel": "practice-quiz",
    "weight": 1
   },
@@ -97905,8 +97917,10 @@
     "category-punjabi-04-naanv-noun.html",
     "category-punjabi-05-ling-gender.html",
     "category-punjabi-06-vachan-number.html",
+    "category-punjabi-07-case.html",
     "category-punjabi-07-karak-case.html",
     "category-punjabi-08-parnaanv-pronoun.html",
+    "category-punjabi-08-pronoun.html",
     "category-punjabi-09-visheshan-adjective.html",
     "category-punjabi-10-kiriya-visheshan-adverb.html",
     "category-punjabi-11-sambandhak-postposition.html",
@@ -97931,7 +97945,11 @@
     "topic-punjabi-05-ling-gender-mcq-part-1.html",
     "topic-punjabi-05-ling-gender-mcq-part-2.html",
     "topic-punjabi-06-vachan-number-mcq-part-1.html",
-    "topic-punjabi-06-vachan-number-mcq-part-2.html"
+    "topic-punjabi-06-vachan-number-mcq-part-2.html",
+    "topic-punjabi-07-karak-case-mcq-part-1.html",
+    "topic-punjabi-07-karak-case-mcq-part-2.html",
+    "topic-punjabi-08-parnaanv-pronoun-mcq-part-1.html",
+    "topic-punjabi-08-parnaanv-pronoun-mcq-part-2.html"
    ],
    "leaves": [
     "exams/psssb-anganwadi-supervisor.html",
