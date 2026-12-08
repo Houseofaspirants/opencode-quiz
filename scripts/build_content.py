@@ -6351,7 +6351,7 @@ STUDY_TPL_UI = {
            "download": "ਪੂਰੇ ਨੋਟਸ ਡਾਊਨਲੋਡ ਕਰੋ", "new": "ਨਵਾਂ",
            "head": ("ਪ੍ਰੀਖਿਆ", "ਮਹੱਤਤਾ", "ਕੀ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ"), "ad": "ਇਸ਼ਤਿਹਾਰ"},
 }
-_CH_PREFIX = re.compile(r"^\s*(?:Chapter|ਅਧਿਆਇ)\s*\d+[A-Za-z]?\s*[:.\-]\s*", re.I)
+_CH_PREFIX = re.compile(r"^\s*(?:Chapter|ਅਧਿਆਇ)\s*\d+[A-Za-z]?(?:\s*[:.\-–]\s*|\s+)", re.I)
 
 
 def _auto_card_summary(rec):

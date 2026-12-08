@@ -102,15 +102,99 @@
       ]
     },
     {
-      "en": "Government and Institutions",
-      "pa": "ਸਰਕਾਰ ਅਤੇ ਸੰਸਥਾਵਾਂ",
+      "en": "The Union Government",
+      "pa": "ਕੇਂਦਰ ਸਰਕਾਰ",
       "chapters": [
         {
           "n": "06"
         },
         {
-          "en": "07–20 Union and state government, Parliament, the judiciary, local government and constitutional bodies",
-          "pa": "07–20 ਕੇਂਦਰ ਅਤੇ ਰਾਜ ਸਰਕਾਰ, ਸੰਸਦ, ਨਿਆਂਪਾਲਿਕਾ, ਸਥਾਨਕ ਸਰਕਾਰ ਅਤੇ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ"
+          "n": "07",
+          "en": "President and Vice-President",
+          "pa": "ਰਾਸ਼ਟਰਪਤੀ ਅਤੇ ਉਪ-ਰਾਸ਼ਟਰਪਤੀ"
+        },
+        {
+          "n": "08",
+          "en": "Prime Minister and Council of Ministers",
+          "pa": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਅਤੇ ਮੰਤਰੀ ਪ੍ਰੀਸ਼ਦ"
+        },
+        {
+          "n": "09",
+          "en": "Parliament",
+          "pa": "ਸੰਸਦ"
+        },
+        {
+          "n": "10",
+          "en": "Law-Making, Budget and Parliamentary Committees",
+          "pa": "ਕਾਨੂੰਨ ਨਿਰਮਾਣ, ਬਜਟ ਅਤੇ ਸੰਸਦੀ ਕਮੇਟੀਆਂ"
+        }
+      ]
+    },
+    {
+      "en": "State Government and the Judiciary",
+      "pa": "ਰਾਜ ਸਰਕਾਰ ਅਤੇ ਨਿਆਂਪਾਲਿਕਾ",
+      "chapters": [
+        {
+          "n": "11",
+          "en": "Governor, Chief Minister and State Council of Ministers",
+          "pa": "ਰਾਜਪਾਲ, ਮੁੱਖ ਮੰਤਰੀ ਅਤੇ ਰਾਜ ਮੰਤਰੀ ਪ੍ਰੀਸ਼ਦ"
+        },
+        {
+          "n": "12",
+          "en": "State Legislature",
+          "pa": "ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ"
+        },
+        {
+          "n": "13",
+          "en": "Supreme Court",
+          "pa": "ਸੁਪਰੀਮ ਕੋਰਟ"
+        },
+        {
+          "n": "14",
+          "en": "High Courts and Subordinate Courts",
+          "pa": "ਹਾਈ ਕੋਰਟ ਅਤੇ ਅਧੀਨ ਅਦਾਲਤਾਂ"
+        }
+      ]
+    },
+    {
+      "en": "Federalism and Local Government",
+      "pa": "ਸੰਘਵਾਦ ਅਤੇ ਸਥਾਨਕ ਸਰਕਾਰ",
+      "chapters": [
+        {
+          "n": "15",
+          "en": "Centre-State Relations",
+          "pa": "ਕੇਂਦਰ-ਰਾਜ ਸੰਬੰਧ"
+        },
+        {
+          "n": "16",
+          "en": "Emergency Provisions",
+          "pa": "ਐਮਰਜੈਂਸੀ ਉਪਬੰਧ"
+        },
+        {
+          "n": "17",
+          "en": "Panchayati Raj and Municipalities",
+          "pa": "ਪੰਚਾਇਤੀ ਰਾਜ ਅਤੇ ਨਗਰ ਪਾਲਿਕਾਵਾਂ"
+        }
+      ]
+    },
+    {
+      "en": "Constitutional Bodies and Amendments",
+      "pa": "ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ ਅਤੇ ਸੋਧਾਂ",
+      "chapters": [
+        {
+          "n": "18",
+          "en": "Election Commission and Elections",
+          "pa": "ਚੋਣ ਕਮਿਸ਼ਨ ਅਤੇ ਚੋਣਾਂ"
+        },
+        {
+          "n": "19",
+          "en": "Constitutional Bodies (CAG, UPSC, Finance Commission)",
+          "pa": "ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ (CAG, UPSC, ਵਿੱਤ ਕਮਿਸ਼ਨ)"
+        },
+        {
+          "n": "20",
+          "en": "Non-Constitutional Bodies (NITI Aayog, NHRC, Lokpal)",
+          "pa": "ਗ਼ੈਰ-ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ (ਨੀਤੀ ਆਯੋਗ, NHRC, ਲੋਕਪਾਲ)"
         },
         {
           "n": "21",
