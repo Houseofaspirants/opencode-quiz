@@ -4269,6 +4269,40 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
 @media (max-width: 520px) {
   .xh-grid { grid-template-columns: minmax(0, 1fr); }
 }
+/* One page per exam: the pill row is a jump bar that stays under the header
+   while the reader scrolls; core.js marks the part on screen. */
+.prose .xh-jump, .xh-jump {
+  position: sticky; top: var(--header-h); z-index: 20;
+  margin: 0 0 18px; padding: 10px 0; scrollbar-width: none;
+  background: var(--bg);
+}
+.xh-jump::-webkit-scrollbar { display: none; }
+.prose .xh-jump .xh-pill[aria-current="true"] {
+  background: var(--brand); border-color: var(--brand); color: #fff;
+}
+.prose .xh-pill-out { border-style: dashed; }
+.xh-part, .xh-anchor, .xh-part h2 { scroll-margin-top: calc(var(--header-h) + 72px); }
+.xh-part { padding-top: 6px; }
+.xh-part + .xh-part { border-top: 1px solid var(--border); margin-top: 28px; padding-top: 18px; }
+.xh-glance {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px; margin: 0 0 22px;
+}
+.xh-g {
+  border: 1px solid var(--border); border-radius: var(--r-md);
+  background: var(--surface); padding: 12px 14px; min-width: 0;
+}
+.xh-g small {
+  display: block; font-size: 0.74rem; letter-spacing: 0.04em;
+  text-transform: uppercase; color: var(--muted);
+}
+.xh-g b { display: block; font-size: 1.05rem; line-height: 1.35; color: var(--text); }
+.xh-next {
+  margin: 14px 0; padding: 12px 16px; border-radius: var(--r-sm);
+  border: 1px solid var(--border); border-left: 4px solid var(--brand);
+  background: var(--surface);
+}
+.xh-next p { margin: 0; }
 
 /* ---------------------------------------------------------------- /exams
    The exam directory (build_content.py exam_directory): a search box, a row of

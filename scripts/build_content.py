@@ -1300,8 +1300,10 @@ OPTIONAL_FIELDS = {
                  "subjects", "cover", "cover_width", "cover_height",
                  "expected_mcqs", "important_questions", "revision_notes",
                  "cover_alt"],
+    # recruitments: one row per past notification (year, posts, advt, note);
+    # glance: label/value facts for the exam page's "at a glance" strip.
     "strategy": ["updated", "category", "difficulty", "exams", "subjects",
-                 "tags", "pdf"],
+                 "tags", "pdf", "recruitments", "glance"],
     "sessions": ["updated", "date", "time", "start_time", "platform", "join",
                  "status", "questions", "doubts", "summary", "tags", "subjects",
                  "poster", "recording", "resources"],
@@ -3080,7 +3082,7 @@ def build_record(coll, cfg, slug, path, index, lang, meta=None, body=None,
                   "references", "faq", "schemaType", "topic", "book",
                   "book_author", "publisher", "poster", "recording",
                   "resources", "important_questions", "revision_notes",
-                  "cover_alt", "new", "popular"):
+                  "cover_alt", "new", "popular", "recruitments", "glance"):
         if meta.get(extra) not in (None, "", []):
             record[extra] = meta[extra]
     # `toc:` (alias `tableOfContents:`) is a SHOW/HIDE flag; `record["toc"]`

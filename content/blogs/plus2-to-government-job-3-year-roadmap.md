@@ -15,7 +15,7 @@ subtitle: Finish your graduation and your preparation together - SI Gurpreet Sin
 seoTitle: Government Job After 12th - 3-Year Preparation Roadmap
 keywords: [government job after 12th, what to do after 12th, how to become ias after 12th, how to become sub inspector, arts after 12th government job, ba with exam preparation, 3 year study plan, government job roadmap]
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [exams/upsc-cse/syllabus.html, blog-which-stream-after-10th-for-government-jobs.html]
+relatedContent: [exams/upsc-cse.html, blog-which-stream-after-10th-for-government-jobs.html]
 faq:
   - q: What should I do after Class 12 to become an IAS, IPS or Punjab Police SI?
     a: Start a BA (regular college or open) and prepare for the syllabus alongside it. All these exams need a graduate degree, so by the time your degree is done in 3 years you are ready for the exam too.
@@ -110,7 +110,7 @@ Both give the same eligibility for the exams. Decide by your family situation an
 | State | **Punjab Police** | Sub-Inspector (SI), etc. |
 | State | **PSSSB** | Clerk, Patwari, Excise Inspector, etc. |
 
-A large part of the syllabus is common to all of them (GK, history, polity, geography, economics, current affairs, reasoning, language), so one solid 3-year preparation works for many exams. Syllabus of each: [IAS/IPS (UPSC)](exams/upsc-cse/syllabus.html) · [Punjab PCS](exams/punjab-pcs.html) · [Punjab Police SI](exams/punjab-police-sub-inspector.html) · [all exams](exams.html)
+A large part of the syllabus is common to all of them (GK, history, polity, geography, economics, current affairs, reasoning, language), so one solid 3-year preparation works for many exams. Syllabus of each: [IAS/IPS (UPSC)](exams/upsc-cse.html#syllabus) · [Punjab PCS](exams/punjab-pcs.html) · [Punjab Police SI](exams/punjab-police-sub-inspector.html) · [all exams](exams.html)
 
 > The age limit is different for every exam. Example: UPSC CSE 2026 allows General candidates from 21 to below 32 years. Read each exam's notification yourself.
 
@@ -153,7 +153,7 @@ This keeps what you read in memory for a long time. I used this rule myself.
 ## 9. Free preparation material
 
 - **houseofaspirants.in** — notes I made myself (Punjabi + English), MCQs for every chapter, previous papers, syllabi and mock tests — all completely free.
-- **[The full IAS/IPS syllabus](exams/upsc-cse/syllabus.html)** — every paper, from the official UPSC CSE 2026 notification ([in Punjabi](pa/exams/upsc-cse/syllabus.html)).
+- **[The full IAS/IPS syllabus](exams/upsc-cse.html#syllabus)** — every paper, from the official UPSC CSE 2026 notification ([in Punjabi](pa/exams/upsc-cse.html#syllabus)).
 - **Telegram:** t.me/HouseOfAspirant — new recruitments and daily MCQs.
 
 ## One last thing

@@ -15,7 +15,7 @@ subtitle: ਗ੍ਰੈਜੂਏਸ਼ਨ ਪੂਰੀ ਹੋਣ ਦੇ ਨਾਲ
 seoTitle: +2 ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ ਦੀ ਤਿਆਰੀ - 3 ਸਾਲ ਦਾ Roadmap PDF
 keywords: [12ਵੀਂ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ, +2 ਤੋਂ ਬਾਅਦ ਕੀ ਕਰੀਏ, ias ਕਿਵੇਂ ਬਣੀਏ, sub inspector kaise bane, ਆਰਟਸ ਤੋਂ ਬਾਅਦ ਸਰਕਾਰੀ ਨੌਕਰੀ, ba ਦੇ ਨਾਲ ਤਿਆਰੀ, government job roadmap punjabi, 3 year study plan]
 telegramLink: https://t.me/HouseOfAspirant
-relatedContent: [pa/exams/upsc-cse/syllabus.html, pa/blog-which-stream-after-10th-for-government-jobs.html]
+relatedContent: [pa/exams/upsc-cse.html, pa/blog-which-stream-after-10th-for-government-jobs.html]
 faq:
   - q: 12ਵੀਂ ਤੋਂ ਬਾਅਦ IAS, IPS ਜਾਂ ਪੰਜਾਬ ਪੁਲਿਸ SI ਬਣਨ ਲਈ ਕੀ ਕਰੀਏ?
     a: BA (ਕਾਲਜ ਜਾਂ ਓਪਨ) ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ ਨਾਲ-ਨਾਲ ਸਿਲੇਬਸ ਦੀ ਤਿਆਰੀ ਕਰੋ। ਇਹਨਾਂ ਸਾਰੇ ਪੇਪਰਾਂ ਲਈ ਗ੍ਰੈਜੂਏਸ਼ਨ ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ 3 ਸਾਲਾਂ ਵਿੱਚ ਡਿਗਰੀ ਪੂਰੀ ਹੋਣ ਤੱਕ ਤੁਸੀਂ ਪੇਪਰ ਲਈ ਵੀ ਤਿਆਰ ਹੋਵੋਗੇ।
@@ -110,7 +110,7 @@ faq:
 | ਸਟੇਟ | **ਪੰਜਾਬ ਪੁਲਿਸ** | ਸਬ-ਇੰਸਪੈਕਟਰ (SI) ਆਦਿ |
 | ਸਟੇਟ | **PSSSB** | ਕਲਰਕ, ਪਟਵਾਰੀ, ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ ਆਦਿ |
 
-ਇਹਨਾਂ ਸਭ ਦਾ ਵੱਡਾ ਸਿਲੇਬਸ ਸਾਂਝਾ ਹੈ (GK, ਇਤਿਹਾਸ, ਰਾਜਨੀਤੀ, ਭੂਗੋਲ, ਅਰਥਸ਼ਾਸਤਰ, ਕਰੰਟ ਅਫੇਅਰਜ਼, ਰੀਜ਼ਨਿੰਗ, ਭਾਸ਼ਾ)। ਇਸ ਲਈ 3 ਸਾਲ ਦੀ ਇੱਕ ਪੱਕੀ ਤਿਆਰੀ ਕਈ ਪੇਪਰਾਂ ਵਿੱਚ ਕੰਮ ਆਉਂਦੀ ਹੈ। ਹਰ ਪੇਪਰ ਦਾ ਸਿਲੇਬਸ: [IAS/IPS (UPSC)](pa/exams/upsc-cse/syllabus.html) · [ਪੰਜਾਬ PCS](pa/exams/punjab-pcs.html) · [ਪੰਜਾਬ ਪੁਲਿਸ SI](pa/exams/punjab-police-sub-inspector.html) · [ਸਾਰੇ ਪੇਪਰ](exams.html)
+ਇਹਨਾਂ ਸਭ ਦਾ ਵੱਡਾ ਸਿਲੇਬਸ ਸਾਂਝਾ ਹੈ (GK, ਇਤਿਹਾਸ, ਰਾਜਨੀਤੀ, ਭੂਗੋਲ, ਅਰਥਸ਼ਾਸਤਰ, ਕਰੰਟ ਅਫੇਅਰਜ਼, ਰੀਜ਼ਨਿੰਗ, ਭਾਸ਼ਾ)। ਇਸ ਲਈ 3 ਸਾਲ ਦੀ ਇੱਕ ਪੱਕੀ ਤਿਆਰੀ ਕਈ ਪੇਪਰਾਂ ਵਿੱਚ ਕੰਮ ਆਉਂਦੀ ਹੈ। ਹਰ ਪੇਪਰ ਦਾ ਸਿਲੇਬਸ: [IAS/IPS (UPSC)](pa/exams/upsc-cse.html#syllabus) · [ਪੰਜਾਬ PCS](pa/exams/punjab-pcs.html) · [ਪੰਜਾਬ ਪੁਲਿਸ SI](pa/exams/punjab-police-sub-inspector.html) · [ਸਾਰੇ ਪੇਪਰ](exams.html)
 
 > ਉਮਰ ਦੀ ਹੱਦ ਹਰ ਪੇਪਰ ਦੀ ਵੱਖਰੀ ਹੁੰਦੀ ਹੈ। ਮਿਸਾਲ: UPSC CSE 2026 ਵਿੱਚ General ਲਈ 21 ਤੋਂ 32 ਸਾਲ ਤੋਂ ਘੱਟ। ਹਰ ਪੇਪਰ ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਆਪ ਪੜ੍ਹੋ।
 
@@ -153,7 +153,7 @@ faq:
 ## 9. ਤਿਆਰੀ ਦਾ ਮੁਫ਼ਤ ਸਮਾਨ
 
 - **houseofaspirants.in** — ਮੇਰੇ ਆਪਣੇ ਬਣਾਏ ਨੋਟਸ (ਪੰਜਾਬੀ + ਅੰਗਰੇਜ਼ੀ), ਹਰ ਚੈਪਟਰ ਦੇ MCQ, ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ, ਸਿਲੇਬਸ ਅਤੇ ਮੌਕ ਟੈਸਟ — ਸਭ ਬਿਲਕੁਲ ਮੁਫ਼ਤ।
-- **[IAS/IPS ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ](pa/exams/upsc-cse/syllabus.html)** — UPSC CSE 2026 ਦੀ ਸਰਕਾਰੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਤੋਂ, ਹਰ ਪੇਪਰ ਦਾ।
+- **[IAS/IPS ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ](pa/exams/upsc-cse.html#syllabus)** — UPSC CSE 2026 ਦੀ ਸਰਕਾਰੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਤੋਂ, ਹਰ ਪੇਪਰ ਦਾ।
 - **Telegram:** t.me/HouseOfAspirant — ਨਵੀਆਂ ਭਰਤੀਆਂ ਅਤੇ ਰੋਜ਼ਾਨਾ MCQ।
 
 ## ਆਖ਼ਰੀ ਗੱਲ

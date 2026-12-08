@@ -1,29 +1,31 @@
-"""exam_hubs.py - every exam guide becomes an exam hub plus one page per part.
+"""exam_hubs.py - every exam guide becomes ONE exam page.
 
     content/strategy/<guide>.md          one long guide per exam (source of truth)
                 |
                 v
-    exams/<slug>.html                    the exam hub: overview + a card for
-                                         every part of the exam
-    exams/<slug>/<part>.html             one page per part, cut from the guide
-                                         at its `##` headings
-    pa/exams/<slug>.html, pa/exams/<slug>/<part>.html   the Punjabi edition
+    exams/<slug>.html                    the exam page: notification, past
+                                         notifications, eligibility, pattern,
+                                         syllabus, pay, physical test and
+                                         preparation, each an anchored part
+    pa/exams/<slug>.html                 the Punjabi edition
 
-Students search "<exam> syllabus", "<exam> salary", "<exam> eligibility",
-"<exam> physical standards" - one query, one page that answers it. The guide
-stays the single thing an editor writes: this module never invents a fact, it
-only decides which of the guide's own sections belong on which page.
+Until December 2026 each part also had a page of its own
+(exams/<slug>/<part>.html). Those pages were thin - a few lines each, with the
+same FAQ, related links and card grid repeated around them - so the owner
+asked for one page per exam. The old part URLs 301 to the matching anchor on
+the exam page (vercel.json), so nothing that was published stops answering.
 
-Rules that keep the pages honest:
+The guide stays the single thing an editor writes: this module never invents a
+fact, it only decides which part each of the guide's `##` sections belongs to:
 
-  * a part gets a page only when the guide has a heading for it. No salary
-    heading, no salary page - never an empty "coming soon" page;
-  * a heading can feed several parts ("Age, fee and pay" is eligibility,
-    notification and salary at once); a heading nothing claims is treated as
-    notification news ("Will there be posts in 2027?");
-  * the Punjabi edition is classified from its own Gurmukhi headings, and the
-    language switch on a part page only appears when the other language has
-    that part too.
+  * a part appears (with a pill in the jump bar) only when the guide has a
+    heading for it - never an empty "coming soon" part;
+  * a heading can feed several parts ("Age, fee and pay"): it sits under the
+    first, and the others get an anchor in front of it;
+  * a heading nothing claims is notification news ("Will there be posts in
+    2027?");
+  * `recruitments:` in the front matter (year, posts, advt, note) renders the
+    past notifications table; `glance:` (label, value) the at-a-glance strip.
 
 The URL of every guide is decided by config/exam-hubs.json (slug, names,
 board). A guide missing from that file fails the build, so an exam can never
@@ -48,6 +50,7 @@ PARTS = ("notification", "eligibility", "exam-pattern", "syllabus",
 LABEL = {
     "overview": ("Overview", "ਸੰਖੇਪ", "🏠"),
     "notification": ("Notification", "ਨੋਟੀਫਿਕੇਸ਼ਨ", "🔔"),
+    "history": ("Past Notifications", "ਪਿਛਲੀਆਂ ਭਰਤੀਆਂ", "🗂️"),
     "eligibility": ("Eligibility", "ਯੋਗਤਾ", "✅"),
     "exam-pattern": ("Exam Pattern", "ਪੇਪਰ ਪੈਟਰਨ", "🧾"),
     "syllabus": ("Syllabus", "ਸਿਲੇਬਸ", "📚"),
@@ -295,9 +298,9 @@ def hub_file(path, lang, err):
     return f"pa/{f}" if lang == "pa" else f
 
 
-def part_file(slug, part, lang):
-    f = f"{HUB_DIR}/{slug}/{part}.html"
-    return f"pa/{f}" if lang == "pa" else f
+def part_anchor(hub, part):
+    """Where a part lives now: an anchor on the exam's one page."""
+    return f"{hub}#{part}"
 
 
 def url_of(file):
@@ -315,43 +318,147 @@ def _label(key, lang):
     return (pa if lang == "pa" else en), icon
 
 
-def nav_html(exam, lang, current):
-    """The pill row every page of one exam carries: Overview + each part."""
-    items = [("overview", exam["file"][lang])]
-    items += [(k, exam["parts"][k]["file"][lang]) for k in PARTS
-              if lang in exam["parts"].get(k, {}).get("file", {})]
+def nav_html(present, lang, pyq="", mock=""):
+    """The sticky jump bar at the top of an exam page: one pill per part on
+    the page (an in-page anchor, not another page), then the exam's previous
+    papers and mock test, which live on their own pages."""
     pills = []
-    for key, href in items:
+    for key in ("overview",) + tuple(present):
         text, icon = _label(key, lang)
-        cur = ' aria-current="page"' if key == current else ""
-        pills.append(f'<a class="xh-pill" href="{_esc(href)}"{cur}>'
+        pills.append(f'<a class="xh-pill" href="#{key}">'
                      f'<span aria-hidden="true">{icon}</span> {_esc(text)}</a>')
-    aria = "ਇਸ ਪ੍ਰੀਖਿਆ ਬਾਰੇ" if lang == "pa" else "About this exam"
-    return f'<nav class="xh-nav" aria-label="{aria}">{"".join(pills)}</nav>\n'
+    for key, href in (("previous-papers", pyq), ("mock-tests", mock)):
+        if href:
+            text, icon = _label(key, lang)
+            pills.append(f'<a class="xh-pill xh-pill-out" href="{_esc(href)}">'
+                         f'<span aria-hidden="true">{icon}</span> {_esc(text)} →</a>')
+    aria = "ਇਸ ਪੰਨੇ 'ਤੇ" if lang == "pa" else "On this page"
+    return (f'<nav class="xh-nav xh-jump" aria-label="{aria}" data-xh-jump>'
+            f'{"".join(pills)}</nav>\n')
 
 
-def cards_html(exam, lang, exclude=""):
-    cards = []
-    links = [(k, exam["parts"][k]["file"][lang]) for k in PARTS
-             if k != exclude and lang in exam["parts"].get(k, {}).get("file", {})]
-    if exam.get("pyqFile"):
-        links.append(("previous-papers", exam["pyqFile"]))
-    if exam.get("mockFile"):
-        links.append(("mock-tests", exam["mockFile"]))
-    for key, href in links:
-        text, icon = _label(key, lang)
-        sub = SUB[key][1 if lang == "pa" else 0]
-        hot = " xh-card-hot" if key == "mock-tests" else ""
-        cards.append(
-            f'<a class="xh-card{hot}" href="{_esc(href)}">'
-            f'<span class="xh-ico" aria-hidden="true">{icon}</span>'
-            f'<span class="xh-txt"><b>{_esc(text)}</b><small>{_esc(sub)}</small></span>'
-            f'<span class="xh-arrow" aria-hidden="true">→</span></a>')
-    return f'<div class="xh-grid">{"".join(cards)}</div>\n'
+def glance_html(rows, lang):
+    """The "at a glance" strip: label/value facts the guide itself states
+    (front matter `glance:`). No glance in the guide, no strip."""
+    cells = []
+    for r in rows or []:
+        if not isinstance(r, dict):
+            continue
+        lab, val = str(r.get("label") or "").strip(), str(r.get("value") or "").strip()
+        if lab and val:
+            cells.append(f'<div class="xh-g"><small>{_esc(lab)}</small>'
+                         f'<b>{_esc(val)}</b></div>')
+    if not cells:
+        return ""
+    aria = "ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ" if lang == "pa" else "At a glance"
+    return f'<div class="xh-glance" role="list" aria-label="{aria}">{"".join(cells)}</div>\n'
 
 
-def _toc(sections):
-    return [(a, _plain(h)) for a, h, _ in sections]
+def _num(v):
+    try:
+        return int(str(v).replace(",", "").strip())
+    except ValueError:
+        return None
+
+
+def _fmt(n):
+    return f"{n:,}"
+
+
+def _years_phrase(years, lang):
+    ys = [str(y) for y in years]
+    if len(ys) == 1:
+        return ys[0]
+    joiner = " ਅਤੇ " if lang == "pa" else " and "
+    return ", ".join(ys[:-1]) + joiner + ys[-1]
+
+
+# A notification for this year or later is "the next cycle" - the year the
+# site prepares students for (the guides' titles say 2027).
+NEXT_CYCLE_FLOOR = 2027
+
+
+def history_html(rows, lang, name, slug, has_next_section):
+    """Past notifications of one exam, from the guide's `recruitments:` front
+    matter: a year-by-year table, one line of what the record shows (worked
+    out from those rows, so no two exams read alike), and - unless the guide
+    already has its own section on the next recruitment - a short note on
+    what to prepare from until the next notification comes."""
+    good = []
+    for r in rows or []:
+        if not isinstance(r, dict):
+            continue
+        y = _num(r.get("year"))
+        if not y:
+            continue
+        good.append({"year": y, "posts": _num(r.get("posts")),
+                     "posts_txt": str(r.get("posts") or "").strip(),
+                     "advt": str(r.get("advt") or "").strip(),
+                     "note": str(r.get("note") or "").strip()})
+    if not good:
+        return ""
+    good.sort(key=lambda r: r["year"], reverse=True)
+    pa = lang == "pa"
+    head = (("ਸਾਲ", "ਅਸਾਮੀਆਂ", "ਨੋਟੀਫਿਕੇਸ਼ਨ", "ਵੇਰਵਾ") if pa
+            else ("Year", "Posts", "Notification", "Details"))
+    trs = []
+    for r in good:
+        posts = _fmt(r["posts"]) if r["posts"] is not None else (r["posts_txt"] or "-")
+        trs.append(f'<tr><td><b>{r["year"]}</b></td><td>{_esc(posts)}</td>'
+                   f'<td>{_esc(r["advt"] or "-")}</td><td>{_esc(r["note"] or "-")}</td></tr>')
+    table = ('<div class="table-wrap"><table><thead><tr>'
+             + "".join(f"<th>{h}</th>" for h in head)
+             + "</tr></thead><tbody>" + "".join(trs) + "</tbody></table></div>\n")
+
+    years = sorted(r["year"] for r in good)
+    counted = [r for r in good if r["posts"] is not None]
+    total = sum(r["posts"] for r in counted)
+    big = max(counted, key=lambda r: r["posts"]) if counted else None
+    gaps = [b - a for a, b in zip(years, years[1:])]
+    if pa:
+        line = f"{name} ਦੀ ਭਰਤੀ {_years_phrase(years, lang)} ਵਿੱਚ ਨਿੱਕਲੀ।"
+        if len(counted) > 1:
+            line += f" ਇਹਨਾਂ {len(counted)} ਨੋਟੀਫਿਕੇਸ਼ਨਾਂ ਵਿੱਚ ਕੁੱਲ {_fmt(total)} ਅਸਾਮੀਆਂ ਆਈਆਂ;"
+            line += f" ਸਭ ਤੋਂ ਵੱਡੀ ਭਰਤੀ {big['year']} ਦੀ ਸੀ ({_fmt(big['posts'])} ਅਸਾਮੀਆਂ)।"
+        if gaps:
+            if max(gaps) == 1:
+                line += f" {years[0]} ਤੋਂ ਹਰ ਸਾਲ ਨੋਟੀਫਿਕੇਸ਼ਨ ਆਇਆ ਹੈ।"
+            elif min(gaps) == max(gaps):
+                line += f" ਦੋ ਭਰਤੀਆਂ ਵਿਚਕਾਰ {gaps[0]} ਸਾਲ ਦਾ ਫ਼ਰਕ ਰਿਹਾ ਹੈ।"
+            else:
+                line += f" ਦੋ ਭਰਤੀਆਂ ਵਿਚਕਾਰ {min(gaps)} ਤੋਂ {max(gaps)} ਸਾਲ ਦਾ ਫ਼ਰਕ ਰਿਹਾ ਹੈ।"
+    else:
+        line = f"{name} posts were advertised in {_years_phrase(years, lang)}."
+        if len(counted) > 1:
+            line += (f" Those {len(counted)} notifications brought {_fmt(total)} posts in all;"
+                     f" the biggest intake was {big['year']} ({_fmt(big['posts'])} posts).")
+        if gaps:
+            if max(gaps) == 1:
+                line += f" A notification has come every year since {years[0]}."
+            elif min(gaps) == max(gaps):
+                line += f" The recruitments came {gaps[0]} years apart."
+            else:
+                line += f" The gap between recruitments has been {min(gaps)} to {max(gaps)} years."
+    out = table + f"<p>{_esc(line)}</p>\n"
+
+    latest = good[0]
+    nxt = max(latest["year"] + 1, NEXT_CYCLE_FLOOR)
+    if not has_next_section and latest["year"] < nxt:
+        src = latest["advt"] or str(latest["year"])
+        if pa:
+            note = (f"<strong>{nxt} ਬਾਰੇ:</strong> {name} ਦਾ {nxt} ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ ਅਜੇ ਨਹੀਂ ਆਇਆ। "
+                    f"ਇਸ ਪੰਨੇ ਦੀ ਯੋਗਤਾ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਸਿਲੇਬਸ {latest['year']} ਦੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ({_esc(src)}) ਤੋਂ ਹਨ। "
+                    f"ਜਦੋਂ ਤੱਕ ਨਵਾਂ ਨੋਟੀਫਿਕੇਸ਼ਨ ਕੁਝ ਹੋਰ ਨਹੀਂ ਕਹਿੰਦਾ, ਤਿਆਰੀ ਇਸੇ ਅਨੁਸਾਰ ਕਰੋ - "
+                    f"ਨਵੀਂ ਭਰਤੀ ਵਿੱਚ ਜੋ ਵੀ ਬਦਲੇਗਾ, ਅਸੀਂ ਇਸ ਪੰਨੇ 'ਤੇ ਦੱਸਾਂਗੇ।")
+        else:
+            note = (f"<strong>{nxt}:</strong> no {_esc(name)} notification for {nxt} yet. "
+                    f"The eligibility, pattern and syllabus on this page come from the "
+                    f"{latest['year']} notification ({_esc(src)}). Prepare on them until a new "
+                    f"notice says otherwise - anything the next recruitment changes will be "
+                    f"marked on this page.")
+        out += f'<div class="xh-next"><p>{note}</p></div>\n'
+    title = "ਪਿਛਲੀਆਂ ਭਰਤੀਆਂ" if pa else "Previous notifications"
+    return f'<h2 id="history-h">{title}</h2>\n' + out
 
 
 def _mock_ids():
@@ -365,11 +472,77 @@ def _mock_ids():
 
 
 # --------------------------------------------------------------- build ------
+_RESERVED = set(PARTS) | {"overview", "history", "practice"}
+
+
+def _assemble(rec, lang, name, slug, history_rows, glance_rows, pyq, mock):
+    """One exam page body: every section of the guide, grouped under the part
+    it belongs to (in PARTS order), the past notifications after the
+    notification part, practice sets last. -> (body html, toc, parts present)"""
+    pre, secs = split(rec["bodyHtml"])
+    groups = {k: [] for k in PARTS}
+    practice, extra_anchor = [], {}
+    nxt_rx = re.compile(r"\b20(2[7-9]|3\d)\b")
+    has_next = False
+    for a, h, body in secs:
+        if a in _RESERVED:                       # keep part anchors unique
+            body = body.replace(f'<h2 id="{a}">', f'<h2 id="{a}-h">', 1)
+        labels = classify(h, lang)
+        if labels == ("practice",):
+            practice.append(body)
+            continue
+        if nxt_rx.search(_plain(h)):
+            has_next = True
+        groups[labels[0]].append(body)
+        for k in labels[1:]:
+            extra_anchor.setdefault(k, (labels[0], len(groups[labels[0]]) - 1))
+
+    hist = history_html(history_rows, lang, name, slug, has_next)
+    present, parts_html = [], []
+    for k in PARTS:
+        items = list(groups[k])
+        if not items:
+            if k == "notification" and hist:
+                parts_html.append(f'<section class="xh-part" id="history">{hist}</section>\n')
+                present.append("history")
+            continue
+        # a part that is only a second label of another part's section gets
+        # an anchor in front of that section, so its pill still lands there
+        for k2, (home, idx) in extra_anchor.items():
+            if home == k and not groups[k2]:
+                items[idx] = f'<span class="xh-anchor" id="{k2}"></span>' + items[idx]
+        inner = "".join(items)
+        if k == "preparation":
+            inner += "".join(practice)
+            practice = []
+        parts_html.append(f'<section class="xh-part" id="{k}">{inner}</section>\n')
+        present.append(k)
+        if k == "notification" and hist:
+            parts_html.append(f'<section class="xh-part" id="history">{hist}</section>\n')
+            present.append("history")
+    for k2, (home, _i) in extra_anchor.items():
+        if not groups[k2] and home in present:
+            present.append(k2)
+    order = ("notification", "history") + PARTS[1:]
+    present = [k for k in order if k in present]
+    if practice:
+        parts_html.append(f'<section class="xh-part" id="practice">{"".join(practice)}</section>\n')
+
+    body = ('<span class="xh-anchor" id="overview"></span>'
+            + nav_html(present, lang, pyq, mock)
+            + glance_html(glance_rows, lang)
+            + pre + "".join(parts_html))
+    toc = [(k, _label(k, lang)[0]) for k in present]
+    return body, toc, present
+
+
 def prepare(records, err, warn, info, landing_files=frozenset()):
-    """Split every strategy record (both languages) into an exam hub plus part
-    pages. Rewrites each record's hub body in place and returns
-    (exams, part records). Part records are plain dicts the caller renders
-    with its own page renderer."""
+    """Turn every strategy record (both languages) into one exam page:
+    exams/<slug>.html holds the whole guide - notification, past
+    notifications, eligibility, pattern, syllabus, pay, physical test and
+    preparation - with a jump bar instead of separate part pages.
+    Rewrites each record's body in place and returns (exams, []); the second
+    value used to be the part pages, which now 301 to anchors on this page."""
     cfg = load_config()
     guides = cfg.get("guides") or {}
     boards = cfg.get("boards") or {}
@@ -385,18 +558,14 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
         ex = exams.setdefault(key, {
             "key": key, "slug": g["slug"], "board": g["board"],
             "name": {"en": str(g.get("name") or ""), "pa": str(g.get("namePa") or g.get("name") or "")},
-            # optional hub <title> override, e.g. to match what people search
-            # ("... Recruitment 2027"); {y} = " <year>" when the guide has one
             "hubTitle": {"en": str(g.get("hubTitle") or ""), "pa": str(g.get("hubTitlePa") or "")},
-            "file": {}, "title": {}, "records": {}, "parts": {}, "practice": {},
+            "file": {}, "title": {}, "records": {}, "parts": {},
         })
         ex["records"][rec["lang"]] = rec
         ex["file"][rec["lang"]] = rec["file"]
         pid = str(g.get("pyq") or "")
         if pid and (ROOT / "pyq" / pid / "index.html").exists():
             ex["pyqFile"] = f"pyq/{pid}/index.html"
-        # "Mock Tests" opens the site's own timed mock test, on this
-        # exam's real pattern when data/mock-patterns.json has one.
         mid = _mock_ids().get(key, "")
         ex["mockFile"] = f"mock.html?exam={mid}" if mid else "mock.html"
         pr = str(g.get("practice") or "")
@@ -412,99 +581,35 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
         en = ex["records"].get("en")
         ex["year"] = year_of(en["title"] if en else "", (en or {}).get("seoTitle", ""))
 
-    out = []
     for ex in sorted(exams.values(), key=lambda e: e["slug"]):
-        # pass 1: which parts exist in which language
-        cut = {}
+        en = ex["records"].get("en") or {}
         for lang, rec in ex["records"].items():
-            pre, secs = split(rec["bodyHtml"])
-            buckets = {k: [] for k in PARTS}
-            practice, first = [], None
-            for n, (a, h, body) in enumerate(secs):
-                labels = classify(h, lang)
-                if labels == ("practice",):
-                    practice.append((a, h, body))
-                    continue
-                if n == 0 and "notification" in labels:
-                    first = (a, h, body)
-                for k in labels:
-                    buckets[k].append((a, h, body))
-            cut[lang] = (pre, buckets, practice, first)
-            for k in PARTS:
-                if buckets[k]:
-                    ex["parts"].setdefault(k, {"file": {}})["file"][lang] = \
-                        part_file(ex["slug"], k, lang)
-
-        # pass 2: hub body + part records
-        for lang, rec in ex["records"].items():
-            pre, buckets, practice, first = cut[lang]
             name = ex["name"][lang]
             hub_title = fit_title(([ex["hubTitle"][lang]] if ex["hubTitle"][lang] else [])
                                   + _TITLES[lang]["hub"], name, ex["year"])
             ex["title"][lang] = hub_title
-            head_txt = ("ਇਸ ਪ੍ਰੀਖਿਆ ਬਾਰੇ ਤੁਸੀਂ ਕੀ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹੋ?" if lang == "pa"
-                        else "What do you want to know about this exam?")
-            keep = ([first] if first else []) + practice
-            hub_body = (pre
-                        + f'<h2 id="explore">{_esc(head_txt)}</h2>\n'
-                        + cards_html(ex, lang)
-                        + "".join(b for _, _, b in keep))
+            # past notifications are facts, so the Punjabi page may borrow the
+            # English rows (years, counts); glance values are words, so not.
+            hist = rec.get("recruitments") or en.get("recruitments")
+            if hist and not rec.get("recruitments") and lang == "pa":
+                hist = [{k: v for k, v in r.items() if k != "note"} if isinstance(r, dict) else r
+                        for r in hist]
+            body, toc, present = _assemble(rec, lang, name, ex["slug"], hist,
+                                           rec.get("glance"), ex.get("pyqFile", ""),
+                                           ex.get("mockFile", ""))
+            for k in present:
+                ex["parts"].setdefault(k, {"file": {}})["file"][lang] = \
+                    part_anchor(rec["file"], k)
             rec["guideTitle"] = rec["title"]
             rec["title"] = hub_title
             rec["seoTitle"] = hub_title
-            rec["bodyHtml"] = nav_html(ex, lang, "overview") + hub_body
-            rec["toc"] = [("explore", head_txt)] + _toc(keep)
+            rec["bodyHtml"] = body
+            rec["toc"] = toc
             _reading(rec)
             rec["examHub"] = {"slug": ex["slug"], "name": name,
                               "board": ex["board"]}
-
-            for i, k in enumerate(PARTS):
-                secs = buckets[k]
-                if not secs:
-                    continue
-                f = part_file(ex["slug"], k, lang)
-                other = "en" if lang == "pa" else "pa"
-                alt = ex["parts"][k]["file"].get(other)
-                title = fit_title(_TITLES[lang][k], name, ex["year"])
-                desc = fit_desc(_DESCS[lang][k], name, ex["year"], lang)
-                more_h = ("ਇਸ ਪ੍ਰੀਖਿਆ ਬਾਰੇ ਹੋਰ" if lang == "pa"
-                          else f"More about the {name} exam")
-                body = (nav_html(ex, lang, k)
-                        + "".join(b for _, _, b in secs)
-                        + ("".join(b for _, _, b in practice) if k == "preparation" else "")
-                        + f'<h2 id="more">{_esc(more_h)}</h2>\n'
-                        + cards_html(ex, lang, exclude=k))
-                toc = _toc(secs) + ([] if k != "preparation" else _toc(practice)) \
-                    + [("more", more_h)]
-                kw_base = ex["name"]["en"].lower()
-                words = {"notification": "notification", "eligibility": "eligibility",
-                         "exam-pattern": "exam pattern", "syllabus": "syllabus",
-                         "prelims-syllabus": "prelims syllabus",
-                         "mains-syllabus": "mains syllabus",
-                         "salary": "salary", "physical-standards": "physical test",
-                         "preparation": "preparation strategy"}[k]
-                kws = [f"{kw_base} {words}"]
-                if ex["year"]:
-                    kws.append(f"{kw_base} {words} {ex['year']}")
-                kws += [f"{kw_base} exam", f"{kw_base} {words} pdf"]
-                part = dict(rec)
-                for drop in ("seoDescription", "summary", "subtitle", "pdf",
-                             "relatedContent", "thumbnail"):
-                    part.pop(drop, None)
-                part.update({
-                    "file": f, "url": url_of(f), "title": title, "seoTitle": title,
-                    "description": desc, "bodyHtml": body, "toc": toc,
-                    "keywords": kws, "faq": _faq_for(rec.get("faq"), k),
-                    "examPart": {"key": k, "hubFile": rec["file"],
-                                 "hubTitle": hub_title, "name": name,
-                                 "altFile": alt},
-                    "langAltFiles": ({"en": f, "pa": alt} if lang == "en" else
-                                     {"en": alt, "pa": f}) if alt else None,
-                })
-                _reading(part)
-                out.append(part)
-    info(f"exam hubs: {len(exams)} exam(s), {len(out)} part page(s)")
-    return exams, out
+    info(f"exam pages: {len(exams)} exam(s), one page each")
+    return exams, []
 
 
 def _reading(rec):
@@ -512,28 +617,6 @@ def _reading(rec):
     rec["wordCount"] = words
     rec["readingMinutes"] = max(1, -(-words // 200))
 
-
-_FAQ_RX = {
-    "notification": r"vacanc|post|notification|date|fee|apply|ਅਸਾਮੀ|ਫੀਸ|ਫ਼ੀਸ|ਤਾਰੀਖ",
-    "eligibility": r"age|eligib|qualif|degree|punjabi|attempt|ਉਮਰ|ਯੋਗਤਾ",
-    "exam-pattern": r"question|marks|negative|pattern|qualif|merit|paper|ਸਵਾਲ|ਅੰਕ|ਪੈਟਰਨ|ਮਾਰਕਿੰਗ|ਪੇਪਰ",
-    "syllabus": r"syllabus|subject|topic|section|ਸਿਲੇਬਸ|ਵਿਸ਼ੇ",
-    "prelims-syllabus": r"prelim|screening|ਪ੍ਰੀਲਿਮ|ਸਕ੍ਰੀਨਿੰਗ",
-    "mains-syllabus": r"\bmains\b|main exam|ਮੇਨਜ਼",
-    "salary": r"salary|pay|ਤਨਖ਼ਾਹ|ਤਨਖਾਹ",
-    "physical-standards": r"height|physical|race|chest|ਕੱਦ|ਫਿਜ਼ੀਕਲ|ਦੌੜ",
-    "preparation": r"prepar|study|start|ਤਿਆਰੀ",
-}
-
-
-def _faq_for(faq, part):
-    """Only the questions this part actually answers - FAQ schema on a page
-    must be visible on that page, and a syllabus page has no business
-    answering the height question."""
-    if not isinstance(faq, list):
-        return []
-    rx = re.compile(_nfd(_FAQ_RX[part]))
-    return [x for x in faq if isinstance(x, dict) and rx.search(_nfd(x.get("q", "")))]
 
 
 def manifest_entries(parts):

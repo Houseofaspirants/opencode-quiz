@@ -35,7 +35,7 @@ The SI exam has two main computer-based papers that make your merit, a qualifyin
 - **Each paper needs 40% on its own.** A great Paper I cannot rescue a weak Paper II.
 - **The physical test comes after the written result,** and it needs weeks of running.
 
-The full, current pattern is on the [SI exam pattern page](exams/punjab-police-sub-inspector/exam-pattern). Read it before you plan, and read the official notification when it comes out.
+The full, current pattern is on the [SI exam pattern page](exams/punjab-police-sub-inspector.html#exam-pattern). Read it before you plan, and read the official notification when it comes out.
 
 ## Phase 1: Build the base, one subject at a time
 

@@ -2686,6 +2686,29 @@ const HOA = (() => {
       location.pathname + (q ? `?${q}` : "") + location.hash);
   }
 
+  /** Exam pages (exams/<slug>): the sticky jump bar marks the part on screen. */
+  function initExamJump() {
+    const bar = document.querySelector("[data-xh-jump]");
+    if (!bar || !("IntersectionObserver" in window)) return;
+    /** @type {Record<string, HTMLAnchorElement>} */
+    const pills = {};
+    bar.querySelectorAll('a[href^="#"]').forEach((a) => {
+      pills[(a.getAttribute("href") || "").slice(1)] = /** @type {HTMLAnchorElement} */ (a);
+    });
+    const mark = (/** @type {string} */ id) => {
+      Object.values(pills).forEach((a) => a.removeAttribute("aria-current"));
+      const a = pills[id];
+      if (!a) return;
+      a.setAttribute("aria-current", "true");
+      const l = a.offsetLeft - bar.clientWidth / 2 + a.clientWidth / 2;
+      bar.scrollTo({ left: Math.max(0, l), behavior: "smooth" });
+    };
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) mark(e.target.id); });
+    }, { rootMargin: "-35% 0px -60% 0px" });
+    document.querySelectorAll(".xh-part[id]").forEach((el) => obs.observe(el));
+  }
+
   function init() {
     tidyStudyUrl();   // before analytics, so the page_view records the clean URL
     startAnalytics(); // first: gets the page_view queued before any UI work
@@ -2698,6 +2721,7 @@ const HOA = (() => {
     initLang();
     initLiveHeadline();
     initMyExam();          // home: which exam? / exam pages: make it mine
+    initExamJump();        // exam pages: jump bar follows the scroll
     initLiveCard();
     initLiveFloat();
     initDownloadNudge();

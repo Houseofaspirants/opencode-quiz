@@ -7,6 +7,42 @@ author: Gurpreet Singh
 category: preparation-strategy
 difficulty: Beginner
 exams: [Punjab Police Constable]
+recruitments:
+  - year: 2026
+    posts: 3297
+    advt: ਇਸ਼ਤਿਹਾਰ 01/2026
+    note: 2,522 ਜ਼ਿਲ੍ਹਾ ਪੁਲਿਸ ਕਾਡਰ + 775 ਆਰਮਡ ਪੁਲਿਸ ਕਾਡਰ; CBT ਜੁਲਾਈ 2026 ਵਿੱਚ
+  - year: 2025
+    posts: 1746
+    advt: ਇਸ਼ਤਿਹਾਰ 01/2025
+    note: 1,261 ਜ਼ਿਲ੍ਹਾ ਕਾਡਰ + 485 ਆਰਮਡ ਕਾਡਰ
+  - year: 2024
+    posts: 1746
+    advt: ਫਰਵਰੀ 2024 ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ
+    note: ਜ਼ਿਲ੍ਹਾ ਅਤੇ ਆਰਮਡ ਪੁਲਿਸ ਕਾਡਰ
+  - year: 2023
+    posts: 1746
+    advt: ਜਨਵਰੀ 2023 ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ
+    note: ਜ਼ਿਲ੍ਹਾ ਪੁਲਿਸ ਕਾਡਰ
+  - year: 2021
+    posts: 4358
+    advt: ਇਸ਼ਤਿਹਾਰ 02/2021
+    note: 2,015 ਜ਼ਿਲ੍ਹਾ ਕਾਡਰ + 2,343 ਆਰਮਡ ਕਾਡਰ; OMR ਲਿਖਤੀ ਪੇਪਰ
+glance:
+  - label: ਅਸਾਮੀਆਂ (2026)
+    value: 3,297
+  - label: ਉਮਰ
+    value: 18-28 ਸਾਲ
+  - label: ਯੋਗਤਾ
+    value: 10+2
+  - label: ਪੇਪਰ I
+    value: 100 ਸਵਾਲ, 2 ਘੰਟੇ
+  - label: ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ
+    value: ਨਹੀਂ
+  - label: ਸ਼ੁਰੂਆਤੀ ਤਨਖ਼ਾਹ
+    value: Rs 19,900
+  - label: ਕੱਦ (ਮਰਦ / ਔਰਤ)
+    value: 5'7" / 5'2"
 subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab police constable, syllabus, exam pattern, 2026, study plan]
 subtitle: ਸਿੱਧਾ 2026 ਦੇ official notification ਤੋਂ - ਕੀ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ, ਅੰਕ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ ਅਤੇ 2027 ਦੀ ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ।

@@ -7,6 +7,42 @@ author: Gurpreet Singh
 category: preparation-strategy
 difficulty: Beginner
 exams: [Punjab Police Constable]
+recruitments:
+  - year: 2026
+    posts: 3297
+    advt: Advt 01/2026
+    note: 2,522 District Police Cadre + 775 Armed Police Cadre; CBT in July 2026
+  - year: 2025
+    posts: 1746
+    advt: Advt 01/2025
+    note: 1,261 District Cadre + 485 Armed Cadre
+  - year: 2024
+    posts: 1746
+    advt: February 2024 notification
+    note: District and Armed Police Cadre
+  - year: 2023
+    posts: 1746
+    advt: January 2023 notification
+    note: District Police Cadre
+  - year: 2021
+    posts: 4358
+    advt: Advt 02/2021
+    note: 2,015 District Cadre + 2,343 Armed Cadre; OMR-based written test
+glance:
+  - label: Posts (2026)
+    value: 3,297
+  - label: Age
+    value: 18-28 years
+  - label: Qualification
+    value: 10+2
+  - label: Paper I
+    value: 100 Q in 2 hours
+  - label: Negative marking
+    value: None
+  - label: Starting pay
+    value: Rs 19,900
+  - label: Height (men / women)
+    value: 5'7" / 5'2"
 subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab police constable, syllabus, exam pattern, 2026, study plan]
 subtitle: Straight from the official 2026 notification - what is asked, how it is marked, and how to prepare for 2027.
