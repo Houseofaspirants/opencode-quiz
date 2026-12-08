@@ -32,6 +32,7 @@ board). A guide missing from that file fails the build, so an exam can never
 publish under an accidental URL.
 """
 
+import html
 import json
 import re
 import unicodedata
@@ -128,7 +129,8 @@ _RX_MAINS = tuple(re.compile(_nfd(p)) for p in _MAINS)
 def classify(heading, lang):
     """-> ("practice",) | tuple of PARTS the heading belongs to."""
     i = 1 if lang == "pa" else 0
-    h = _nfd(re.sub(r"<[^>]+>", "", heading))
+    # the heading arrives as HTML: "'ਤੇ" is "&#x27;ਤੇ" until unescaped
+    h = _nfd(html.unescape(re.sub(r"<[^>]+>", "", heading)))
     if _RX_PRACTICE[i].search(h):
         return ("practice",)
     keys = [k for k in PARTS if k in _RX and _RX[k][i].search(h)]
