@@ -324,6 +324,7 @@ const HOA = (() => {
     "Expected MCQs": "ਸੰਭਾਵਿਤ MCQs",
     "Privacy Policy": "ਪਰਾਈਵੇਸੀ ਨੀਤੀ",
     "Terms of Use": "ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ",
+    "Disclaimer": "ਬੇਦਾਅਵਾ",
     "Editorial Policy": "ਸੰਪਾਦਕੀ ਨੀਤੀ",
     "Telegram": "ਟੈਲੀਗ੍ਰਾਮ",
     "Join thousands of aspirants preparing together.":
@@ -970,6 +971,7 @@ const HOA = (() => {
           <a href="https://t.me/HouseOfAspirant" target="_blank" rel="noopener" data-i18n="Join Telegram">Join Telegram</a>
           <a href="privacy" data-i18n="Privacy Policy">Privacy Policy</a>
           <a href="terms" data-i18n="Terms of Use">Terms of Use</a>
+          <a href="disclaimer" data-i18n="Disclaimer">Disclaimer</a>
           <a href="editorial-policy" data-i18n="Editorial Policy">Editorial Policy</a>
         </div>
       </div>
@@ -979,6 +981,7 @@ const HOA = (() => {
         <nav aria-label="Legal">
           <a href="privacy">Privacy</a>
           <a href="terms">Terms</a>
+          <a href="disclaimer">Disclaimer</a>
           <a href="contact">Contact</a>
         </nav>
       </div>

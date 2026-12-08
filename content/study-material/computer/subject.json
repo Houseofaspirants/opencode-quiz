@@ -1,0 +1,105 @@
+{
+  "$note": "The fixed text of the Computer subject page (/study-computer and /pa/study-computer). Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers; a number with a published chapter is linked, the rest show greyed as coming soon. `chapters` holds optional one-line card summaries by chapter number; a chapter without one gets the first sentence of its page. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "subject-computer",
+  "completeNotes": "30",
+  "en": {
+    "title": "Computer Study Notes in English - PDFs",
+    "description": "Free chapter-wise Computer notes in English for Punjab Police, PSSSB and other government exams. Read online or download the PDF, no sign-up needed.",
+    "h1": "Computer Study Notes",
+    "intro": "Free chapter-wise Computer notes in English and Punjabi for Punjab Police, PSSSB and other government exams. Read online or download the PDF, no sign-up needed.",
+    "about": "Computer Awareness appears in almost every Punjab government recruitment paper. For Punjab Police IT Cadre and Intelligence Assistant it is a full section, and for Clerk, Senior Assistant, Patwari and Constable it gives sure marks in the general paper. Questions test basic concepts and terms, hardware, memory, software, networking, the internet, cyber security and MS Office. Most questions are direct and factual, so it is one of the most scoring subjects when studied in order.",
+    "tips": [
+      "Follow the chapters in order: basics, hardware and memory come first.",
+      "Write down abbreviations and shortcut keys in a notebook as you read them.",
+      "MS Office and cyber security are asked often, so revise them twice.",
+      "After each chapter, attempt the Computer MCQs.",
+      "Before the exam, read the Miscellaneous Facts chapter as a final revision."
+    ],
+    "mcqLabel": "Practise Computer MCQs",
+    "weightage": [
+      ["[Punjab Police IT Cadre](exam-punjab-police-it-cadre), [Intelligence Assistant](exam-punjab-police-intelligence-assistant)", "Very high", "Fundamentals in depth, plus networking, operating systems and security."],
+      ["[Senior Assistant](exam-senior-assistant), [Clerk](exam-clerk)", "High", "Fundamentals, MS Office, abbreviations; clerk posts also have a typing or skill test on the computer."],
+      ["[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [Patwari](exam-patwari)", "Medium", "Fundamentals, devices, memory units and abbreviations."],
+      ["[Banking](exam-banking), [SSC](exam-ssc) (central)", "Medium", "Computer awareness: basics, internet, security and abbreviations."]
+    ]
+  },
+  "pa": {
+    "title": "ਕੰਪਿਊਟਰ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਕੰਪਿਊਟਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।",
+    "h1": "ਕੰਪਿਊਟਰ ਦੇ ਨੋਟਸ",
+    "intro": "ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ ਕੰਪਿਊਟਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬੀ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।",
+    "about": "ਕੰਪਿਊਟਰ ਜਾਗਰੂਕਤਾ ਪੰਜਾਬ ਦੀ ਲਗਭਗ ਹਰ ਸਰਕਾਰੀ ਭਰਤੀ ਦੇ ਪੇਪਰ ਵਿੱਚ ਆਉਂਦੀ ਹੈ। ਪੰਜਾਬ ਪੁਲਿਸ IT ਕਾਡਰ ਅਤੇ ਇੰਟੈਲੀਜੈਂਸ ਅਸਿਸਟੈਂਟ ਲਈ ਇਹ ਪੂਰਾ ਸੈਕਸ਼ਨ ਹੈ, ਅਤੇ ਕਲਰਕ, ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ, ਪਟਵਾਰੀ ਤੇ ਕਾਂਸਟੇਬਲ ਦੇ ਜਨਰਲ ਪੇਪਰ ਵਿੱਚ ਇਹ ਪੱਕੇ ਨੰਬਰ ਦਿੰਦੀ ਹੈ। ਸਵਾਲ ਮੂਲ ਧਾਰਨਾਵਾਂ ਅਤੇ ਸ਼ਬਦਾਂ, ਹਾਰਡਵੇਅਰ, ਮੈਮਰੀ, ਸਾਫ਼ਟਵੇਅਰ, ਨੈੱਟਵਰਕਿੰਗ, ਇੰਟਰਨੈੱਟ, ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਅਤੇ MS Office ਤੋਂ ਆਉਂਦੇ ਹਨ। ਜ਼ਿਆਦਾਤਰ ਸਵਾਲ ਸਿੱਧੇ ਅਤੇ ਤੱਥਾਂ ਵਾਲੇ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਤਰਤੀਬ ਨਾਲ ਪੜ੍ਹਿਆ ਜਾਵੇ ਤਾਂ ਇਹ ਸਭ ਤੋਂ ਵੱਧ ਨੰਬਰ ਦੇਣ ਵਾਲੇ ਵਿਸ਼ਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।",
+    "tips": [
+      "ਅਧਿਆਇ ਤਰਤੀਬ ਨਾਲ ਪੜ੍ਹੋ: ਮੂਲ ਗੱਲਾਂ, ਹਾਰਡਵੇਅਰ ਅਤੇ ਮੈਮਰੀ ਪਹਿਲਾਂ ਆਉਂਦੇ ਹਨ।",
+      "ਪੜ੍ਹਦੇ ਸਮੇਂ ਸੰਖੇਪ ਰੂਪ (abbreviations) ਅਤੇ ਸ਼ਾਰਟਕੱਟ ਕੀਆਂ ਇੱਕ ਕਾਪੀ ਵਿੱਚ ਲਿਖਦੇ ਜਾਓ।",
+      "MS Office ਅਤੇ ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਵਾਰ-ਵਾਰ ਪੁੱਛੇ ਜਾਂਦੇ ਹਨ, ਇਸ ਲਈ ਇਹਨਾਂ ਨੂੰ ਦੋ ਵਾਰ ਦੁਹਰਾਓ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ ਕੰਪਿਊਟਰ ਦੇ MCQ ਹੱਲ ਕਰੋ।",
+      "ਪ੍ਰੀਖਿਆ ਤੋਂ ਪਹਿਲਾਂ ਆਖ਼ਰੀ ਦੁਹਰਾਈ ਵਜੋਂ ਫੁਟਕਲ ਤੱਥਾਂ ਵਾਲਾ ਅਧਿਆਇ ਪੜ੍ਹੋ।"
+    ],
+    "mcqLabel": "ਕੰਪਿਊਟਰ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "weightage": [
+      ["[ਪੰਜਾਬ ਪੁਲਿਸ IT ਕਾਡਰ](exam-punjab-police-it-cadre), [ਇੰਟੈਲੀਜੈਂਸ ਅਸਿਸਟੈਂਟ](exam-punjab-police-intelligence-assistant)", "ਬਹੁਤ ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ ਡੂੰਘਾਈ ਨਾਲ, ਨਾਲ ਹੀ ਨੈੱਟਵਰਕਿੰਗ, ਆਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਸੁਰੱਖਿਆ।"],
+      ["[ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exam-senior-assistant), [ਕਲਰਕ](exam-clerk)", "ਜ਼ਿਆਦਾ", "ਮੂਲ ਗੱਲਾਂ, MS Office, ਸੰਖੇਪ ਰੂਪ; ਕਲਰਕ ਅਸਾਮੀਆਂ ਲਈ ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪਿੰਗ ਜਾਂ ਸਕਿੱਲ ਟੈਸਟ ਵੀ ਹੁੰਦਾ ਹੈ।"],
+      ["[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ਪਟਵਾਰੀ](exam-patwari)", "ਦਰਮਿਆਨੀ", "ਮੂਲ ਗੱਲਾਂ, ਡਿਵਾਈਸਾਂ, ਮੈਮਰੀ ਦੀਆਂ ਇਕਾਈਆਂ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"],
+      ["[ਬੈਂਕਿੰਗ](exam-banking), [SSC](exam-ssc) (ਕੇਂਦਰੀ)", "ਦਰਮਿਆਨੀ", "ਕੰਪਿਊਟਰ ਜਾਗਰੂਕਤਾ: ਮੂਲ ਗੱਲਾਂ, ਇੰਟਰਨੈੱਟ, ਸੁਰੱਖਿਆ ਅਤੇ ਸੰਖੇਪ ਰੂਪ।"]
+    ]
+  },
+  "topics": [
+    {"en": "Computer Basics & History", "pa": "ਕੰਪਿਊਟਰ ਦੀਆਂ ਮੂਲ ਗੱਲਾਂ ਅਤੇ ਇਤਿਹਾਸ", "chapters": [
+      {"n": "01", "en": "Fundamentals", "pa": "ਮੂਲ ਗੱਲਾਂ (Fundamentals)"},
+      {"n": "02", "en": "Evolution", "pa": "ਵਿਕਾਸ (Evolution)"},
+      {"n": "03", "en": "Generations", "pa": "ਪੀੜ੍ਹੀਆਂ (Generations)"}]},
+    {"en": "Hardware", "pa": "ਹਾਰਡਵੇਅਰ", "chapters": [
+      {"n": "04", "en": "Input Devices", "pa": "ਇਨਪੁੱਟ ਡਿਵਾਈਸਾਂ"},
+      {"n": "05", "en": "Output Devices", "pa": "ਆਉਟਪੁੱਟ ਡਿਵਾਈਸਾਂ"},
+      {"n": "06", "en": "CPU", "pa": "CPU (ਕੇਂਦਰੀ ਪ੍ਰੋਸੈਸਿੰਗ ਯੂਨਿਟ)"},
+      {"n": "07", "en": "Computer System", "pa": "ਕੰਪਿਊਟਰ ਸਿਸਟਮ"}]},
+    {"en": "Memory", "pa": "ਮੈਮਰੀ", "chapters": [
+      {"n": "09", "en": "Computer Memory", "pa": "ਕੰਪਿਊਟਰ ਮੈਮਰੀ"},
+      {"n": "09A", "en": "Primary Memory", "pa": "ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ"},
+      {"n": "09B", "en": "Secondary Memory", "pa": "ਸੈਕੰਡਰੀ ਮੈਮਰੀ"}]},
+    {"en": "Software & Programming", "pa": "ਸਾਫ਼ਟਵੇਅਰ ਅਤੇ ਪ੍ਰੋਗਰਾਮਿੰਗ", "chapters": [
+      {"n": "08", "en": "Software", "pa": "ਸਾਫ਼ਟਵੇਅਰ"},
+      {"n": "10", "en": "Programming Language", "pa": "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ"},
+      {"n": "15", "en": "Operating System", "pa": "ਆਪਰੇਟਿੰਗ ਸਿਸਟਮ"}]},
+    {"en": "Networking", "pa": "ਨੈੱਟਵਰਕਿੰਗ", "chapters": [
+      {"n": "11", "en": "Computer Network", "pa": "ਕੰਪਿਊਟਰ ਨੈੱਟਵਰਕ"},
+      {"n": "12", "en": "Network Architectures", "pa": "ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਚਰ"},
+      {"n": "13", "en": "Modulation & Demodulation", "pa": "ਮੋਡੂਲੇਸ਼ਨ ਅਤੇ ਡੀਮੋਡੂਲੇਸ਼ਨ"},
+      {"n": "14", "en": "Network Models", "pa": "ਨੈੱਟਵਰਕ ਮਾਡਲ"}]},
+    {"en": "Internet & Communication", "pa": "ਇੰਟਰਨੈੱਟ ਅਤੇ ਸੰਚਾਰ", "chapters": [
+      {"n": "16", "en": "Internet", "pa": "ਇੰਟਰਨੈੱਟ"},
+      {"n": "17", "en": "Email", "pa": "ਈ-ਮੇਲ"},
+      {"n": "22", "en": "Web Search Engines", "pa": "ਵੈੱਬ ਸਰਚ ਇੰਜਣ"},
+      {"n": "23", "en": "VoIP", "pa": "VoIP"},
+      {"n": "24", "en": "Social Media & Instant Messaging", "pa": "ਸੋਸ਼ਲ ਮੀਡੀਆ ਅਤੇ ਇੰਸਟੈਂਟ ਮੈਸੇਜਿੰਗ"}]},
+    {"en": "Cyber Security", "pa": "ਸਾਈਬਰ ਸੁਰੱਖਿਆ", "chapters": [
+      {"n": "18", "en": "Cyber Security", "pa": "ਸਾਈਬਰ ਸੁਰੱਖਿਆ"},
+      {"n": "19", "en": "Malware", "pa": "ਮਾਲਵੇਅਰ"},
+      {"n": "20", "en": "Network Security", "pa": "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ"},
+      {"n": "21", "en": "Encryption & Cryptography", "pa": "ਇਨਕ੍ਰਿਪਸ਼ਨ ਅਤੇ ਕ੍ਰਿਪਟੋਗ੍ਰਾਫ਼ੀ"}]},
+    {"en": "MS Office", "pa": "MS Office", "chapters": [
+      {"n": "25", "en": "MS Word", "pa": "MS Word"},
+      {"n": "26", "en": "MS Excel", "pa": "MS Excel"},
+      {"n": "27", "en": "MS PowerPoint", "pa": "MS PowerPoint"}]},
+    {"en": "Quick Facts & Revision", "pa": "ਤੁਰੰਤ ਤੱਥ ਅਤੇ ਦੁਹਰਾਈ", "chapters": [
+      {"n": "28", "en": "Miscellaneous Facts (abbreviations, shortcuts)", "pa": "ਫੁਟਕਲ ਤੱਥ (ਸੰਖੇਪ ਰੂਪ, ਸ਼ਾਰਟਕੱਟ)"},
+      {"n": "29", "en": "Mobile Phones", "pa": "ਮੋਬਾਈਲ ਫ਼ੋਨ"}]}
+  ],
+  "chapters": {
+    "01": {"en": "What a computer is, the input-process-output cycle, its features, limits and types.",
+           "pa": "ਕੰਪਿਊਟਰ ਕੀ ਹੈ, ਇਨਪੁੱਟ-ਪ੍ਰੋਸੈਸ-ਆਉਟਪੁੱਟ ਚੱਕਰ, ਇਸ ਦੀਆਂ ਖ਼ੂਬੀਆਂ, ਸੀਮਾਵਾਂ ਅਤੇ ਕਿਸਮਾਂ।"},
+    "02": {"en": "From the abacus and Babbage's engines to ENIAC, UNIVAC and the people behind them.",
+           "pa": "ਅਬੈਕਸ ਅਤੇ ਬੈਬੇਜ ਦੇ ਇੰਜਣਾਂ ਤੋਂ ENIAC, UNIVAC ਤੱਕ, ਅਤੇ ਇਹਨਾਂ ਨੂੰ ਬਣਾਉਣ ਵਾਲੇ ਲੋਕ।"},
+    "03": {"en": "The five generations, each with its technology, memory, languages and example machines.",
+           "pa": "ਪੰਜ ਪੀੜ੍ਹੀਆਂ: ਹਰ ਇੱਕ ਦੀ ਤਕਨੀਕ, ਮੈਮਰੀ, ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਉਦਾਹਰਨ ਕੰਪਿਊਟਰ।"},
+    "04": {"en": "Keyboard, mouse, scanners and the OMR, OCR, MICR and barcode readers exams ask about.",
+           "pa": "ਕੀ-ਬੋਰਡ, ਮਾਊਸ, ਸਕੈਨਰ ਅਤੇ OMR, OCR, MICR ਤੇ ਬਾਰਕੋਡ ਰੀਡਰ, ਜੋ ਪੇਪਰਾਂ ਵਿੱਚ ਪੁੱਛੇ ਜਾਂਦੇ ਹਨ।"},
+    "05": {"en": "Monitors (CRT, LCD, LED), impact and non-impact printers, plotters, speakers and projectors.",
+           "pa": "ਮਾਨੀਟਰ (CRT, LCD, LED), ਇੰਪੈਕਟ ਅਤੇ ਨਾਨ-ਇੰਪੈਕਟ ਪ੍ਰਿੰਟਰ, ਪਲਾਟਰ, ਸਪੀਕਰ ਅਤੇ ਪ੍ਰੋਜੈਕਟਰ।"},
+    "06": {"en": "The brain of the computer: ALU, control unit, registers, clock speed and cores.",
+           "pa": "ਕੰਪਿਊਟਰ ਦਾ ਦਿਮਾਗ਼: ALU, ਕੰਟਰੋਲ ਯੂਨਿਟ, ਰਜਿਸਟਰ, ਕਲਾਕ ਸਪੀਡ ਅਤੇ ਕੋਰ।"},
+    "07": {"en": "Hardware and software, the motherboard and its parts, and every port from USB to HDMI.",
+           "pa": "ਹਾਰਡਵੇਅਰ ਅਤੇ ਸਾਫ਼ਟਵੇਅਰ, ਮਦਰਬੋਰਡ ਤੇ ਇਸ ਦੇ ਹਿੱਸੇ, ਅਤੇ USB ਤੋਂ HDMI ਤੱਕ ਹਰ ਪੋਰਟ।"}
+  }
+}

@@ -4446,3 +4446,37 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
   padding-bottom: 8px; border-bottom: 1px solid var(--border); font-size: 1.08rem; }
 .chx-chapter-head .chx-num { flex: none; }
 .chx-chapter { --chx: var(--brand); }
+
+/* ------------------------------------------- Study subject page template */
+.study-stats { margin-top: 10px; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+.page-hero .study-lang-tabs { margin-top: 14px; }
+.chapter-grid { margin-top: 18px; }
+.chapter-card { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.chapter-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.chapter-num {
+  font-weight: 800; font-size: 0.8rem; letter-spacing: 0.04em;
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+}
+.chapter-badges:empty { display: none; }
+.chapter-card h3 { margin: 0; font-size: 1.05rem; line-height: 1.35; }
+.chapter-card h3 a { color: inherit; text-decoration: none; }
+.chapter-card h3 a:hover { color: var(--brand); }
+.chapter-summary { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+.chapter-card .part-meta { margin: 0; font-size: 0.82rem; color: var(--muted); }
+.chapter-actions { margin-top: auto; padding-top: 6px; gap: 8px; }
+.chapter-complete {
+  margin-top: 18px; display: flex; flex-wrap: wrap; gap: 14px;
+  align-items: center; justify-content: space-between;
+}
+.chapter-complete h3 { margin: 0 0 4px; }
+.study-block h2 { margin-bottom: 12px; }
+.topic-groups { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 14px; }
+.topic-group { border: 1px solid var(--border); border-radius: var(--r-lg); padding: 16px 18px; background: var(--surface); }
+.topic-group h3 { margin: 0 0 10px; font-size: 1rem; }
+.topic-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.topic-group li { font-size: 0.92rem; line-height: 1.4; }
+.topic-group li a { text-decoration: none; }
+.topic-group li.is-soon { color: var(--muted); opacity: 0.75; }
+.topic-num { display: inline-block; min-width: 2.4em; font-weight: 700; font-variant-numeric: tabular-nums; }
+.topic-soon { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin-left: 4px; }

@@ -421,3 +421,25 @@
   syncLang();
   apply();
 })();
+
+/* "New" on a subject page's chapter cards: a chapter published in the last
+ * 7 days. Worked out here, from each card's data-published date, so the
+ * built HTML never changes just because a day has passed. */
+(() => {
+  const cards = document.querySelectorAll(".chapter-card[data-published]");
+  if (!cards.length) return;
+  const label = document.documentElement.lang === "pa" ? "ਨਵਾਂ" : "New";
+  const week = 7 * 24 * 60 * 60 * 1000;
+  const now = Date.now();
+  cards.forEach((card) => {
+    const iso = card.getAttribute("data-published") || "";
+    const when = Date.parse(iso + "T00:00:00+05:30");
+    if (Number.isNaN(when) || now - when > week || when > now + week) return;
+    const slot = card.querySelector(".chapter-badges");
+    if (!slot) return;
+    const badge = document.createElement("span");
+    badge.className = "badge badge-success";
+    badge.textContent = label;
+    slot.appendChild(badge);
+  });
+})();

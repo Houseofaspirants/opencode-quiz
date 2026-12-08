@@ -113,4 +113,4 @@ ALU CPU ਦਾ **ਕੈਲਕੁਲੇਟਰ ਅਤੇ ਫ਼ੈਸਲਾ ਕਰ
 - ਕਲੌਕ ਸਪੀਡ **GHz** ਵਿੱਚ।
 - ਮੁੱਖ ਕੰਪਨੀਆਂ: **Intel ਅਤੇ AMD**।
 
-ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-06-central-processing-unit) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰ ਸਿਸਟਮ](/material-computer-pa-ch07)।
+ਇਸ ਅਧਿਆਇ ਦਾ ਅਭਿਆਸ [ਕੰਪਿਊਟਰ MCQ](/category-computer-06-central-processing-unit) ਉੱਤੇ ਕਰੋ। ਅਗਲਾ ਅਧਿਆਇ: [ਕੰਪਿਊਟਰ ਸਿਸਟਮ](/material-computer-system-notes-punjabi)।

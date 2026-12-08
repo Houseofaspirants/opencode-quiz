@@ -113,4 +113,4 @@ A **core** is an individual processing unit inside the CPU. More cores let the C
 - Clock speed is measured in **GHz**.
 - Main makers: **Intel and AMD**.
 
-Practise this chapter in the [Computer MCQs](/category-computer-06-central-processing-unit). Next, see how the CPU fits with the rest of the machine in [Computer System](/material-computer-en-ch07).
+Practise this chapter in the [Computer MCQs](/category-computer-06-central-processing-unit). Next, see how the CPU fits with the rest of the machine in [Computer System](/material-computer-system-notes-english).

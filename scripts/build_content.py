@@ -2060,7 +2060,7 @@ def _is_material(path):
     never a hand-written `<file>.summary.md` (that is part of its file)."""
     return (path.is_file()
             and not path.name.lower().startswith("readme")
-            and path.name != "metadata.json"
+            and path.name not in ("metadata.json", "subject.json")
             and not path.name.lower().endswith(SUMMARY_SUFFIX)
             and not path.name.lower().endswith(PAGE_SUFFIX)
             and path.name.lower() not in STUDY_ABOUT_FILES.values()
@@ -2077,9 +2077,65 @@ STUDY_ABOUT_FILES = {"en": "about.md", "pa": "about.pa.md"}
 
 
 def study_subject_about(subject, lang):
-    """The subject's hand-written introduction in `lang` (Markdown), or ""."""
+    """The subject's hand-written introduction in `lang`, or "".
+
+    subject.json (the subject-page template's config) wins; a subject not yet
+    moved to it keeps its about.md / about.pa.md."""
+    cfg = study_subject_config(subject)
+    if cfg:
+        return str((cfg.get(lang) or {}).get("about") or "").strip()
     side = CONTENT / STUDY_DIR / subject / STUDY_ABOUT_FILES[lang]
     return side.read_text(encoding="utf-8").strip() if side.is_file() else ""
+
+
+# The fixed text of a subject page, one file per subject with an `en` and a
+# `pa` block: content/study-material/<subject>/subject.json. It never lists
+# chapters - the cards come from the chapter folders - only the syllabus map
+# (`topics`, by chapter number), the weightage rows, the study tips and
+# optional one-line card summaries (`chapters`, by chapter number).
+STUDY_SUBJECT_CONFIG = "subject.json"
+_STUDY_CFG_KEYS = {"title", "description", "h1", "intro", "about", "tips",
+                   "mcqLabel", "weightage"}
+
+
+def study_subject_config(subject):
+    """The subject's subject.json, validated, or None when it has none."""
+    side = CONTENT / STUDY_DIR / subject / STUDY_SUBJECT_CONFIG
+    if not side.is_file():
+        return None
+    try:
+        cfg = json.loads(side.read_text(encoding="utf-8"))
+    except ValueError as e:
+        err(f"{side.relative_to(ROOT)}: not valid JSON ({e})")
+        return None
+    where = side.relative_to(ROOT)
+    for lang in ("en", "pa"):
+        block = cfg.get(lang)
+        if block is None:
+            continue
+        missing = sorted(_STUDY_CFG_KEYS - set(block))
+        if missing:
+            err(f"{where}: `{lang}` is missing {', '.join(missing)}")
+        if len(str(block.get("title") or "")) > 60:
+            err(f"{where}: `{lang}.title` is over 60 characters")
+        d = len(str(block.get("description") or ""))
+        if d and not 140 <= d <= 160:
+            err(f"{where}: `{lang}.description` is {d} characters (140-160)")
+    return cfg
+
+
+_CH_NUM = re.compile(r"^\s*(\d+)\s*([A-Za-z]?)\b")
+
+
+def study_chapter_number(text):
+    """`09A - Primary Memory` -> ("09A", (9, "A")); None when unnumbered.
+
+    The key sorts 09, 09A, 09B, 10 and matches "9a" to "09A"."""
+    m = _CH_NUM.match(str(text or ""))
+    if not m:
+        return None
+    n, letter = int(m.group(1)), m.group(2).upper()
+    return f"{n:02d}{letter}", (n, letter)
 
 
 def hand_page(rel):
@@ -6271,6 +6327,183 @@ def _study_note_li(rec, lang):
             f'</span></li>')
 
 
+STUDY_TPL_UI = {
+    "en": {"read": "Read online", "pdf": "PDF", "ch": "Chapter", "updated": "Last updated",
+           "about": "About {name}", "topics": "What you will study",
+           "topics_p": "The full {name} syllabus, grouped by topic. Chapters already "
+                       "published are linked; the rest are on their way.",
+           "weight": "Weight in government exams", "study": "How to study {name}",
+           "soon": "Coming soon", "complete": "Complete notes",
+           "complete_p": "Every chapter in one file, for revision.",
+           "download": "Download complete notes", "new": "New",
+           "head": ("Exam", "Weight", "What gets asked"), "ad": "Advertisement"},
+    "pa": {"read": "ਆਨਲਾਈਨ ਪੜ੍ਹੋ", "pdf": "PDF", "ch": "ਅਧਿਆਇ", "updated": "ਆਖ਼ਰੀ ਅੱਪਡੇਟ",
+           "about": "{name} ਬਾਰੇ", "topics": "ਤੁਸੀਂ ਕੀ ਪੜ੍ਹੋਗੇ",
+           "topics_p": "{name} ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ, ਵਿਸ਼ੇ ਅਨੁਸਾਰ। ਜੋ ਅਧਿਆਇ ਛਪ ਚੁੱਕੇ ਹਨ ਉਹ "
+                       "ਲਿੰਕ ਹਨ; ਬਾਕੀ ਜਲਦੀ ਆ ਰਹੇ ਹਨ।",
+           "weight": "ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਵਿੱਚ ਮਹੱਤਤਾ", "study": "{name} ਕਿਵੇਂ ਪੜ੍ਹੀਏ",
+           "soon": "ਜਲਦੀ ਆ ਰਿਹਾ", "complete": "ਪੂਰੇ ਨੋਟਸ",
+           "complete_p": "ਸਾਰੇ ਅਧਿਆਇ ਇੱਕੋ ਫ਼ਾਈਲ ਵਿੱਚ, ਦੁਹਰਾਈ ਲਈ।",
+           "download": "ਪੂਰੇ ਨੋਟਸ ਡਾਊਨਲੋਡ ਕਰੋ", "new": "ਨਵਾਂ",
+           "head": ("ਪ੍ਰੀਖਿਆ", "ਮਹੱਤਤਾ", "ਕੀ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ"), "ad": "ਇਸ਼ਤਿਹਾਰ"},
+}
+_CH_PREFIX = re.compile(r"^\s*(?:Chapter|ਅਧਿਆਇ)\s*\d+[A-Za-z]?\s*[:.\-]\s*", re.I)
+
+
+def _auto_card_summary(rec):
+    """A chapter card's one line when subject.json gives none: the first
+    sentence of the chapter page's opening paragraph."""
+    body = hand_page(str(rec.get("path") or rec.get("pdf") or ""))
+    for block in re.split(r"\n\s*\n", body):
+        block = block.strip()
+        if not block or block.startswith(("#", "-", "*", "|", ">", "!")):
+            continue
+        text = re.sub(r"\*\*|__|`", "", block.replace("\n", " "))
+        text = _LINK.sub(lambda m: m.group(1), text)
+        first = re.split(r"(?<=[.!?।])\s", text, maxsplit=1)[0]
+        return clip(first, 140)
+    return ""
+
+
+def study_subject_template(p, by_file, cfg, name):
+    """The data-driven subject page (subject.json present).
+
+    Returns the page's sections, the newest chapter date, the note count and
+    the ItemList entries. Every chapter fact - number, title, summary, pages,
+    reading time, PDF, date - comes from the chapter folders; subject.json
+    only says what the subject is and which syllabus area each number is."""
+    lang = p["lang"]
+    t, u = STUDY_UI[lang], STUDY_TPL_UI[lang]
+    block = cfg.get(lang) or cfg.get("en") or {}
+    summaries = cfg.get("chapters") or {}
+    complete_n = (study_chapter_number(cfg.get("completeNotes")) or ("", None))[0]
+    chapters, items, n_notes, newest = [], [], 0, ""
+    for ch in p["chapters"]:
+        recs = [by_file[x["file"]] for x in ch["parts"] if x["file"] in by_file]
+        if not recs:
+            continue
+        num = study_chapter_number(ch["id"])
+        label = _chapter_label(ch, by_file) if lang == "pa" else ch["name"]
+        title = _CH_PREFIX.sub("", str(label)) or str(label)
+        published = max(str(r.get("published") or "")[:10] for r in recs)
+        newest = max(newest, published)
+        n_notes += len(recs)
+        multi = len(recs) > 1 and ch.get("page")
+        read = ch["page"] if multi else recs[0]["file"]
+        summ = (summaries.get(num[0]) or {}).get(lang) if num else None
+        chapters.append({
+            "num": num, "title": title, "read": read,
+            "pdf": "" if multi else pdf_href(recs[0].get("pdf") or recs[0].get("path") or ""),
+            "pages": sum(int(r.get("pdfPages") or 0) for r in recs),
+            "minutes": sum(int(r.get("readingMinutes") or 0) for r in recs),
+            "parts": len(recs) if multi else 0, "published": published,
+            "summary": summ or _auto_card_summary(recs[0])})
+    chapters.sort(key=lambda c: (c["num"] is None, c["num"][1] if c["num"] else (0, ""),
+                                 c["title"]))
+    by_num = {c["num"][0]: c for c in chapters if c["num"]}
+    complete = by_num.get(complete_n) if complete_n else None
+
+    def card(c):
+        meta = []
+        if c["parts"]:
+            meta.append(f'{c["parts"]} {t["parts"]}')
+        if c["pages"]:
+            meta.append(f'{c["pages"]} {t["pages"]}')
+        if c["minutes"]:
+            meta.append(f'{c["minutes"]} {t["min"]}')
+        num = c["num"][0] if c["num"] else ""
+        pdf = (f'<a class="btn btn-sm btn-soft" href="{esc(c["pdf"])}" download '
+               f'rel="noopener">{u["pdf"]} ↓</a>' if c["pdf"] else "")
+        return (f'<article class="card chapter-card" data-published="{esc(c["published"])}">'
+                f'<div class="chapter-card-top"><span class="chapter-num" aria-label="'
+                f'{u["ch"]} {esc(num)}">{esc(num)}</span>'
+                f'<span class="chapter-badges"></span></div>'
+                f'<h3><a href="{esc(c["read"])}">{esc(c["title"])}</a></h3>'
+                + (f'<p class="chapter-summary">{esc(c["summary"])}</p>' if c["summary"] else "")
+                + (f'<p class="part-meta">{" &middot; ".join(esc(m) for m in meta)}</p>'
+                   if meta else "")
+                + f'<div class="btn-row chapter-actions"><a class="btn btn-sm btn-primary" '
+                f'href="{esc(c["read"])}">{u["read"]}</a>{pdf}</div></article>')
+
+    grid = [c for c in chapters if c is not complete]
+    for c in grid:
+        items.append((f'{u["ch"]} {c["num"][0]}: {c["title"]}' if c["num"] else c["title"],
+                      f'{DOMAIN}/{c["read"][:-5]}'))
+    complete_html = ""
+    if complete:
+        items.append((u["complete"], f'{DOMAIN}/{complete["read"][:-5]}'))
+        dl = complete["pdf"] or complete["read"]
+        complete_html = (
+            f'<div class="card card-pad chapter-complete"><div><h3>{u["complete"]}</h3>'
+            f'<p class="muted">{u["complete_p"]}</p></div><div class="btn-row">'
+            f'<a class="btn btn-primary" href="{esc(dl)}"'
+            f'{" download" if complete["pdf"] else ""}>{u["download"]} ↓</a>'
+            f'<a class="btn btn-soft" href="{esc(complete["read"])}">{u["read"]}</a></div></div>')
+    grid_html = (f'<div class="grid grid-3 chapter-grid">{"".join(card(c) for c in grid)}</div>'
+                 if grid else f"""<div class="empty-state">
+            <span class="es-icon" aria-hidden="true">📚</span>
+            <h3>{t["empty_h"]}</h3><p>{t["empty_p"]}</p></div>""")
+    ad = (f'<div class="ad-slot" data-ad-slot-position="{{pos}}"><div>'
+          f'<div class="ad-label">{u["ad"]}</div></div></div>')
+
+    def section(sid, heading, body):
+        return f"""    <section class="section study-block" id="{sid}" style="padding-top:0">
+      <div class="container">
+        <h2>{esc(heading)}</h2>
+        {body}
+      </div>
+    </section>"""
+
+    # What you will study: every syllabus area, its published chapters linked.
+    topic_html = []
+    for topic in cfg.get("topics") or []:
+        lis = []
+        for entry in topic.get("chapters") or []:
+            num = (study_chapter_number(entry.get("n")) or ("", None))[0]
+            label = str(entry.get(lang) or entry.get("en") or num)
+            c = by_num.get(num)
+            if c:
+                lis.append(f'<li><a href="{esc(c["read"])}"><span class="topic-num">'
+                           f'{esc(num)}</span> {esc(label)}</a></li>')
+            else:
+                lis.append(f'<li class="is-soon"><span class="topic-num">{esc(num)}</span> '
+                           f'{esc(label)} <span class="topic-soon">{u["soon"]}</span></li>')
+        topic_html.append(f'<div class="topic-group"><h3>{esc(topic.get(lang) or topic.get("en") or "")}'
+                          f'</h3><ul>{"".join(lis)}</ul></div>')
+    head_row = "| " + " | ".join(u["head"]) + " |\n|---|---|---|\n"
+    rows = "".join("| " + " | ".join(str(c).replace("|", "/") for c in r) + " |\n"
+                   for r in block.get("weightage") or [])
+    weight_html, _ = md_to_html(head_row + rows) if rows else ("", [])
+    tips = "".join(f"<li>{md_inline(x)}</li>" for x in block.get("tips") or [])
+    mcq = str(cfg.get("mcq") or "")
+    mcq_btn = (f'<p><a class="btn btn-primary" href="{esc(mcq)}">'
+               f'{esc(block.get("mcqLabel") or "MCQs")} →</a></p>' if mcq else "")
+
+    sections = [f"""    <section class="section" id="chapters" style="padding-top:0">
+      <div class="container">
+        <h2>{t["chapters_h"]}</h2>
+        {complete_html}
+        {grid_html}
+        {ad.format(pos="after-chapters")}
+      </div>
+    </section>"""]
+    if block.get("about"):
+        sections.append(section("about", u["about"].format(name=name),
+                                f'<div class="prose">{md_to_html(str(block["about"]))[0]}</div>'))
+    if topic_html:
+        sections.append(section("syllabus", u["topics"],
+                                f'<p class="muted">{esc(u["topics_p"].format(name=name))}</p>'
+                                f'<div class="topic-groups">{"".join(topic_html)}</div>'))
+    if weight_html:
+        sections.append(section("weightage", u["weight"],
+                                f'<div class="prose">{weight_html}</div>'
+                                + ad.format(pos="after-weightage")))
+    if tips or mcq_btn:
+        sections.append(section("how-to-study", u["study"].format(name=name),
+                                f'<div class="prose"><ul>{tips}</ul></div>{mcq_btn}'))
+    return sections, newest, n_notes, items
+
+
 def study_section_page(p, by_file, rows_by_id):
     """Render one study section page (subject, GK hub or chapter)."""
     lang, row, kind = p["lang"], p["row"], p["kind"]
@@ -6292,6 +6525,7 @@ def study_section_page(p, by_file, rows_by_id):
                        gk["pages"][lang]))
     sections = []
     items = []
+    desc_override, date_modified = "", ""
 
     if kind == "gk":
         title = (f"{of} ਨੋਟਸ - ਭਾਰਤ GK ਅਤੇ ਪੰਜਾਬ GK" if lang == "pa"
@@ -6353,6 +6587,18 @@ def study_section_page(p, by_file, rows_by_id):
             desc_base = (f"{cname}: {of} ਇਸ ਅਧਿਆਇ ਦੇ {len(recs)} ਭਾਗ, ਪੰਜਾਬੀ ਵਿੱਚ।"
                          if lang == "pa" else
                          f"{cname}: all {len(recs)} parts of this {name} chapter, in English.")
+        elif study_subject_config(row["id"]) and (study_subject_config(row["id"]).get(lang)):
+            cfg = study_subject_config(row["id"])
+            block = cfg[lang]
+            title, h1, lead = block["title"], block["h1"], block["intro"]
+            sections, date_modified, n_notes, items = study_subject_template(
+                p, by_file, cfg, name)
+            stats = [f'{n_notes} {t["notes"] if n_notes != 1 else t["note"]}']
+            if date_modified:
+                stats.append(f'{STUDY_TPL_UI[lang]["updated"]} '
+                             f'{pa_date(date_modified) if lang == "pa" else fmt_date(date_modified)}')
+            count_line = " &middot; ".join(esc(x) for x in stats)
+            desc_override = block["description"]
         else:
             # "English notes in English" says nothing twice: the language
             # subjects drop the language phrase.
@@ -6430,7 +6676,9 @@ def study_section_page(p, by_file, rows_by_id):
       </div>
     </section>""")
 
-    if lang == "pa":
+    if desc_override:
+        desc = desc_override
+    elif lang == "pa":
         desc = fit_study_description(desc_base, [
             " ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਦੀ ਤਿਆਰੀ ਲਈ।", " ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
             " ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ, ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।", " ਹਰ ਉਮੀਦਵਾਰ ਲਈ।",
@@ -6445,6 +6693,8 @@ def study_section_page(p, by_file, rows_by_id):
              breadcrumb_node({"id": f"{url}#breadcrumb",
                               "items": [(n, u) for n, u, _ in crumbs]})]
     nodes[0]["mainEntity"] = {"@id": f"{url}#items"}
+    if date_modified:
+        nodes[0]["dateModified"] = date_modified
     nodes.append({"@type": "ItemList", "@id": f"{url}#items",
                   "numberOfItems": len(items),
                   "itemListElement": [{"@type": "ListItem", "position": i + 1,
@@ -6488,13 +6738,16 @@ def study_section_page(p, by_file, rows_by_id):
                 + f'>{label} ({x["count"]})</a>'
                 for code, x, label in (("en", en_p, "English"), ("pa", pa_p, "ਪੰਜਾਬੀ")))
             + "</nav>")
+    lead_p = f'\n        <p class="muted" style="max-width:70ch">{esc(lead)}</p>'
+    # Template pages: intro, then the language switch, then the live stats.
+    hero_rest = (lead_p + lang_tabs + f'\n        <p class="study-stats">{count_line}</p>'
+                 if desc_override else lang_tabs + lead_p)
     html += f"""  <main id="main">
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">{trail}</nav>
-        <span class="eyebrow">{esc(icon)} {count_line}</span>
-        <h1>{esc(h1)}</h1>{lang_tabs}
-        <p class="muted" style="max-width:70ch">{esc(lead)}</p>
+        <span class="eyebrow">{esc(icon)} {t["lang"] if desc_override else count_line}</span>
+        <h1>{esc(h1)}</h1>{hero_rest}
       </div>
     </section>
 {chr(10).join(sections)}
