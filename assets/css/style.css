@@ -4269,18 +4269,7 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
 @media (max-width: 520px) {
   .xh-grid { grid-template-columns: minmax(0, 1fr); }
 }
-/* One page per exam: the pill row is a jump bar that stays under the header
-   while the reader scrolls; core.js marks the part on screen. */
-.prose .xh-jump, .xh-jump {
-  position: sticky; top: var(--header-h); z-index: 20;
-  margin: 0 0 18px; padding: 10px 0; scrollbar-width: none;
-  background: var(--bg);
-}
-.xh-jump::-webkit-scrollbar { display: none; }
-.prose .xh-jump .xh-pill[aria-current="true"] {
-  background: var(--brand); border-color: var(--brand); color: #fff;
-}
-.prose .xh-pill-out { border-style: dashed; }
+/* One page per exam: every part is an anchored section. */
 .xh-part, .xh-anchor, .xh-part h2 { scroll-margin-top: calc(var(--header-h) + 72px); }
 .xh-part { padding-top: 6px; }
 .xh-part + .xh-part { border-top: 1px solid var(--border); margin-top: 28px; padding-top: 18px; }
@@ -4303,6 +4292,14 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
   background: var(--surface);
 }
 .xh-next p { margin: 0; }
+.prose .xh-dl { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
+.prose .xh-dl li { margin: 0; padding: 0; }
+.prose .xh-dl a {
+  display: block; padding: 12px 16px; border: 1px solid var(--border);
+  border-radius: var(--r-md); background: var(--surface); font-weight: 600;
+  text-decoration: none;
+}
+.prose .xh-dl a:hover { border-color: var(--brand); }
 
 /* ---------------------------------------------------------------- /exams
    The exam directory (build_content.py exam_directory): a search box, a row of

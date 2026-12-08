@@ -21,7 +21,7 @@
  },
  "counts": {
   "nodes": 1109,
-  "edges": 11012,
+  "edges": 10888,
   "silos": 35,
   "clusters": 266,
   "pillars": 34
@@ -37091,12 +37091,6 @@
   },
   {
    "from": "exams/chandigarh-police-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/chandigarh-police-constable.html",
    "to": "pa/exams/chandigarh-police-constable.html",
    "rel": "contextual",
    "weight": 1
@@ -37266,12 +37260,6 @@
   {
    "from": "exams/ppsc-building-inspector.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-building-inspector.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -37475,12 +37463,6 @@
   },
   {
    "from": "exams/ppsc-cooperative-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-cooperative-inspector.html",
    "to": "pa/exams/ppsc-cooperative-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -37649,12 +37631,6 @@
   },
   {
    "from": "exams/ppsc-draftsman.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-draftsman.html",
    "to": "pa/exams/ppsc-draftsman.html",
    "rel": "contextual",
    "weight": 1
@@ -37818,12 +37794,6 @@
   {
    "from": "exams/ppsc-functional-manager.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-functional-manager.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -37998,12 +37968,6 @@
   {
    "from": "exams/ppsc-junior-auditor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/ppsc-junior-auditor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38184,12 +38148,6 @@
   {
    "from": "exams/psssb-anganwadi-supervisor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-anganwadi-supervisor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38387,12 +38345,6 @@
   },
   {
    "from": "exams/psssb-bijli-saz-junior-technician.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-bijli-saz-junior-technician.html",
    "to": "pa/exams/psssb-bijli-saz-junior-technician.html",
    "rel": "contextual",
    "weight": 1
@@ -38568,12 +38520,6 @@
   {
    "from": "exams/psssb-clerk-accounts.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-accounts.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -38765,12 +38711,6 @@
   },
   {
    "from": "exams/psssb-clerk-data-entry-operator.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-data-entry-operator.html",
    "to": "pa/exams/psssb-clerk-data-entry-operator.html",
    "rel": "contextual",
    "weight": 1
@@ -38946,12 +38886,6 @@
   {
    "from": "exams/psssb-clerk-it.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-it.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39149,12 +39083,6 @@
   },
   {
    "from": "exams/psssb-clerk-legal.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk-legal.html",
    "to": "pa/exams/psssb-clerk-legal.html",
    "rel": "contextual",
    "weight": 1
@@ -39336,12 +39264,6 @@
   {
    "from": "exams/psssb-clerk.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-clerk.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39539,12 +39461,6 @@
   },
   {
    "from": "exams/psssb-craft-instructor.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-craft-instructor.html",
    "to": "pa/exams/psssb-craft-instructor.html",
    "rel": "contextual",
    "weight": 1
@@ -39726,12 +39642,6 @@
   {
    "from": "exams/psssb-dairy-development-inspector.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-dairy-development-inspector.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -39929,12 +39839,6 @@
   },
   {
    "from": "exams/psssb-deputy-ranger.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-deputy-ranger.html",
    "to": "pa/exams/psssb-deputy-ranger.html",
    "rel": "contextual",
    "weight": 1
@@ -40104,12 +40008,6 @@
   {
    "from": "exams/psssb-district-treasurer.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-district-treasurer.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -40301,12 +40199,6 @@
   },
   {
    "from": "exams/psssb-draftsman.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-draftsman.html",
    "to": "pa/exams/psssb-draftsman.html",
    "rel": "contextual",
    "weight": 1
@@ -40488,12 +40380,6 @@
   {
    "from": "exams/psssb-driver.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-driver.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -40685,12 +40571,6 @@
   },
   {
    "from": "exams/psssb-excise-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-excise-inspector.html",
    "to": "pa/exams/psssb-excise-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -40866,12 +40746,6 @@
   {
    "from": "exams/psssb-fireman.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-fireman.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41075,12 +40949,6 @@
   },
   {
    "from": "exams/psssb-forest-guard.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-forest-guard.html",
    "to": "pa/exams/psssb-forest-guard.html",
    "rel": "contextual",
    "weight": 1
@@ -41256,12 +41124,6 @@
   {
    "from": "exams/psssb-forester.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-forester.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41448,12 +41310,6 @@
   {
    "from": "exams/psssb-group-d.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-group-d.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41646,12 +41502,6 @@
   {
    "from": "exams/psssb-horticulture-supervisor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-horticulture-supervisor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -41855,12 +41705,6 @@
   },
   {
    "from": "exams/psssb-hostel-superintendent.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-hostel-superintendent.html",
    "to": "pa/exams/psssb-hostel-superintendent.html",
    "rel": "contextual",
    "weight": 1
@@ -42053,12 +41897,6 @@
   },
   {
    "from": "exams/psssb-jail-warder.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-jail-warder.html",
    "to": "pa/exams/psssb-jail-warder.html",
    "rel": "contextual",
    "weight": 1
@@ -42234,12 +42072,6 @@
   {
    "from": "exams/psssb-junior-draftsman.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-junior-draftsman.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42432,12 +42264,6 @@
   {
    "from": "exams/psssb-lab-attendant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-lab-attendant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -42641,12 +42467,6 @@
   },
   {
    "from": "exams/psssb-labour-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-labour-inspector.html",
    "to": "pa/exams/psssb-labour-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -42822,12 +42642,6 @@
   {
    "from": "exams/psssb-librarian.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-librarian.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43019,12 +42833,6 @@
   },
   {
    "from": "exams/psssb-line-superintendent.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-line-superintendent.html",
    "to": "pa/exams/psssb-line-superintendent.html",
    "rel": "contextual",
    "weight": 1
@@ -43200,12 +43008,6 @@
   {
    "from": "exams/psssb-personal-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-personal-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43397,12 +43199,6 @@
   },
   {
    "from": "exams/psssb-proof-reader-copy-holder.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-proof-reader-copy-holder.html",
    "to": "pa/exams/psssb-proof-reader-copy-holder.html",
    "rel": "contextual",
    "weight": 1
@@ -43584,12 +43380,6 @@
   {
    "from": "exams/psssb-restorer-lab-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-restorer-lab-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -43781,12 +43571,6 @@
   },
   {
    "from": "exams/psssb-senior-assistant-accounts.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant-accounts.html",
    "to": "pa/exams/psssb-senior-assistant-accounts.html",
    "rel": "contextual",
    "weight": 1
@@ -43944,12 +43728,6 @@
   {
    "from": "exams/psssb-senior-assistant-it.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant-it.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44130,12 +43908,6 @@
   {
    "from": "exams/psssb-senior-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44333,12 +44105,6 @@
   },
   {
    "from": "exams/psssb-senior-technical-assistant.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-senior-technical-assistant.html",
    "to": "pa/exams/psssb-senior-technical-assistant.html",
    "rel": "contextual",
    "weight": 1
@@ -44526,12 +44292,6 @@
   {
    "from": "exams/psssb-steno-typist.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-steno-typist.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -44729,12 +44489,6 @@
   },
   {
    "from": "exams/psssb-surveyor.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-surveyor.html",
    "to": "pa/exams/psssb-surveyor.html",
    "rel": "contextual",
    "weight": 1
@@ -44916,12 +44670,6 @@
   {
    "from": "exams/psssb-technical-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technical-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45119,12 +44867,6 @@
   },
   {
    "from": "exams/psssb-technician-technical-officer.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-technician-technical-officer.html",
    "to": "pa/exams/psssb-technician-technical-officer.html",
    "rel": "contextual",
    "weight": 1
@@ -45300,12 +45042,6 @@
   {
    "from": "exams/psssb-vdo.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-vdo.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45491,12 +45227,6 @@
   },
   {
    "from": "exams/psssb-veterinary-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/psssb-veterinary-inspector.html",
    "to": "pa/exams/psssb-veterinary-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -45660,12 +45390,6 @@
   {
    "from": "exams/pstet.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/pstet.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -45846,12 +45570,6 @@
   {
    "from": "exams/punjab-ett-teacher.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-ett-teacher.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46049,12 +45767,6 @@
   },
   {
    "from": "exams/punjab-haryana-high-court-clerk.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-haryana-high-court-clerk.html",
    "to": "pa/exams/punjab-haryana-high-court-clerk.html",
    "rel": "contextual",
    "weight": 1
@@ -46224,12 +45936,6 @@
   {
    "from": "exams/punjab-master-cadre.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-master-cadre.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46421,12 +46127,6 @@
   },
   {
    "from": "exams/punjab-naib-tehsildar.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-naib-tehsildar.html",
    "to": "pa/exams/punjab-naib-tehsildar.html",
    "rel": "contextual",
    "weight": 1
@@ -46608,12 +46308,6 @@
   {
    "from": "exams/punjab-panchayat-secretary.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-panchayat-secretary.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -46829,12 +46523,6 @@
   },
   {
    "from": "exams/punjab-patwari.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-patwari.html",
    "to": "pa/exams/punjab-patwari.html",
    "rel": "contextual",
    "weight": 1
@@ -47010,12 +46698,6 @@
   {
    "from": "exams/punjab-pcs-judicial.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs-judicial.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47219,12 +46901,6 @@
   },
   {
    "from": "exams/punjab-pcs.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-pcs.html",
    "to": "pa/exams/punjab-pcs.html",
    "rel": "contextual",
    "weight": 1
@@ -47417,12 +47093,6 @@
   },
   {
    "from": "exams/punjab-police-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-constable.html",
    "to": "pa/exams/punjab-police-constable.html",
    "rel": "contextual",
    "weight": 1
@@ -47436,12 +47106,6 @@
   {
    "from": "exams/punjab-police-constable.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-constable.html",
-   "to": "pyq/punjab-police-constable/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47627,12 +47291,6 @@
   },
   {
    "from": "exams/punjab-police-head-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-head-constable.html",
    "to": "pa/exams/punjab-police-head-constable.html",
    "rel": "contextual",
    "weight": 1
@@ -47640,12 +47298,6 @@
   {
    "from": "exams/punjab-police-head-constable.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-head-constable.html",
-   "to": "pyq/punjab-police-head-constable/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -47820,12 +47472,6 @@
   {
    "from": "exams/punjab-police-intelligence-constable.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-intelligence-constable.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48011,12 +47657,6 @@
   },
   {
    "from": "exams/punjab-police-sub-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-sub-inspector.html",
    "to": "pa/exams/punjab-police-sub-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -48024,12 +47664,6 @@
   {
    "from": "exams/punjab-police-sub-inspector.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/punjab-police-sub-inspector.html",
-   "to": "pyq/punjab-police-sub-inspector/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48216,12 +47850,6 @@
   {
    "from": "exams/upsc-cse.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "exams/upsc-cse.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66251,12 +65879,6 @@
   },
   {
    "from": "pa/exams/chandigarh-police-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/chandigarh-police-constable.html",
    "to": "pa/exams/chandigarh-police-constable",
    "rel": "contextual",
    "weight": 1
@@ -66432,12 +66054,6 @@
   {
    "from": "pa/exams/ppsc-building-inspector.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-building-inspector.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66647,12 +66263,6 @@
   },
   {
    "from": "pa/exams/ppsc-cooperative-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-cooperative-inspector.html",
    "to": "pa/exams/ppsc-cooperative-inspector",
    "rel": "contextual",
    "weight": 1
@@ -66834,12 +66444,6 @@
   {
    "from": "pa/exams/ppsc-draftsman.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-draftsman.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67031,12 +66635,6 @@
   },
   {
    "from": "pa/exams/ppsc-functional-manager.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-functional-manager.html",
    "to": "pa/exams/ppsc-functional-manager",
    "rel": "contextual",
    "weight": 1
@@ -67206,12 +66804,6 @@
   {
    "from": "pa/exams/ppsc-junior-auditor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/ppsc-junior-auditor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67398,12 +66990,6 @@
   {
    "from": "pa/exams/psssb-anganwadi-supervisor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-anganwadi-supervisor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67607,12 +67193,6 @@
   },
   {
    "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-bijli-saz-junior-technician.html",
    "to": "pa/exams/psssb-bijli-saz-junior-technician",
    "rel": "contextual",
    "weight": 1
@@ -67788,12 +67368,6 @@
   {
    "from": "pa/exams/psssb-clerk-accounts.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-accounts.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -67991,12 +67565,6 @@
   },
   {
    "from": "pa/exams/psssb-clerk-data-entry-operator.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-data-entry-operator.html",
    "to": "pa/exams/psssb-clerk-data-entry-operator",
    "rel": "contextual",
    "weight": 1
@@ -68178,12 +67746,6 @@
   {
    "from": "pa/exams/psssb-clerk-it.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-it.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68376,12 +67938,6 @@
   {
    "from": "pa/exams/psssb-clerk-legal.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk-legal.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -68585,12 +68141,6 @@
   },
   {
    "from": "pa/exams/psssb-clerk.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-clerk.html",
    "to": "pa/exams/ppsc-cooperative-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -68789,12 +68339,6 @@
   },
   {
    "from": "pa/exams/psssb-craft-instructor.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-craft-instructor.html",
    "to": "pa/exams/psssb-craft-instructor",
    "rel": "contextual",
    "weight": 1
@@ -68970,12 +68514,6 @@
   {
    "from": "pa/exams/psssb-dairy-development-inspector.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-dairy-development-inspector.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69179,12 +68717,6 @@
   },
   {
    "from": "pa/exams/psssb-deputy-ranger.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-deputy-ranger.html",
    "to": "pa/exams/psssb-deputy-ranger",
    "rel": "contextual",
    "weight": 1
@@ -69360,12 +68892,6 @@
   {
    "from": "pa/exams/psssb-district-treasurer.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-district-treasurer.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69563,12 +69089,6 @@
   },
   {
    "from": "pa/exams/psssb-draftsman.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-draftsman.html",
    "to": "pa/exams/psssb-deputy-ranger.html",
    "rel": "contextual",
    "weight": 1
@@ -69750,12 +69270,6 @@
   {
    "from": "pa/exams/psssb-driver.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-driver.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -69953,12 +69467,6 @@
   },
   {
    "from": "pa/exams/psssb-excise-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-excise-inspector.html",
    "to": "pa/exams/psssb-excise-inspector",
    "rel": "contextual",
    "weight": 1
@@ -70146,12 +69654,6 @@
   {
    "from": "pa/exams/psssb-fireman.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-fireman.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70349,12 +69851,6 @@
   },
   {
    "from": "pa/exams/psssb-forest-guard.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-forest-guard.html",
    "to": "pa/exams/psssb-forest-guard",
    "rel": "contextual",
    "weight": 1
@@ -70542,12 +70038,6 @@
   {
    "from": "pa/exams/psssb-forester.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-forester.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -70745,12 +70235,6 @@
   },
   {
    "from": "pa/exams/psssb-group-d.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-group-d.html",
    "to": "pa/exams/psssb-craft-instructor.html",
    "rel": "contextual",
    "weight": 1
@@ -70938,12 +70422,6 @@
   {
    "from": "pa/exams/psssb-horticulture-supervisor.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-horticulture-supervisor.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71147,12 +70625,6 @@
   },
   {
    "from": "pa/exams/psssb-hostel-superintendent.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-hostel-superintendent.html",
    "to": "pa/exams/chandigarh-police-constable.html",
    "rel": "contextual",
    "weight": 1
@@ -71345,12 +70817,6 @@
   },
   {
    "from": "pa/exams/psssb-jail-warder.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-jail-warder.html",
    "to": "pa/exams/psssb-clerk.html",
    "rel": "contextual",
    "weight": 1
@@ -71532,12 +70998,6 @@
   {
    "from": "pa/exams/psssb-junior-draftsman.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-junior-draftsman.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71730,12 +71190,6 @@
   {
    "from": "pa/exams/psssb-lab-attendant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-lab-attendant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -71939,12 +71393,6 @@
   },
   {
    "from": "pa/exams/psssb-labour-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-labour-inspector.html",
    "to": "pa/exams/psssb-labour-inspector",
    "rel": "contextual",
    "weight": 1
@@ -72120,12 +71568,6 @@
   {
    "from": "pa/exams/psssb-librarian.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-librarian.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72323,12 +71765,6 @@
   },
   {
    "from": "pa/exams/psssb-line-superintendent.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-line-superintendent.html",
    "to": "pa/exams/psssb-labour-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -72498,12 +71934,6 @@
   {
    "from": "pa/exams/psssb-personal-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-personal-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -72695,12 +72125,6 @@
   },
   {
    "from": "pa/exams/psssb-proof-reader-copy-holder.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-proof-reader-copy-holder.html",
    "to": "pa/exams/psssb-bijli-saz-junior-technician.html",
    "rel": "contextual",
    "weight": 1
@@ -72882,12 +72306,6 @@
   {
    "from": "pa/exams/psssb-restorer-lab-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-restorer-lab-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73091,12 +72509,6 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-accounts.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant-accounts.html",
    "to": "pa/exams/psssb-senior-assistant-accounts",
    "rel": "contextual",
    "weight": 1
@@ -73271,12 +72683,6 @@
   },
   {
    "from": "pa/exams/psssb-senior-assistant-it.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant-it.html",
    "to": "pa/exams/psssb-senior-assistant-it",
    "rel": "contextual",
    "weight": 1
@@ -73446,12 +72852,6 @@
   {
    "from": "pa/exams/psssb-senior-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -73649,12 +73049,6 @@
   },
   {
    "from": "pa/exams/psssb-senior-technical-assistant.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-senior-technical-assistant.html",
    "to": "pa/exams/psssb-horticulture-supervisor.html",
    "rel": "contextual",
    "weight": 1
@@ -73842,12 +73236,6 @@
   {
    "from": "pa/exams/psssb-steno-typist.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-steno-typist.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74045,12 +73433,6 @@
   },
   {
    "from": "pa/exams/psssb-surveyor.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-surveyor.html",
    "to": "pa/exams/psssb-senior-technical-assistant.html",
    "rel": "contextual",
    "weight": 1
@@ -74238,12 +73620,6 @@
   {
    "from": "pa/exams/psssb-technical-assistant.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technical-assistant.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74447,12 +73823,6 @@
   },
   {
    "from": "pa/exams/psssb-technician-technical-officer.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-technician-technical-officer.html",
    "to": "pa/exams/psssb-district-treasurer.html",
    "rel": "contextual",
    "weight": 1
@@ -74634,12 +74004,6 @@
   {
    "from": "pa/exams/psssb-vdo.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-vdo.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -74831,12 +74195,6 @@
   },
   {
    "from": "pa/exams/psssb-veterinary-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/psssb-veterinary-inspector.html",
    "to": "pa/exams/psssb-craft-instructor.html",
    "rel": "contextual",
    "weight": 1
@@ -75006,12 +74364,6 @@
   {
    "from": "pa/exams/pstet.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/pstet.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75204,12 +74556,6 @@
   {
    "from": "pa/exams/punjab-ett-teacher.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-ett-teacher.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75413,12 +74759,6 @@
   },
   {
    "from": "pa/exams/punjab-haryana-high-court-clerk.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-haryana-high-court-clerk.html",
    "to": "pa/exams/punjab-haryana-high-court-clerk",
    "rel": "contextual",
    "weight": 1
@@ -75600,12 +74940,6 @@
   {
    "from": "pa/exams/punjab-master-cadre.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-master-cadre.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -75803,12 +75137,6 @@
   },
   {
    "from": "pa/exams/punjab-naib-tehsildar.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-naib-tehsildar.html",
    "to": "pa/exams/punjab-haryana-high-court-clerk.html",
    "rel": "contextual",
    "weight": 1
@@ -75996,12 +75324,6 @@
   {
    "from": "pa/exams/punjab-panchayat-secretary.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-panchayat-secretary.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76223,12 +75545,6 @@
   },
   {
    "from": "pa/exams/punjab-patwari.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-patwari.html",
    "to": "pa/exams/punjab-patwari",
    "rel": "contextual",
    "weight": 1
@@ -76416,12 +75732,6 @@
   {
    "from": "pa/exams/punjab-pcs-judicial.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs-judicial.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -76625,12 +75935,6 @@
   },
   {
    "from": "pa/exams/punjab-pcs.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-pcs.html",
    "to": "pa/exams/psssb-excise-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -76829,12 +76133,6 @@
   },
   {
    "from": "pa/exams/punjab-police-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-constable.html",
    "to": "pa/exams/punjab-police-constable",
    "rel": "contextual",
    "weight": 1
@@ -76854,12 +76152,6 @@
   {
    "from": "pa/exams/punjab-police-constable.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-constable.html",
-   "to": "pyq/punjab-police-constable/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77051,12 +76343,6 @@
   },
   {
    "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-head-constable.html",
    "to": "pa/exams/ppsc-cooperative-inspector.html",
    "rel": "contextual",
    "weight": 1
@@ -77076,12 +76362,6 @@
   {
    "from": "pa/exams/punjab-police-head-constable.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-head-constable.html",
-   "to": "pyq/punjab-police-head-constable/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77244,12 +76524,6 @@
   {
    "from": "pa/exams/punjab-police-intelligence-constable.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-intelligence-constable.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77459,12 +76733,6 @@
   },
   {
    "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-sub-inspector.html",
    "to": "pa/exams/punjab-patwari.html",
    "rel": "contextual",
    "weight": 1
@@ -77484,12 +76752,6 @@
   {
    "from": "pa/exams/punjab-police-sub-inspector.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/punjab-police-sub-inspector.html",
-   "to": "pyq/punjab-police-sub-inspector/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -77670,12 +76932,6 @@
   {
    "from": "pa/exams/upsc-cse.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/exams/upsc-cse.html",
-   "to": "mock.html",
    "rel": "contextual",
    "weight": 1
   },

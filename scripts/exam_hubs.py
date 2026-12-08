@@ -18,7 +18,7 @@ the exam page (vercel.json), so nothing that was published stops answering.
 The guide stays the single thing an editor writes: this module never invents a
 fact, it only decides which part each of the guide's `##` sections belongs to:
 
-  * a part appears (with a pill in the jump bar) only when the guide has a
+  * a part appears only when the guide has a
     heading for it - never an empty "coming soon" part;
   * a heading can feed several parts ("Age, fee and pay"): it sits under the
     first, and the others get an anchor in front of it;
@@ -52,6 +52,7 @@ LABEL = {
     "overview": ("Overview", "ਸੰਖੇਪ", "🏠"),
     "notification": ("Notification", "ਨੋਟੀਫਿਕੇਸ਼ਨ", "🔔"),
     "history": ("Past Notifications", "ਪਿਛਲੀਆਂ ਭਰਤੀਆਂ", "🗂️"),
+    "downloads": ("Official PDFs", "ਸਰਕਾਰੀ PDF", "📥"),
     "eligibility": ("Eligibility", "ਯੋਗਤਾ", "✅"),
     "exam-pattern": ("Exam Pattern", "ਪੇਪਰ ਪੈਟਰਨ", "🧾"),
     "syllabus": ("Syllabus", "ਸਿਲੇਬਸ", "📚"),
@@ -320,25 +321,6 @@ def _label(key, lang):
     return (pa if lang == "pa" else en), icon
 
 
-def nav_html(present, lang, pyq="", mock=""):
-    """The sticky jump bar at the top of an exam page: one pill per part on
-    the page (an in-page anchor, not another page), then the exam's previous
-    papers and mock test, which live on their own pages."""
-    pills = []
-    for key in ("overview",) + tuple(present):
-        text, icon = _label(key, lang)
-        pills.append(f'<a class="xh-pill" href="#{key}">'
-                     f'<span aria-hidden="true">{icon}</span> {_esc(text)}</a>')
-    for key, href in (("previous-papers", pyq), ("mock-tests", mock)):
-        if href:
-            text, icon = _label(key, lang)
-            pills.append(f'<a class="xh-pill xh-pill-out" href="{_esc(href)}">'
-                         f'<span aria-hidden="true">{icon}</span> {_esc(text)} →</a>')
-    aria = "ਇਸ ਪੰਨੇ 'ਤੇ" if lang == "pa" else "On this page"
-    return (f'<nav class="xh-nav xh-jump" aria-label="{aria}" data-xh-jump>'
-            f'{"".join(pills)}</nav>\n')
-
-
 def glance_html(rows, lang):
     """The "at a glance" strip: label/value facts the guide itself states
     (front matter `glance:`). No glance in the guide, no strip."""
@@ -474,7 +456,30 @@ def _mock_ids():
 
 
 # --------------------------------------------------------------- build ------
-_RESERVED = set(PARTS) | {"overview", "history", "practice"}
+_RESERVED = set(PARTS) | {"overview", "history", "practice", "downloads"}
+# A section that only offers the official PDF ("Download the official
+# notification", "Official notification ਡਾਊਨਲੋਡ ਕਰੋ") moves to the foot of
+# the page, where every PDF the guide links is offered in one list.
+_DL_HEAD = re.compile(_nfd(r"download|ਡਾਊਨਲੋਡ|\bpdf\b"))
+_PDF_A = re.compile(r'<a href="([^"]*assets/pdfs/[^"]+?\.pdf(?:\?[^"]*)?)">(.*?)</a>', re.S)
+
+
+def downloads_html(body_html, lang):
+    """Every official PDF the guide links (notification, syllabus), once each,
+    as the last section of the page - read the page, then download."""
+    seen, items = set(), []
+    for href, text in _PDF_A.findall(body_html):
+        key = href.split("?")[0]
+        if key in seen:
+            continue
+        seen.add(key)
+        label = re.sub(r"<[^>]+>", "", text).strip() or key.rsplit("/", 1)[-1]
+        items.append(f'<li><a href="{href}" download>📥 {label}</a></li>')
+    if not items:
+        return ""
+    title = "ਸਰਕਾਰੀ PDF ਡਾਊਨਲੋਡ ਕਰੋ" if lang == "pa" else "Download the official PDFs"
+    return (f'<section class="xh-part" id="downloads"><h2 id="downloads-h">{title}</h2>\n'
+            f'<ul class="xh-dl">{"".join(items)}</ul></section>\n')
 
 
 def _assemble(rec, lang, name, slug, history_rows, glance_rows, pyq, mock):
@@ -490,6 +495,8 @@ def _assemble(rec, lang, name, slug, history_rows, glance_rows, pyq, mock):
         if a in _RESERVED:                       # keep part anchors unique
             body = body.replace(f'<h2 id="{a}">', f'<h2 id="{a}-h">', 1)
         labels = classify(h, lang)
+        if _DL_HEAD.search(_nfd(html.unescape(_plain(h)))) and _PDF_A.search(body):
+            continue                             # offered again at the foot
         if labels == ("practice",):
             practice.append(body)
             continue
@@ -529,9 +536,12 @@ def _assemble(rec, lang, name, slug, history_rows, glance_rows, pyq, mock):
     present = [k for k in order if k in present]
     if practice:
         parts_html.append(f'<section class="xh-part" id="practice">{"".join(practice)}</section>\n')
+    dl = downloads_html(rec["bodyHtml"], lang)
+    if dl:
+        parts_html.append(dl)
+        present.append("downloads")
 
     body = ('<span class="xh-anchor" id="overview"></span>'
-            + nav_html(present, lang, pyq, mock)
             + glance_html(glance_rows, lang)
             + pre + "".join(parts_html))
     toc = [(k, _label(k, lang)[0]) for k in present]
@@ -542,7 +552,7 @@ def prepare(records, err, warn, info, landing_files=frozenset()):
     """Turn every strategy record (both languages) into one exam page:
     exams/<slug>.html holds the whole guide - notification, past
     notifications, eligibility, pattern, syllabus, pay, physical test and
-    preparation - with a jump bar instead of separate part pages.
+    preparation - one page instead of separate part pages.
     Rewrites each record's body in place and returns (exams, []); the second
     value used to be the part pages, which now 301 to anchors on this page."""
     cfg = load_config()
