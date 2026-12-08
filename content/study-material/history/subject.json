@@ -1,0 +1,122 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "category-gk-modern-history",
+  "en": {
+    "title": "History Study Notes in English - PDFs",
+    "description": "Free chapter-wise Modern Indian History notes, from the arrival of the Europeans to Crown rule after 1857, for Punjab Police, PSSSB and SSC exams.",
+    "h1": "History Study Notes",
+    "intro": "Free chapter-wise Indian History notes, starting with Modern India from the arrival of the Europeans, for Punjab Police, PSSSB, SSC and other exams. Read online or download the PDF.",
+    "mcqLabel": "Practise History MCQs",
+    "about": "Indian History is the oldest and broadest block of general knowledge: ancient India from the Indus Valley to the Guptas, medieval India from the Delhi Sultanate to the Mughals, and modern India from the arrival of the Europeans to independence. Every government paper, state or central, asks it. The notes on this page start where most papers ask the most: modern India, the period in which a trading company became the ruler of the country.",
+    "tips": [
+      "Learn the period as a chain of cause and effect: trade, rivalry, battle, revenue, annexation, revolt, Crown rule. A chain is easier to hold than a list.",
+      "Keep one table of Governors-General and Viceroys with the one policy or event each is known for.",
+      "For the acts (1773, 1784, 1833, 1858, 1861), write one line each on what changed; papers ask exactly that.",
+      "After each chapter take the [History MCQs](category-gk-modern-history), and read the Punjab side of the same years in the [History of Punjab notes](study-history-of-punjab)."
+    ],
+    "weightage": [
+      [
+        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "High",
+        "Battles and treaties, Governors-General and their policies, the 1857 leaders and centres."
+      ],
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [Patwari](exam-patwari), [PSSSB posts](exam-psssb)",
+        "Medium",
+        "Direct \"who / when / where\" questions, mostly from modern history."
+      ],
+      [
+        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "High, in depth",
+        "Causes and results: why the Company won, the nature of the 1857 revolt, the effects of Crown rule."
+      ],
+      [
+        "[SSC](exam-ssc), [Railways](exam-railways), [UPSC](exam-upsc), [CAPF](exam-capf) (central)",
+        "High",
+        "Modern history is a fixed part of every general awareness paper; acts and Governors-General are favourites."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ 1857 ਤੋਂ ਬਾਅਦ ਦੇ ਤਾਜ ਦੇ ਰਾਜ ਤੱਕ, ਆਧੁਨਿਕ ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ SSC ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।",
+    "h1": "ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ",
+    "intro": "ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਆਧੁਨਿਕ ਭਾਰਤ ਦੇ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB, SSC ਅਤੇ ਹੋਰ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਇਤਿਹਾਸ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਭਾਰਤ ਦਾ ਇਤਿਹਾਸ ਜਨਰਲ ਨਾਲਿਜ ਦਾ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਅਤੇ ਸਭ ਤੋਂ ਚੌੜਾ ਹਿੱਸਾ ਹੈ: ਸਿੰਧ ਘਾਟੀ ਤੋਂ ਗੁਪਤ ਕਾਲ ਤੱਕ ਪ੍ਰਾਚੀਨ ਭਾਰਤ, ਦਿੱਲੀ ਸਲਤਨਤ ਤੋਂ ਮੁਗ਼ਲਾਂ ਤੱਕ ਮੱਧਕਾਲੀ ਭਾਰਤ, ਅਤੇ ਯੂਰਪੀਆਂ ਦੇ ਆਉਣ ਤੋਂ ਆਜ਼ਾਦੀ ਤੱਕ ਆਧੁਨਿਕ ਭਾਰਤ। ਸੂਬੇ ਦਾ ਪੇਪਰ ਹੋਵੇ ਜਾਂ ਕੇਂਦਰ ਦਾ, ਹਰ ਪੇਪਰ ਵਿੱਚ ਇਹ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਪੰਨੇ ਦੇ ਨੋਟਸ ਉੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ ਜਿੱਥੋਂ ਪੇਪਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸਵਾਲ ਆਉਂਦੇ ਹਨ: ਆਧੁਨਿਕ ਭਾਰਤ, ਯਾਨੀ ਉਹ ਦੌਰ ਜਦੋਂ ਇੱਕ ਵਪਾਰੀ ਕੰਪਨੀ ਦੇਸ਼ ਦੀ ਹਾਕਮ ਬਣ ਗਈ।",
+    "tips": [
+      "ਇਸ ਦੌਰ ਨੂੰ ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ ਦੀ ਲੜੀ ਵਾਂਗ ਪੜ੍ਹੋ: ਵਪਾਰ, ਮੁਕਾਬਲਾ, ਲੜਾਈ, ਮਾਲੀਆ, ਰਲੇਵਾਂ, ਬਗ਼ਾਵਤ, ਤਾਜ ਦਾ ਰਾਜ। ਲੜੀ ਸੂਚੀ ਨਾਲੋਂ ਸੌਖੀ ਯਾਦ ਰਹਿੰਦੀ ਹੈ।",
+      "ਗਵਰਨਰ-ਜਨਰਲਾਂ ਅਤੇ ਵਾਇਸਰਾਵਾਂ ਦਾ ਇੱਕ ਟੇਬਲ ਬਣਾਓ, ਹਰ ਇੱਕ ਦੇ ਨਾਲ ਉਸ ਦੀ ਇੱਕ ਮਸ਼ਹੂਰ ਨੀਤੀ ਜਾਂ ਘਟਨਾ।",
+      "ਐਕਟਾਂ (1773, 1784, 1833, 1858, 1861) ਲਈ ਹਰ ਇੱਕ ਦੀ ਇੱਕ ਲਾਈਨ ਲਿਖੋ ਕਿ ਉਸ ਨੇ ਕੀ ਬਦਲਿਆ; ਪੇਪਰ ਬਿਲਕੁਲ ਇਹੀ ਪੁੱਛਦੇ ਹਨ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ [ਇਤਿਹਾਸ ਦੇ MCQ](category-gk-modern-history) ਲਗਾਓ, ਅਤੇ ਇਹਨਾਂ ਹੀ ਸਾਲਾਂ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਕੀ ਹੋਇਆ, ਉਹ [ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ](pa/study-history-of-punjab) ਵਿੱਚ ਪੜ੍ਹੋ।"
+    ],
+    "weightage": [
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "ਜ਼ਿਆਦਾ",
+        "ਲੜਾਈਆਂ ਅਤੇ ਸੰਧੀਆਂ, ਗਵਰਨਰ-ਜਨਰਲ ਅਤੇ ਉਹਨਾਂ ਦੀਆਂ ਨੀਤੀਆਂ, 1857 ਦੇ ਆਗੂ ਅਤੇ ਕੇਂਦਰ।"
+      ],
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [ਪਟਵਾਰੀ](exam-patwari), [PSSSB ਅਸਾਮੀਆਂ](exam-psssb)",
+        "ਦਰਮਿਆਨੀ",
+        "ਸਿੱਧੇ \"ਕੌਣ / ਕਦੋਂ / ਕਿੱਥੇ\" ਵਾਲੇ ਸਵਾਲ, ਜ਼ਿਆਦਾਤਰ ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਤੋਂ।"
+      ],
+      [
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
+        "ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ: ਕੰਪਨੀ ਕਿਉਂ ਜਿੱਤੀ, 1857 ਦਾ ਸੁਭਾਅ, ਤਾਜ ਦੇ ਰਾਜ ਦਾ ਅਸਰ।"
+      ],
+      [
+        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways), [UPSC](exam-upsc), [CAPF](exam-capf) (ਕੇਂਦਰੀ)",
+        "ਜ਼ਿਆਦਾ",
+        "ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਹਰ ਜਨਰਲ ਅਵੇਅਰਨੈੱਸ ਪੇਪਰ ਦਾ ਪੱਕਾ ਹਿੱਸਾ ਹੈ; ਐਕਟ ਅਤੇ ਗਵਰਨਰ-ਜਨਰਲ ਮਨਪਸੰਦ ਸਵਾਲ ਹਨ।"
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "Modern Indian History",
+      "pa": "ਆਧੁਨਿਕ ਭਾਰਤੀ ਇਤਿਹਾਸ",
+      "chapters": [
+        {
+          "n": "modern-history/01"
+        },
+        {
+          "n": "modern-history/02"
+        },
+        {
+          "n": "modern-history/03"
+        },
+        {
+          "n": "modern-history/04"
+        },
+        {
+          "n": "modern-history/05"
+        },
+        {
+          "en": "06–15 Social reform, the national movement and the road to independence",
+          "pa": "06–15 ਸਮਾਜ ਸੁਧਾਰ, ਰਾਸ਼ਟਰੀ ਅੰਦੋਲਨ ਅਤੇ ਆਜ਼ਾਦੀ ਦਾ ਰਾਹ"
+        },
+        {
+          "n": "modern-history/16",
+          "en": "Acts Under British Rule",
+          "pa": "ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਦੇ ਐਕਟ"
+        }
+      ]
+    },
+    {
+      "en": "Ancient and Medieval India",
+      "pa": "ਪ੍ਰਾਚੀਨ ਅਤੇ ਮੱਧਕਾਲੀ ਭਾਰਤ",
+      "chapters": [
+        {
+          "en": "Ancient History",
+          "pa": "ਪ੍ਰਾਚੀਨ ਇਤਿਹਾਸ"
+        },
+        {
+          "en": "Medieval History",
+          "pa": "ਮੱਧਕਾਲੀ ਇਤਿਹਾਸ"
+        }
+      ]
+    }
+  ]
+}

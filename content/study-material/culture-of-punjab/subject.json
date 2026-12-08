@@ -1,0 +1,134 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "category-gk-culture-of-punjab",
+  "en": {
+    "title": "Culture of Punjab Study Notes in English - PDFs",
+    "description": "Free chapter-wise Culture of Punjab notes: language, literature, awards, fairs, folk dances, music and heritage, for Punjab Police and PSSSB exams.",
+    "h1": "Culture of Punjab Study Notes",
+    "intro": "Free chapter-wise notes on the Culture of Punjab, from language and literature to fairs, folk dances and heritage sites, for Punjab Police and PSSSB exams. Read online or download the PDF.",
+    "mcqLabel": "Practise Culture of Punjab MCQs",
+    "about": "Culture of Punjab is the part of Punjab GK that covers the state's language, script, literature, music, folk dances, fairs, festivals and crafts. It has few long dates, but a great many \"what goes with what\" questions: which book is by which writer, which fair is held in which town, which dance belongs to men and which to women. These questions are short, and with preparation they take seconds, so this subject buys you time in the paper.",
+    "tips": [
+      "This subject is made of pairs. While reading each chapter, keep two columns (writer and work, fair and place, dance and who dances it) and revise with one column covered.",
+      "Read the literature in time order: Farid, Gurbani, the Sufis, the qissa poets, Bhai Vir Singh, the moderns. That way the writers never blur together.",
+      "If you are also sitting the Punjabi paper, chapters 1 and 2 serve that paper too.",
+      "After each chapter, take the [Culture of Punjab MCQs](category-gk-culture-of-punjab), and for the fairs that grew out of history, see the [History of Punjab notes](study-history-of-punjab)."
+    ],
+    "weightage": [
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [Head Constable](exam-punjab-police-head-constable)",
+        "High",
+        "Straight pairs: fair and town, dance, instrument, book and writer."
+      ],
+      [
+        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "High",
+        "Match-the-pairs, award-winning writers and their works."
+      ],
+      [
+        "[Patwari](exam-patwari), [Clerk](exam-clerk), [other PSSSB posts](exam-psssb)",
+        "High",
+        "A few questions in Punjab GK every time; the Punjabi paper also asks about literature and script."
+      ],
+      [
+        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "Medium",
+        "Literary movements, the Sufi and qissa traditions, and how culture shaped society."
+      ],
+      [
+        "[SSC](exam-ssc), [Railways](exam-railways) (central)",
+        "Low",
+        "Now and then inside Indian culture: Bhangra and Giddha, Lohri, Jnanpith winners."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ: ਭਾਸ਼ਾ, ਸਾਹਿਤ, ਪੁਰਸਕਾਰ, ਮੇਲੇ, ਲੋਕ-ਨਾਚ, ਸੰਗੀਤ ਅਤੇ ਵਿਰਾਸਤ, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।",
+    "h1": "ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ ਨੋਟਸ",
+    "intro": "ਭਾਸ਼ਾ ਅਤੇ ਸਾਹਿਤ ਤੋਂ ਮੇਲਿਆਂ, ਲੋਕ-ਨਾਚਾਂ ਅਤੇ ਵਿਰਾਸਤੀ ਥਾਵਾਂ ਤੱਕ, ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਪੰਜਾਬ ਦਾ ਸੱਭਿਆਚਾਰ ਪੰਜਾਬ GK ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜਿਸ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਭਾਸ਼ਾ, ਲਿਪੀ, ਸਾਹਿਤ, ਸੰਗੀਤ, ਲੋਕ-ਨਾਚ, ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਦਸਤਕਾਰੀ ਆਉਂਦੇ ਹਨ। ਇਤਿਹਾਸ ਵਾਂਗ ਇਸ ਵਿੱਚ ਲੰਬੀਆਂ ਤਾਰੀਖ਼ਾਂ ਨਹੀਂ, ਪਰ \"ਕਿਹੜੀ ਚੀਜ਼ ਕਿਸ ਨਾਲ ਜੁੜੀ ਹੈ\" ਵਾਲੇ ਸਵਾਲ ਬਹੁਤ ਹਨ: ਕਿਹੜੀ ਕਿਤਾਬ ਕਿਸ ਲੇਖਕ ਦੀ, ਕਿਹੜਾ ਮੇਲਾ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ, ਕਿਹੜਾ ਨਾਚ ਮਰਦਾਂ ਦਾ ਅਤੇ ਕਿਹੜਾ ਔਰਤਾਂ ਦਾ। ਇਹ ਸਵਾਲ ਛੋਟੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਤਿਆਰੀ ਹੋਵੇ ਤਾਂ ਸਕਿੰਟਾਂ ਵਿੱਚ ਹੱਲ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਵਿਸ਼ਾ ਪੇਪਰ ਵਿੱਚ ਸਮਾਂ ਬਚਾਉਂਦਾ ਹੈ।",
+    "tips": [
+      "ਇਹ ਵਿਸ਼ਾ ਜੋੜਿਆਂ ਦਾ ਹੈ। ਹਰ ਅਧਿਆਇ ਪੜ੍ਹਦੇ ਸਮੇਂ ਦੋ ਕਾਲਮ ਬਣਾਓ (ਲੇਖਕ–ਰਚਨਾ, ਮੇਲਾ–ਥਾਂ, ਨਾਚ–ਕੌਣ ਨੱਚਦਾ ਹੈ) ਅਤੇ ਇੱਕ ਕਾਲਮ ਢੱਕ ਕੇ ਦੁਹਰਾਓ।",
+      "ਸਾਹਿਤ ਨੂੰ ਸਮੇਂ ਦੀ ਤਰਤੀਬ ਵਿੱਚ ਪੜ੍ਹੋ: ਫ਼ਰੀਦ, ਗੁਰਬਾਣੀ, ਸੂਫ਼ੀ, ਕਿੱਸਾ, ਭਾਈ ਵੀਰ ਸਿੰਘ, ਆਧੁਨਿਕ। ਇਸ ਨਾਲ ਲੇਖਕ ਆਪਸ ਵਿੱਚ ਨਹੀਂ ਰਲਦੇ।",
+      "ਜੇ ਤੁਸੀਂ ਪੰਜਾਬੀ ਦਾ ਪੇਪਰ ਵੀ ਦੇਣਾ ਹੈ, ਤਾਂ ਅਧਿਆਇ 1 ਅਤੇ 2 ਉਸ ਲਈ ਵੀ ਕੰਮ ਆਉਣਗੇ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ [ਪੰਜਾਬ ਦੇ ਸੱਭਿਆਚਾਰ ਦੇ MCQ](category-gk-culture-of-punjab) ਲਗਾਓ, ਅਤੇ ਇਤਿਹਾਸ ਨਾਲ ਜੁੜੇ ਮੇਲਿਆਂ ਲਈ [ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ](pa/study-history-of-punjab) ਵੀ ਵੇਖੋ।"
+    ],
+    "weightage": [
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exam-punjab-police-head-constable)",
+        "ਜ਼ਿਆਦਾ",
+        "ਮੇਲਾ-ਸ਼ਹਿਰ, ਨਾਚ, ਸਾਜ਼ ਅਤੇ ਕਿਤਾਬ-ਲੇਖਕ ਦੇ ਸਿੱਧੇ ਜੋੜੇ।"
+      ],
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "ਜ਼ਿਆਦਾ",
+        "ਜੋੜੇ ਮਿਲਾਉਣ ਵਾਲੇ ਸਵਾਲ, ਪੁਰਸਕਾਰ ਜੇਤੂ ਲੇਖਕ ਅਤੇ ਉਹਨਾਂ ਦੀਆਂ ਰਚਨਾਵਾਂ।"
+      ],
+      [
+        "[ਪਟਵਾਰੀ](exam-patwari), [ਕਲਰਕ](exam-clerk), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "ਜ਼ਿਆਦਾ",
+        "ਪੰਜਾਬ GK ਵਿੱਚ ਹਰ ਵਾਰ ਕੁਝ ਸਵਾਲ; ਪੰਜਾਬੀ ਦੇ ਪੇਪਰ ਵਿੱਚ ਵੀ ਸਾਹਿਤ ਅਤੇ ਲਿਪੀ ਵਾਲੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ।"
+      ],
+      [
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "ਦਰਮਿਆਨੀ",
+        "ਸਾਹਿਤਕ ਲਹਿਰਾਂ, ਸੂਫ਼ੀ ਅਤੇ ਕਿੱਸਾ ਪਰੰਪਰਾ, ਅਤੇ ਸੱਭਿਆਚਾਰ ਦਾ ਸਮਾਜ ਉੱਤੇ ਅਸਰ।"
+      ],
+      [
+        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways) (ਕੇਂਦਰੀ)",
+        "ਘੱਟ",
+        "ਭਾਰਤੀ ਸੱਭਿਆਚਾਰ ਦੇ ਸਵਾਲਾਂ ਵਿੱਚ ਕਦੇ-ਕਦੇ: ਭੰਗੜਾ-ਗਿੱਧਾ, ਲੋਹੜੀ, ਗਿਆਨਪੀਠ ਜੇਤੂ।"
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "Language and Literature",
+      "pa": "ਭਾਸ਼ਾ ਅਤੇ ਸਾਹਿਤ",
+      "chapters": [
+        {
+          "n": "01"
+        },
+        {
+          "n": "02"
+        },
+        {
+          "n": "03"
+        }
+      ]
+    },
+    {
+      "en": "Festivals, Arts and Heritage",
+      "pa": "ਤਿਉਹਾਰ, ਕਲਾ ਅਤੇ ਵਿਰਾਸਤ",
+      "chapters": [
+        {
+          "n": "04",
+          "en": "Fairs, Festivals and Folk Dances",
+          "pa": "ਮੇਲੇ, ਤਿਉਹਾਰ ਅਤੇ ਲੋਕ-ਨਾਚ"
+        },
+        {
+          "n": "05",
+          "en": "Musical Instruments",
+          "pa": "ਸੰਗੀਤਕ ਸਾਜ਼"
+        },
+        {
+          "n": "06",
+          "en": "Traditional Ornaments",
+          "pa": "ਰਵਾਇਤੀ ਗਹਿਣੇ"
+        },
+        {
+          "n": "07",
+          "en": "Temples and Forts",
+          "pa": "ਮੰਦਰ ਅਤੇ ਕਿਲ੍ਹੇ"
+        },
+        {
+          "n": "08",
+          "en": "Palaces, Museums and Heritage Sites",
+          "pa": "ਮਹਿਲ, ਅਜਾਇਬ-ਘਰ ਅਤੇ ਵਿਰਾਸਤੀ ਥਾਵਾਂ"
+        }
+      ]
+    }
+  ]
+}

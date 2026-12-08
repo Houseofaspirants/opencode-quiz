@@ -1,0 +1,194 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "subject-quant",
+  "en": {
+    "title": "Quantitative Aptitude Study Notes in English - PDFs",
+    "description": "Free chapter-wise Maths notes with formulas, shortcuts and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download.",
+    "h1": "Quantitative Aptitude (Maths) Notes",
+    "intro": "Free chapter-wise Maths notes with formulas, shortcuts and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download the PDF.",
+    "about": "Quantitative Aptitude checks basic maths up to matriculation level, asked with exam-style shortcuts. Most questions come from arithmetic: percentage, ratio, profit and loss, average, interest, time and work, and time and distance, with a few from mensuration and data interpretation. Many chapters depend on percentage and ratio, so a strong base there makes the whole subject easier. Regular practice is the only way to get speed and accuracy.",
+    "tips": [
+      "Master percentage, ratio and average first; many chapters use them.",
+      "Keep a formula sheet and revise it daily.",
+      "Solve every example yourself before reading the solution.",
+      "Learn tables up to 20, squares up to 30 and cubes up to 15 for speed.",
+      "Attempt the Quant MCQs after each chapter."
+    ],
+    "mcqLabel": "Practise Maths MCQs",
+    "weightage": [
+      [
+        "[SSC](exam-ssc), [Banking](exam-banking), [Railways](exam-railways) (central)",
+        "Very high",
+        "A full section on arithmetic, and data interpretation in banking."
+      ],
+      [
+        "[Punjab Police Intelligence Assistant](exam-punjab-police-intelligence-assistant), [PSPCL](exam-pspcl-jobs)",
+        "High",
+        "Arithmetic and numerical ability."
+      ],
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "Medium to high",
+        "Number system, percentages, averages, ratio and time-work."
+      ],
+      [
+        "[Patwari](exam-patwari), [Clerk](exam-clerk), [PSSSB posts](exam-psssb)",
+        "Medium",
+        "Basic arithmetic and simplification."
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "Number Basics",
+      "chapters": [
+        {
+          "n": "01",
+          "en": "Number System"
+        },
+        {
+          "n": "02",
+          "en": "HCF & LCM"
+        },
+        {
+          "n": "03",
+          "en": "Decimal Fractions"
+        },
+        {
+          "n": "04",
+          "en": "Simplification"
+        },
+        {
+          "n": "06",
+          "en": "Problems on Numbers"
+        }
+      ]
+    },
+    {
+      "en": "Core Arithmetic",
+      "chapters": [
+        {
+          "n": "05",
+          "en": "Average"
+        },
+        {
+          "n": "07",
+          "en": "Problems on Ages"
+        },
+        {
+          "n": "08",
+          "en": "Percentage"
+        },
+        {
+          "n": "10",
+          "en": "Ratio & Proportion"
+        },
+        {
+          "n": "11",
+          "en": "Partnership"
+        },
+        {
+          "n": "17",
+          "en": "Alligation or Mixture"
+        }
+      ]
+    },
+    {
+      "en": "Commercial Maths",
+      "chapters": [
+        {
+          "n": "09",
+          "en": "Profit & Loss"
+        },
+        {
+          "n": "18",
+          "en": "Simple Interest"
+        },
+        {
+          "n": "19",
+          "en": "Compound Interest"
+        }
+      ]
+    },
+    {
+      "en": "Time, Work & Distance",
+      "chapters": [
+        {
+          "n": "12",
+          "en": "Pipes & Cisterns"
+        },
+        {
+          "n": "13",
+          "en": "Time & Work"
+        },
+        {
+          "n": "14",
+          "en": "Time & Distance"
+        },
+        {
+          "n": "15",
+          "en": "Boats & Streams"
+        },
+        {
+          "n": "16",
+          "en": "Trains"
+        },
+        {
+          "n": "22",
+          "en": "Races & Games"
+        }
+      ]
+    },
+    {
+      "en": "Mensuration",
+      "chapters": [
+        {
+          "n": "20",
+          "en": "Area"
+        },
+        {
+          "n": "21",
+          "en": "Volume & Surface Area"
+        }
+      ]
+    },
+    {
+      "en": "Miscellaneous",
+      "chapters": [
+        {
+          "n": "23",
+          "en": "Clocks"
+        },
+        {
+          "n": "24",
+          "en": "Permutations & Combinations"
+        },
+        {
+          "n": "25",
+          "en": "Probability"
+        }
+      ]
+    },
+    {
+      "en": "Data Interpretation",
+      "chapters": [
+        {
+          "n": "26",
+          "en": "Tabulation"
+        },
+        {
+          "n": "27",
+          "en": "Bar Graphs"
+        },
+        {
+          "n": "28",
+          "en": "Pie Chart"
+        },
+        {
+          "n": "29",
+          "en": "Line Graphs"
+        }
+      ]
+    }
+  ]
+}

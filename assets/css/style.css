@@ -4460,11 +4460,11 @@ rect.di-c1, rect.di-c2, rect.di-c3, rect.di-c4, rect.di-c5, rect.di-c6 { stroke:
 }
 .chapter-badges:empty { display: none; }
 .chapter-card h3 { margin: 0; font-size: 1.05rem; line-height: 1.35; }
-.chapter-card h3 a { color: inherit; text-decoration: none; }
-.chapter-card h3 a:hover { color: var(--brand); }
+a.chapter-card { color: inherit; text-decoration: none; }
+a.chapter-card:hover h3 { color: var(--brand); }
 .chapter-summary { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
 .chapter-card .part-meta { margin: 0; font-size: 0.82rem; color: var(--muted); }
-.chapter-actions { margin-top: auto; padding-top: 6px; gap: 8px; }
+.chapter-card .part-meta { margin-top: auto; padding-top: 4px; }
 .chapter-complete {
   margin-top: 18px; display: flex; flex-wrap: wrap; gap: 14px;
   align-items: center; justify-content: space-between;

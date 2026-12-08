@@ -1,0 +1,68 @@
+{
+  "$note": "The fixed text of the GK hub page (/study-gk), above which its sub-subject cards sit. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "subject-gk",
+  "en": {
+    "title": "General Knowledge Study Notes - India GK and Punjab GK",
+    "description": "Free chapter-wise GK notes on Punjab GK, Indian History, Polity and Economy for Punjab Police, PSSSB and other government exams. Read online or download.",
+    "h1": "General Knowledge (GK) Notes",
+    "intro": "Free chapter-wise GK notes on Punjab GK, Indian History, Polity and Economy for Punjab Police, PSSSB and other government exams. Read online or download the PDF.",
+    "about": "General Knowledge carries the largest share of marks in most Punjab government papers. Punjab exams give special importance to Punjab GK: the Sikh Gurus, Maharaja Ranjit Singh, the freedom struggle in Punjab, the state's geography, culture and economy. Along with it come Indian Polity, Modern Indian History and Indian Economy, plus current affairs. GK is wide, so studying it subject by subject and revising often is the key.",
+    "tips": [
+      "Start with Punjab GK (History, Geography, Culture); Punjab exams ask it the most.",
+      "Make a one-page timeline for the Sikh Gurus and Punjab history.",
+      "In Polity, learn important articles, amendments and schedules as lists.",
+      "Read [current affairs](current-affairs) daily and revise them monthly.",
+      "Attempt the GK MCQs after each chapter."
+    ],
+    "mcqLabel": "Practise GK MCQs",
+    "weightage": [
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector)",
+        "Very high",
+        "Punjab GK above all: the Gurus, Sikh rule, the freedom struggle, Punjab's geography and culture."
+      ],
+      [
+        "[Clerk](exam-clerk), [Senior Assistant](exam-senior-assistant), [Patwari](exam-patwari)",
+        "Very high",
+        "Punjab GK plus Indian Polity, History and Economy, with current affairs."
+      ],
+      [
+        "[Banking](exam-banking), [SSC](exam-ssc) (central)",
+        "High",
+        "Polity, Economy and current affairs; Punjab GK only now and then."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਜਨਰਲ ਨਾਲਿਜ (GK) ਦੇ ਨੋਟਸ - ਭਾਰਤ GK ਅਤੇ ਪੰਜਾਬ GK",
+    "description": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ। ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।",
+    "h1": "ਜਨਰਲ ਨਾਲਿਜ (GK) ਦੇ ਨੋਟਸ",
+    "intro": "ਪੰਜਾਬ GK, ਭਾਰਤੀ ਇਤਿਹਾਸ, ਰਾਜ-ਵਿਵਸਥਾ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਸਰਕਾਰੀ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "about": "ਪੰਜਾਬ ਦੇ ਜ਼ਿਆਦਾਤਰ ਸਰਕਾਰੀ ਪੇਪਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਨੰਬਰ ਜਨਰਲ ਨਾਲਿਜ ਦੇ ਹੁੰਦੇ ਹਨ। ਪੰਜਾਬ ਦੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਪੰਜਾਬ GK ਨੂੰ ਖ਼ਾਸ ਮਹੱਤਤਾ ਦਿੰਦੀਆਂ ਹਨ: ਸਿੱਖ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ, ਪੰਜਾਬ ਵਿੱਚ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ, ਅਤੇ ਰਾਜ ਦਾ ਭੂਗੋਲ, ਸੱਭਿਆਚਾਰ ਤੇ ਅਰਥਵਿਵਸਥਾ। ਇਸ ਦੇ ਨਾਲ ਭਾਰਤੀ ਰਾਜ-ਵਿਵਸਥਾ, ਆਧੁਨਿਕ ਭਾਰਤੀ ਇਤਿਹਾਸ, ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਅਤੇ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਆਉਂਦੇ ਹਨ। GK ਬਹੁਤ ਵਿਸ਼ਾਲ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਵਿਸ਼ੇ-ਵਾਰ ਪੜ੍ਹਨਾ ਅਤੇ ਵਾਰ-ਵਾਰ ਦੁਹਰਾਉਣਾ ਹੀ ਕੁੰਜੀ ਹੈ।",
+    "tips": [
+      "ਪੰਜਾਬ GK (ਇਤਿਹਾਸ, ਭੂਗੋਲ, ਸੱਭਿਆਚਾਰ) ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ; ਪੰਜਾਬ ਦੀਆਂ ਪ੍ਰੀਖਿਆਵਾਂ ਇਹੀ ਸਭ ਤੋਂ ਵੱਧ ਪੁੱਛਦੀਆਂ ਹਨ।",
+      "ਸਿੱਖ ਗੁਰੂ ਸਾਹਿਬਾਨ ਅਤੇ ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੀ ਇੱਕ ਪੰਨੇ ਦੀ ਸਮਾਂ-ਰੇਖਾ ਬਣਾਓ।",
+      "ਰਾਜ-ਵਿਵਸਥਾ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਅਨੁਛੇਦ, ਸੋਧਾਂ ਅਤੇ ਅਨੁਸੂਚੀਆਂ ਸੂਚੀਆਂ ਬਣਾ ਕੇ ਯਾਦ ਕਰੋ।",
+      "[ਕਰੰਟ ਅਫੇਅਰਜ਼](current-affairs) ਰੋਜ਼ ਪੜ੍ਹੋ ਅਤੇ ਮਹੀਨੇ ਬਾਅਦ ਦੁਹਰਾਓ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ GK ਦੇ MCQ ਹੱਲ ਕਰੋ।"
+    ],
+    "mcqLabel": "GK ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "weightage": [
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector)",
+        "ਬਹੁਤ ਜ਼ਿਆਦਾ",
+        "ਸਭ ਤੋਂ ਵੱਧ ਪੰਜਾਬ GK: ਗੁਰੂ ਸਾਹਿਬਾਨ, ਸਿੱਖ ਰਾਜ, ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ, ਪੰਜਾਬ ਦਾ ਭੂਗੋਲ ਅਤੇ ਸੱਭਿਆਚਾਰ।"
+      ],
+      [
+        "[ਕਲਰਕ](exam-clerk), [ਸੀਨੀਅਰ ਅਸਿਸਟੈਂਟ](exam-senior-assistant), [ਪਟਵਾਰੀ](exam-patwari)",
+        "ਬਹੁਤ ਜ਼ਿਆਦਾ",
+        "ਪੰਜਾਬ GK ਦੇ ਨਾਲ ਭਾਰਤੀ ਰਾਜ-ਵਿਵਸਥਾ, ਇਤਿਹਾਸ, ਅਰਥਵਿਵਸਥਾ ਅਤੇ ਕਰੰਟ ਅਫੇਅਰਜ਼।"
+      ],
+      [
+        "[ਬੈਂਕਿੰਗ](exam-banking), [SSC](exam-ssc) (ਕੇਂਦਰੀ)",
+        "ਜ਼ਿਆਦਾ",
+        "ਰਾਜ-ਵਿਵਸਥਾ, ਅਰਥਵਿਵਸਥਾ ਅਤੇ ਕਰੰਟ ਅਫੇਅਰਜ਼; ਪੰਜਾਬ GK ਕਦੇ-ਕਦਾਈਂ।"
+      ]
+    ]
+  }
+}

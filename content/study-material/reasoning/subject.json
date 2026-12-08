@@ -1,0 +1,148 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "subject-reasoning",
+  "en": {
+    "title": "Reasoning Study Notes in English - PDFs",
+    "description": "Free chapter-wise Reasoning notes with tricks and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download the PDF.",
+    "h1": "Logical Reasoning Notes",
+    "intro": "Free chapter-wise Reasoning notes with tricks and solved examples for Punjab Police, PSSSB, Banking and SSC exams. Read online or download the PDF.",
+    "about": "Reasoning tests how quickly and correctly you think, not how much you have memorised. It is part of almost every government paper and is one of the best sections for scoring, because every question has one clear answer that can be worked out. Questions cover series, analogy, coding-decoding, blood relations, directions, ranking, puzzles, syllogism, statements and non-verbal (figure) reasoning. Speed comes only with practice.",
+    "tips": [
+      "Learn the method of each chapter first, then practice with a timer.",
+      "Draw diagrams for blood relations, directions and seating puzzles.",
+      "Do 15–20 mixed questions daily to build speed.",
+      "Revise non-verbal chapters with figures, not just reading.",
+      "Attempt the Reasoning MCQs after each chapter."
+    ],
+    "mcqLabel": "Practise Reasoning MCQs",
+    "weightage": [
+      [
+        "[SSC](exam-ssc), [Banking](exam-banking), [Railways](exam-railways) (central)",
+        "Very high",
+        "A full section; speed matters as much as method."
+      ],
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "High",
+        "Series, coding, blood relations, ranking and direction sense."
+      ],
+      [
+        "[Punjab Police IT Cadre](exam-punjab-police-it-cadre), [PSPCL](exam-pspcl-jobs)",
+        "High",
+        "Mental ability alongside the technical or quantitative section."
+      ],
+      [
+        "[PSSSB posts](exam-psssb), [Patwari](exam-patwari), [Clerk](exam-clerk)",
+        "Medium",
+        "The basic topics: series, analogy, classification and coding."
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "Series & Analogy",
+      "chapters": [
+        {
+          "n": "01",
+          "en": "Number Series"
+        },
+        {
+          "n": "02",
+          "en": "Analogy"
+        },
+        {
+          "n": "03",
+          "en": "Verbal Classification"
+        },
+        {
+          "n": "09",
+          "en": "Inserting Missing Number"
+        }
+      ]
+    },
+    {
+      "en": "Coding & Relations",
+      "chapters": [
+        {
+          "n": "04",
+          "en": "Coding-Decoding"
+        },
+        {
+          "n": "06",
+          "en": "Blood Relations"
+        },
+        {
+          "n": "07",
+          "en": "Directions"
+        }
+      ]
+    },
+    {
+      "en": "Order & Arrangement",
+      "chapters": [
+        {
+          "n": "05",
+          "en": "Ranking & Time Sequence"
+        },
+        {
+          "n": "08",
+          "en": "Sequencing"
+        },
+        {
+          "n": "11",
+          "en": "Calendar"
+        },
+        {
+          "n": "12",
+          "en": "Puzzles"
+        }
+      ]
+    },
+    {
+      "en": "Logical Reasoning",
+      "chapters": [
+        {
+          "n": "10",
+          "en": "Venn Diagram"
+        },
+        {
+          "n": "13",
+          "en": "Data Sufficiency"
+        },
+        {
+          "n": "14",
+          "en": "Statement & Conclusions"
+        },
+        {
+          "n": "15",
+          "en": "Syllogism"
+        }
+      ]
+    },
+    {
+      "en": "Non-verbal Reasoning",
+      "chapters": [
+        {
+          "n": "16",
+          "en": "Series"
+        },
+        {
+          "n": "17",
+          "en": "Analogy"
+        },
+        {
+          "n": "18",
+          "en": "Classification"
+        },
+        {
+          "n": "19",
+          "en": "Mirror Image"
+        },
+        {
+          "n": "20",
+          "en": "Water Image"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "category-gk-economy",
+  "en": {
+    "title": "Economy Study Notes in English - PDFs",
+    "description": "Free chapter-wise Indian Economy notes: basic concepts, planning, national income, money, banking and the RBI, for Punjab Police, PSSSB and Banking.",
+    "h1": "Economy Study Notes",
+    "intro": "Free chapter-wise Indian Economy notes, from basic concepts and planning to national income, money, banking and the RBI, for Punjab Police, PSSSB and Banking exams. Read online or download the PDF.",
+    "mcqLabel": "Practise Economy MCQs",
+    "about": "Indian Economy explains how the country produces, earns, spends and saves: the basic ideas of economics, how India planned its growth, how national income is measured, what money is and how much of it is in circulation, and how banks and the Reserve Bank of India keep the system running. It is the GK subject closest to the news, because the Union Budget, the Economic Survey, the RBI's policy announcements and GDP figures come out every year and feed straight into the papers.",
+    "tips": [
+      "Learn the terms first. Most economy questions are a term and its meaning; once the words are clear, the chapters read quickly.",
+      "Keep the fixed facts (dates, institutions, definitions) apart from the changing ones (the current repo rate, the latest GDP growth). Learn the first from the notes and update the second from current affairs.",
+      "Make a one-page table of the Five-Year Plans: years, focus and model.",
+      "After each chapter take the [Economy MCQs](category-gk-economy), and then see how the same ideas apply to the state in the [Economy of Punjab notes](study-economy-of-punjab)."
+    ],
+    "weightage": [
+      [
+        "[Excise Inspector](exam-excise-inspector), [Food Supply Inspector](exam-food-supply-inspector)",
+        "High",
+        "Taxes, the budget, inflation, procurement and the RBI."
+      ],
+      [
+        "[Punjab Police SI](exam-punjab-police-sub-inspector), [Constable](exam-punjab-police-constable), [PSSSB posts](exam-psssb)",
+        "Medium",
+        "Definitions, the Five-Year Plans, the RBI's tools and the latest budget news."
+      ],
+      [
+        "[Banking](exam-banking)",
+        "Very high",
+        "Banking terms, RBI functions, monetary policy rates and financial awareness."
+      ],
+      [
+        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs), [UPSC](exam-upsc)",
+        "High, in depth",
+        "Growth, inflation, fiscal policy and reforms, with analysis."
+      ],
+      [
+        "[SSC](exam-ssc), [Railways](exam-railways) (central)",
+        "Medium",
+        "Basic terms, plans and institutions."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ: ਮੁੱਢਲੇ ਸੰਕਲਪ, ਯੋਜਨਾਬੰਦੀ, ਰਾਸ਼ਟਰੀ ਆਮਦਨ, ਪੈਸਾ, ਬੈਂਕਿੰਗ ਅਤੇ RBI, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।",
+    "h1": "ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਦੇ ਨੋਟਸ",
+    "intro": "ਮੁੱਢਲੇ ਸੰਕਲਪਾਂ ਅਤੇ ਯੋਜਨਾਬੰਦੀ ਤੋਂ ਰਾਸ਼ਟਰੀ ਆਮਦਨ, ਪੈਸੇ, ਬੈਂਕਿੰਗ ਅਤੇ RBI ਤੱਕ, ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਅਰਥਵਿਵਸਥਾ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਭਾਰਤੀ ਅਰਥਵਿਵਸਥਾ ਦੱਸਦੀ ਹੈ ਕਿ ਦੇਸ਼ ਕਿਵੇਂ ਪੈਦਾ ਕਰਦਾ ਹੈ, ਕਮਾਉਂਦਾ ਹੈ, ਖ਼ਰਚਦਾ ਹੈ ਅਤੇ ਬਚਾਉਂਦਾ ਹੈ: ਅਰਥ ਸ਼ਾਸਤਰ ਦੀਆਂ ਮੂਲ ਧਾਰਨਾਵਾਂ, ਭਾਰਤ ਨੇ ਆਪਣੇ ਵਿਕਾਸ ਦੀ ਯੋਜਨਾ ਕਿਵੇਂ ਬਣਾਈ, ਰਾਸ਼ਟਰੀ ਆਮਦਨ ਕਿਵੇਂ ਮਾਪੀ ਜਾਂਦੀ ਹੈ, ਪੈਸਾ ਕੀ ਹੈ ਅਤੇ ਕਿੰਨਾ ਚੱਲ ਰਿਹਾ ਹੈ, ਅਤੇ ਬੈਂਕ ਤੇ ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ ਇਸ ਪ੍ਰਣਾਲੀ ਨੂੰ ਕਿਵੇਂ ਚਲਾਉਂਦੇ ਹਨ। ਇਹ ਖ਼ਬਰਾਂ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਵਾਲਾ GK ਵਿਸ਼ਾ ਹੈ, ਕਿਉਂਕਿ ਕੇਂਦਰੀ ਬਜਟ, ਆਰਥਿਕ ਸਰਵੇਖਣ, RBI ਦੇ ਨੀਤੀ ਐਲਾਨ ਅਤੇ GDP ਦੇ ਅੰਕੜੇ ਹਰ ਸਾਲ ਆਉਂਦੇ ਹਨ ਅਤੇ ਸਿੱਧੇ ਪੇਪਰਾਂ ਵਿੱਚ ਪਹੁੰਚਦੇ ਹਨ।",
+    "tips": [
+      "ਪਹਿਲਾਂ ਸ਼ਬਦ ਸਿੱਖੋ। ਅਰਥਵਿਵਸਥਾ ਦੇ ਜ਼ਿਆਦਾਤਰ ਸਵਾਲ ਇੱਕ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਮਤਲਬ ਹੁੰਦੇ ਹਨ; ਸ਼ਬਦ ਸਾਫ਼ ਹੋ ਜਾਣ ਤਾਂ ਅਧਿਆਇ ਛੇਤੀ ਪੜ੍ਹੇ ਜਾਂਦੇ ਹਨ।",
+      "ਪੱਕੇ ਤੱਥ (ਤਾਰੀਖ਼ਾਂ, ਸੰਸਥਾਵਾਂ, ਪਰਿਭਾਸ਼ਾਵਾਂ) ਅਤੇ ਬਦਲਦੇ ਤੱਥ (ਮੌਜੂਦਾ ਰੈਪੋ ਰੇਟ, ਤਾਜ਼ਾ GDP ਵਾਧਾ) ਵੱਖ ਰੱਖੋ। ਪਹਿਲੇ ਨੋਟਸ ਤੋਂ ਸਿੱਖੋ ਅਤੇ ਦੂਜੇ ਕਰੰਟ ਅਫੇਅਰਜ਼ ਤੋਂ ਤਾਜ਼ਾ ਕਰੋ।",
+      "ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ ਦਾ ਇੱਕ ਪੰਨੇ ਦਾ ਟੇਬਲ ਬਣਾਓ: ਸਾਲ, ਮੁੱਖ ਟੀਚਾ ਅਤੇ ਮਾਡਲ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ [ਅਰਥਵਿਵਸਥਾ ਦੇ MCQ](category-gk-economy) ਲਗਾਓ, ਅਤੇ ਫਿਰ ਵੇਖੋ ਕਿ ਇਹੀ ਧਾਰਨਾਵਾਂ ਸੂਬੇ ਉੱਤੇ ਕਿਵੇਂ ਲਾਗੂ ਹੁੰਦੀਆਂ ਹਨ, [ਪੰਜਾਬ ਦੀ ਅਰਥਵਿਵਸਥਾ ਦੇ ਨੋਟਸ](pa/study-economy-of-punjab) ਵਿੱਚ।"
+    ],
+    "weightage": [
+      [
+        "[ਐਕਸਾਈਜ਼ ਇੰਸਪੈਕਟਰ](exam-excise-inspector), [ਫ਼ੂਡ ਸਪਲਾਈ ਇੰਸਪੈਕਟਰ](exam-food-supply-inspector)",
+        "ਜ਼ਿਆਦਾ",
+        "ਟੈਕਸ, ਬਜਟ, ਮਹਿੰਗਾਈ, ਖ਼ਰੀਦ ਅਤੇ RBI।"
+      ],
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [PSSSB ਅਸਾਮੀਆਂ](exam-psssb)",
+        "ਦਰਮਿਆਨੀ",
+        "ਪਰਿਭਾਸ਼ਾਵਾਂ, ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ, RBI ਦੇ ਸਾਧਨ ਅਤੇ ਬਜਟ ਦੀਆਂ ਤਾਜ਼ਾ ਖ਼ਬਰਾਂ।"
+      ],
+      [
+        "[ਬੈਂਕਿੰਗ](exam-banking)",
+        "ਬਹੁਤ ਜ਼ਿਆਦਾ",
+        "ਬੈਂਕਿੰਗ ਸ਼ਬਦ, RBI ਦੇ ਕੰਮ, ਮੁਦਰਾ ਨੀਤੀ ਦੀਆਂ ਦਰਾਂ ਅਤੇ ਵਿੱਤੀ ਜਾਗਰੂਕਤਾ।"
+      ],
+      [
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs), [UPSC](exam-upsc)",
+        "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
+        "ਵਿਕਾਸ, ਮਹਿੰਗਾਈ, ਵਿੱਤੀ ਨੀਤੀ ਅਤੇ ਸੁਧਾਰ, ਵਿਸ਼ਲੇਸ਼ਣ ਸਮੇਤ।"
+      ],
+      [
+        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways) (ਕੇਂਦਰੀ)",
+        "ਦਰਮਿਆਨੀ",
+        "ਮੂਲ ਸ਼ਬਦ, ਯੋਜਨਾਵਾਂ ਅਤੇ ਸੰਸਥਾਵਾਂ।"
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "Basics and Planning",
+      "pa": "ਮੁੱਢਲੀਆਂ ਗੱਲਾਂ ਅਤੇ ਯੋਜਨਾਬੰਦੀ",
+      "chapters": [
+        {
+          "n": "01"
+        },
+        {
+          "n": "02"
+        },
+        {
+          "n": "03"
+        }
+      ]
+    },
+    {
+      "en": "Money and Banking",
+      "pa": "ਪੈਸਾ ਅਤੇ ਬੈਂਕਿੰਗ",
+      "chapters": [
+        {
+          "n": "04"
+        },
+        {
+          "n": "05"
+        },
+        {
+          "n": "06"
+        }
+      ]
+    },
+    {
+      "en": "The Wider Economy",
+      "pa": "ਵਿਸ਼ਾਲ ਅਰਥਵਿਵਸਥਾ",
+      "chapters": [
+        {
+          "en": "07–20 Inflation, public finance and the budget, taxation, agriculture, industry and the external sector",
+          "pa": "07–20 ਮਹਿੰਗਾਈ, ਜਨਤਕ ਵਿੱਤ ਅਤੇ ਬਜਟ, ਟੈਕਸ, ਖੇਤੀਬਾੜੀ, ਸਨਅਤ ਅਤੇ ਬਾਹਰੀ ਖੇਤਰ"
+        },
+        {
+          "n": "21",
+          "en": "International Economic Organisations",
+          "pa": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਆਰਥਿਕ ਸੰਸਥਾਵਾਂ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "$note": "The fixed text of this subject's page. Chapters are NOT listed here: the chapter cards come from the chapter folders. `topics` maps each syllabus area to chapter numbers (\"<period>/NN\" where the subject has period folders); a published number is linked, the rest show greyed as coming soon, and an entry with no `n` is a syllabus line not yet split into chapters. Read by scripts/build_content.py (study_subject_config).",
+  "mcq": "category-gk-history-of-punjab",
+  "en": {
+    "title": "History of Punjab Study Notes in English - PDFs",
+    "description": "Free chapter-wise History of Punjab notes, from the Sikh Gurus to Maharaja Ranjit Singh and the Anglo-Sikh wars, for Punjab Police and PSSSB exams.",
+    "h1": "History of Punjab Study Notes",
+    "intro": "Free chapter-wise notes on the History of Punjab, from Guru Nanak Dev Ji to the freedom struggle, for Punjab Police, PSSSB and other Punjab exams. Read online or download the PDF.",
+    "mcqLabel": "Practise History of Punjab MCQs",
+    "about": "History of Punjab is the part of Punjab GK that makes a Punjab government paper different from every other state's paper. Punjab Police, Patwari, PSSSB clerk or PCS, every one of them asks it, and these are the questions where a candidate from Punjab pulls ahead of everyone else in the hall.",
+    "tips": [
+      "Read the chapters in order, the Gurus first, then Sikh rule. Once you know the order, the years stay with you.",
+      "Make one line for each Guru: year of Guruship, town, main contribution. Do the same for each movement: year, leader, place.",
+      "Keep a single page of the key dates and revise it the night before the paper: cover the years and name them from the event.",
+      "After each chapter, take its [History of Punjab MCQs](category-gk-history-of-punjab). A question you get wrong twice goes on your revision list. To see how the real papers asked it, open the [previous year papers](pyq)."
+    ],
+    "weightage": [
+      [
+        "[Punjab Police Constable](exam-punjab-police-constable), [Head Constable](exam-punjab-police-head-constable)",
+        "Very high",
+        "The biggest block of Punjab GK. Direct questions on the Gurus' years and towns, the Khalsa, Ranjit Singh, Jallianwala Bagh and Bhagat Singh."
+      ],
+      [
+        "[Punjab Police SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "Very high",
+        "Facts plus order: arranging events by year, match-the-pairs, treaties, battles and the leaders of each movement."
+      ],
+      [
+        "[Patwari](exam-patwari), [Revenue Officer](exam-revenue-officer), [other PSSSB posts](exam-psssb)",
+        "High",
+        "A few questions in every paper from the history and culture of Punjab, mostly the Gurus and the freedom struggle."
+      ],
+      [
+        "[Naib Tehsildar](exam-naib-tehsildar), [Punjab Civil Services](exam-punjab-pcs)",
+        "High, in depth",
+        "Causes and results as well as years: how the misls were run, Ranjit Singh's policies, why the Sikh kingdom fell, what the Gurdwara reform movement changed."
+      ],
+      [
+        "[SSC](exam-ssc), [Railways](exam-railways), [UPSC](exam-upsc) (central)",
+        "Low",
+        "Not a section of its own, only inside Indian history: the Gurus, Ranjit Singh, the Anglo-Sikh wars, the Ghadar movement, Jallianwala Bagh."
+      ]
+    ]
+  },
+  "pa": {
+    "title": "ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ ਪੰਜਾਬੀ ਵਿੱਚ - PDF",
+    "description": "ਸਿੱਖ ਗੁਰੂ ਸਾਹਿਬਾਨ ਤੋਂ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧਾਂ ਤੱਕ, ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਅਤੇ PSSSB ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ।",
+    "h1": "ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਨੋਟਸ",
+    "intro": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ ਤੱਕ, ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ ਮੁਫ਼ਤ ਅਧਿਆਇ-ਵਾਰ ਨੋਟਸ, ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਅਤੇ ਹੋਰ ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ। ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+    "mcqLabel": "ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ MCQ ਹੱਲ ਕਰੋ",
+    "about": "ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ ਪੰਜਾਬ GK ਦਾ ਉਹ ਹਿੱਸਾ ਹੈ ਜੋ ਪੰਜਾਬ ਦੇ ਸਰਕਾਰੀ ਪੇਪਰ ਨੂੰ ਬਾਕੀ ਦੇਸ਼ ਦੇ ਪੇਪਰਾਂ ਤੋਂ ਵੱਖਰਾ ਬਣਾਉਂਦਾ ਹੈ। ਪੰਜਾਬ ਪੁਲਿਸ ਹੋਵੇ, ਪਟਵਾਰੀ ਹੋਵੇ ਜਾਂ PCS, ਹਰ ਪੇਪਰ ਵਿੱਚ ਇਸ ਦੇ ਸਵਾਲ ਹੁੰਦੇ ਹਨ, ਅਤੇ ਇਹ ਉਹ ਸਵਾਲ ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਪੰਜਾਬ ਦਾ ਉਮੀਦਵਾਰ ਬਾਹਰਲੇ ਉਮੀਦਵਾਰ ਤੋਂ ਅੱਗੇ ਨਿਕਲਦਾ ਹੈ।",
+    "tips": [
+      "ਅਧਿਆਇ ਤਰਤੀਬ ਨਾਲ ਪੜ੍ਹੋ: ਪਹਿਲਾਂ ਗੁਰੂ ਸਾਹਿਬਾਨ, ਫਿਰ ਸਿੱਖ ਰਾਜ। ਤਰਤੀਬ ਯਾਦ ਹੋਵੇ ਤਾਂ ਸਾਲ ਆਪੇ ਯਾਦ ਰਹਿੰਦੇ ਹਨ।",
+      "ਹਰ ਗੁਰੂ ਸਾਹਿਬ ਲਈ ਇੱਕ ਲਾਈਨ ਬਣਾਓ: ਗੁਰਗੱਦੀ ਦਾ ਸਾਲ, ਨਗਰ, ਮੁੱਖ ਯੋਗਦਾਨ। ਇਸੇ ਤਰ੍ਹਾਂ ਹਰ ਲਹਿਰ ਲਈ: ਸਾਲ, ਆਗੂ, ਥਾਂ।",
+      "ਮੁੱਖ ਤਾਰੀਖ਼ਾਂ ਦਾ ਇੱਕ ਪੰਨਾ ਬਣਾਓ ਅਤੇ ਪੇਪਰ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਦੁਹਰਾਓ: ਸਾਲ ਲੁਕਾ ਕੇ ਘਟਨਾ ਤੋਂ ਸਾਲ ਦੱਸਣ ਦਾ ਅਭਿਆਸ ਕਰੋ।",
+      "ਹਰ ਅਧਿਆਇ ਤੋਂ ਬਾਅਦ ਉਸ ਦੇ [ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਦੇ MCQ](category-gk-history-of-punjab) ਲਗਾਓ। ਜੋ ਸਵਾਲ ਦੋ ਵਾਰ ਗ਼ਲਤ ਹੋਵੇ, ਉਹ ਤੁਹਾਡੀ ਦੁਹਰਾਈ ਸੂਚੀ ਵਿੱਚ ਜਾਵੇ। ਅਸਲ ਪੇਪਰਾਂ ਵਿੱਚ ਇਹ ਕਿਵੇਂ ਪੁੱਛਿਆ ਗਿਆ, ਉਹ [ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰਾਂ](pyq) ਵਿੱਚ ਵੇਖੋ।"
+    ],
+    "weightage": [
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ](exam-punjab-police-constable), [ਹੈੱਡ ਕਾਂਸਟੇਬਲ](exam-punjab-police-head-constable)",
+        "ਬਹੁਤ ਜ਼ਿਆਦਾ",
+        "ਪੰਜਾਬ GK ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ। ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਸਾਲ ਅਤੇ ਨਗਰ, ਖ਼ਾਲਸਾ, ਰਣਜੀਤ ਸਿੰਘ, ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਅਤੇ ਭਗਤ ਸਿੰਘ ਵਾਲੇ ਸਿੱਧੇ ਸਵਾਲ।"
+      ],
+      [
+        "[ਪੰਜਾਬ ਪੁਲਿਸ SI](exam-punjab-police-sub-inspector), [ASI](exam-punjab-police-asi)",
+        "ਬਹੁਤ ਜ਼ਿਆਦਾ",
+        "ਤੱਥਾਂ ਦੇ ਨਾਲ ਤਰਤੀਬ ਵੀ: ਘਟਨਾਵਾਂ ਨੂੰ ਸਾਲ ਅਨੁਸਾਰ ਲਗਾਉਣਾ, ਜੋੜੇ ਮਿਲਾਉਣਾ, ਸੰਧੀਆਂ, ਲੜਾਈਆਂ ਅਤੇ ਲਹਿਰਾਂ ਦੇ ਆਗੂ।"
+      ],
+      [
+        "[ਪਟਵਾਰੀ](exam-patwari), [ਰੈਵੇਨਿਊ ਅਫ਼ਸਰ](exam-revenue-officer), [PSSSB ਦੀਆਂ ਹੋਰ ਅਸਾਮੀਆਂ](exam-psssb)",
+        "ਜ਼ਿਆਦਾ",
+        "ਪੰਜਾਬ ਦੇ ਇਤਿਹਾਸ ਅਤੇ ਸੱਭਿਆਚਾਰ ਵਾਲੇ ਹਿੱਸੇ ਵਿੱਚ ਹਰ ਪੇਪਰ ਵਿੱਚ ਕੁਝ ਸਵਾਲ, ਜ਼ਿਆਦਾਤਰ ਗੁਰੂ ਕਾਲ ਅਤੇ ਆਜ਼ਾਦੀ ਸੰਘਰਸ਼ ਤੋਂ।"
+      ],
+      [
+        "[ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ](exam-naib-tehsildar), [ਪੰਜਾਬ ਸਿਵਲ ਸਰਵਿਸਿਜ਼](exam-punjab-pcs)",
+        "ਜ਼ਿਆਦਾ, ਡੂੰਘਾਈ ਨਾਲ",
+        "ਸਿਰਫ਼ ਸਾਲ ਨਹੀਂ, ਕਾਰਨ ਅਤੇ ਨਤੀਜੇ ਵੀ: ਮਿਸਲਾਂ ਦਾ ਪ੍ਰਬੰਧ, ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਨੀਤੀ, ਸਿੱਖ ਰਾਜ ਦੇ ਪਤਨ ਦੇ ਕਾਰਨ, ਗੁਰਦੁਆਰਾ ਸੁਧਾਰ ਲਹਿਰ ਦਾ ਅਸਰ।"
+      ],
+      [
+        "[SSC](exam-ssc), [ਰੇਲਵੇ](exam-railways), [UPSC](exam-upsc) (ਕੇਂਦਰੀ)",
+        "ਘੱਟ",
+        "ਵੱਖਰਾ ਹਿੱਸਾ ਨਹੀਂ, ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਅੰਦਰ ਹੀ: ਗੁਰੂ ਸਾਹਿਬਾਨ, ਰਣਜੀਤ ਸਿੰਘ, ਐਂਗਲੋ-ਸਿੱਖ ਯੁੱਧ, ਗ਼ਦਰ ਲਹਿਰ, ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼।"
+      ]
+    ]
+  },
+  "topics": [
+    {
+      "en": "The Sikh Gurus",
+      "pa": "ਸਿੱਖ ਗੁਰੂ ਸਾਹਿਬਾਨ",
+      "chapters": [
+        {
+          "n": "01"
+        },
+        {
+          "n": "02"
+        },
+        {
+          "n": "03"
+        },
+        {
+          "n": "04"
+        }
+      ]
+    },
+    {
+      "en": "Sikh Rule",
+      "pa": "ਸਿੱਖ ਰਾਜ",
+      "chapters": [
+        {
+          "n": "05"
+        },
+        {
+          "n": "06"
+        },
+        {
+          "n": "07"
+        },
+        {
+          "n": "08"
+        }
+      ]
+    },
+    {
+      "en": "British Rule and the Freedom Struggle",
+      "pa": "ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਅਤੇ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ",
+      "chapters": [
+        {
+          "n": "09",
+          "en": "Punjab Under British Rule",
+          "pa": "ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਹੇਠ ਪੰਜਾਬ"
+        },
+        {
+          "en": "10–11 Freedom Struggle in Punjab",
+          "pa": "10–11 ਪੰਜਾਬ ਵਿੱਚ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ"
+        },
+        {
+          "en": "12–13 Reform and Akali Movements",
+          "pa": "12–13 ਸੁਧਾਰ ਅਤੇ ਅਕਾਲੀ ਲਹਿਰਾਂ"
+        }
+      ]
+    },
+    {
+      "en": "Punjab After 1947",
+      "pa": "1947 ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ",
+      "chapters": [
+        {
+          "en": "14–15 Partitions, Punjabi Suba and After",
+          "pa": "14–15 ਵੰਡਾਂ, ਪੰਜਾਬੀ ਸੂਬਾ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ"
+        },
+        {
+          "n": "16",
+          "en": "Chief Ministers, Personalities and State Symbols",
+          "pa": "ਮੁੱਖ ਮੰਤਰੀ, ਸ਼ਖ਼ਸੀਅਤਾਂ ਅਤੇ ਰਾਜ ਦੇ ਚਿੰਨ੍ਹ"
+        }
+      ]
+    }
+  ]
+}
