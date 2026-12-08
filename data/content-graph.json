@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1109,
+  "nodes": 1108,
   "edges": 10888,
   "silos": 35,
-  "clusters": 266,
+  "clusters": 268,
   "pillars": 34
  },
  "nodes": [
@@ -14921,30 +14921,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
-   "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "url": "/quiz-gk-01-financial-position-and-agriculture-of-punjab-part-1.html",
    "type": "quiz",
@@ -15173,6 +15149,30 @@
    "hub": ""
   },
   {
+   "id": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
+   "url": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
+   "url": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-gk-economic-planning-five-year-plans-part-1.html",
    "url": "/quiz-gk-economic-planning-five-year-plans-part-1.html",
    "type": "quiz",
@@ -15271,18 +15271,6 @@
   {
    "id": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-2.html",
    "url": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-maharaja-ranjit-singh-part-1.html",
-   "url": "/quiz-gk-maharaja-ranjit-singh-part-1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -48041,18 +48029,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -48072,6 +48048,18 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-02-literature-of-punjab-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -54935,7 +54923,7 @@
   },
   {
    "from": "material-maharaja-ranjit-singh-notes-english.html",
-   "to": "quiz-gk-maharaja-ranjit-singh-part-1.html",
+   "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81831,6 +81819,8 @@
     "topic-gk-banking-system-in-india-part-2.html",
     "topic-gk-basic-concepts-of-economy-part-1.html",
     "topic-gk-basic-concepts-of-economy-part-2.html",
+    "topic-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
+    "topic-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.html",
     "topic-gk-economic-planning-five-year-plans-part-1.html",
     "topic-gk-economic-planning-five-year-plans-part-2.html",
     "topic-gk-economic-planning-five-year-plans-part-3.html",

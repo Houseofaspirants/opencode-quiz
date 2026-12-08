@@ -4,9 +4,9 @@
   "stats": {
     "subjects": 7,
     "categories": 66,
-    "topics": 189,
-    "quizzes": 189,
-    "questions": 4460,
+    "topics": 191,
+    "quizzes": 191,
+    "questions": 4510,
     "studentsPracticed": 12500
   },
   "site": {
@@ -361,6 +361,36 @@
             "pa": 18
           },
           "landing": "/quiz-gk-basic-concepts-of-economy-part-2"
+        },
+        {
+          "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
+          "name": "Death of Maharaja Ranjit Singh - Part 1",
+          "description": "",
+          "file": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796756898495,
+          "category": "history-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.en.json",
+            "pa": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Death of Maharaja Ranjit Singh - Part 1",
+            "pa": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1"
         },
         {
           "id": "05-dpsp-and-fundamental-duties-part1",
@@ -1983,6 +2013,36 @@
           "landing": "/quiz-gk-06-system-of-government-in-india-part2"
         },
         {
+          "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2",
+          "name": "The Succession Crisis - Part 2",
+          "description": "",
+          "file": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796756898495,
+          "category": "history-of-punjab",
+          "language": "en",
+          "variants": {
+            "en": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.en.json",
+            "pa": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "The Succession Crisis - Part 2",
+            "pa": "ਉੱਤਰਾਧਿਕਾਰ ਸੰਕਟ - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2"
+        },
+        {
           "id": "03-union-and-its-territory-part1",
           "name": "Union and its Territory - Part 1",
           "description": "",
@@ -3408,6 +3468,36 @@
               "landing": "/quiz-gk-baba-banda-singh-bahadur-and-the-dal-khalsa-part-2"
             },
             {
+              "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1",
+              "name": "Death of Maharaja Ranjit Singh - Part 1",
+              "description": "",
+              "file": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796756898495,
+              "category": "history-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.en.json",
+                "pa": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Death of Maharaja Ranjit Singh - Part 1",
+                "pa": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1"
+            },
+            {
               "id": "guru-amar-das-ram-das-arjan-dev-part-1",
               "name": "Guru Amar Das Ji, Ram Das Ji & Arjan Dev Ji - Part 1",
               "description": "",
@@ -3796,6 +3886,36 @@
                 "pa": 20
               },
               "landing": "/quiz-gk-maharaja-ranjit-singh-part-3"
+            },
+            {
+              "id": "decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2",
+              "name": "The Succession Crisis - Part 2",
+              "description": "",
+              "file": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796756898495,
+              "category": "history-of-punjab",
+              "language": "en",
+              "variants": {
+                "en": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.en.json",
+                "pa": "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "The Succession Crisis - Part 2",
+                "pa": "ਉੱਤਰਾਧਿਕਾਰ ਸੰਕਟ - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2"
             }
           ],
           "landing": "/category-gk-history-of-punjab"
@@ -12157,6 +12277,14 @@
     "questions/gk/history-of-punjab/baba-banda-singh-bahadur-and-the-dal-khalsa-part-2.en.json": [
       "e54096f1d4c5fbcb",
       1795954759692
+    ],
+    "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.en.json": [
+      "1db01f131a3393ca",
+      1796756898495
+    ],
+    "questions/gk/history-of-punjab/decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-2.en.json": [
+      "a1ce30b656226f48",
+      1796756898495
     ],
     "questions/gk/history-of-punjab/guru-amar-das-ram-das-arjan-dev-part-1.en.json": [
       "d9b6852549d7b201",
