@@ -23,6 +23,7 @@ python3 scripts/rich_results_check.py      # structured-data gate
 python3 scripts/site_check.py              # no 404 internal link, no empty study edition behind a link, no Devanagari in Gurmukhi
 python3 scripts/new_content.py --list      # scaffold a content draft (--type <t> --slug <s> [--pa])
 python3 scripts/mcq_import.py set.txt     # plain-text MCQs (EN or Gurmukhi, .txt/.docx) → questions/…json [--dry-run]
+python3 scripts/pdf_to_page.py             # write <stem>.page.md beside every study / current-affairs PDF that lacks one [--check]
 npm run dev                                # build index + serve . (fetch() needs http, not file://)
 npm run watch                              # auto-publish watcher (scripts/watch_service.sh runs it under launchd)
 ```
@@ -83,6 +84,10 @@ Gurpreet set these rules on 4 Dec 2026. Follow them whenever anything is added o
 ### Content (Markdown) rules
 
 See `content/README.md` for the full front-matter contract. Key rules: `title` ≤ 60 chars and `description` 140–160 chars (both required); `author` must exist in `data/authors.json`; unknown keys warn, missing required keys fail; `draft: true` / `status: draft|archived` publish nowhere; raw HTML in Markdown is escaped. Nothing is written to disk unless every file validates. A PDF dropped into a collection folder publishes from its file name alone.
+
+### PDFs are read on the page, never previewed
+
+A PDF under `content/study-material/` or `content/current-affairs/` is shown as text: when `<stem>.page.md` sits beside it, `hand_page()` in `build_content.py` makes that Markdown the page body and the PDF a single download at the foot (no preview, no in-page reader). `scripts/pdf_to_page.py` (run first by `publish.sh`, so by the watcher too) writes that file for every PDF that has none, using PyMuPDF from a git-ignored `.venv-pdf/` it creates itself. It never overwrites an existing `.page.md`, so a hand-corrected page is safe; delete it (or use `--force <pdf>`) to regenerate. A scanned PDF with no text layer is skipped with a warning and keeps its preview.
 
 ### Publishing flow
 

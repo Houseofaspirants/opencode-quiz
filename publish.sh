@@ -14,6 +14,14 @@ step() { printf '\n\033[1m· %s\033[0m\n' "$1"; }
 # which line, with which exit status. `set -e` stops the run either way.
 trap 's=$?; printf "\n\033[1;31mFAIL\033[0m (exit %s): %s\n" "$s" "$BASH_COMMAND" >&2; exit "$s"' ERR
 
+# Every study chapter and current-affairs PDF is read on the site as text,
+# never in a PDF preview: write a `<stem>.page.md` beside each new PDF before
+# anything scans the content. Existing pages are never overwritten. Without
+# PyMuPDF (it installs itself into .venv-pdf/) the PDF keeps its preview and
+# the publish carries on.
+step "0/5 python3 scripts/pdf_to_page.py"
+python3 scripts/pdf_to_page.py || echo "⚠ pdf_to_page.py failed - new PDFs keep their preview"
+
 step "1/5 npm run content"
 npm run content
 

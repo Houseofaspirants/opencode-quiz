@@ -2080,6 +2080,17 @@ def hand_page(rel):
     return side.read_text(encoding="utf-8").strip()
 
 
+# Collections whose PDFs are read on the page, never in a preview, once a
+# `<stem>.page.md` sits beside them. scripts/pdf_to_page.py writes that file
+# for every new PDF dropped into one of them (publish.sh runs it first).
+FULL_PAGE_COLLECTIONS = ("study-material", "current-affairs")
+
+
+def full_page_collection(rel):
+    parts = Path(rel).parts
+    return len(parts) > 1 and parts[0] == "content" and parts[1] in FULL_PAGE_COLLECTIONS
+
+
 def full_page_download(title, href, facts, pa):
     """The one download at the foot of a written-out chapter."""
     if pa:
@@ -3383,6 +3394,14 @@ def pdf_body_text(title, rel, published, label, record=None):
     href = pdf_href(rel)
     size = file_size_label(ROOT / rel)
     pages = int(rec.get("pdfPages") or 0)
+    page = hand_page(rel) if full_page_collection(rel) else ""
+    if page:
+        # The issue is written out on the page (scripts/pdf_to_page.py); the
+        # PDF is one download at its foot, never a preview.
+        pa = rec.get("pageLang") == "pa"
+        facts = ", ".join(x for x in (size, (f"{pages} ਪੰਨੇ" if pa else f"{pages} pages")
+                                      if pages else "") if x)
+        return page + full_page_download(title, href, facts, pa)
     summary = hand_summary(rel) or pdf_summary_md(rec.get("summary"))
     facts = ", ".join(x for x in (size, f"{pages} pages" if pages else "")
                       if x)
@@ -3698,7 +3717,7 @@ def build_pdf_record(coll, cfg, path, slug, published, updated, fname_date,
         record["pdfPreview"] = str(drop.get("thumbnail") or "")
         record["pdfPreviewW"] = int(drop.get("thumbW") or 0)
         record["pdfPreviewH"] = int(drop.get("thumbH") or 0)
-        record["fullPage"] = coll == STUDY_DIR and bool(hand_page(rel))
+        record["fullPage"] = full_page_collection(rel) and bool(hand_page(rel))
         record["bodyHtml"] = pdf_preview_html(record) + record["bodyHtml"]
     return record
 
@@ -5925,6 +5944,8 @@ def stamp_ca_languages(records):
             rec["title"] = rec["meta"]["title"] = title[:60]
             rec["description"] = rec["meta"]["description"] = desc[:160]
             rec["search"] = f'{rec.get("search", "")} {title} {desc}'.lower()
+        if rec.get("fullPage"):
+            apply_pdf_body(rec, "")         # the written-out issue, Punjabi footer
 
 
 def stamp_study_pages(records):
