@@ -606,6 +606,221 @@ def convert(pdf_path):
 # ---------------------------------------------------------------------------
 
 
+# ---------------------------------------------------------------------------
+# Highlights: a long PDF (a 60-page magazine) is not copied onto the page.
+# ---------------------------------------------------------------------------
+
+FULL_LIMIT = 15000          # characters; a written-out page longer than this
+                            # becomes a highlights page instead
+
+_L_WHY = re.compile(r"why in (the )?news|ਚਰਚਾ ਵਿੱਚ ਕਿਉਂ|ਖ਼?ਖਬਰਾਂ ਵਿੱਚ ਕਿਉਂ|ਖ਼ਬਰਾਂ ਵਿੱਚ ਕਿਉਂ", re.I)
+_L_EXAM = re.compile(r"exam (point|highlight)|one[- ]liner|ਪ੍ਰੀਖਿਆ ਲਈ|ਪ੍ਰੀਖਿਆ ਦ੍ਰਿਸ਼ਟੀ", re.I)
+_L_FACTS = re.compile(r"key facts|ਮੁੱਖ ਤੱਥ", re.I)
+_L_STOP = re.compile(r"mcq|^q\.?\s*\d|^answer|ਅਭਿਆਸ|ਪ੍ਰਸ਼ਨ\s*\d|^ਉੱਤਰ|at a glance|ਇੱਕ ਨਜ਼ਰ|"
+                     r"revision|ਦੁਹਰਾਈ|^objective|^ਉਦੇਸ਼|^location|^ਸਥਾਨ", re.I)
+
+
+def _blocks(md):
+    out = []
+    for raw in md.split("\n\n"):
+        raw = raw.strip()
+        if not raw:
+            continue
+        m = re.match(r"^(#{2,6})\s+(.*)$", raw)
+        if m and "\n" not in raw:
+            out.append(("head", m.group(2).strip(), len(m.group(1))))
+            continue
+        m = re.match(r"^\*\*(.+)\*\*$", raw)
+        if m and "\n" not in raw:
+            out.append(("bold", m.group(1).strip(), 9))
+            continue
+        if raw.startswith("|"):
+            out.append(("table", raw, 0))
+            continue
+        for line in raw.split("\n"):
+            line = line.strip()
+            if line.startswith("- "):
+                out.append(("bullet", line[2:].strip(), 0))
+            elif line:
+                out.append(("para", line, 0))
+    return out
+
+
+def _is_label(text):
+    t = re.sub(r"^[^\w\u0a00-\u0a7f]+", "", text).strip().rstrip(":")
+    return bool(_L_WHY.search(t) or _L_EXAM.search(t) or _L_FACTS.search(t)
+                or _L_STOP.search(t)) or len(t) < 3
+
+
+def _point(text, limit=230):
+    text = re.sub(r"^[✅✔☑•\-–\s]+", "", text).replace("->", "→").strip()
+    if len(text) > limit:
+        cut = re.split(r"(?<=[.।;])\s", text)
+        text = cut[0] if len(cut[0]) <= limit else text[:limit].rsplit(" ", 1)[0] + " …"
+    return text
+
+
+def _is_section(text):
+    t = text.strip()
+    if re.match(r"^\d{1,2}\.\s", t):
+        return True
+    if len(t.split()) > 5 or ":" in t or "→" in t or re.search(r"\d|\(", t):
+        return False
+    latin = re.sub(r"[^A-Za-z]", "", t)
+    return not latin or t.isupper() or len(latin) < len(t) * 0.3
+
+
+def _headline(text):
+    t = text.strip()
+    return 10 <= len(t) <= 160 and not t.endswith(":") and ":" not in t
+
+
+def _topic(cands):
+    """The headline among the headings since the last item: an all-caps
+    headline split over two lines is joined back."""
+    texts = [t for _, t, _ in cands]
+    good = [i for i, t in enumerate(texts) if _headline(t)]
+    if not good:
+        return ""                       # no real headline: the summary stands alone
+    i = good[-1]
+    t = texts[i]
+    if i + 1 < len(texts) and t.isupper() and texts[i + 1].isupper() and ":" not in texts[i + 1]:
+        t = t + " " + texts[i + 1]
+    elif i > 0 and t.isupper() and texts[i - 1].isupper() and _headline(texts[i - 1]) is False \
+            and ":" not in texts[i - 1]:
+        t = texts[i - 1] + " " + t
+    return t
+
+
+def highlights(md):
+    """The issue's topics, section by section, each with the one fact an exam
+    is most likely to ask. Built on the issue's own "Why in News / Key Facts /
+    Exam Point" pattern, so it works for every month's layout."""
+    blocks = _blocks(md)
+    pa = len(re.findall(r"[\u0a00-\u0a7f]", md)) > len(md) * 0.2
+    sections = []                      # [(title, [(topic, point)])]
+    pending = []                       # non-label headings since the last topic
+    current = None                     # the topic being read
+    mode = ""
+
+    def section_for(title):
+        if not sections or sections[-1][0] != title:
+            sections.append((title, []))
+        return sections[-1][1]
+
+    for kind, text, level in blocks:
+        if kind in ("head", "bold"):
+            if _L_WHY.search(text):
+                if pending:
+                    secs = [i for i, (k, t, lv) in enumerate(pending)
+                            if k == "head" and lv == 2 and _is_section(t)]
+                    if secs and secs[-1] < len(pending) - 1:
+                        section_for(pending[secs[-1]][1])
+                        rest = pending[secs[-1] + 1:]
+                    else:
+                        if not sections:
+                            section_for("")
+                        rest = pending
+                    topic = _topic(rest)
+                    current = {"topic": topic, "why": "", "exam": "", "fact": ""}
+                    sections[-1][1].append(current)
+                    pending = []
+                mode = "why"
+                continue
+            if _L_EXAM.search(text):
+                mode = "exam"
+                continue
+            if _L_FACTS.search(text):
+                mode = "fact"
+                continue
+            if _is_label(text):
+                mode = "stop"
+                continue
+            if current is not None and kind == "bold" and mode in ("fact", "exam"):
+                continue                # a sub-label inside the facts
+            pending.append((kind, text, level))
+            mode = ""
+            continue
+        if kind == "para" and text.isupper() and len(text.split()) >= 3 and _headline(text) \
+                and mode in ("", "stop", "exam"):
+            pending.append(("bold", text, 9))   # an all-caps headline set as plain text
+            mode = ""
+            continue
+        if current is None or kind == "table" or mode in ("", "stop"):
+            continue
+        if not current[mode]:
+            current[mode] = text
+
+    # The magazine's real parts share one style: numbered ("1. Punjab
+    # Corner") or all capitals ("DEFENCE & SECURITY"). A heading in another
+    # style is a sub-heading inside an item and its items join the part
+    # before. With no such style at all the parts can't be told apart, so
+    # the summary is one list.
+    _num = lambda t: bool(re.match(r"^\d{1,2}\.\s", t))
+    _cap = lambda t: bool(re.sub(r"[^A-Za-z]", "", t)) and t.isupper() and not _num(t)
+    titles = [t for t, _ in sections if t]
+    if sum(map(_num, titles)) >= 3:
+        real = _num
+    elif sum(map(_cap, titles)) >= 3:
+        real = _cap
+    else:
+        real = lambda t: False
+    styled = []
+    for title, items in sections:
+        if title and real(title):
+            styled.append((title, list(items)))
+        elif styled:
+            styled[-1][1].extend(items)
+        else:
+            styled.append(("", list(items)))
+    sections = styled
+    # A "section" holding one or two items is a stray heading inside an
+    # item, not a part of the magazine: its items join the section before.
+    merged = []
+    for title, items in sections:
+        if merged and len(items) < 3 and not re.match(r"^\d{1,2}\.\s", title):
+            merged[-1][1].extend(items)
+        else:
+            merged.append((title, list(items)))
+    sections = merged
+    topics = sum(len(t) for _, t in sections)
+    if topics < 5:
+        return ""
+    lines = []
+    if pa:
+        lines.append(f"ਇਸ ਅੰਕ ਦੀਆਂ {topics} ਮੁੱਖ ਖ਼ਬਰਾਂ ਦਾ ਛੋਟਾ ਸਾਰ, ਵਿਸ਼ੇ ਅਨੁਸਾਰ: ਹਰ ਖ਼ਬਰ ਵਿੱਚ "
+                     "ਕੀ ਹੋਇਆ, ਅਤੇ ਪ੍ਰੀਖਿਆ ਲਈ ਯਾਦ ਰੱਖਣ ਵਾਲਾ ਤੱਥ। ਹਰ ਖ਼ਬਰ ਦੇ ਪੂਰੇ ਤੱਥ, ਟੇਬਲ "
+                     "ਅਤੇ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ ਹੇਠਾਂ ਦਿੱਤੀ PDF ਵਿੱਚ ਹਨ।")
+    else:
+        lines.append(f"A short summary of the {topics} key news items of this issue, section "
+                     "by section: what happened, and the fact to remember for the exam. Every "
+                     "item's full facts, tables and practice questions are in the PDF below.")
+    for title, items in sections:
+        if not items:
+            continue
+        lines.append("")
+        lines.append(f"## {title or ('ਮੁੱਖ ਖ਼ਬਰਾਂ' if pa else 'Key news')}")
+        lines.append("")
+        for it in items:
+            # One short summary per item: what happened (the first sentence
+            # of "Why in News"), then the fact to remember for the exam.
+            what = _point(it["why"] or it["fact"], 200) if (it["why"] or it["fact"]) else ""
+            exam = _point(it["exam"], 160) if len(it["exam"]) >= 25 else ""
+            if exam and what and exam.lower()[:40] in what.lower():
+                exam = ""
+            body = what
+            if exam:
+                body = (body + " " if body else "") + ("**ਯਾਦ ਰੱਖੋ:** " if pa else "**Remember:** ") + exam
+            topic = it["topic"].replace("*", "").rstrip(":").strip()
+            if topic and body:
+                lines.append(f"- **{topic}:** {body}")
+            elif topic:
+                lines.append(f"- **{topic}**")
+            elif body:
+                lines.append(f"- {body}")
+    return "\n".join(lines).strip() + "\n"
+
+
 def garbled(md):
     """Why this text cannot go on a page, or "" when it can.
 
@@ -699,6 +914,8 @@ def main():
     for pdf in todo:
         try:
             md = convert(pdf)
+            if len(md) > FULL_LIMIT:
+                md = highlights(md) or md
         except Exception as exc:          # one bad file never stops a publish
             print(f"  ⚠ could not read {pdf.relative_to(ROOT)}: {exc}")
             continue

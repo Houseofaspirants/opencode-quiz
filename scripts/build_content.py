@@ -2091,8 +2091,29 @@ def full_page_collection(rel):
     return len(parts) > 1 and parts[0] == "content" and parts[1] in FULL_PAGE_COLLECTIONS
 
 
-def full_page_download(title, href, facts, pa):
-    """The one download at the foot of a written-out chapter."""
+SUMMARY_PAGE_OPENINGS = ("A short summary of the ", "ਇਸ ਅੰਕ ਦੀਆਂ ")
+
+
+def full_page_download(title, href, facts, pa, page=""):
+    """The one download at the foot of a written-out chapter.
+
+    A long PDF (a month of current affairs) is written on the page only as
+    a short summary (scripts/pdf_to_page.py, highlights mode): its footer
+    says the full issue is in the PDF, not that the page repeats it."""
+    if page.lstrip().startswith(SUMMARY_PAGE_OPENINGS):
+        if pa:
+            return ("\n\n## ਪੂਰਾ ਅੰਕ PDF ਵਿੱਚ\n"
+                    "ਹਰ ਖ਼ਬਰ ਦੇ ਪੂਰੇ ਤੱਥ, ਟੇਬਲ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ ਛਪਣਯੋਗ PDF ਵਿੱਚ ਹਨ, "
+                    "ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ ਦੁਹਰਾਈ ਲਈ।\n\n"
+                    f"[⬇ {title} (PDF) ਡਾਊਨਲੋਡ ਕਰੋ]({href})"
+                    + (f" - {facts}" if facts else "")
+                    + ". ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ।\n")
+        return ("\n\n## The full issue as PDF\n"
+                "Every item's full facts, tables and practice questions are in the "
+                "printable PDF, for offline revision.\n\n"
+                f"[⬇ Download {title} (PDF)]({href})"
+                + (f" - {facts}" if facts else "")
+                + ". No sign-up.\n")
     if pa:
         return ("\n\n## ਪੂਰੇ ਨੋਟਸ PDF ਵਿੱਚ\n"
                 "ਉੱਪਰ ਲਿਖਿਆ ਸਾਰਾ ਅਧਿਆਇ ਛਪਣਯੋਗ PDF ਵਿੱਚ ਵੀ ਹੈ, ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ "
@@ -3401,7 +3422,7 @@ def pdf_body_text(title, rel, published, label, record=None):
         pa = rec.get("pageLang") == "pa"
         facts = ", ".join(x for x in (size, (f"{pages} ਪੰਨੇ" if pa else f"{pages} pages")
                                       if pages else "") if x)
-        return page + full_page_download(title, href, facts, pa)
+        return page + full_page_download(title, href, facts, pa, page)
     summary = hand_summary(rel) or pdf_summary_md(rec.get("summary"))
     facts = ", ".join(x for x in (size, f"{pages} pages" if pages else "")
                       if x)
@@ -3451,7 +3472,7 @@ def study_pdf_body(title, rel, published, label, record=None):
         pa = rec.get("pageLang") == "pa"
         if pa:
             facts = ", ".join(x for x in (size, f"{pages} ਪੰਨੇ" if pages else "") if x)
-        return page + full_page_download(title, href, facts, pa)
+        return page + full_page_download(title, href, facts, pa, page)
     own = hand_summary(rel)
     if own:
         summary = own
