@@ -1,8 +1,8 @@
 ---
-title: PSSSB Excise Inspector Recruitment, Syllabus & Pattern
-description: PSSSB Excise and Taxation Inspector 2026 from the official notification - 197 posts, eligibility, age, fee, Rs 35,400 pay, Punjabi test, pattern and syllabus.
+title: PSSSB Excise Inspector 2027 Recruitment, Syllabus & Pattern
+description: PSSSB Excise and Taxation Inspector 2027 guide from official Advt 01/2026 - 197 posts, eligibility, age, fee, Rs 35,400 pay, Punjabi test, pattern and syllabus.
 published: 2026-10-02
-updated: 2026-11-12
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [psssb, excise inspector, excise and taxation inspector, eligibility, exam pattern, syllabus]
 subtitle: What the official PSSSB Excise & Taxation Inspector 2026 notification says, and how to prepare with real papers.
 summary: PSSSB Excise and Taxation Inspector is a graduate-level post with Rs 35,400 pay; Advertisement 01/2026 has 197 posts. You need a degree, a 120-hour computer course and matric Punjabi. Selection is one objective exam: a qualifying Punjabi part and a 100-question main part that decides merit.
-seoTitle: Punjab Excise Inspector 2026 - Syllabus & Exam Pattern
-keywords: [psssb excise inspector, punjab excise inspector recruitment 2026, excise and taxation inspector punjab, psssb excise inspector syllabus, psssb excise inspector exam pattern, psssb excise inspector salary, punjab excise inspector age limit, psssb eti 197 posts]
+seoTitle: Punjab Excise Inspector 2027 - Syllabus & Exam Pattern
+keywords: [psssb excise inspector 2027, psssb excise inspector, punjab excise inspector recruitment 2026, excise and taxation inspector punjab, psssb excise inspector syllabus, psssb excise inspector exam pattern, psssb excise inspector salary, punjab excise inspector age limit, psssb eti 197 posts]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-excise-inspector.html, exams/punjab-patwari.html, current-affairs.html]
@@ -28,6 +28,8 @@ faq:
     a: A two-and-a-half-hour MCQ exam. Part A has 50 Punjabi questions (qualifying, 50% needed, no negative marking). Part B has 100 questions on GK and current affairs, Punjab history and culture, reasoning, Punjabi, English and ICT, with 1/4 mark cut per wrong answer. Merit is made from Part B only.
   - q: What is the age limit for PSSSB Excise Inspector?
     a: 18 to 37 years as on 1 January 2026 for General candidates, up to 42 for SC and BC of Punjab, up to 45 for government employees and up to 47 for persons with disabilities of Punjab. For those who had applied under Advt. 14/2024, age is counted on 1 January 2024.
+  - q: Will there be an Excise Inspector recruitment in 2027?
+    a: No 2027 notice yet. Advt 01/2026 has 197 posts and replaced Advt 14/2024. A new round depends on fresh vacancies; expect the same eligibility and pattern.
 references:
   - title: PSSSB - Excise and Taxation Inspector, Advertisement No. 01/2026 (published 6 February 2026)
     url: https://sssb.punjab.gov.in/
@@ -40,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Excise and Taxation Inspector (ETI) is a well-paid graduate-level PSSSB post, so this page puts the official notification and the official exam plan in one place, so you know exactly what you are preparing for.
 
 > The latest ETI recruitment is PSSSB Advertisement No. 01/2026, published on 6 February 2026, with **197 posts**. It replaced Advertisement 14/2024 (41 posts), which was withdrawn. All facts below come from the 01/2026 notification and the board's plan of written examination for it.
+
+## Will there be posts in 2027?
+
+Advt 01/2026 (197 posts) replaced Advt 14/2024, so this cadre has been advertised twice in about two years. No 2027 notice exists yet, and the next one depends on when the Excise and Taxation Department reports new vacancies after this list is filled. If it comes, expect the same core - a degree, the 120-hour computer course, matric Punjabi, a qualifying Punjabi part and a 100-question main part with negative marking. Anyone who prepared for 2026 already has the right syllabus.
 
 ## The recruitment at a glance
 

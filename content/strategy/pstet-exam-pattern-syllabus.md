@@ -1,7 +1,8 @@
 ---
-title: PSTET Exam Pattern, Syllabus & Eligibility (Paper 1 & 2)
-description: PSTET from the official 2024 guidelines - who can appear, fee, no age limit, lifetime validity, the 150-question Paper 1 and Paper 2 pattern and full syllabus.
+title: PSTET 2027 - Exam Pattern, Syllabus & Eligibility
+description: PSTET 2027 guide from the official 2024 guidelines - who can appear, fee, no age limit, lifetime validity, the 150-question Paper 1 and 2 pattern, syllabus.
 published: 2026-11-12
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [punjabi, english, quant, gk, reasoning]
 tags: [pstet, punjab tet, teacher eligibility test, syllabus, exam pattern]
 subtitle: Everything the official PSTET 2024 guidelines say about both papers, and how to prepare with real past papers.
 summary: PSTET (Punjab State Teacher Eligibility Test) is conducted by SCERT Punjab. Paper 1 is for classes 1-5 and Paper 2 for classes 6-8. Each paper has 150 one-mark MCQs in two and a half hours with no negative marking, and the certificate is valid for life.
-seoTitle: PSTET Syllabus & Exam Pattern - Paper 1 and Paper 2
-keywords: [pstet syllabus, pstet exam pattern, pstet paper 1 syllabus, pstet paper 2 syllabus, punjab tet, pstet eligibility, pstet fee, pstet previous year paper]
+seoTitle: PSTET 2027 Syllabus & Exam Pattern - Paper 1 and Paper 2
+keywords: [pstet 2027, pstet syllabus, pstet exam pattern, pstet paper 1 syllabus, pstet paper 2 syllabus, punjab tet, pstet eligibility, pstet fee, pstet previous year paper]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [pyq.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: According to the PSTET 2024 guidelines, the PSTET qualifying certificate is valid for life for all categories.
   - q: What is the PSTET fee?
     a: For PSTET 2024 it was Rs 1,000 per paper (Rs 2,000 for both) for General/OBC and other states, Rs 500 per paper (Rs 1,000 for both) for SC/ST/disabled candidates of Punjab, and nil for ex-servicemen (self) of Punjab.
+  - q: Will PSTET be held in 2027?
+    a: No 2027 date yet. The guidelines on this page are from PSTET 2024 (exam on 1 December 2024). SCERT announces each round separately; the 150-question pattern with no negative marking has stayed the same.
 references:
   - title: SCERT Punjab - PSTET 2024 public notice and guidelines (10 October 2024)
     url: https://pstet.pseb.ac.in/
@@ -35,6 +38,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. PSTET is the eligibility test every government school teacher in Punjab needs, so this page puts the official PSTET guidelines and syllabus in one place, so you know exactly what you are preparing for.
 
 > All facts below come from the PSTET 2024 notification of SCERT Punjab (public notice dated 10 October 2024, exam held on 1 December 2024). We will update this page when the next PSTET is announced.
+
+## Will PSTET be held in 2027?
+
+The guidelines on this page are from PSTET 2024, held on 1 December 2024. SCERT Punjab announces each PSTET separately, and no 2027 date has been published yet. Punjab teacher recruitments such as [ETT](exams/punjab-ett-teacher.html) and [Master Cadre](exams/punjab-master-cadre.html) ask for a TET pass, so another PSTET is expected whenever new teacher posts are planned - but the timing is SCERT's call. The pattern - 150 one-mark questions in two and a half hours, no negative marking - has stayed stable, so prepare on it now and recheck the fee and dates when the 2027 notice comes.
 
 ## PSTET at a glance
 

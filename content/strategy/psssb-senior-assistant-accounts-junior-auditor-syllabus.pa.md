@@ -1,7 +1,8 @@
 ---
-title: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ ਲੇਖਾ ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ
-description: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ official ਇਸ਼ਤਿਹਾਰ 05/2023 ਦੀ ਯੋਜਨਾ ਤੋਂ - 40 ਆਮ ਅਤੇ 80 ਲੇਖਾ ਦੇ ਸਵਾਲ, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਅਤੇ ਪੂਰਾ ਸਿਲੇਬਸ।
+title: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ ਲੇਖਾ ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ 2027
+description: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ 2027 ਗਾਈਡ, ਇਸ਼ਤਿਹਾਰ 05/2023 ਦੀ ਯੋਜਨਾ ਤੋਂ - 40 ਆਮ ਅਤੇ 80 ਲੇਖਾ ਦੇ ਸਵਾਲ, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਅਤੇ ਪੂਰਾ ਸਿਲੇਬਸ।
 published: 2026-11-26
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, senior assistant accounts, junior auditor, accounting, commerce, syllabus, exam pattern]
 subtitle: ਦੋ PSSSB ਲੇਖਾ ਅਸਾਮੀਆਂ ਲਈ ਇੱਕ ਕਾਮਰਸ ਪੇਪਰ - official ਯੋਜਨਾ ਅਤੇ ਸਿਲੇਬਸ।
 summary: ਇਸ਼ਤਿਹਾਰ 05/2023 ਦੀ ਯੋਜਨਾ ਅਨੁਸਾਰ ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ ਦਾ ਪੇਪਰ 2 ਘੰਟੇ ਦਾ ਹੈ - 120 ਸਵਾਲ, 40 ਆਮ ਅਤੇ 80 financial, corporate, management ਅਤੇ cost accounting ਦੇ, 1/4 ਨੈਗੇਟਿਵ ਨਾਲ।
-seoTitle: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ ਲੇਖਾ ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ ਸਿਲੇਬਸ
-keywords: [ਜੂਨੀਅਰ ਆਡੀਟਰ ਸਿਲੇਬਸ, psssb junior auditor syllabus, psssb senior assistant accounts, psssb advt 05 2023]
+seoTitle: PSSSB ਸੀਨੀਅਰ ਸਹਾਇਕ ਲੇਖਾ ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ 2027 ਸਿਲੇਬਸ
+keywords: [ਜੂਨੀਅਰ ਆਡੀਟਰ ਭਰਤੀ 2027, ਜੂਨੀਅਰ ਆਡੀਟਰ ਸਿਲੇਬਸ, psssb junior auditor syllabus, psssb senior assistant accounts, psssb advt 05 2023]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-clerk-accounts.html, exams/ppsc-junior-auditor.html, current-affairs.html]
@@ -23,6 +24,8 @@ faq:
     a: Financial accounting (partnership, consignment, joint venture, Tally ERP 9), Companies Act 2013 ਅਧੀਨ corporate accounting, management accounting (ratios, fund flow, cash flow) ਅਤੇ cost accounting।
   - q: ਕੀ ਇਹ PPSC ਜੂਨੀਅਰ ਆਡੀਟਰ ਹੈ?
     a: ਨਹੀਂ, PPSC ਦਾ ਜੂਨੀਅਰ ਆਡੀਟਰ ਵੱਖਰਾ ਪੇਪਰ ਹੈ। ਇਹ ਪੰਨਾ PSSSB ਇਸ਼ਤਿਹਾਰ 05/2023 ਦੀਆਂ ਅਸਾਮੀਆਂ ਲਈ ਹੈ।
+  - q: ਕੀ 2027 ਵਿੱਚ ਜੂਨੀਅਰ ਆਡੀਟਰ ਜਾਂ ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਦੀਆਂ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+    a: ਹਾਲੇ ਕੋਈ ਨੋਟਿਸ ਨਹੀਂ; ਪਿਛਲੀ ਭਰਤੀ ਇਸ਼ਤਿਹਾਰ 05/2023 ਸੀ (60 ਜੂਨੀਅਰ ਆਡੀਟਰ, 2 ਸੀਨੀਅਰ ਸਹਾਇਕ ਲੇਖਾ)। ਨਾਲ-ਨਾਲ PSSSB ਕਲਰਕ ਲੇਖਾ ਦੀ ਤਿਆਰੀ ਕਰੋ, ਜਿਸਦਾ 2026 ਦਾ ਇਸ਼ਤਿਹਾਰ ਚੱਲ ਰਿਹਾ ਹੈ।
 references:
   - title: PSSSB - ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਅਤੇ ਜੂਨੀਅਰ ਆਡੀਟਰ ਪੇਪਰ ਯੋਜਨਾ ਅਤੇ ਸਿਲੇਬਸ, ਇਸ਼ਤਿਹਾਰ 05/2023
     url: https://sssb.punjab.gov.in/
@@ -31,6 +34,10 @@ references:
 ਮੈਂ ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ-ਇੰਸਪੈਕਟਰ ਦਾ ਪੇਪਰ **ਰੈਂਕ 2 (713/800)** ਨਾਲ ਪਾਸ ਕੀਤਾ ਸੀ। ਇਹਨਾਂ ਦੋਵਾਂ ਅਸਾਮੀਆਂ ਦਾ ਇੱਕੋ ਪੇਪਰ ਹੈ, ਜਿਸਦਾ ਦੋ-ਤਿਹਾਈ ਹਿੱਸਾ B.Com ਦਾ ਲੇਖਾ ਹੈ। ਕਾਮਰਸ ਗ੍ਰੈਜੂਏਟ ਲਈ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਮੌਕਾ ਹੈ।
 
 > **PSSSB ਇਸ਼ਤਿਹਾਰ ਨੰ. 05/2023** (ਗਰੁੱਪ-ਬੀ, 11 ਕਿਸਮ ਦੀਆਂ 157 ਅਸਾਮੀਆਂ) **23 ਅਗਸਤ 2023** ਨੂੰ ਛਪਿਆ; ਅਪਲਾਈ **30 ਅਗਸਤ ਤੋਂ 27 ਸਤੰਬਰ 2023**, ਫੀਸ 29 ਸਤੰਬਰ 2023 ਤੱਕ। ਇਹ ਪੰਨਾ ਉਸ ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਬੋਰਡ ਦੀ official ਪੇਪਰ ਯੋਜਨਾ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।
+
+## ਕੀ 2027 ਵਿੱਚ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+
+ਵਿੱਤ ਵਿਭਾਗ (ਲੋਕਲ ਫੰਡ ਲੇਖਾ) ਦੀਆਂ 60 ਜੂਨੀਅਰ ਆਡੀਟਰ ਅਸਾਮੀਆਂ ਕਰਕੇ ਇਸ਼ਤਿਹਾਰ 05/2023 ਲੇਖਾ ਦੀਆਂ ਵੱਡੀਆਂ ਭਰਤੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ, ਨਾਲ ਪੰਜਾਬ ਰਾਜ ਲਾਟਰੀਜ਼ ਵਿੱਚ ਸੀਨੀਅਰ ਸਹਾਇਕ (ਲੇਖਾ) ਦੀਆਂ 2 ਅਸਾਮੀਆਂ। ਉਸ ਤੋਂ ਬਾਅਦ PSSSB ਨੇ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਅਸਾਮੀ ਨਹੀਂ ਕੱਢੀ ਅਤੇ 2027 ਦਾ ਨੋਟਿਸ ਵੀ ਨਹੀਂ। Commerce ਵਾਲੇ ਇੱਥੇ ਦੀ 40 + 80 ਯੋਜਨਾ 'ਤੇ ਤਿਆਰੀ ਕਰਨ ਅਤੇ [PSSSB ਕਲਰਕ ਲੇਖਾ](exams/psssb-clerk-accounts.html) 'ਤੇ ਵੀ ਨਜ਼ਰ ਰੱਖਣ, ਜਿਸ ਵਿੱਚ ਇਸ਼ਤਿਹਾਰ 12/2026 ਦੀਆਂ 34 ਅਸਾਮੀਆਂ ਹਨ ਅਤੇ ਲੇਖਾ ਦਾ ਕਾਫ਼ੀ ਹਿੱਸਾ ਇਹੀ ਹੈ।
 
 ## ਤਾਜ਼ਾ ਇਸ਼ਤਿਹਾਰ
 

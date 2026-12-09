@@ -1,8 +1,8 @@
 ---
-title: PSSSB Jail Warder & Matron 2026 - Eligibility, PMT & PET
-description: PSSSB Jail Warder and Matron 2026 (Advt 08/2026) from the official notification - 532 posts, 12th pass, age, height, PET events, Rs 19,900 pay and exam pattern.
+title: PSSSB Jail Warder & Matron 2027 - Eligibility, PMT & PET
+description: PSSSB Jail Warder and Matron 2027 guide from official Advt 08/2026 - 532 posts, 12th pass, age, height, PET events, Rs 19,900 pay and the exam pattern.
 published: 2026-10-03
-updated: 2026-11-25
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [gk, reasoning, quant, punjabi, english]
 tags: [psssb, jail warder, matron, physical test, exam pattern]
 subtitle: What the official PSSSB Warder and Matron notification (Advt. 08/2026) says - posts, eligibility, PMT, PET, selection.
 summary: PSSSB recruited 475 Jail Warders (men) and 57 Matrons (women) under Advt 08/2026. You need 12th pass and matric Punjabi, aged 18 to 27. The written exam has a qualifying Punjabi part and a Part B that decides merit, then PMT and PET, then counselling.
-seoTitle: PSSSB Jail Warder & Matron 2026 - Eligibility, PMT, PET
-keywords: [psssb jail warder 2026, punjab jail warder recruitment, psssb warder matron, jail warder physical test, jail warder height, punjab jail warder age limit, psssb jail warder result 2026, jail warder exam pattern, punjab matron recruitment, jail warder salary punjab]
+seoTitle: PSSSB Jail Warder & Matron 2027 - Eligibility, PMT, PET
+keywords: [psssb jail warder 2027, psssb jail warder 2026, punjab jail warder recruitment, psssb warder matron, jail warder physical test, jail warder height, punjab jail warder age limit, psssb jail warder result 2026, jail warder exam pattern, punjab matron recruitment, jail warder salary punjab]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-punjab-police-jail-warder.html, exams/punjab-police-constable.html, current-affairs.html]
@@ -28,6 +28,8 @@ faq:
     a: 18 to 27 years as on 1 January 2026 for General, up to 32 for SC and BC of Punjab, and up to 45 for government employees. Persons with disabilities cannot apply for these posts.
   - q: When was the PSSSB Jail Warder exam 2026?
     a: As reported, the written exam was held on 26 July 2026 and the roll-number-wise result was declared on 30 September 2026. PMT/PET dates are to be announced on sssb.punjab.gov.in.
+  - q: Will Jail Warder posts come in 2027?
+    a: No 2027 notice yet. Advt 08/2026 (532 posts) is the current round; the one before was Advt 08/2021. Any new round should keep the written test, PMT and PET.
 references:
   - title: PSSSB - Warder and Matron, Advertisement No. 08 of 2026 (published 28 March 2026)
     url: https://sssb.punjab.gov.in/
@@ -40,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Jail Warder is one of the most popular 12th-pass jobs in Punjab, and it has a physical test that many people underestimate. This page puts the official notification in one place.
 
 > This page is based on PSSSB Advertisement No. 08 of 2026 (Warder and Matron), published on 28 March 2026. As reported, the **written exam was held on 26 July 2026** and the **result was declared on 30 September 2026**. The PMT/PET schedule will be announced on sssb.punjab.gov.in. If you are preparing for the next round, the same rules are likely to apply.
+
+## Will there be posts in 2027?
+
+Advt 08/2026 brought 532 posts, five years after the previous round (Advt 08/2021). Its written exam, PMT and PET are the next steps, and no separate 2027 advertisement has been announced. If more warder or matron posts open in 2027 or later, expect the same chain - 12th pass with matric Punjabi, a written test with a qualifying Punjabi part, then PMT, PET and counselling. Keep up the running and jumping practice alongside the written preparation, because the PET follows soon after the written result.
 
 ## The recruitment at a glance: 532 posts
 

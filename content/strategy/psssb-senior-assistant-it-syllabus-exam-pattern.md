@@ -1,7 +1,8 @@
 ---
-title: PSSSB Senior Assistant IT - Syllabus & Exam Pattern
-description: PSSSB Senior Assistant (IT) from the official Advt 05/2023 exam plan - 40 general plus 80 computer science questions, negative marking and the full syllabus.
+title: PSSSB Senior Assistant IT 2027 - Syllabus & Exam Pattern
+description: PSSSB Senior Assistant (IT) 2027 guide from the official Advt 05/2023 plan - 40 general plus 80 computer science questions, negative marking and full syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [computer, gk, reasoning, punjabi, english]
 tags: [psssb, senior assistant it, computer science, syllabus, exam pattern]
 subtitle: The official Senior Assistant (IT) paper plan - a computer science exam with a short general part.
 summary: The PSSSB plan for Senior Assistant (IT), Advt 05/2023, is one 2-hour MCQ paper of 120 questions - 40 on GK, Punjab history, reasoning, languages and ICT, and 80 on computer science - with 1/4 negative marking.
-seoTitle: PSSSB Senior Assistant IT Syllabus & Exam Pattern
-keywords: [psssb senior assistant it syllabus, senior assistant it exam pattern, psssb senior assistant it 2023, punjab senior assistant it, psssb computer post syllabus]
+seoTitle: PSSSB Senior Assistant IT 2027 Syllabus & Exam Pattern
+keywords: [psssb senior assistant it 2027, psssb senior assistant it syllabus, senior assistant it exam pattern, psssb senior assistant it 2023, punjab senior assistant it, psssb computer post syllabus]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-senior-assistant.html, exams/psssb-clerk-it.html, current-affairs.html]
@@ -25,6 +26,8 @@ faq:
     a: The general Senior Assistant paper is 120 general questions. Senior Assistant (IT) keeps only 40 general questions and gives 80 to computer science.
   - q: When was it last advertised?
     a: In PSSSB Advertisement No. 05 of 2023. Its eligibility, pay and post numbers are on this page.
+  - q: Will Senior Assistant (IT) posts come in 2027?
+    a: No notice yet; the last was 2 posts in Advt 05/2023. Watch the Senior Assistant and Clerk IT advertisements, which share much of the syllabus.
 references:
   - title: PSSSB - Plan of written examination and syllabus, Senior Assistant (IT), Advt No. 05 of 2023
     url: https://sssb.punjab.gov.in/
@@ -33,6 +36,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Senior Assistant (IT) looks like an office post, but two-thirds of its paper is a computer science exam. A BCA or B.Tech CS candidate starts well ahead here.
 
 > **PSSSB Advertisement No. 05 of 2023** (Group-B, 157 posts in 11 post types) was published on **23 August 2023**; applications ran from **30 August to 27 September 2023**, fee by 29 September 2023. This page uses that advertisement and the board's official plan of written examination for Senior Assistant (IT).
+
+## Will there be posts in 2027?
+
+Advt 05/2023 had 2 Senior Assistant (IT) posts in the Directorate of Tourism, and the post has not been advertised since. There is no 2027 notice. The general Senior Assistant post has kept coming (2025, 2026), so IT posts may be added to a future Senior Assistant advertisement whenever a department asks for them. The 80 computer-science questions are close to the [Clerk IT](exams/psssb-clerk-it.html) syllabus, so a computer graduate can prepare for both together.
 
 ## Latest notification
 

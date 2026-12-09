@@ -1,7 +1,8 @@
 ---
-title: UPSC Civil Services (IAS/IPS) Syllabus and Exam Pattern
-description: Full IAS and IPS syllabus from the UPSC CSE 2026 notice - Prelims GS and CSAT, all 9 Mains papers, interview, eligibility, age limit and attempts.
+title: UPSC CSE 2027 (IAS/IPS) Syllabus and Exam Pattern
+description: Full IAS and IPS syllabus for UPSC CSE 2027, from the CSE 2026 notice - Prelims GS and CSAT, all 9 Mains papers, interview, eligibility, age limit and attempts.
 published: 2026-12-01
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, current-affairs, reasoning, quant, english, punjabi]
 tags: [upsc, ias, ips, civil services, syllabus, exam pattern, eligibility]
 subtitle: The official UPSC CSE syllabus, paper by paper, from Examination Notice No. 05/2026-CSE.
 summary: IAS, IPS and the other central services are filled through one exam, the UPSC Civil Services Examination. Prelims (GS + CSAT, 400 marks) is only a screening test; final merit is Mains (1750) plus Interview (275) = 2025. Any graduate aged 21 to under 32 on 1 August can apply; General candidates get 6 attempts.
-seoTitle: UPSC Syllabus 2026 - IAS / IPS Prelims and Mains Syllabus
-keywords: [upsc syllabus 2026, ias syllabus, ips syllabus, upsc cse syllabus, upsc prelims syllabus, upsc mains syllabus, csat syllabus, gs paper 1 syllabus, upsc exam pattern, upsc eligibility, upsc age limit, upsc attempts]
+seoTitle: UPSC Syllabus 2027 - IAS / IPS Prelims and Mains Syllabus
+keywords: [upsc syllabus 2027, ias syllabus, ips syllabus, upsc cse syllabus, upsc prelims syllabus, upsc mains syllabus, csat syllabus, gs paper 1 syllabus, upsc exam pattern, upsc eligibility, upsc age limit, upsc attempts]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/punjab-pcs.html, category-gk-polity.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: At least 21 and below 32 years on 1 August 2026 for General candidates. SC/ST get 5 years of relaxation, OBC 3 years and PwBD 10 years.
   - q: Can I write the UPSC Mains language paper in Punjabi?
     a: Yes. Paper A of the Mains is one Indian language from the Eighth Schedule, and Punjabi in Gurmukhi script is allowed. Punjabi literature is also one of the optional subjects.
+  - q: When will the UPSC CSE 2027 notification come?
+    a: UPSC usually publishes the CSE notice in February with Prelims in late May; CSE 2026 came on 4 February 2026 with Prelims on 24 May. Check age, attempts and vacancies again in the 2027 notice.
 references:
   - title: UPSC - Examination Notice No. 05/2026-CSE, Civil Services Examination 2026 (dated 04.02.2026), Appendix I
     url: https://upsc.gov.in/
@@ -36,12 +39,15 @@ I passed the Punjab Police Sub-Inspector exam with **Rank 2 (713/800)**, and man
 
 > **One exam, many services:** IAS, IPS, IFS, IRS and the other services are all filled through one exam, the **UPSC Civil Services Examination (CSE)**, so the IAS and IPS syllabus is the **same**. The service you get depends on your rank and your preferences. A district's **DC (Deputy Commissioner)** is usually an IAS officer and the **SSP** is usually an IPS officer.
 
+## UPSC CSE 2027: what to expect
+
+UPSC publishes its exam calendar a year ahead and usually issues the CSE notice in February, with Prelims in late May - CSE 2026 followed that (notice on 4 February, Prelims on 24 May). No CSE 2027 notice is out yet. The syllabus on this page is the official one and has stayed the same for years, so it is safe to start on now. What you must recheck in the 2027 notice is the age cut-off date (1 August 2027), your number of attempts and the vacancy count; I will update this page when it is published.
+
 ## UPSC CSE 2026 at a glance: about 933 vacancies
 
 - **Notice:** UPSC Examination Notice No. 05/2026-CSE, dated 04.02.2026 (online applications closed 24.02.2026).
 - **Prelims:** 24 May 2026.
 - **Vacancies:** about 933, including 33 reserved for Persons with Benchmark Disability.
-- **CSE 2027:** UPSC usually publishes the next notice in February. When it comes, check the age, attempts and dates again on **upsc.gov.in**; I will update this page too.
 
 ## Exam pattern: 3 stages
 

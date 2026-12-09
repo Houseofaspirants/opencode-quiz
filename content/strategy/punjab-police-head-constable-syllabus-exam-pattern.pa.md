@@ -1,7 +1,8 @@
 ---
-title: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
-description: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ (ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ) ਦਾ ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ, ਪਾਸ ਅੰਕ ਅਤੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ official notification ਤੋਂ, ਨਾਲ ਤਿਆਰੀ ਦੇ ਨੁਕਤੇ।
+title: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ 2027 ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
+description: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ 2027 (ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ) ਦਾ ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ, ਪਾਸ ਅੰਕ ਅਤੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ official notification ਤੋਂ, ਨਾਲ ਤਿਆਰੀ।
 published: 2026-10-02
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab police head constable, investigation cadre, syllabus, exam pattern, study plan]
 subtitle: Official notification ਤੋਂ ਹੈੱਡ ਕਾਂਸਟੇਬਲ (ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ) ਦਾ ਪੂਰਾ ਪੈਟਰਨ, SI ਰੈਂਕ 2 ਟਾਪਰ ਵੱਲੋਂ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ।
 summary: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਵਿੱਚ 400-400 ਅੰਕਾਂ ਦੇ ਦੋ CBT ਪੇਪਰ ਹਨ (100 ਸਵਾਲ, ਹਰ ਸਵਾਲ 4 ਅੰਕ, ਗ਼ਲਤ 'ਤੇ 1 ਅੰਕ ਕੱਟ)। ਮੈਰਿਟ ਦੋਵਾਂ ਪੇਪਰਾਂ ਦੇ ਕੁੱਲ ਅੰਕਾਂ ਤੋਂ ਬਣਦੀ ਹੈ, ਅਤੇ ਹਰ ਪੇਪਰ ਵਿੱਚ 30% (ਰਾਖਵੇਂ ਵਰਗਾਂ ਲਈ 25%) ਜ਼ਰੂਰੀ ਹਨ।
-seoTitle: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ ਗਾਈਡ
-keywords: [ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਭਰਤੀ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਪੇਪਰ ਪੈਟਰਨ, punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test]
+seoTitle: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ 2027 - ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
+keywords: [ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਭਰਤੀ 2027, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਸਿਲੇਬਸ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਭਰਤੀ, ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਪੇਪਰ ਪੈਟਰਨ, punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-punjab-police-head-constable.html, exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
@@ -29,6 +30,8 @@ faq:
     a: 2021 ਦੇ notification ਵਿੱਚ 1 ਜਨਵਰੀ 2021 ਨੂੰ 21 ਤੋਂ 28 ਸਾਲ ਸੀ। ਪੰਜਾਬ ਦੇ SC ਅਤੇ BC ਉਮੀਦਵਾਰਾਂ ਅਤੇ ਸਰਕਾਰੀ ਮੁਲਾਜ਼ਮਾਂ ਨੂੰ 5 ਸਾਲ ਤੱਕ ਛੋਟ।
   - q: ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਦੀ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਹੈ?
     a: 2021 ਦੇ notification ਅਨੁਸਾਰ 3 ਸਾਲ ਦੇ probation ਦੌਰਾਨ 25,500 ਰੁਪਏ ਮਹੀਨਾ (ਘੱਟੋ-ਘੱਟ ਤਨਖ਼ਾਹ, Level 4)।
+  - q: ਕੀ 2027 ਵਿੱਚ ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਦੀਆਂ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+    a: 2027 ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ ਹਾਲੇ ਨਹੀਂ। ਇਹ ਗਾਈਡ 2021 ਦੀ ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ ਭਰਤੀ (811 ਅਸਾਮੀਆਂ) 'ਤੇ ਬਣੀ ਹੈ। ਨਵੀਂ ਭਰਤੀ ਆਈ ਤਾਂ ਦੋ ਪੇਪਰਾਂ ਵਾਲਾ CBT ਅਤੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ ਉਹੀ ਰਹਿਣ ਦੀ ਉਮੀਦ ਹੈ, ਜਦੋਂ ਤੱਕ ਨੋਟਿਸ ਨਾ ਬਦਲੇ।
 references:
   - title: Punjab Police - Recruitment for the post of Head Constables in Investigation Cadre 2021, official notification (Advt. No. 4 of 2021)
     url: https://www.punjabpolice.gov.in/
@@ -37,6 +40,10 @@ references:
 ਮੈਂ ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ-ਇੰਸਪੈਕਟਰ ਦਾ ਪੇਪਰ **ਰੈਂਕ 2 ਨਾਲ ਪਾਸ ਕੀਤਾ ਸੀ, 800 ਵਿੱਚੋਂ 713 ਅੰਕ ਲੈ ਕੇ।** ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਦਾ ਪੇਪਰ ਲਗਭਗ SI ਵਰਗਾ ਹੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਗਾਈਡ ਵਿੱਚ official notification ਤੋਂ ਪੂਰਾ ਪੈਟਰਨ ਹੈ ਅਤੇ ਨਾਲ ਤਿਆਰੀ ਦੇ ਕੰਮ ਆਉਣ ਵਾਲੇ ਤਰੀਕੇ ਵੀ।
 
 > ਪੰਜਾਬ ਪੁਲਿਸ ਹੈੱਡ ਕਾਂਸਟੇਬਲ (ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ) ਦਾ ਸਾਡੇ ਕੋਲ ਸਭ ਤੋਂ ਨਵਾਂ notification Advt. No. 4 of 2021 ਹੈ, ਜੋ 4 ਅਗਸਤ 2021 ਨੂੰ ਜਾਰੀ ਹੋਇਆ ਸੀ। ਇਸੇ ਪੈਟਰਨ 'ਤੇ ਤਿਆਰੀ ਕਰੋ; ਨਵਾਂ notification ਆਉਂਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
+
+## ਕੀ 2027 ਵਿੱਚ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+
+ਇਹ ਗਾਈਡ 2021 ਦੀ ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ ਭਰਤੀ (811 ਹੈੱਡ ਕਾਂਸਟੇਬਲ) 'ਤੇ ਬਣੀ ਹੈ, ਅਤੇ 2027 ਲਈ ਹੈੱਡ ਕਾਂਸਟੇਬਲ ਦਾ ਕੋਈ ਨੋਟੀਫਿਕੇਸ਼ਨ ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ। ਜਦੋਂ ਵੀ ਇਨਵੈਸਟੀਗੇਸ਼ਨ ਕਾਡਰ ਭਰਨ ਦੀ ਲੋੜ ਪਵੇ, ਨਵੀਂ ਭਰਤੀ ਆ ਸਕਦੀ ਹੈ, ਪਰ ਹਾਲੇ ਕੋਈ ਐਲਾਨ ਨਹੀਂ। ਜੇ ਆਈ ਤਾਂ ਦੋ ਪੇਪਰਾਂ ਵਾਲਾ ਉਹੀ CBT (ਹਰ ਪੇਪਰ 400 ਅੰਕ, ਹਰ ਸਵਾਲ 4 ਅੰਕ, ਗ਼ਲਤ ਜਵਾਬ 'ਤੇ 1 ਅੰਕ ਕੱਟ) ਅਤੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ ਰਹਿਣ ਦੀ ਉਮੀਦ ਹੈ, ਜਦੋਂ ਤੱਕ ਨੋਟਿਸ ਨਾ ਬਦਲੇ। ਉਦੋਂ ਤੱਕ [ਕਾਂਸਟੇਬਲ](exams/punjab-police-constable.html) ਅਤੇ [ਸਬ-ਇੰਸਪੈਕਟਰ](exams/punjab-police-sub-inspector.html) ਦੇ ਪੇਪਰ ਵਧੀਆ ਵਾਧੂ ਅਭਿਆਸ ਹਨ, ਕਿਉਂਕਿ ਉਹਨਾਂ ਦਾ ਕਾਫ਼ੀ ਹਿੱਸਾ ਇਹੀ ਹੈ।
 
 ## 2021 ਦੀ ਭਰਤੀ - ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ
 

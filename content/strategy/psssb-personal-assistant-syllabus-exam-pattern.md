@@ -1,7 +1,8 @@
 ---
-title: PSSSB Personal Assistant - Syllabus & Exam Pattern
-description: PSSSB Personal Assistant from the official Advt 05/2023 exam plan - a 120-question general paper in 2 hours, section weightage and negative marking.
+title: PSSSB Personal Assistant 2027 - Syllabus & Exam Pattern
+description: PSSSB Personal Assistant 2027 guide from the official Advt 05/2023 plan - a 120-question general paper in 2 hours, section weightage, negative marking and tips.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, personal assistant, stenography, syllabus, exam pattern]
 subtitle: The official written-test plan for PSSSB Personal Assistant.
 summary: The PSSSB plan for Personal Assistant, Advt 05/2023, is one 2-hour MCQ paper of 120 questions on GK, Punjab history and culture, reasoning, Punjabi, English and ICT, with 1/4 negative marking.
-seoTitle: PSSSB Personal Assistant Syllabus & Exam Pattern
-keywords: [psssb personal assistant syllabus, psssb personal assistant exam pattern, personal assistant punjab recruitment, psssb pa 2023, psssb advt 05 2023]
+seoTitle: PSSSB Personal Assistant 2027 Syllabus & Exam Pattern
+keywords: [psssb personal assistant 2027, psssb personal assistant syllabus, psssb personal assistant exam pattern, personal assistant punjab recruitment, psssb pa 2023, psssb advt 05 2023]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-steno-typist.html, exams/psssb-senior-assistant.html, current-affairs.html]
@@ -25,6 +26,8 @@ faq:
     a: Personal Assistant is a stenography-line post, so a skill test is usual, but the written-exam plan does not describe it. Check the advertisement for the skill test and its speed.
   - q: When was it last advertised?
     a: In PSSSB Advertisement No. 05 of 2023. Its eligibility, pay and post numbers are on this page.
+  - q: Will Personal Assistant posts come in 2027?
+    a: No notice yet. The last was 1 post in Advt 05/2023, advertised with Senior Assistant. Watch the next Senior Assistant or steno advertisement.
 references:
   - title: PSSSB - Plan of written examination and syllabus, Personal Assistant, Advt No. 05 of 2023
     url: https://sssb.punjab.gov.in/
@@ -33,6 +36,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. The Personal Assistant written test is a pure general-studies paper, so it rewards the same preparation as the Senior Assistant exam.
 
 > **PSSSB Advertisement No. 05 of 2023** (Group-B, 157 posts in 11 post types) was published on **23 August 2023**; applications ran from **30 August to 27 September 2023**, fee by 29 September 2023. This page uses that advertisement and the board's official plan of written examination for Personal Assistant.
+
+## Will there be posts in 2027?
+
+Only 1 Personal Assistant post came in Advt 05/2023, in the Directorate of Cultural Affairs, and none has been advertised since. There is no 2027 notice. The post has ridden inside a larger ministerial advertisement - in 2023 it shared one with Senior Assistant and Junior Auditor - so the place to watch in 2027 is the next Senior Assistant or steno round. The general paper on this page covers the same ground as Senior Assistant, so you can prepare for both at once.
 
 ## Latest notification
 

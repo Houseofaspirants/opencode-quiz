@@ -1,7 +1,8 @@
 ---
-title: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ - ਸਿਲੇਬਸ ਅਤੇ ਪੈਟਰਨ
-description: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ official ਇਸ਼ਤਿਹਾਰ 04/2023 ਦੀ final ਯੋਜਨਾ ਤੋਂ - qualifying ਪੰਜਾਬੀ Part A, 100 ਸਵਾਲਾਂ ਦਾ Part B, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਅਤੇ ਸਿਲੇਬਸ।
+title: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ 2027 - ਸਿਲੇਬਸ ਅਤੇ ਪੈਟਰਨ
+description: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ 2027 ਗਾਈਡ, ਇਸ਼ਤਿਹਾਰ 04/2023 ਦੀ final ਯੋਜਨਾ ਤੋਂ - qualifying ਪੰਜਾਬੀ Part A, 100 ਸਵਾਲਾਂ ਦਾ Part B, ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਅਤੇ ਸਿਲੇਬਸ।
 published: 2026-11-26
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, proof reader, copy holder, printing and stationery, syllabus, exam pattern]
 subtitle: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ ਦੀ official final ਪੇਪਰ ਯੋਜਨਾ।
 summary: ਇਸ਼ਤਿਹਾਰ 04/2023 ਦੀ final ਯੋਜਨਾ ਅਨੁਸਾਰ ਪੇਪਰ 2.5 ਘੰਟੇ ਦਾ - ਪੰਜਾਬੀ ਦਾ 50 ਸਵਾਲਾਂ ਦਾ qualifying Part A, ਫਿਰ 100 ਸਵਾਲਾਂ ਦਾ ਆਮ Part B, 1/4 ਨੈਗੇਟਿਵ ਨਾਲ। ਮੈਰਿਟ ਸਿਰਫ਼ Part B ਤੋਂ।
-seoTitle: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ ਸਿਲੇਬਸ, ਪੈਟਰਨ
-keywords: [ਪਰੂਫ਼ ਰੀਡਰ ਭਰਤੀ, psssb proof reader syllabus, psssb copy holder, psssb advt 04 2023]
+seoTitle: PSSSB ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ 2027 ਸਿਲੇਬਸ, ਪੈਟਰਨ
+keywords: [ਪਰੂਫ਼ ਰੀਡਰ ਭਰਤੀ 2027, ਪਰੂਫ਼ ਰੀਡਰ ਭਰਤੀ, psssb proof reader syllabus, psssb copy holder, psssb advt 04 2023]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-clerk.html, exams/psssb-group-d.html, current-affairs.html]
@@ -21,6 +22,8 @@ faq:
     a: ਇਸ਼ਤਿਹਾਰ 04/2023 ਦੀ final ਯੋਜਨਾ ਅਨੁਸਾਰ 2 ਘੰਟੇ 30 ਮਿੰਟ। Part A ਪੰਜਾਬੀ ਦੇ 50 ਸਵਾਲ (qualifying, 25 ਜ਼ਰੂਰੀ)। Part B ਵਿੱਚ 100 ਆਮ ਸਵਾਲ, ਗ਼ਲਤ 'ਤੇ 1/4 ਅੰਕ ਕੱਟ।
   - q: ਕੀ ਪਰੂਫ਼ ਰੀਡਿੰਗ ਦਾ ਵਿਸ਼ਾ ਪੇਪਰ ਹੈ?
     a: ਨਹੀਂ, Part B ਆਮ ਪੇਪਰ ਹੈ - GK, ਪੰਜਾਬ ਇਤਿਹਾਸ, reasoning, ਪੰਜਾਬੀ, English ਅਤੇ ICT।
+  - q: ਕੀ 2027 ਵਿੱਚ ਪਰੂਫ਼ ਰੀਡਰ ਜਾਂ ਕਾਪੀ ਹੋਲਡਰ ਦੀਆਂ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+    a: ਹਾਲੇ ਕੋਈ ਨੋਟਿਸ ਨਹੀਂ; ਪਿਛਲਾ ਇਸ਼ਤਿਹਾਰ 04/2023 ਸੀ (2 ਪਰੂਫ਼ ਰੀਡਰ, 1 ਕਾਪੀ ਹੋਲਡਰ)। ਇਹ ਅਸਾਮੀਆਂ ਆਮ ਤੌਰ 'ਤੇ PSSSB ਦੇ ਵੱਡੇ ਰਲਵੇਂ ਇਸ਼ਤਿਹਾਰਾਂ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ।
 references:
   - title: PSSSB - ਪਰੂਫ਼ ਰੀਡਰ ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ ਦੀ final ਪੇਪਰ ਯੋਜਨਾ, ਇਸ਼ਤਿਹਾਰ 04/2023
     url: https://sssb.punjab.gov.in/
@@ -29,6 +32,10 @@ references:
 ਮੈਂ ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ-ਇੰਸਪੈਕਟਰ ਦਾ ਪੇਪਰ **ਰੈਂਕ 2 (713/800)** ਨਾਲ ਪਾਸ ਕੀਤਾ ਸੀ। ਇਹ ਅਸਾਮੀਆਂ ਖ਼ਾਸ ਲੱਗਦੀਆਂ ਹਨ, ਪਰ ਲਿਖਤੀ ਪੇਪਰ PSSSB ਕਲਰਕ ਵਾਲਾ ਹੀ ਆਮ ਪੇਪਰ ਹੈ।
 
 > **PSSSB ਇਸ਼ਤਿਹਾਰ ਨੰ. 04/2023** (95 ਅਸਾਮੀਆਂ) **23 ਅਗਸਤ 2023** ਨੂੰ ਛਪਿਆ; ਅਪਲਾਈ **28 ਅਗਸਤ ਤੋਂ 22 ਸਤੰਬਰ 2023**, ਫੀਸ 25 ਸਤੰਬਰ 2023 ਤੱਕ। ਇਹ ਪੰਨਾ ਉਸ ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਬੋਰਡ ਦੀ final ਪੇਪਰ ਯੋਜਨਾ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।
+
+## ਕੀ 2027 ਵਿੱਚ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
+
+ਇਸ਼ਤਿਹਾਰ 04/2023 ਵਿੱਚ ਪਰੂਫ਼ ਰੀਡਰ ਦੀਆਂ 2 ਅਤੇ ਕਾਪੀ ਹੋਲਡਰ ਦੀ 1 ਅਸਾਮੀ ਸੀ, ਦੋਵੇਂ ਇੱਕ ਲੰਮੇ ਰਲਵੇਂ ਇਸ਼ਤਿਹਾਰ ਦਾ ਛੋਟਾ ਹਿੱਸਾ। ਉਸ ਤੋਂ ਬਾਅਦ ਕੋਈ ਨਵੀਂ ਭਰਤੀ ਨਹੀਂ ਆਈ ਅਤੇ 2027 ਦਾ ਨੋਟਿਸ ਵੀ ਨਹੀਂ। ਅਜਿਹੀਆਂ ਅਸਾਮੀਆਂ ਉਦੋਂ ਹੀ ਆਉਂਦੀਆਂ ਹਨ ਜਦੋਂ ਸਬੰਧਤ ਵਿਭਾਗ ਖ਼ਾਲੀ ਥਾਵਾਂ ਭੇਜਣ, ਇਸ ਲਈ ਇਹ ਬਿਨਾਂ ਪਹਿਲਾਂ ਦੱਸੇ ਕਿਸੇ ਵੱਡੇ PSSSB ਇਸ਼ਤਿਹਾਰ ਵਿੱਚ ਆ ਜਾਂਦੀਆਂ ਹਨ। ਪੇਪਰ ਬੋਰਡ ਦਾ ਆਮ Part A ਅਤੇ Part B ਵਾਲਾ ਢਾਂਚਾ ਹੈ, ਇਸ ਲਈ ਆਪਣੀ ਆਮ ਤਿਆਰੀ ਤਾਜ਼ਾ ਰੱਖੋ ਅਤੇ ਹਰ ਨਵੇਂ ਰਲਵੇਂ ਇਸ਼ਤਿਹਾਰ ਵਿੱਚ ਇਹ ਦੋਵੇਂ ਨਾਂ ਲੱਭੋ।
 
 ## ਤਾਜ਼ਾ ਇਸ਼ਤਿਹਾਰ
 

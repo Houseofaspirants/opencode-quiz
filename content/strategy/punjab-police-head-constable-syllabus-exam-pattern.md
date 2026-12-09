@@ -1,7 +1,8 @@
 ---
-title: Punjab Police Head Constable Syllabus & Exam Pattern
-description: Punjab Police Head Constable (Investigation Cadre) syllabus, exam pattern, negative marking, cut-off and physical test from the official notification and tips.
+title: Punjab Police Head Constable 2027 Syllabus & Exam Pattern
+description: Punjab Police Head Constable 2027 (Investigation Cadre) - syllabus, exam pattern, negative marking, cut-off and physical test from the official notification.
 published: 2026-10-02
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab police head constable, investigation cadre, syllabus, exam pattern, study plan]
 subtitle: The full Head Constable (Investigation Cadre) pattern from the official notification, explained by an SI Rank 2 topper.
 summary: Punjab Police Head Constable has two CBT papers of 400 marks each (100 questions, 4 marks per question, 1 mark negative). Merit is the total of both papers, and you need 30% in each paper (25% for reserved categories).
-seoTitle: Punjab Police Head Constable Syllabus & Exam Pattern
-keywords: [punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable recruitment, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test, punjab police head constable negative marking, punjab police head constable preparation]
+seoTitle: Punjab Police Head Constable 2027 - Syllabus & Exam Pattern
+keywords: [punjab police head constable 2027, punjab police head constable syllabus, punjab police head constable exam pattern, punjab police head constable recruitment, punjab police head constable bharti, punjab police investigation cadre, punjab police head constable physical test, punjab police head constable negative marking, punjab police head constable preparation]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-punjab-police-head-constable.html, exams/punjab-police-sub-inspector.html, exams/punjab-police-constable.html]
@@ -29,6 +30,8 @@ faq:
     a: In the 2021 notification it was 21 to 28 years as on 1 January 2021, with up to 5 years relaxation for SC and BC candidates of Punjab and for government employees.
   - q: What is the salary of a Punjab Police Head Constable?
     a: The 2021 notification fixed the pay at Rs 25,500 (minimum pay, Level 4) during the 3-year probation period.
+  - q: Will Punjab Police Head Constable posts come in 2027?
+    a: No 2027 notification yet. This guide is built on the 2021 Investigation Cadre recruitment (811 posts). If a new round comes, expect the same two-paper CBT and physical tests unless the notice changes them.
 references:
   - title: Punjab Police - Recruitment for the post of Head Constables in Investigation Cadre 2021, official notification (Advt. No. 4 of 2021)
     url: https://www.punjabpolice.gov.in/
@@ -37,6 +40,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2, scoring 713 out of 800**. The Head Constable paper is built on almost the same lines as SI, so this guide gives you the full pattern from the official notification along with what works.
 
 > The latest Punjab Police Head Constable (Investigation Cadre) notification we have is Advt. No. 4 of 2021, published on 4 August 2021. Prepare on this pattern, and we will update this page when a new notification is published.
+
+## Will there be posts in 2027?
+
+This guide is built on the 2021 Investigation Cadre recruitment of 811 Head Constables, and no Head Constable notification for 2027 has been published. A new round is possible whenever the investigation cadre needs filling, but nothing is announced. If it comes, expect the same two-paper CBT (400 marks each, 4 marks a question, 1 mark cut for a wrong answer) and the physical tests, unless the notice changes them. Meanwhile the [Constable](exams/punjab-police-constable.html) and [Sub-Inspector](exams/punjab-police-sub-inspector.html) papers are good extra practice, since they test much of the same ground.
 
 ## The 2021 recruitment at a glance
 

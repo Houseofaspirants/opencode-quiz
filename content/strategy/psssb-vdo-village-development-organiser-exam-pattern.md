@@ -1,7 +1,8 @@
 ---
-title: PSSSB VDO (Gram Sewak) - Syllabus, Pattern & Eligibility
-description: PSSSB Village Development Organiser (Gram Sewak) from official Advt 04/2022 - 792 posts, graduate eligibility, Rs 19,900 pay, 100-question paper, syllabus.
+title: PSSSB VDO (Gram Sewak) 2027 Syllabus, Pattern & Eligibility
+description: PSSSB VDO (Gram Sewak) 2027 guide from official Advt 04/2022 - 792 posts, graduate eligibility, Rs 19,900 pay, the 100-question paper and the full syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, quant, english, punjabi]
 tags: [psssb, vdo, gram sewak, village development organiser, rural development, syllabus, exam pattern]
 subtitle: The 792-post Village Development Organiser round - official notice, paper plan and syllabus.
 summary: PSSSB Advt 04/2022 advertised 792 Village Development Organiser (Gram Sewak) posts in Rural Development and Panchayats at Rs 19,900. You needed matric Punjabi, 10+2 in second division, a degree and a one-year computer diploma. The paper was 100 MCQs in 2 hours with 1/4 negative marking.
-seoTitle: PSSSB VDO Gram Sewak Syllabus, Exam Pattern & Eligibility
-keywords: [psssb vdo syllabus, village development organiser punjab, gram sewak recruitment punjab, psssb vdo exam pattern, psssb advt 04 2022, vdo eligibility punjab]
+seoTitle: PSSSB VDO Gram Sewak 2027 Syllabus, Pattern & Eligibility
+keywords: [psssb vdo 2027, psssb vdo syllabus, village development organiser punjab, gram sewak recruitment punjab, psssb vdo exam pattern, psssb advt 04 2022, vdo eligibility punjab]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/punjab-panchayat-secretary.html, exams/psssb-clerk.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: 100 MCQs, 100 marks, 2 hours, on an OMR sheet - GK 25, mental ability 25, maths 25, Punjabi 13 and English 12 - with 1/4 mark cut for each wrong answer.
   - q: What was the age limit?
     a: 18 to 37 years as on 1 January 2022 for General, up to 42 for SC and BC of Punjab and up to 45 for government employees, with other relaxations as per rules.
+  - q: Will VDO posts come in 2027?
+    a: No notice yet. The last round was Advt 04/2022 with 792 posts. A new round depends on the department's demand; prepare on the 2022 plan and expect a qualifying Punjabi part if the board uses its newer format.
 references:
   - title: PSSSB - Advertisement No. 04 of 2022, Village Development Organiser (Gram Sewak), 792 posts
     url: https://sssb.punjab.gov.in/
@@ -37,6 +40,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. The VDO round of 2022 was one of PSSSB's biggest graduate recruitments, and its paper is a straight general paper with a full 25 marks of maths.
 
 > The last round was **PSSSB Advertisement No. 04 of 2022** for **792 Village Development Organiser (Gram Sewak) posts** in the Department of Rural Development and Panchayats. Applications ran from **15 May to 27 June 2022** (fee by 30 June 2022).
+
+## Will there be posts in 2027?
+
+The last VDO recruitment, Advt 04/2022, was a large one - 792 posts in Rural Development and Panchayats. It has not been repeated, and there is no 2027 notice yet. A cadre that big thins out over the years through promotions and retirements, so a fresh round is possible, but only the department's request to PSSSB will decide it. Until then, prepare on the 2022 plan (100 MCQs in 2 hours with 1/4 negative marking), and note that a new advertisement may move to the board's newer format with a qualifying Punjabi Part A.
 
 ## Latest notification (Advt 04/2022)
 

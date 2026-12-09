@@ -1,8 +1,8 @@
 ---
-title: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ, ਯੋਗਤਾ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
-description: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ PSSSB ਦੇ official notification ਤੋਂ: ਅਸਾਮੀਆਂ, ਯੋਗਤਾ, ਉਮਰ, ਫ਼ੀਸ, ਤਨਖ਼ਾਹ ਅਤੇ 02/2023 ਦਾ ਪੇਪਰ ਪੈਟਰਨ - ਭਾਗ A ਪੰਜਾਬੀ ਅਤੇ ਭਾਗ B ਦਾ ਸਿਲੇਬਸ।
+title: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2027, ਯੋਗਤਾ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
+description: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2027 ਗਾਈਡ PSSSB ਦੇ official notification ਤੋਂ: ਅਸਾਮੀਆਂ, ਯੋਗਤਾ, ਉਮਰ, ਫ਼ੀਸ, ਤਨਖ਼ਾਹ ਅਤੇ 02/2023 ਦਾ ਪੇਪਰ ਪੈਟਰਨ - ਭਾਗ A ਪੰਜਾਬੀ ਅਤੇ ਭਾਗ B ਦਾ ਸਿਲੇਬਸ।
 published: 2026-10-02
-updated: 2026-11-17
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab patwari, psssb, revenue patwari, eligibility, exam pattern]
 subtitle: PSSSB ਪਟਵਾਰੀ ਦੇ official notification ਵਿੱਚ ਜੋ ਕੁਝ ਲਿਖਿਆ ਹੈ, ਅਤੇ ਅਗਲੀ ਭਰਤੀ ਦੀ ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ।
 summary: ਪੰਜਾਬ ਪਟਵਾਰੀ PSSSB ਦੀ ਗ੍ਰੈਜੂਏਟ ਪੱਧਰ ਦੀ ਅਸਾਮੀ ਹੈ। ਡਿਗਰੀ, 120 ਘੰਟੇ ਦਾ ਕੰਪਿਊਟਰ ਕੋਰਸ ਅਤੇ ਮੈਟ੍ਰਿਕ ਪੱਧਰ ਦੀ ਪੰਜਾਬੀ ਜ਼ਰੂਰੀ ਹੈ; ਉਮਰ 18 ਤੋਂ 37 ਸਾਲ। ਨਵੀਂ plan (02/2023) ਅਨੁਸਾਰ ਇੱਕ MCQ ਪੇਪਰ: 50 ਸਵਾਲਾਂ ਦਾ ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਇੰਗ ਭਾਗ ਅਤੇ 1/4 ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਵਾਲਾ 100 ਸਵਾਲਾਂ ਦਾ ਮੈਰਿਟ ਭਾਗ।
-seoTitle: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2026 - ਯੋਗਤਾ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
-keywords: [ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2026, ਪਟਵਾਰੀ ਭਰਤੀ ਪੰਜਾਬ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਯੋਗਤਾ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਸਿਲੇਬਸ, punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern]
+seoTitle: ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2027 - ਯੋਗਤਾ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
+keywords: [ਪਟਵਾਰੀ ਭਰਤੀ 2027, ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2026, ਪਟਵਾਰੀ ਭਰਤੀ ਪੰਜਾਬ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਯੋਗਤਾ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ ਪਟਵਾਰੀ ਸਿਲੇਬਸ, punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-patwari.html, exams/punjab-police-constable.html, current-affairs.html]
@@ -26,8 +26,8 @@ faq:
     a: PSSSB ਦੀ ਨਵੀਂ plan (02/2023) ਅਨੁਸਾਰ 2 ਘੰਟੇ 30 ਮਿੰਟ ਦੇ ਇੱਕ MCQ ਪੇਪਰ ਰਾਹੀਂ। ਭਾਗ A ਵਿੱਚ 50 ਪੰਜਾਬੀ ਸਵਾਲ (ਕੁਆਲੀਫਾਇੰਗ, 50% ਜ਼ਰੂਰੀ); ਭਾਗ B ਵਿੱਚ GK, reasoning ਤੇ ਗਣਿਤ, ਪੰਜਾਬ ਦਾ ਇਤਿਹਾਸ, ਪੰਜਾਬੀ, English ਅਤੇ ICT ਦੇ 100 ਸਵਾਲ, ਗ਼ਲਤ ਜਵਾਬ 'ਤੇ 1/4 ਅੰਕ ਕੱਟ। ਮੈਰਿਟ ਭਾਗ B ਤੋਂ।
   - q: ਪੰਜਾਬ ਪਟਵਾਰੀ ਦੀ ਤਨਖ਼ਾਹ ਕਿੰਨੀ ਹੈ?
     a: ਘੱਟੋ-ਘੱਟ ਤਨਖ਼ਾਹ 19,900 ਰੁਪਏ। ਟ੍ਰੇਨਿੰਗ ਦੌਰਾਨ (ਪਟਵਾਰ ਸਕੂਲ ਵਿੱਚ ਇੱਕ ਸਾਲ ਅਤੇ ਫੀਲਡ ਵਿੱਚ ਛੇ ਮਹੀਨੇ) 5,000 ਰੁਪਏ ਮਹੀਨਾ ਵਜ਼ੀਫ਼ਾ ਮਿਲਦਾ ਹੈ।
-  - q: ਕੀ 2026 ਵਿੱਚ ਪੰਜਾਬ ਪਟਵਾਰੀ ਦੀ ਨਵੀਂ ਭਰਤੀ ਆ ਰਹੀ ਹੈ?
-    a: ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ ਲਗਭਗ 1,000 ਮਾਲ ਪਟਵਾਰੀ ਅਸਾਮੀਆਂ ਦੀ ਉਮੀਦ ਹੈ, ਪਰ ਇਹ ਪੰਨਾ ਲਿਖਣ ਵੇਲੇ PSSSB ਦਾ official notification ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ ਸੀ। ਜਾਰੀ ਹੁੰਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
+  - q: ਕੀ 2027 ਵਿੱਚ ਪੰਜਾਬ ਪਟਵਾਰੀ ਦੀ ਨਵੀਂ ਭਰਤੀ ਆ ਰਹੀ ਹੈ?
+    a: 2026 ਦੀਆਂ ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ ਲਗਭਗ 1,000 ਮਾਲ ਪਟਵਾਰੀ ਅਸਾਮੀਆਂ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ ਇਹ ਪੰਨਾ ਆਖ਼ਰੀ ਵਾਰ update ਕਰਨ ਵੇਲੇ PSSSB ਦਾ official notification ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ ਸੀ, ਇਸ ਲਈ ਭਰਤੀ ਹੁਣ 2027 ਵਿੱਚ ਆ ਸਕਦੀ ਹੈ। ਜਾਰੀ ਹੁੰਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
 references:
   - title: PSSSB - Recruitment of Patwari (Revenue), Zilladars and Irrigation Booking Clerk, Advt. No. 01 of 2021 (published 14 January 2021)
     url: https://sssb.punjab.gov.in/
@@ -39,9 +39,9 @@ references:
 
 > ਪਟਵਾਰੀ ਦੀ ਪਿਛਲੀ ਪੂਰੀ ਭਰਤੀ PSSSB ਦਾ Advt. No. 01 of 2021 ਸੀ, ਜੋ 14 ਜਨਵਰੀ 2021 ਨੂੰ ਜਾਰੀ ਹੋਇਆ। ਹੇਠਾਂ ਦਿੱਤੀ ਸਾਰੀ ਜਾਣਕਾਰੀ ਉਸੇ notification ਤੋਂ ਹੈ। ਨਵੀਂ ਭਰਤੀ ਦੀ ਉਮੀਦ ਹੈ, ਅਗਲਾ ਹਿੱਸਾ ਪੜ੍ਹੋ।
 
-## ਪੰਜਾਬ ਪਟਵਾਰੀ ਭਰਤੀ 2026: ਹੁਣ ਤੱਕ ਦੀ ਜਾਣਕਾਰੀ
+## ਕੀ 2027 ਵਿੱਚ ਪਟਵਾਰੀ ਦੀਆਂ ਅਸਾਮੀਆਂ ਆਉਣਗੀਆਂ?
 
-- **ਸਥਿਤੀ:** ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ **ਲਗਭਗ 1,000 ਮਾਲ ਪਟਵਾਰੀ ਅਸਾਮੀਆਂ** ਦੀ ਉਮੀਦ ਹੈ। ਇਹ ਪੰਨਾ ਲਿਖਣ ਵੇਲੇ PSSSB ਦਾ official notification ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ ਸੀ।
+- **ਸਥਿਤੀ:** 2026 ਦੀਆਂ ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ **ਲਗਭਗ 1,000 ਮਾਲ ਪਟਵਾਰੀ ਅਸਾਮੀਆਂ** ਦੀ ਉਮੀਦ ਸੀ। ਇਹ ਪੰਨਾ ਆਖ਼ਰੀ ਵਾਰ update ਕਰਨ ਵੇਲੇ PSSSB ਦਾ official notification ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ ਸੀ, ਇਸ ਲਈ ਭਰਤੀ ਹੁਣ 2027 ਵਿੱਚ ਆ ਸਕਦੀ ਹੈ।
 - **ਕੀ ਉਮੀਦ ਰੱਖੀਏ:** ਪਿਛਲੇ notification ਮੁਤਾਬਕ ਡਿਗਰੀ, ਕੰਪਿਊਟਰ ਕੋਰਸ, ਪੰਜਾਬੀ ਅਤੇ ਉਮਰ ਦੇ ਨਿਯਮ ਆਮ ਤੌਰ 'ਤੇ ਉਹੀ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਆਖ਼ਰੀ ਫ਼ੈਸਲਾ ਨਵਾਂ notification ਕਰੇਗਾ।
 - **ਹੁਣ ਕੀ ਕਰੀਏ:** ਹੇਠਾਂ ਦਿੱਤੇ ਪੈਟਰਨ 'ਤੇ ਤਿਆਰੀ ਸ਼ੁਰੂ ਕਰੋ ਅਤੇ 2021 ਦੇ ਅਸਲ ਪੇਪਰ ਹੱਲ ਕਰੋ। Notification ਆਉਂਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
 

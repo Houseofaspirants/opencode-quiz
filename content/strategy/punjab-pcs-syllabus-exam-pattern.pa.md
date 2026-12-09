@@ -1,7 +1,8 @@
 ---
-title: ਪੰਜਾਬ PCS ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਯੋਗਤਾ 2025
-description: ਪੰਜਾਬ PCS ਦਾ ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ PPSC ਦੇ 2025 ਦੇ official notification ਤੋਂ: ਪ੍ਰੀਲਿਮਜ਼, CSAT, ਮੇਨਜ਼, ਇੰਟਰਵਿਊ, ਉਮਰ ਹੱਦ, attempts ਅਤੇ DSP ਫਿਜ਼ੀਕਲ।
+title: ਪੰਜਾਬ PCS 2027 - ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਯੋਗਤਾ
+description: ਪੰਜਾਬ PCS 2027 ਦਾ ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ PPSC ਦੇ 2025 ਦੇ official notification ਤੋਂ: ਪ੍ਰੀਲਿਮਜ਼, CSAT, ਮੇਨਜ਼, ਇੰਟਰਵਿਊ, ਉਮਰ ਹੱਦ, attempts ਅਤੇ DSP ਫਿਜ਼ੀਕਲ।
 published: 2026-10-02
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, quant, punjabi, english, current-affairs]
 tags: [punjab pcs, ppsc, punjab civil services, syllabus, exam pattern]
 subtitle: PPSC ਦੀ ਪੰਜਾਬ ਸਿਵਲ ਸੇਵਾਵਾਂ ਪ੍ਰੀਖਿਆ, ਪ੍ਰੀਲਿਮਜ਼ ਤੋਂ ਇੰਟਰਵਿਊ ਤੱਕ, ਸਿੱਧਾ 2025 ਦੇ notification ਤੋਂ।
 summary: ਪੰਜਾਬ PCS ਦੇ ਤਿੰਨ ਪੜਾਅ ਹਨ। ਪ੍ਰੀਲਿਮਜ਼ ਵਿੱਚ 200 ਅੰਕਾਂ ਦਾ ਜਨਰਲ ਸਟੱਡੀਜ਼ ਪੇਪਰ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਮੇਨਜ਼ ਵਿੱਚ ਕੌਣ ਜਾਵੇਗਾ, ਅਤੇ 200 ਅੰਕਾਂ ਦੇ CSAT ਵਿੱਚ ਸਿਰਫ਼ 40% ਚਾਹੀਦੇ ਹਨ। ਮੇਨਜ਼ ਵਿੱਚ ਸੱਤ ਵਰਣਨਾਤਮਕ ਪੇਪਰ (1,350 ਅੰਕ) ਅਤੇ ਫਿਰ 150 ਅੰਕਾਂ ਦਾ ਇੰਟਰਵਿਊ ਹੈ।
-seoTitle: ਪੰਜਾਬ PCS 2026 - ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਯੋਗਤਾ
-keywords: [ਪੰਜਾਬ PCS ਸਿਲੇਬਸ, ਪੰਜਾਬ PCS ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ PCS 2026, ਪੰਜਾਬ ਸਿਵਲ ਸੇਵਾਵਾਂ ਪ੍ਰੀਖਿਆ, PPSC PCS ਯੋਗਤਾ, punjab pcs syllabus, punjab pcs exam pattern, ppsc pcs syllabus, punjab pcs 2026, punjab pcs age limit]
+seoTitle: ਪੰਜਾਬ PCS 2027 - ਸਿਲੇਬਸ, ਪੇਪਰ ਪੈਟਰਨ ਅਤੇ ਯੋਗਤਾ
+keywords: [ਪੰਜਾਬ PCS 2027, ਪੰਜਾਬ PCS ਸਿਲੇਬਸ, ਪੰਜਾਬ PCS ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ PCS 2026, ਪੰਜਾਬ ਸਿਵਲ ਸੇਵਾਵਾਂ ਪ੍ਰੀਖਿਆ, PPSC PCS ਯੋਗਤਾ, punjab pcs syllabus, punjab pcs exam pattern, ppsc pcs syllabus, punjab pcs 2026, punjab pcs age limit]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-punjab-pcs.html, exams/punjab-police-sub-inspector.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: ਜਨਰਲ ਲਈ ਛੇ, ਪੱਛੜੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਲਈ ਨੌਂ ਅਤੇ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਬੇਅੰਤ। ਪ੍ਰੀਲਿਮਜ਼ ਵਿੱਚ ਬੈਠਣਾ ਵੀ attempt ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।
   - q: ਪੰਜਾਬ PCS ਲਈ ਯੋਗਤਾ ਕੀ ਹੈ?
     a: ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਵਿੱਚ ਗ੍ਰੈਜੂਏਸ਼ਨ, ਅਤੇ ਮੈਟ੍ਰਿਕ ਵਿੱਚ ਪੰਜਾਬੀ। ਆਖ਼ਰੀ ਸਾਲ ਦੇ ਵਿਦਿਆਰਥੀ ਪ੍ਰੀਲਿਮਜ਼ ਦੇ ਸਕਦੇ ਹਨ, ਪਰ ਮੇਨਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਡਿਗਰੀ ਪਾਸ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।
+  - q: ਕੀ 2027 ਵਿੱਚ ਪੰਜਾਬ PCS ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ ਆਵੇਗਾ?
+    a: ਤਾਜ਼ਾ ਭਰਤੀ PCS 2025 (322 ਅਸਾਮੀਆਂ) ਹੈ। PCS 2026 ਦੇ ਨੋਟਿਸ ਦੀ ਉਮੀਦ ਸੀ ਪਰ ਇਹ ਪੰਨਾ update ਕਰਨ ਵੇਲੇ ਨਹੀਂ ਆਇਆ ਸੀ, ਇਸ ਲਈ ਅਗਲਾ ਚੱਕਰ 2027 ਤੱਕ ਜਾ ਸਕਦਾ ਹੈ। ਤਿੰਨ ਪੜਾਅ ਅਤੇ ਸਿਲੇਬਸ ਉਹੀ ਰਹਿਣ ਦੀ ਉਮੀਦ ਹੈ, ਜਦੋਂ ਤੱਕ PPSC ਨਾ ਬਦਲੇ।
 references:
   - title: PPSC - General Information, Punjab State Civil Services Combined Competitive Examination-2025 (official notification)
     url: https://ppsc.gov.in/
@@ -37,6 +40,10 @@ references:
 ਪੰਜਾਬ PCS ਸੂਬੇ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਮੁਕਾਬਲਾ ਪ੍ਰੀਖਿਆ ਹੈ: ਇਸ ਰਾਹੀਂ PCS (ਕਾਰਜਕਾਰੀ), DSP, ਤਹਿਸੀਲਦਾਰ, ETO ਅਤੇ BDPO ਵਰਗੀਆਂ ਅਸਾਮੀਆਂ ਭਰੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਇਸ ਪੰਨੇ 'ਤੇ 2025 ਦਾ ਸਾਰਾ notification ਇੱਕ ਥਾਂ ਹੈ, ਤਾਂ ਜੋ ਤੁਹਾਨੂੰ ਪਤਾ ਹੋਵੇ ਕਿ ਕਮਿਸ਼ਨ ਪ੍ਰੀਲਿਮਜ਼ ਤੋਂ ਇੰਟਰਵਿਊ ਤੱਕ ਕੀ ਮੰਗਦਾ ਹੈ।
 
 > ਸਭ ਤੋਂ ਨਵਾਂ notification PSCSCCE-2025 ਦਾ ਹੈ (ਅਰਜ਼ੀਆਂ 31 ਜਨਵਰੀ 2025 ਤੱਕ ਸਨ)। ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ ਪ੍ਰੀਲਿਮਜ਼ 7 ਦਸੰਬਰ 2025 ਨੂੰ ਅਤੇ ਮੇਨਜ਼ ਅਪ੍ਰੈਲ 2026 ਵਿੱਚ ਹੋਏ। PCS 2026 ਦੇ notification ਦੀ ਉਮੀਦ ਹੈ, ਪਰ ਇਹ ਪੰਨਾ ਲਿਖਣ ਵੇਲੇ ਜਾਰੀ ਨਹੀਂ ਹੋਇਆ ਸੀ। ਜਾਰੀ ਹੁੰਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
+
+## ਕੀ 2027 ਵਿੱਚ PCS ਦਾ ਨੋਟੀਫਿਕੇਸ਼ਨ ਆਵੇਗਾ?
+
+PSCSCCE-2025 (322 ਅਸਾਮੀਆਂ) ਲਗਭਗ ਪੂਰੀ ਹੋ ਚੁੱਕੀ ਹੈ - ਖ਼ਬਰਾਂ ਅਨੁਸਾਰ ਪ੍ਰੀਲਿਮਜ਼ 7 ਦਸੰਬਰ 2025 ਨੂੰ ਅਤੇ ਮੇਨਜ਼ ਅਪ੍ਰੈਲ 2026 ਵਿੱਚ। PCS 2026 ਦੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਦੀ ਉਮੀਦ ਸੀ, ਪਰ ਇਹ ਪੰਨਾ ਆਖ਼ਰੀ ਵਾਰ update ਕਰਨ ਵੇਲੇ ਨਹੀਂ ਆਇਆ ਸੀ, ਇਸ ਲਈ ਅਗਲਾ ਚੱਕਰ 2027 ਤੱਕ ਜਾ ਸਕਦਾ ਹੈ। ਇਸ ਪੰਨੇ ਦਾ ਸਿਲੇਬਸ ਅਤੇ ਤਿੰਨ ਪੜਾਵਾਂ ਵਾਲੀ ਯੋਜਨਾ 2025 ਦੇ official notification ਤੋਂ ਹਨ; ਨਵਾਂ ਨੋਟਿਸ ਕੁਝ ਹੋਰ ਨਾ ਕਹੇ ਤਾਂ ਇਹੀ ਰਹਿਣ ਦੀ ਉਮੀਦ ਹੈ। ਉਮਰ ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਾਲੇ ਸਾਲ ਦੀ 1 ਜਨਵਰੀ ਨੂੰ ਗਿਣੀ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਨਵਾਂ ਨੋਟਿਸ ਆਉਣ 'ਤੇ ਆਪਣੀ ਉਮਰ ਅਤੇ attempts ਨਵੀਂ ਤਰੀਕ ਨਾਲ ਦੁਬਾਰਾ ਮਿਲਾਓ।
 
 ## PCS 2025 - ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ: 322 ਅਸਾਮੀਆਂ
 

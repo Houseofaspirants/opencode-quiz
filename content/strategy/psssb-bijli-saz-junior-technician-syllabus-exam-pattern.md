@@ -1,7 +1,8 @@
 ---
-title: PSSSB Bijli Saz-cum-Junior Technician - Syllabus
-description: PSSSB Bijli Saz-cum-Junior Technician from official Advt 08/2023 - matric plus ITI eligibility, Rs 19,900 pay, 3-part exam pattern and electrical syllabus.
+title: PSSSB Bijli Saz-cum-Junior Technician 2027 - Syllabus
+description: PSSSB Bijli Saz-cum-Junior Technician 2027 guide from official Advt 08/2023 - matric plus ITI eligibility, Rs 19,900 pay, 3-part exam pattern and syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, bijli saz, junior technician, electrician, iti, syllabus, exam pattern]
 subtitle: The ITI electrician's PSSSB post - official notice, paper plan and syllabus.
 summary: PSSSB Advt 08/2023 had 1 Bijli Saz-cum-Junior Technician post at Rs 19,900, for matric plus an ITI diploma in the Electric trade. The paper is 2.5 hours - a qualifying Punjabi Part A, 40 general questions and 60 electrical trade questions, with 1/4 negative marking.
-seoTitle: PSSSB Bijli Saz-cum-Junior Technician Syllabus & Pattern
-keywords: [psssb bijli saz syllabus, bijli saz cum junior technician, psssb junior technician electrician, psssb advt 08 2023, bijli saz recruitment punjab]
+seoTitle: PSSSB Bijli Saz Junior Technician 2027 Syllabus & Pattern
+keywords: [psssb bijli saz 2027, psssb bijli saz syllabus, bijli saz cum junior technician, psssb junior technician electrician, psssb advt 08 2023, bijli saz recruitment punjab]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-line-superintendent.html, exams/psssb-driver.html, current-affairs.html]
@@ -25,6 +26,8 @@ faq:
     a: Under the official Advt 08/2023 plan - 2 hours 30 minutes. Part A is 50 matric-level Punjabi questions (qualifying, 25 needed). Part B has 40 general questions and Part C 60 electrical trade questions, with 1/4 mark cut for each wrong answer in B and C.
   - q: How many posts were there?
     a: One post (General) in the Department of Revenue, Rehabilitation and Disaster Management, in Advt 08/2023.
+  - q: Will Bijli Saz posts come in 2027?
+    a: No notice yet. The last one, Advt 08/2023, had a single post. A new post comes only when an office reports a vacancy, so read every mixed PSSSB advertisement in 2027.
 references:
   - title: PSSSB - Advertisement No. 08 of 2023 (111 posts), published 8 September 2023
     url: https://sssb.punjab.gov.in/
@@ -35,6 +38,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Bijli Saz-cum-Junior Technician is the PSSSB post for an ITI electrician: 60 of the 100 merit marks come straight from your trade.
 
 > The last round was **PSSSB Advertisement No. 08 of 2023** (published 8 September 2023, applications 8 to 29 September 2023, fee by 1 October 2023). It had **111 posts** across nine post types, including **1 Bijli Saz-cum-Junior Technician** post.
+
+## Will there be posts in 2027?
+
+Advt 08/2023 had just one Bijli Saz-cum-Junior Technician post, in the Financial Commissioners' Secretariat. A post this small comes only when one office reports a vacancy, so there is no regular cycle to predict and no 2027 notice yet. It can turn up inside any mixed PSSSB advertisement, the way it sat beside Tabla Instructor and Driver in 2023. If it does, the ITI (Electric) qualification and the Part A, 40 general and 60 trade-question paper are the safest things to prepare on. The trade half covers the same ground as other ITI electrician tests, so the work is not wasted.
 
 ## Latest notification (Advt 08/2023)
 

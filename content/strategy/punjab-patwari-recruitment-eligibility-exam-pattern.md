@@ -1,8 +1,8 @@
 ---
-title: Punjab Patwari Recruitment, Eligibility & Exam Pattern
-description: Punjab Patwari recruitment from official PSSSB notices - posts, eligibility, age, fee, pay and the Advt 02/2023 exam pattern with Part A Punjabi and Part B.
+title: Punjab Patwari 2027 Recruitment, Eligibility & Exam Pattern
+description: Punjab Patwari 2027 recruitment guide from official PSSSB notices - posts, eligibility, age, fee, pay and the Advt 02/2023 exam pattern with Part A and Part B.
 published: 2026-10-02
-updated: 2026-11-17
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [punjab patwari, psssb, revenue patwari, eligibility, exam pattern]
 subtitle: Everything the official PSSSB Patwari notification says - and how to prepare for the next recruitment.
 summary: Punjab Patwari is a graduate-level PSSSB post. You need a degree, a 120-hour computer course and matric-level Punjabi; the age limit is 18 to 37. The latest exam plan (Advt 02/2023) is one MCQ paper: a 50-question Punjabi qualifying part and a 100-question merit part with 1/4 negative marking.
-seoTitle: Punjab Patwari Bharti 2026 - Eligibility & Exam Pattern
-keywords: [punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern, punjab patwari syllabus, psssb patwari notification, punjab patwari age limit, punjab patwari salary]
+seoTitle: Punjab Patwari Bharti 2027 - Eligibility & Exam Pattern
+keywords: [punjab patwari bharti 2027, punjab patwari recruitment 2026, punjab patwari bharti 2026, punjab patwari eligibility, punjab patwari exam pattern, punjab patwari syllabus, psssb patwari notification, punjab patwari age limit, punjab patwari salary]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-patwari.html, exams/punjab-police-constable.html, current-affairs.html]
@@ -26,8 +26,8 @@ faq:
     a: Under the latest PSSSB plan (Advt 02/2023), through one MCQ exam of 2 hours 30 minutes. Part A is 50 Punjabi questions (qualifying, 50% needed); Part B is 100 questions on GK, reasoning and maths, Punjab history, Punjabi, English and ICT, with 1/4 mark cut per wrong answer. Merit is made from Part B.
   - q: What is the salary of a Punjab Patwari?
     a: Rs 19,900 minimum pay. During training (one year at the Patwar School plus six months in the field) a stipend of Rs 5,000 per month is paid.
-  - q: Is a new Punjab Patwari recruitment coming in 2026?
-    a: News reports expect about 1,000 Revenue Patwari posts, but the official PSSSB notification had not been published when this page was written. We will update this page when it is.
+  - q: Is a new Punjab Patwari recruitment coming in 2027?
+    a: News reports in 2026 expected about 1,000 Revenue Patwari posts, but the official PSSSB notification had not been published when this page was last updated, so it may now fall in 2027. We will update this page when it is out.
 references:
   - title: PSSSB - Recruitment of Patwari (Revenue), Zilladars and Irrigation Booking Clerk, Advt. No. 01 of 2021 (published 14 January 2021)
     url: https://sssb.punjab.gov.in/
@@ -39,9 +39,9 @@ I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Patwar
 
 > The last full Patwari recruitment was PSSSB Advt. No. 01 of 2021, published on 14 January 2021. All the facts below come from that notification. A new recruitment is expected; read the next section.
 
-## Punjab Patwari Bharti 2026: what we know
+## Will there be Patwari posts in 2027?
 
-- **Status:** news reports expect about **1,000 Revenue Patwari posts**. The official PSSSB notification had not been published when this page was written.
+- **Status:** news reports in 2026 expected about **1,000 Revenue Patwari posts**. The official PSSSB notification had not been published when this page was last updated, so the recruitment may now fall in 2027.
 - **What to expect:** going by the last notification, the rules for degree, computer course, Punjabi and age usually stay the same, but the new notification decides.
 - **What to do now:** start preparing on the pattern below and practise the real 2021 papers. We will update this page the day the notification comes.
 

@@ -1,7 +1,8 @@
 ---
-title: Punjab PCS Syllabus, Exam Pattern & Eligibility 2025
-description: Punjab PCS syllabus and exam pattern from the official PPSC 2025 notification - prelims, CSAT, mains, interview, age limit, attempts and DSP physical test.
+title: Punjab PCS 2027 - Syllabus, Exam Pattern & Eligibility
+description: Punjab PCS 2027 syllabus and exam pattern from the official PPSC 2025 notification - prelims, CSAT, mains, interview, age limit, attempts and DSP physical test.
 published: 2026-10-02
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, quant, punjabi, english, current-affairs]
 tags: [punjab pcs, ppsc, punjab civil services, syllabus, exam pattern]
 subtitle: The complete PPSC Punjab State Civil Services exam, from prelims to interview, straight from the 2025 notification.
 summary: Punjab PCS has three stages. Prelims has a 200-mark General Studies paper that decides who goes to mains and a 200-mark CSAT paper you only need 40% in. Mains has seven descriptive papers (1,350 marks), followed by a 150-mark interview.
-seoTitle: Punjab PCS 2026 - Syllabus, Exam Pattern & Eligibility
-keywords: [punjab pcs syllabus, punjab pcs exam pattern, ppsc pcs syllabus, punjab pcs 2026, punjab pcs eligibility, punjab pcs age limit, punjab pcs prelims syllabus, punjab pcs mains syllabus, punjab dsp physical test, ppsc civil services]
+seoTitle: Punjab PCS 2027 Syllabus, Exam Pattern & Eligibility
+keywords: [punjab pcs 2027, punjab pcs syllabus, punjab pcs exam pattern, ppsc pcs syllabus, punjab pcs 2026, punjab pcs eligibility, punjab pcs age limit, punjab pcs prelims syllabus, punjab pcs mains syllabus, punjab dsp physical test, ppsc civil services]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-punjab-pcs.html, exams/punjab-police-sub-inspector.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: Six for General, nine for Backward Classes and unlimited for Scheduled Castes. Sitting the prelims counts as an attempt.
   - q: What is the qualification for Punjab PCS?
     a: A bachelor's degree in any discipline, and matriculation with Punjabi. Final-year students may sit the prelims but must pass the degree before the mains.
+  - q: Will there be a Punjab PCS notification in 2027?
+    a: PCS 2025 (322 posts) is the latest. A PCS 2026 notice was expected but was not out when this page was updated, so the next cycle may run into 2027. Expect the same three stages and syllabus unless PPSC changes them.
 references:
   - title: PPSC - General Information, Punjab State Civil Services Combined Competitive Examination-2025 (official notification)
     url: https://ppsc.gov.in/
@@ -37,6 +40,10 @@ references:
 Punjab PCS is the state's top competitive exam: it fills posts like PCS (Executive), DSP, Tehsildar, ETO and BDPO. This page puts the entire 2025 notification in one place, so you know exactly what the commission expects from prelims to interview.
 
 > The latest notification is for the PSCSCCE-2025 (applications closed 31 January 2025). As reported, the prelims was held on 7 December 2025 and the mains in April 2026. A PCS 2026 notification is expected but had not been published when this page was written. We will update this page when it is.
+
+## Will there be a PCS notification in 2027?
+
+PSCSCCE-2025 (322 posts) is nearly done - prelims on 7 December 2025 and mains in April 2026, as reported. A PCS 2026 notification was expected but had not been published when this page was last updated, so the next cycle may well run into 2027. The syllabus and three-stage plan on this page are from the official 2025 notification; expect them to carry over unless the new notice says otherwise. Age is counted on 1 January of the notification year, so recheck your age and attempts against the new date when it comes.
 
 ## PCS 2025 at a glance: 322 posts
 

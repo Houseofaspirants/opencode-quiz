@@ -1,8 +1,8 @@
 ---
-title: PSSSB Clerk 2026 Recruitment, Eligibility & Exam Pattern
-description: PSSSB Clerk 2026 (Advt 02/2026) from the official notification - eligibility, age, fee, Rs 19,900 pay, Punjabi test, 1/4 negative marking and type test.
+title: PSSSB Clerk 2027 Recruitment, Eligibility & Exam Pattern
+description: PSSSB Clerk 2027 guide from the official Advt 02/2026 notification - eligibility, age, fee, Rs 19,900 pay, Punjabi test, 1/4 negative marking and type test.
 published: 2026-10-03
-updated: 2026-11-12
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [gk, reasoning, quant, computer, punjabi, english]
 tags: [psssb, clerk, psssb clerk, eligibility, exam pattern, typing test]
 subtitle: Everything the official PSSSB Clerk notification (Advt. 02/2026) says, and a last-week plan with the real papers.
 summary: PSSSB Clerk is a Level-2 post with Rs 19,900 pay. You need a degree, a 120-hour computer course and matric Punjabi. Selection is an objective written exam - a qualifying Punjabi part (50%) and a Part B that alone decides merit, with 1/4 negative marking - then a 30 wpm English and Punjabi type test.
-seoTitle: PSSSB Clerk 2026 - Eligibility, Exam Pattern & Type Test
-keywords: [psssb clerk 2026, psssb clerk recruitment 2026, psssb clerk exam pattern, psssb clerk eligibility, psssb clerk syllabus, psssb clerk exam date 2026, psssb clerk typing test, punjab clerk recruitment 2026, psssb clerk salary, psssb clerk age limit, psssb clerk negative marking]
+seoTitle: PSSSB Clerk 2027 - Eligibility, Exam Pattern & Type Test
+keywords: [psssb clerk 2027, psssb clerk 2026, psssb clerk recruitment 2026, psssb clerk exam pattern, psssb clerk eligibility, psssb clerk syllabus, psssb clerk exam date 2026, psssb clerk typing test, punjab clerk recruitment 2026, psssb clerk salary, psssb clerk age limit, psssb clerk negative marking]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exam-clerk.html, exams/psssb-excise-inspector.html, current-affairs.html]
@@ -28,6 +28,8 @@ faq:
     a: 18 to 37 years as on 1 January 2026 for General candidates, up to 42 for SC and BC of Punjab, up to 45 for government employees, up to 47 for persons with disabilities of Punjab and up to 40 for widows and divorcees.
   - q: When is the PSSSB Clerk exam 2026?
     a: The notification left the date to the board's website. As reported from the board's exam schedule, the written exam is on 11 October 2026, with admit cards a few days before. Confirm on sssb.punjab.gov.in.
+  - q: Will there be a PSSSB Clerk recruitment in 2027?
+    a: No 2027 notice yet. Advt 02/2026 covers the demands sent up to 30 September 2026 (about 531 posts, as reported). Clerk is advertised often, so a new round is likely; expect the same eligibility and pattern.
 references:
   - title: PSSSB - Clerk, Advertisement No. 02 of 2026 (published 4 February 2026)
     url: https://sssb.punjab.gov.in/
@@ -40,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. PSSSB Clerk is the most applied-for Punjab government job every year, so this page puts the official notification in one place, so you know exactly what is being tested.
 
 > This page is based on PSSSB Advertisement No. 02 of 2026 (Clerk), published on 4 February 2026. As reported from the board's exam schedule, the **written exam is on 11 October 2026**. Always confirm the date on your admit card and on sssb.punjab.gov.in.
+
+## Will there be posts in 2027?
+
+Advt 02/2026 works differently from older clerk rounds: it fills only the demands departments sent to the board by 30 September 2026, which reports put at about 531 posts. Clerk is PSSSB's most frequent post, so a new clerk advertisement in 2027 is likely once fresh demands collect after that cut-off - but no notice has been published yet. Expect it to follow this one: a degree, the 120-hour computer course, matric Punjabi, a qualifying Punjabi Part A, a Part B that alone decides merit, and the 30 wpm type test. If you prepared for Advt 02/2026, keep going on the same plan.
 
 ## The recruitment at a glance
 

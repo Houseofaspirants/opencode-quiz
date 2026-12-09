@@ -1,7 +1,8 @@
 ---
-title: PSSSB Senior Assistant 2026 - Syllabus & Exam Pattern
-description: PSSSB Senior Assistant from official Advt 06/2026 - graduate eligibility, age, new fee, Rs 35,400 pay, 120-question paper, syllabus and typing test.
+title: PSSSB Senior Assistant 2027 - Syllabus & Exam Pattern
+description: PSSSB Senior Assistant 2027 guide from official Advt 06/2026 - graduate eligibility, age, new fee, Rs 35,400 pay, 120-question paper, syllabus and typing test.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, senior assistant, group b, syllabus, exam pattern, typing test]
 subtitle: Everything the official Senior Assistant advertisement and exam plan say, in one place.
 summary: PSSSB Senior Assistant is a Group-B post at Rs 35,400 (Level-6). Advt 06/2026 asks for a degree, a 120-hour computer course and matric Punjabi. The written test is 120 MCQs in 2 hours with 1/4 negative marking, followed by a qualifying 30 wpm typing test.
-seoTitle: PSSSB Senior Assistant 2026 - Syllabus, Pattern, Salary
-keywords: [psssb senior assistant 2026, psssb senior assistant syllabus, senior assistant exam pattern punjab, psssb advt 06 2026, senior assistant salary punjab, psssb senior assistant eligibility]
+seoTitle: PSSSB Senior Assistant 2027 - Syllabus, Pattern, Salary
+keywords: [psssb senior assistant 2027, psssb senior assistant 2026, psssb senior assistant syllabus, senior assistant exam pattern punjab, psssb advt 06 2026, senior assistant salary punjab, psssb senior assistant eligibility]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-clerk.html, exams/psssb-senior-assistant-it.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: Yes. Candidates called after the written test take a qualifying typing test at 30 words per minute in English and Punjabi on computer; Punjabi is typed in the Raavi font.
   - q: What is the age limit?
     a: 18 to 37 years as on 1 January 2026 for General candidates, up to 42 for SC and BC of Punjab, up to 45 for government employees, up to 47 for persons with disabilities of Punjab, and up to 40 for widows and divorcees.
+  - q: Will there be Senior Assistant posts in 2027?
+    a: No 2027 notice yet. Senior Assistant came in 2023, 2025 and 2026, and Advt 06/2026 only covers demands up to 30 September 2026, so a new round is likely with the same pattern.
 references:
   - title: PSSSB - Advertisement No. 06 of 2026 (Senior Assistant), published 7 March 2026
     url: https://sssb.punjab.gov.in/
@@ -39,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Senior Assistant is the Group-B office post most clerks aim for - better pay, the same kind of general paper. This page puts the official advertisement and exam plan side by side.
 
 > The latest round is **PSSSB Advertisement No. 06 of 2026** (published 7 March 2026, applications 7 to 28 March 2026). The board makes **one common merit list** and fills Senior Assistant demands that departments send **up to 30 September 2026**.
+
+## Will there be posts in 2027?
+
+Senior Assistant now comes every year or two: Advt 05/2023, Advt 05/2025 and Advt 06/2026. The 2026 round fills only demands received up to 30 September 2026, so posts that departments report later need a fresh advertisement - which makes a 2027 round likely, though none is published yet. Expect the same core: a degree, the 120-hour computer course, matric Punjabi, the 120-question paper with 1/4 negative marking and the 30 wpm typing test.
 
 ## Latest notification (Advt 06/2026)
 

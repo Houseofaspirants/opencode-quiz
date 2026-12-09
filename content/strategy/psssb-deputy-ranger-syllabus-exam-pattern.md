@@ -1,7 +1,8 @@
 ---
-title: PSSSB Deputy Ranger - Syllabus, Exam Pattern & Pay
-description: PSSSB Deputy Ranger from official Advt 07/2022 and 04/2023 plans - B.Sc or B.E. eligibility, Rs 35,400 pay, walk test, science syllabus and the two patterns.
+title: PSSSB Deputy Ranger 2027 - Syllabus, Exam Pattern & Pay
+description: PSSSB Deputy Ranger 2027 guide from official Advt 07/2022 and 04/2023 - B.Sc or B.E. eligibility, Rs 35,400 pay, walk test, science syllabus and patterns.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english]
 tags: [psssb, deputy ranger, forest department, laboratory assistant, science, syllabus, exam pattern]
 subtitle: Two official exam plans for Deputy Ranger, and what changed between them.
 summary: PSSSB advertised Deputy Ranger in Advt 07/2022 (with Forester and Forest Guard) and again in Advt 04/2023 (with Laboratory Assistant). The post needs a B.Sc or B.E., pays Rs 35,400 and has a 25 km walk test for men. The paper is mostly science - any two of five subjects.
-seoTitle: PSSSB Deputy Ranger Syllabus, Exam Pattern & Salary
-keywords: [psssb deputy ranger syllabus, deputy ranger exam pattern punjab, psssb deputy ranger 2023, deputy ranger walk test, psssb advt 04 2023, punjab forest deputy ranger]
+seoTitle: PSSSB Deputy Ranger 2027 Syllabus, Exam Pattern & Salary
+keywords: [psssb deputy ranger 2027, psssb deputy ranger syllabus, deputy ranger exam pattern punjab, psssb deputy ranger 2023, deputy ranger walk test, psssb advt 04 2023, punjab forest deputy ranger]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-forester.html, exams/psssb-forest-guard.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: 25 km for men and 14 km for women within 4 hours, as per Advt 07/2022.
   - q: Who can apply?
     a: Advt 07/2022 asked for a B.Sc or B.E. degree, plus matric Punjabi. Confirm the exact subjects in the next advertisement.
+  - q: Will Deputy Ranger posts come in 2027?
+    a: No 2027 notice yet. The last round was Advt 04/2023 with 5 posts. A new one may come together with Forester or Forest Guard; prepare on the revised 2023 pattern.
 references:
   - title: PSSSB - Revised plan and syllabus, Deputy Ranger and Laboratory Assistant, Advt No. 04 of 2023
     url: https://sssb.punjab.gov.in/
@@ -39,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Deputy Ranger is the senior field post in the Forest Department, and its paper is a science-graduate's exam. Choose your two subjects well and the rest follows.
 
 > PSSSB advertised Deputy Ranger in **Advt 07/2022** (with Forester and Forest Guard, applications 11 May to 1 July 2022) and again in **Advt 04/2023** (5 posts, with Laboratory Assistant), for which the board issued a **revised exam plan**.
+
+## Will there be posts in 2027?
+
+Deputy Ranger came twice in two years - with Forester and Forest Guard in Advt 07/2022, then 5 posts with Laboratory Assistant in Advt 04/2023 - and has not been advertised since. No 2027 notice exists yet. When the forest department asks again, the post may well be bundled with Forester or Forest Guard as in 2022, so read those advertisements too. Prepare on the revised 2023 plan (a qualifying Punjabi Part A, then 30 general and 70 science questions), since it is the newer of the two, and keep up the walk-test practice.
 
 ## Latest notification
 

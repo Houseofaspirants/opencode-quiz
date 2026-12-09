@@ -1,7 +1,8 @@
 ---
-title: PSSSB Labour Inspector Grade-I - Syllabus & Pattern
-description: PSSSB Labour Inspector Grade-I from the official Advt 02/2024 exam plan - qualifying Punjabi Part A, 100-question general Part B, negative marking and syllabus.
+title: PSSSB Labour Inspector Grade-I 2027 - Syllabus & Pattern
+description: PSSSB Labour Inspector Grade-I 2027 guide from the official Advt 02/2024 plan - qualifying Punjabi Part A, 100-question general Part B, negative marking.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, labour inspector, labour department, syllabus, exam pattern]
 subtitle: The official written-exam plan for PSSSB Labour Inspector Grade-I.
 summary: The PSSSB plan for Labour Inspector Grade-I (Group-C), Advt 02/2024, is a 2.5-hour MCQ exam - a qualifying 50-question Punjabi Part A, then a 100-question general Part B with 1/4 negative marking. Merit comes from Part B only.
-seoTitle: PSSSB Labour Inspector Grade-I Syllabus & Exam Pattern
-keywords: [psssb labour inspector syllabus, labour inspector grade 1 punjab, psssb labour inspector exam pattern, psssb advt 02 2024, labour inspector recruitment punjab]
+seoTitle: PSSSB Labour Inspector Grade-I 2027 Syllabus & Pattern
+keywords: [psssb labour inspector 2027, psssb labour inspector syllabus, labour inspector grade 1 punjab, psssb labour inspector exam pattern, psssb advt 02 2024, labour inspector recruitment punjab]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-clerk.html, exams/psssb-excise-inspector.html, current-affairs.html]
@@ -23,6 +24,8 @@ faq:
     a: No. Part B is a general paper - GK, Punjab history and culture, reasoning, Punjabi, English and ICT - the same mix as the PSSSB Clerk and Excise Inspector exams.
   - q: When was it last advertised?
     a: In PSSSB Advertisement No. 02 of 2024, as a Group-C post. Its eligibility and pay are on this page.
+  - q: Will Labour Inspector posts come in 2027?
+    a: No notice yet; the last was Advt 02/2024. Its Part A and Part B plan is the board's standard one, so a new round would most likely use it too.
 references:
   - title: PSSSB - Plan of written examination and syllabus, Labour Inspector Grade-I, Advt No. 02 of 2024
     url: https://sssb.punjab.gov.in/
@@ -31,6 +34,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Labour Inspector Grade-I uses exactly the general paper of PSSSB Clerk and Excise Inspector, so one preparation covers all three.
 
 > **PSSSB Advertisement No. 02 of 2024** was published on **14 February 2024**; applications ran from **16 February to 11 March 2024**, fee by 14 March 2024. Age is counted as on 1 January 2024. This page uses that advertisement and the board's official plan of written examination for Labour Inspector Grade-I. Our copy of the advertisement is a scan in which the post counts are not legible, so they are not given here.
+
+## Will there be posts in 2027?
+
+Labour Inspector Grade-I was last advertised in Advt 02/2024, alongside the aircraft Technician posts, and no newer round or 2027 notice has been published. The written plan is the board's standard one - a qualifying 50-question Punjabi Part A and a 100-question general Part B that decides merit - which PSSSB now uses for most Group-C posts. That makes it a safe pattern to prepare on: if Labour Inspector returns in 2027 it is likely to look the same, and the same preparation serves other Part A and Part B exams in the meantime.
 
 ## Latest notification
 

@@ -1,7 +1,8 @@
 ---
-title: PSTET ਪੇਪਰ ਪੈਟਰਨ, ਸਿਲੇਬਸ ਅਤੇ ਯੋਗਤਾ (ਪੇਪਰ 1 ਅਤੇ 2)
-description: PSTET ਬਾਰੇ official 2024 guidelines ਤੋਂ: ਕੌਣ ਪੇਪਰ ਦੇ ਸਕਦਾ ਹੈ, ਫ਼ੀਸ, ਕੋਈ ਉਮਰ ਹੱਦ ਨਹੀਂ, ਉਮਰ ਭਰ ਲਈ ਸਰਟੀਫ਼ਿਕੇਟ, ਪੇਪਰ 1 ਤੇ 2 ਦਾ 150 ਪ੍ਰਸ਼ਨਾਂ ਵਾਲਾ ਪੈਟਰਨ ਤੇ ਸਿਲੇਬਸ।
+title: PSTET 2027 - ਪੇਪਰ ਪੈਟਰਨ, ਸਿਲੇਬਸ ਅਤੇ ਯੋਗਤਾ
+description: PSTET 2027 ਗਾਈਡ official 2024 guidelines ਤੋਂ: ਕੌਣ ਪੇਪਰ ਦੇ ਸਕਦਾ ਹੈ, ਫ਼ੀਸ, ਕੋਈ ਉਮਰ ਹੱਦ ਨਹੀਂ, ਉਮਰ ਭਰ ਦਾ ਸਰਟੀਫ਼ਿਕੇਟ, ਪੇਪਰ 1 ਤੇ 2 ਦਾ 150 ਪ੍ਰਸ਼ਨਾਂ ਦਾ ਪੈਟਰਨ ਤੇ ਸਿਲੇਬਸ।
 published: 2026-11-12
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [punjabi, english, quant, gk, reasoning]
 tags: [pstet, punjab tet, teacher eligibility test, syllabus, exam pattern]
 subtitle: PSTET 2024 ਦੀਆਂ official guidelines ਵਿੱਚ ਦੋਵਾਂ ਪੇਪਰਾਂ ਬਾਰੇ ਜੋ ਕੁਝ ਲਿਖਿਆ ਹੈ, ਅਤੇ ਅਸਲ ਪੁਰਾਣੇ ਪੇਪਰਾਂ ਨਾਲ ਤਿਆਰੀ ਕਿਵੇਂ ਕਰੀਏ।
 summary: PSTET (ਪੰਜਾਬ ਰਾਜ ਅਧਿਆਪਕ ਯੋਗਤਾ ਟੈਸਟ) SCERT ਪੰਜਾਬ ਲੈਂਦੀ ਹੈ। ਪੇਪਰ 1 ਪਹਿਲੀ ਤੋਂ ਪੰਜਵੀਂ ਅਤੇ ਪੇਪਰ 2 ਛੇਵੀਂ ਤੋਂ ਅੱਠਵੀਂ ਜਮਾਤ ਲਈ ਹੈ। ਹਰ ਪੇਪਰ ਵਿੱਚ ਢਾਈ ਘੰਟਿਆਂ ਵਿੱਚ 1-1 ਅੰਕ ਦੇ 150 MCQ ਹੁੰਦੇ ਹਨ, negative marking ਨਹੀਂ, ਅਤੇ ਸਰਟੀਫ਼ਿਕੇਟ ਉਮਰ ਭਰ ਲਈ ਯੋਗ ਹੈ।
-seoTitle: PSTET ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ - ਪੇਪਰ 1 ਅਤੇ ਪੇਪਰ 2
-keywords: [PSTET ਸਿਲੇਬਸ, PSTET ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ ਅਧਿਆਪਕ ਯੋਗਤਾ ਟੈਸਟ, PSTET ਯੋਗਤਾ, pstet syllabus, pstet exam pattern, pstet paper 1 syllabus, pstet paper 2 syllabus, punjab tet]
+seoTitle: PSTET 2027 ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ - ਪੇਪਰ 1 ਅਤੇ ਪੇਪਰ 2
+keywords: [PSTET 2027, PSTET ਸਿਲੇਬਸ, PSTET ਪੇਪਰ ਪੈਟਰਨ, ਪੰਜਾਬ ਅਧਿਆਪਕ ਯੋਗਤਾ ਟੈਸਟ, PSTET ਯੋਗਤਾ, pstet syllabus, pstet exam pattern, pstet paper 1 syllabus, pstet paper 2 syllabus, punjab tet]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [pyq.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: PSTET 2024 ਦੀਆਂ guidelines ਅਨੁਸਾਰ ਸਾਰੇ ਵਰਗਾਂ ਲਈ PSTET ਸਰਟੀਫ਼ਿਕੇਟ ਉਮਰ ਭਰ ਲਈ ਯੋਗ ਹੈ।
   - q: PSTET ਦੀ ਫ਼ੀਸ ਕਿੰਨੀ ਹੈ?
     a: PSTET 2024 ਵਿੱਚ ਜਨਰਲ/OBC ਅਤੇ ਦੂਜੇ ਰਾਜਾਂ ਲਈ ਪ੍ਰਤੀ ਪੇਪਰ 1,000 ਰੁਪਏ (ਦੋਵੇਂ 2,000), ਪੰਜਾਬ ਦੇ SC/ST/ਦਿਵਿਆਂਗ ਲਈ ਪ੍ਰਤੀ ਪੇਪਰ 500 ਰੁਪਏ (ਦੋਵੇਂ 1,000), ਅਤੇ ਪੰਜਾਬ ਦੇ ਸਾਬਕਾ ਫ਼ੌਜੀ (ਖ਼ੁਦ) ਲਈ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ ਸੀ।
+  - q: ਕੀ 2027 ਵਿੱਚ PSTET ਹੋਵੇਗਾ?
+    a: 2027 ਦੀ ਤਰੀਕ ਹਾਲੇ ਨਹੀਂ ਆਈ। ਇਸ ਪੰਨੇ ਦੀਆਂ guidelines PSTET 2024 ਦੀਆਂ ਹਨ (ਪੇਪਰ 1 ਦਸੰਬਰ 2024)। SCERT ਹਰ ਵਾਰ ਵੱਖਰਾ ਐਲਾਨ ਕਰਦੀ ਹੈ; 150 ਸਵਾਲਾਂ ਵਾਲਾ, ਬਿਨਾਂ ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਵਾਲਾ ਪੈਟਰਨ ਉਹੀ ਰਿਹਾ ਹੈ।
 references:
   - title: SCERT Punjab - PSTET 2024 public notice and guidelines (10 October 2024)
     url: https://pstet.pseb.ac.in/
@@ -35,6 +38,10 @@ references:
 ਮੈਂ ਪੰਜਾਬ ਪੁਲਿਸ ਸਬ-ਇੰਸਪੈਕਟਰ ਦਾ ਪੇਪਰ **ਰੈਂਕ 2 (713/800)** ਨਾਲ ਪਾਸ ਕੀਤਾ ਸੀ। PSTET ਉਹ ਯੋਗਤਾ ਟੈਸਟ ਹੈ ਜੋ ਪੰਜਾਬ ਦੇ ਹਰ ਸਰਕਾਰੀ ਸਕੂਲ ਅਧਿਆਪਕ ਲਈ ਜ਼ਰੂਰੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਪੰਨੇ 'ਤੇ PSTET ਦੀਆਂ official guidelines ਅਤੇ ਸਿਲੇਬਸ ਇੱਕ ਥਾਂ ਹਨ, ਤਾਂ ਜੋ ਤੁਹਾਨੂੰ ਪਤਾ ਹੋਵੇ ਕਿ ਤਿਆਰੀ ਕਿਸ ਚੀਜ਼ ਦੀ ਕਰਨੀ ਹੈ।
 
 > ਹੇਠਾਂ ਦਿੱਤੀ ਸਾਰੀ ਜਾਣਕਾਰੀ SCERT ਪੰਜਾਬ ਦੇ PSTET 2024 notification ਤੋਂ ਹੈ (ਜਨਤਕ ਸੂਚਨਾ ਮਿਤੀ 10 ਅਕਤੂਬਰ 2024, ਪੇਪਰ 1 ਦਸੰਬਰ 2024 ਨੂੰ ਹੋਇਆ)। ਅਗਲਾ PSTET ਆਉਂਦੇ ਹੀ ਇਹ ਪੰਨਾ update ਕਰਾਂਗੇ।
+
+## ਕੀ 2027 ਵਿੱਚ PSTET ਹੋਵੇਗਾ?
+
+ਇਸ ਪੰਨੇ ਦੀਆਂ guidelines PSTET 2024 ਦੀਆਂ ਹਨ, ਜੋ 1 ਦਸੰਬਰ 2024 ਨੂੰ ਹੋਇਆ। SCERT ਪੰਜਾਬ ਹਰ PSTET ਦਾ ਵੱਖਰਾ ਐਲਾਨ ਕਰਦੀ ਹੈ, ਅਤੇ 2027 ਦੀ ਤਰੀਕ ਹਾਲੇ ਨਹੀਂ ਆਈ। ਪੰਜਾਬ ਦੀਆਂ ਅਧਿਆਪਕ ਭਰਤੀਆਂ ਜਿਵੇਂ [ETT](exams/punjab-ett-teacher.html) ਅਤੇ [ਮਾਸਟਰ ਕਾਡਰ](exams/punjab-master-cadre.html) ਵਿੱਚ TET ਪਾਸ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ, ਇਸ ਲਈ ਜਦੋਂ ਵੀ ਨਵੀਆਂ ਅਧਿਆਪਕ ਅਸਾਮੀਆਂ ਦੀ ਯੋਜਨਾ ਬਣਦੀ ਹੈ, ਅਗਲਾ PSTET ਆਉਣ ਦੀ ਉਮੀਦ ਹੁੰਦੀ ਹੈ - ਪਰ ਸਮਾਂ SCERT ਹੀ ਤੈਅ ਕਰਦੀ ਹੈ। ਪੈਟਰਨ - ਢਾਈ ਘੰਟੇ ਵਿੱਚ 1-1 ਅੰਕ ਦੇ 150 ਸਵਾਲ, ਕੋਈ ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਨਹੀਂ - ਸਥਿਰ ਰਿਹਾ ਹੈ, ਇਸ ਲਈ ਹੁਣੇ ਇਸ 'ਤੇ ਤਿਆਰੀ ਕਰੋ ਅਤੇ 2027 ਦਾ ਨੋਟਿਸ ਆਉਣ 'ਤੇ ਫ਼ੀਸ ਅਤੇ ਤਰੀਕਾਂ ਦੁਬਾਰਾ ਦੇਖੋ।
 
 ## PSTET - ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ
 

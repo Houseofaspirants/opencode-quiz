@@ -1,8 +1,8 @@
 ---
-title: PSSSB Craft Instructor 2026 - Eligibility & Exam Pattern
-description: PSSSB Craft Instructor Advt 03/2026 from the official notification - 681 ITI posts, qualification routes, age, fee, Rs 35,400 pay and the MCQ written exam.
+title: PSSSB Craft Instructor 2027 - Eligibility & Exam Pattern
+description: PSSSB Craft Instructor 2027 guide from official Advt 03/2026 - 681 ITI posts, the qualification routes, age, fee, Rs 35,400 pay and the MCQ written exam.
 published: 2026-11-12
-updated: 2026-11-25
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [punjabi, gk, reasoning, computer]
 tags: [psssb, craft instructor, iti instructor, eligibility, exam pattern]
 subtitle: What PSSSB Advertisement 03/2026 says about the 681 ITI Craft Instructor posts, and how to prepare.
 summary: PSSSB Advertisement 03/2026 has 681 Craft Instructor posts (218 for women) in the Industrial Training Wing of the Technical Education department. Pay is Rs 35,400 (Level 6). Selection is one MCQ written exam with 1/4 negative marking, followed by counselling.
-seoTitle: PSSSB Craft Instructor Recruitment 2026 - Exam Pattern
-keywords: [psssb craft instructor, psssb craft instructor 2026, punjab iti instructor recruitment, psssb advt 03/2026, craft instructor eligibility, craft instructor exam pattern, psssb instructor previous paper]
+seoTitle: PSSSB Craft Instructor 2027 - Exam Pattern & Eligibility
+keywords: [psssb craft instructor 2027, psssb craft instructor, psssb craft instructor 2026, punjab iti instructor recruitment, psssb advt 03/2026, craft instructor eligibility, craft instructor exam pattern, psssb instructor previous paper]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [pyq.html, exams/psssb-clerk.html, current-affairs.html]
@@ -28,6 +28,8 @@ faq:
     a: Yes. Each question carries 1 mark and 1/4 mark is deducted for every wrong answer. The merit list is made from the written exam.
   - q: What is the application fee?
     a: Rs 1,500 for General candidates, Rs 750 for SC and BC of Punjab, and Rs 500 for ex-servicemen, EWS and persons with disabilities of Punjab.
+  - q: Will Craft Instructor posts come in 2027?
+    a: No 2027 notice yet. Advt 03/2026 (681 posts) is still in progress, so its written exam is the one to prepare for. New posts, if any, should follow the same MCQ-plus-counselling plan.
 references:
   - title: PSSSB - Craft Instructors, Advertisement No. 03/2026 (published 8 July 2026)
     url: https://sssb.punjab.gov.in/
@@ -36,6 +38,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. The Craft Instructor recruitment is one of the biggest PSSSB technical recruitments in years. This page puts everything from the official notification in one place, so ITI and diploma holders know exactly what they are preparing for.
 
 > PSSSB Advertisement No. 03/2026 was published on 8 July 2026. Online applications ran from 10 July to 30 July 2026. All facts below come from that notification.
+
+## Will there be posts in 2027?
+
+Advt 03/2026 is the round to focus on: 681 posts, applications closed on 30 July 2026, and the written exam is its next step. No separate 2027 advertisement has been announced, and any new Craft Instructor posts would most likely come only after this list is used, from backlog or fresh ITI vacancies. Whatever the year, the selection plan on this page - one MCQ exam with 1/4 negative marking, then counselling - is what PSSSB uses, so prepare your trade theory on it now.
 
 ## The recruitment at a glance
 

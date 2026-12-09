@@ -1,8 +1,8 @@
 ---
-title: PSSSB Group D Recruitment, Eligibility & Exam Pattern
-description: PSSSB Group D (Sevadar, Chowkidar) from the official notifications - matric with Punjabi, age, fee, Rs 18,000 pay, Punjabi test and the 150-question pattern.
+title: PSSSB Group D 2027 Recruitment, Eligibility & Exam Pattern
+description: PSSSB Group D 2027 (Sevadar, Chowkidar) guide from official notices - matric with Punjabi, age, fee, Rs 18,000 pay, Punjabi test, 150-question pattern.
 published: 2026-11-12
-updated: 2026-11-25
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -12,8 +12,8 @@ subjects: [punjabi, gk, reasoning, computer]
 tags: [psssb, group d, sevadar, chowkidar, eligibility, exam pattern]
 subtitle: Everything the official PSSSB Group D notifications say, and how to prepare with the real 2026 paper.
 summary: PSSSB Group D (Sevadar, Chowkidar and similar posts) needs only matriculation with Punjabi and pays Rs 18,000-56,900 (Level 1). Selection is one objective written exam - a qualifying matric-level Punjabi part (50%) and a main part with negative marking that alone decides the merit.
-seoTitle: PSSSB Group D Recruitment - Eligibility, Syllabus & Pattern
-keywords: [psssb group d, psssb group d recruitment 2026, punjab group d syllabus, psssb sevadar recruitment, psssb chowkidar, psssb group d exam pattern, psssb group d age limit, psssb group d previous paper]
+seoTitle: PSSSB Group D 2027 - Eligibility, Syllabus & Pattern
+keywords: [psssb group d 2027, psssb group d, psssb group d recruitment 2026, punjab group d syllabus, psssb sevadar recruitment, psssb chowkidar, psssb group d exam pattern, psssb group d age limit, psssb group d previous paper]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [pyq.html, exams/psssb-clerk.html, current-affairs.html]
@@ -28,6 +28,8 @@ faq:
     a: Yes. Advertisement 04/2026 says each Part B question carries 1 mark and 1/4 mark is deducted for every wrong answer. The Punjabi part is qualifying only.
   - q: How many questions are in the PSSSB Group D paper?
     a: The Group D exam held on 5 April 2026 had 150 questions - questions 1 to 50 in the Punjabi part (Part A) and questions 51 to 150 in Part B, which ended with a computer (ICT) section.
+  - q: Will PSSSB Group D posts come in 2027?
+    a: No 2027 notice yet. Advt 04/2026 only fills demands sent by 30 September 2026, so later vacancies need a new advertisement. Expect the same matric-with-Punjabi eligibility and pattern.
 references:
   - title: PSSSB - Group D, Advertisement No. 04/2026 (published 24 February 2026)
     url: https://sssb.punjab.gov.in/
@@ -40,6 +42,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Group D is the PSSSB recruitment with the most applicants, because it needs only matric. That also makes it very competitive, so this page puts both official notifications in one place, so you know exactly what you are preparing for.
 
 > The latest Group D recruitment is PSSSB Advertisement No. 04/2026, published on 24 February 2026. The previous one, Advertisement No. 08/2025, had 331 posts and its written exam was held on 5 April 2026 - that paper and its answer keys are on this site. All facts below come from these two notifications.
+
+## Will there be posts in 2027?
+
+Group D has come in back-to-back rounds: 331 posts in Advt 08/2025, then Advt 04/2026, which fills departmental demands received up to 30 September 2026. Demands that arrive after that date cannot be filled from the 2026 list, and that is what usually leads to the next advertisement - so a 2027 Group D round is likely, though nothing has been published yet. Expect the same matric-with-Punjabi eligibility and the same two-part paper. The real 5 April 2026 paper on this page shows the level to aim for.
 
 ## The recruitment at a glance
 

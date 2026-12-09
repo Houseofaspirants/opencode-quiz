@@ -1,7 +1,8 @@
 ---
-title: PSSSB Technician & Technical Officer - Syllabus
-description: PSSSB Technician Grade-I, Technical Officer and Technician Grade-III from the official Advt 02/2024 plan - 3-part pattern and the aircraft maintenance syllabus.
+title: PSSSB Technician & Technical Officer 2027 - Syllabus
+description: PSSSB Technician Grade-I, Technical Officer and Technician Grade-III 2027 guide from the Advt 02/2024 plan - 3-part pattern and aircraft maintenance syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, technician, technical officer, aircraft maintenance, aviation, syllabus, exam pattern]
 subtitle: An aircraft-maintenance paper for three PSSSB technical posts.
 summary: The PSSSB plan for Technician Grade-I, Technical Officer and Technician Grade-III, Advt 02/2024, is a 2.5-hour MCQ exam - a qualifying Punjabi Part A, 40 general and 60 subject questions on aircraft engineering and maintenance, with 1/4 negative marking.
-seoTitle: PSSSB Technician & Technical Officer Syllabus, Pattern
-keywords: [psssb technician grade 1 syllabus, psssb technical officer syllabus, psssb technician grade 3, psssb advt 02 2024, aircraft maintenance psssb]
+seoTitle: PSSSB Technician & Technical Officer 2027 Syllabus, Pattern
+keywords: [psssb technician 2027, psssb technician grade 1 syllabus, psssb technical officer syllabus, psssb technician grade 3, psssb advt 02 2024, aircraft maintenance psssb]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-technical-assistant.html, exams/psssb-line-superintendent.html, current-affairs.html]
@@ -23,6 +24,8 @@ faq:
     a: Electrical fundamentals, aerodynamics, electronics and digital techniques, aircraft materials and hardware, gas turbine and piston engines, propellers, instrument and lighting systems, aircraft maintenance regulations (DGCA, CAR) and human factors.
   - q: When were these posts last advertised?
     a: In PSSSB Advertisement No. 02 of 2024, with Labour Inspector Grade-I. Its eligibility and pay are on this page.
+  - q: Will Technician or Technical Officer posts come in 2027?
+    a: No notice yet; they were last advertised in Advt 02/2024. A new round depends on fresh vacancies and would most likely keep the same 3-part paper.
 references:
   - title: PSSSB - Plan of written examination and syllabus, Technician Grade-I, Technical Officer and Technician Grade-III, Advt No. 02 of 2024
     url: https://sssb.punjab.gov.in/
@@ -31,6 +34,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. These three posts share one paper, and its subject part is an aircraft maintenance engineer's syllabus - AME and aeronautical diploma holders are the natural candidates.
 
 > **PSSSB Advertisement No. 02 of 2024** was published on **14 February 2024**; applications ran from **16 February to 11 March 2024**, fee by 14 March 2024. Age is counted as on 1 January 2024. This page uses that advertisement and the board's official plan of written examination for the three posts. Our copy of the advertisement is a scan in which the post counts are not legible, so they are not given here.
+
+## Will there be posts in 2027?
+
+Technician Grade-I, Technical Officer and Technician Grade-III were advertised once, in Advt 02/2024, together with Labour Inspector Grade-I. No newer round and no 2027 notice exist. Specialist aircraft-maintenance posts like these open only when the department concerned reports vacancies, so there is no cycle to plan around. If they return, expect the same 3-part paper: a qualifying Punjabi Part A, 40 general questions and 60 on aircraft engineering and maintenance.
 
 ## Latest notification
 

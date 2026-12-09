@@ -1,7 +1,8 @@
 ---
-title: PSSSB Senior Assistant Accounts & Junior Auditor
-description: PSSSB Senior Assistant (Accounts) and Junior Auditor from the official Advt 05/2023 plan - 40 general and 80 accounting questions, negative marking, syllabus.
+title: PSSSB Senior Assistant Accounts & Junior Auditor 2027
+description: PSSSB Senior Assistant (Accounts) and Junior Auditor 2027 guide from the Advt 05/2023 plan - 40 general and 80 accounting questions, negative marking, syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, senior assistant accounts, junior auditor, accounting, commerce, syllabus, exam pattern]
 subtitle: One commerce paper for two PSSSB accounts posts - the official plan and syllabus.
 summary: PSSSB's Advt 05/2023 plan for Senior Assistant (Accounts) and Junior Auditor is one 2-hour MCQ paper of 120 questions - 40 general and 80 on financial, corporate, management and cost accounting - with 1/4 negative marking.
-seoTitle: PSSSB Senior Assistant Accounts & Junior Auditor Syllabus
-keywords: [psssb senior assistant accounts syllabus, psssb junior auditor syllabus, senior assistant accounts exam pattern, psssb junior auditor 2023, punjab junior auditor psssb]
+seoTitle: PSSSB Sr Assistant Accounts & Junior Auditor 2027 Syllabus
+keywords: [psssb junior auditor 2027, psssb senior assistant accounts syllabus, psssb junior auditor syllabus, senior assistant accounts exam pattern, psssb junior auditor 2023, punjab junior auditor psssb]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-clerk-accounts.html, exams/ppsc-junior-auditor.html, current-affairs.html]
@@ -25,6 +26,8 @@ faq:
     a: No. PPSC recruits its own Junior Auditor (Group-B) through a separate exam. This page is for the PSSSB posts in Advt 05/2023.
   - q: When were these posts last advertised?
     a: In PSSSB Advertisement No. 05 of 2023. Its eligibility, pay and post numbers are on this page.
+  - q: Will Junior Auditor or Senior Assistant (Accounts) posts come in 2027?
+    a: No notice yet; the last round was Advt 05/2023 (60 Junior Auditor, 2 Senior Assistant Accounts). Prepare alongside PSSSB Clerk Accounts, which has a live 2026 advertisement.
 references:
   - title: PSSSB - Plan of written examination and syllabus, Senior Assistant (Accounts) and Junior Auditor, Advt No. 05 of 2023
     url: https://sssb.punjab.gov.in/
@@ -33,6 +36,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. These two posts share one paper, and two-thirds of it is a B.Com accounting exam. If you are a commerce graduate, this is where your degree counts most.
 
 > **PSSSB Advertisement No. 05 of 2023** (Group-B, 157 posts in 11 post types) was published on **23 August 2023**; applications ran from **30 August to 27 September 2023**, fee by 29 September 2023. This page uses that advertisement and the board's official plan of written examination for Senior Assistant (Accounts) and Junior Auditor.
+
+## Will there be posts in 2027?
+
+The 60 Junior Auditor posts in the Finance Department (Local Fund Accounts) made Advt 05/2023 one of the bigger accounts recruitments, with 2 Senior Assistant (Accounts) posts in Punjab State Lotteries beside them. PSSSB has not advertised either post since, and there is no 2027 notice. Commerce graduates should prepare on the 40 + 80 plan here and also keep an eye on [PSSSB Clerk Accounts](exams/psssb-clerk-accounts.html), which has 34 posts in Advt 12/2026 and tests much of the same accounting.
 
 ## Latest notification
 

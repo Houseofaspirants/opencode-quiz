@@ -1,7 +1,8 @@
 ---
-title: UPSC ਸਿਵਲ ਸੇਵਾਵਾਂ (IAS/IPS) ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
-description: IAS ਅਤੇ IPS ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ, UPSC CSE 2026 ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਤੋਂ: Prelims (GS + CSAT), Mains ਦੇ 9 ਪੇਪਰ, ਇੰਟਰਵਿਊ, ਯੋਗਤਾ, ਉਮਰ ਅਤੇ ਅਟੈਂਪਟ।
+title: UPSC CSE 2027 (IAS/IPS) ਸਿਲੇਬਸ ਅਤੇ ਪੇਪਰ ਪੈਟਰਨ
+description: UPSC CSE 2027 ਲਈ IAS ਅਤੇ IPS ਦਾ ਪੂਰਾ ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ, CSE 2026 ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਤੋਂ: Prelims (GS + CSAT), Mains ਦੇ 9 ਪੇਪਰ, ਇੰਟਰਵਿਊ, ਯੋਗਤਾ ਅਤੇ ਅਟੈਂਪਟ।
 published: 2026-12-01
+updated: 2026-12-10
 language: pa
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, current-affairs, reasoning, quant, english, punjabi]
 tags: [upsc, ias, ips, civil services, syllabus, exam pattern, eligibility]
 subtitle: UPSC CSE ਦਾ ਸਰਕਾਰੀ ਸਿਲੇਬਸ, ਹਰ ਪੇਪਰ ਦਾ, Examination Notice No. 05/2026-CSE ਤੋਂ ਪੰਜਾਬੀ ਵਿੱਚ।
 summary: IAS, IPS ਅਤੇ ਬਾਕੀ ਕੇਂਦਰੀ ਸਰਵਿਸਾਂ ਇੱਕੋ ਪੇਪਰ, UPSC Civil Services Examination ਨਾਲ ਭਰੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। Prelims (GS + CSAT, 400 ਨੰਬਰ) ਸਿਰਫ਼ ਛਾਂਟੀ ਲਈ ਹੈ; ਆਖ਼ਰੀ ਮੈਰਿਟ Mains (1750) + ਇੰਟਰਵਿਊ (275) = 2025। ਕੋਈ ਵੀ ਗ੍ਰੈਜੂਏਟ, 1 ਅਗਸਤ ਨੂੰ ਉਮਰ 21 ਤੋਂ 32 ਸਾਲ ਤੋਂ ਘੱਟ; General ਲਈ 6 ਅਟੈਂਪਟ।
-seoTitle: UPSC ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ 2026 - IAS / IPS Prelims ਅਤੇ Mains
-keywords: [upsc ਸਿਲੇਬਸ ਪੰਜਾਬੀ, ias ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ, ips ਸਿਲੇਬਸ, upsc syllabus in punjabi, ias syllabus in punjabi, upsc prelims syllabus, upsc mains syllabus, csat syllabus, upsc exam pattern, upsc age limit, upsc attempts, ਸਿਵਲ ਸਰਵਿਸ ਸਿਲੇਬਸ]
+seoTitle: UPSC ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ 2027 - IAS / IPS Prelims ਅਤੇ Mains
+keywords: [upsc ਸਿਲੇਬਸ ਪੰਜਾਬੀ, ias ਸਿਲੇਬਸ ਪੰਜਾਬੀ ਵਿੱਚ, ips ਸਿਲੇਬਸ, upsc syllabus in punjabi, ias syllabus in punjabi, upsc prelims syllabus, upsc mains syllabus, csat syllabus, upsc exam pattern, upsc age limit, UPSC CSE 2027, ਸਿਵਲ ਸਰਵਿਸ ਸਿਲੇਬਸ]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [pa/exams/punjab-pcs.html, category-gk-polity.html, current-affairs.html]
@@ -27,6 +28,8 @@ faq:
     a: 1 ਅਗਸਤ 2026 ਨੂੰ General ਲਈ ਘੱਟੋ-ਘੱਟ 21 ਸਾਲ ਅਤੇ 32 ਸਾਲ ਤੋਂ ਘੱਟ। ਛੋਟ - SC/ST 5 ਸਾਲ, OBC 3 ਸਾਲ, PwBD 10 ਸਾਲ।
   - q: ਕੀ UPSC Mains ਦਾ ਭਾਸ਼ਾ ਵਾਲਾ ਪੇਪਰ ਪੰਜਾਬੀ ਵਿੱਚ ਦੇ ਸਕਦੇ ਹਾਂ?
     a: ਹਾਂ। Mains ਦਾ ਪੇਪਰ A ਸੰਵਿਧਾਨ ਦੀ 8ਵੀਂ ਅਨੁਸੂਚੀ ਦੀ ਕੋਈ ਇੱਕ ਭਾਰਤੀ ਭਾਸ਼ਾ ਹੈ, ਅਤੇ ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ ਲਿਪੀ) ਲੈ ਸਕਦੇ ਹੋ। ਪੰਜਾਬੀ ਸਾਹਿਤ ਵਿਕਲਪਿਕ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਵੀ ਹੈ।
+  - q: UPSC CSE 2027 ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਕਦੋਂ ਆਵੇਗੀ?
+    a: UPSC ਆਮ ਤੌਰ 'ਤੇ CSE ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਫ਼ਰਵਰੀ ਵਿੱਚ ਕੱਢਦਾ ਹੈ ਅਤੇ Prelims ਮਈ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ; CSE 2026 ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ 4 ਫ਼ਰਵਰੀ 2026 ਨੂੰ ਆਈ ਅਤੇ Prelims 24 ਮਈ ਨੂੰ ਹੋਇਆ। 2027 ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਵਿੱਚ ਉਮਰ, ਅਟੈਂਪਟ ਅਤੇ ਅਸਾਮੀਆਂ ਦੁਬਾਰਾ ਦੇਖੋ।
 references:
   - title: UPSC - Examination Notice No. 05/2026-CSE, Civil Services Examination 2026 (ਮਿਤੀ 04.02.2026), Appendix I
     url: https://upsc.gov.in/
@@ -38,12 +41,15 @@ references:
 >
 > ਜ਼ਿਲ੍ਹੇ ਦਾ **DC (ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ)** ਆਮ ਤੌਰ 'ਤੇ IAS ਅਫ਼ਸਰ ਹੁੰਦਾ ਹੈ ਅਤੇ **SSP** ਆਮ ਤੌਰ 'ਤੇ IPS ਅਫ਼ਸਰ।
 
+## UPSC CSE 2027: ਕੀ ਉਮੀਦ ਰੱਖੀਏ
+
+UPSC ਆਪਣਾ ਪ੍ਰੀਖਿਆ ਕੈਲੰਡਰ ਇੱਕ ਸਾਲ ਪਹਿਲਾਂ ਕੱਢਦਾ ਹੈ ਅਤੇ CSE ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਆਮ ਤੌਰ 'ਤੇ ਫ਼ਰਵਰੀ ਵਿੱਚ ਆਉਂਦੀ ਹੈ, Prelims ਮਈ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ - CSE 2026 ਵਿੱਚ ਵੀ ਇਹੀ ਹੋਇਆ (ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ 4 ਫ਼ਰਵਰੀ, Prelims 24 ਮਈ)। CSE 2027 ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਹਾਲੇ ਨਹੀਂ ਆਈ। ਇਸ ਪੰਨੇ ਦਾ ਸਿਲੇਬਸ ਸਰਕਾਰੀ ਹੈ ਅਤੇ ਸਾਲਾਂ ਤੋਂ ਨਹੀਂ ਬਦਲਿਆ, ਇਸ ਲਈ ਇਸ 'ਤੇ ਹੁਣੇ ਤਿਆਰੀ ਸ਼ੁਰੂ ਕਰਨਾ ਸੁਰੱਖਿਅਤ ਹੈ। 2027 ਦੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਵਿੱਚ ਉਮਰ ਦੀ ਗਿਣਤੀ ਵਾਲੀ ਤਰੀਕ (1 ਅਗਸਤ 2027), ਆਪਣੇ ਅਟੈਂਪਟ ਅਤੇ ਅਸਾਮੀਆਂ ਦੀ ਗਿਣਤੀ ਦੁਬਾਰਾ ਦੇਖੋ; ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਆਉਂਦੇ ਹੀ ਮੈਂ ਇਹ ਪੰਨਾ update ਕਰਾਂਗਾ।
+
 ## UPSC CSE 2026 ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ: ਲਗਭਗ 933 ਅਸਾਮੀਆਂ
 
 - **ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ:** UPSC Examination Notice No. 05/2026-CSE, ਮਿਤੀ 04.02.2026 (ਆਨਲਾਈਨ ਅਰਜ਼ੀਆਂ 24.02.2026 ਤੱਕ ਸਨ)।
 - **Prelims:** 24 ਮਈ 2026।
 - **ਅਸਾਮੀਆਂ:** ਲਗਭਗ 933, ਜਿਹਨਾਂ ਵਿੱਚੋਂ 33 ਦਿਵਿਆਂਗਜਨਾਂ (PwBD) ਲਈ ਰਾਖਵੀਆਂ।
-- **CSE 2027:** UPSC ਅਗਲੀ ਨੋਟੀਫ਼ਿਕੇਸ਼ਨ ਆਮ ਤੌਰ 'ਤੇ ਫ਼ਰਵਰੀ ਵਿੱਚ ਕੱਢਦਾ ਹੈ। ਆਉਣ 'ਤੇ ਉਮਰ, ਅਟੈਂਪਟ ਅਤੇ ਤਰੀਕਾਂ **upsc.gov.in** 'ਤੇ ਦੁਬਾਰਾ ਚੈੱਕ ਕਰੋ; ਮੈਂ ਇਹ ਪੰਨਾ ਵੀ update ਕਰਾਂਗਾ।
 
 ## ਪੇਪਰ ਪੈਟਰਨ: 3 ਪੜਾਅ
 

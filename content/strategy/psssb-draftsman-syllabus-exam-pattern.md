@@ -1,7 +1,8 @@
 ---
-title: PSSSB Draftsman - Syllabus, Exam Pattern & Eligibility
-description: PSSSB Draftsman from the official Advt 05/2023 notice and exam plan - ITI Draftsman Civil eligibility, Rs 35,400 pay, 40 + 80 MCQ paper and full syllabus.
+title: PSSSB Draftsman 2027 - Syllabus, Exam Pattern & Eligibility
+description: PSSSB Draftsman 2027 guide from the official Advt 05/2023 notice and plan - ITI Draftsman Civil eligibility, Rs 35,400 pay, 40 + 80 MCQ paper and full syllabus.
 published: 2026-11-26
+updated: 2026-12-10
 language: en
 author: Gurpreet Singh
 category: preparation-strategy
@@ -11,8 +12,8 @@ subjects: [gk, reasoning, punjabi, english, computer]
 tags: [psssb, draftsman, iti, civil, syllabus, exam pattern]
 subtitle: The official Draftsman paper plan - a civil drawing and construction exam with a short general part.
 summary: PSSSB Draftsman, Advt 05/2023, is one 2-hour MCQ paper of 120 questions - 40 on GK, Punjab history, reasoning, languages and ICT, and 80 on civil drafting and construction - with 1/4 negative marking.
-seoTitle: PSSSB Draftsman Syllabus, Exam Pattern & Eligibility
-keywords: [psssb draftsman syllabus, psssb draftsman exam pattern, psssb draftsman 2023, punjab draftsman civil, psssb advt 05 2023 draftsman]
+seoTitle: PSSSB Draftsman 2027 Syllabus, Exam Pattern & Eligibility
+keywords: [psssb draftsman 2027, psssb draftsman syllabus, psssb draftsman exam pattern, psssb draftsman 2023, punjab draftsman civil, psssb advt 05 2023 draftsman]
 schemaType: Article
 telegramLink: https://t.me/HouseOfAspirant
 relatedContent: [exams/psssb-junior-draftsman.html, exams/ppsc-draftsman.html, exams/psssb-surveyor.html]
@@ -25,6 +26,8 @@ faq:
     a: Rs 35,400 basic pay as per Advt 05/2023.
   - q: How many posts were there?
     a: One post (SC Mazhbi and Balmiki) in the Department of Cultural Affairs, Archaeology and Museums in Advt 05/2023.
+  - q: Will PSSSB Draftsman posts come in 2027?
+    a: No notice yet. The last was 1 post in Advt 05/2023. Prepare together with Junior Draftsman and PPSC Draftsman, whose papers cover much of the same civil drafting syllabus.
 references:
   - title: PSSSB - Advertisement No. 05 of 2023 (Group-B posts)
     url: https://sssb.punjab.gov.in/
@@ -35,6 +38,10 @@ references:
 I cleared the Punjab Police Sub Inspector exam with **Rank 2 (713/800)**. Draftsman is a small recruitment, but its paper is very predictable: two-thirds of it is the ITI Draftsman Civil course.
 
 > **PSSSB Advertisement No. 05 of 2023** (Group-B, 157 posts in 11 post types) was published on **23 August 2023**; applications ran from **30 August to 27 September 2023**, fee by 29 September 2023. This page uses that advertisement and the board's official plan of written examination for Draftsman.
+
+## Will there be posts in 2027?
+
+The last PSSSB Draftsman post was one SC (Mazhbi and Balmiki) seat in the Department of Cultural Affairs, Archaeology and Museums, under Advt 05/2023. Single-post recruitments like this follow no cycle, so nobody can promise one in 2027, and no notice exists. The better bet for an ITI Draftsman (Civil) is to prepare once for every drafting exam: the 80-question civil part here overlaps heavily with the Junior Draftsman and PPSC Draftsman papers linked above.
 
 ## Latest notification
 
