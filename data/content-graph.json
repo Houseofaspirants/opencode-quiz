@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1212,
-  "edges": 10726,
+  "nodes": 1194,
+  "edges": 10763,
   "silos": 35,
-  "clusters": 275,
+  "clusters": 281,
   "pillars": 34
  },
  "nodes": [
@@ -9313,6 +9313,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-maths-problems-on-ages-notes-punjabi-english",
+   "url": "/material-maths-problems-on-ages-notes-punjabi-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "url": "/material-maths-problems-on-ages-notes-punjabi-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 7: Problems on Ages (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-maths-problems-on-numbers-notes-punjabi-english",
    "url": "/material-maths-problems-on-numbers-notes-punjabi-english",
    "type": "document",
@@ -13919,51 +13943,15 @@
    "hub": ""
   },
   {
-   "id": "pyq/chandigarh-police-constable/2013",
-   "url": "/pyq/chandigarh-police-constable/2013",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/chandigarh-police-constable/2018",
-   "url": "/pyq/chandigarh-police-constable/2018",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/chandigarh-police-constable/ch2023",
-   "url": "/pyq/chandigarh-police-constable/ch2023",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/chandigarh-police-constable/index.html",
    "url": "/pyq/chandigarh-police-constable/index.html",
    "type": "page",
    "template": "",
-   "title": "Chandigarh Police Constable Previous Year Papers",
+   "title": "Chandigarh Police Constable 2023 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Chandigarh Police Constable Previous Year Papers"
+    "Chandigarh Police Constable 2023 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
@@ -14213,39 +14201,15 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk-accounts/2021",
-   "url": "/pyq/psssb-clerk-accounts/2021",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-clerk-accounts/ca2022",
-   "url": "/pyq/psssb-clerk-accounts/ca2022",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/psssb-clerk-accounts/index.html",
    "url": "/pyq/psssb-clerk-accounts/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Clerk Accounts Previous Year Papers",
+   "title": "PSSSB Clerk Accounts 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Clerk Accounts Previous Year Papers"
+    "PSSSB Clerk Accounts 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
@@ -14279,18 +14243,6 @@
   {
    "id": "pyq/psssb-clerk-it",
    "url": "/pyq/psssb-clerk-it",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-clerk-it/2021",
-   "url": "/pyq/psssb-clerk-it/2021",
    "type": "page",
    "template": "",
    "title": "",
@@ -14885,27 +14837,15 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-panchayat-secretary",
-   "url": "/pyq/psssb-panchayat-secretary",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/psssb-panchayat-secretary/index.html",
    "url": "/pyq/psssb-panchayat-secretary/index.html",
    "type": "page",
    "template": "",
-   "title": "Punjab Panchayat Secretary 2016 Paper Analysis",
+   "title": "Punjab Panchayat Secretary Previous Year Papers",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Punjab Panchayat Secretary 2016 Paper Analysis"
+    "Punjab Panchayat Secretary Previous Year Papers"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
@@ -14913,30 +14853,6 @@
   {
    "id": "pyq/psssb-patwari",
    "url": "/pyq/psssb-patwari",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-patwari/2016-january",
-   "url": "/pyq/psssb-patwari/2016-january",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-patwari/2016-november",
-   "url": "/pyq/psssb-patwari/2016-november",
    "type": "page",
    "template": "",
    "title": "",
@@ -15177,42 +15093,6 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-veterinary-inspector",
-   "url": "/pyq/psssb-veterinary-inspector",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-veterinary-inspector/2021",
-   "url": "/pyq/psssb-veterinary-inspector/2021",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-veterinary-inspector/2023",
-   "url": "/pyq/psssb-veterinary-inspector/2023",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/psssb-veterinary-inspector/index.html",
    "url": "/pyq/psssb-veterinary-inspector/index.html",
    "type": "page",
@@ -15225,54 +15105,6 @@
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
-  },
-  {
-   "id": "pyq/pstet",
-   "url": "/pyq/pstet",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/pstet/2026-paper-1",
-   "url": "/pyq/pstet/2026-paper-1",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/pstet/2026-paper-2-math-science",
-   "url": "/pyq/pstet/2026-paper-2-math-science",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/pstet/2026-paper-2-social-studies",
-   "url": "/pyq/pstet/2026-paper-2-social-studies",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
   },
   {
    "id": "pyq/pstet/index.html",
@@ -15315,54 +15147,6 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-haryana-high-court-clerk",
-   "url": "/pyq/punjab-haryana-high-court-clerk",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-haryana-high-court-clerk/2012",
-   "url": "/pyq/punjab-haryana-high-court-clerk/2012",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-haryana-high-court-clerk/2017",
-   "url": "/pyq/punjab-haryana-high-court-clerk/2017",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-haryana-high-court-clerk/2019",
-   "url": "/pyq/punjab-haryana-high-court-clerk/2019",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/punjab-haryana-high-court-clerk/index.html",
    "url": "/pyq/punjab-haryana-high-court-clerk/index.html",
    "type": "page",
@@ -15375,42 +15159,6 @@
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
-  },
-  {
-   "id": "pyq/punjab-master-cadre",
-   "url": "/pyq/punjab-master-cadre",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-master-cadre/2022-mathematics",
-   "url": "/pyq/punjab-master-cadre/2022-mathematics",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-master-cadre/2022-science",
-   "url": "/pyq/punjab-master-cadre/2022-science",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
   },
   {
    "id": "pyq/punjab-master-cadre/index.html",
@@ -15427,27 +15175,15 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-pcs-judicial",
-   "url": "/pyq/punjab-pcs-judicial",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "pyq/punjab-pcs-judicial/index.html",
    "url": "/pyq/punjab-pcs-judicial/index.html",
    "type": "page",
    "template": "",
-   "title": "Punjab PCS (Judicial) 2023: Previous Year Paper Analysis",
+   "title": "Punjab PCS (Judicial) Previous Year Papers",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Punjab PCS (Judicial) 2023: Previous Year Paper Analysis"
+    "Punjab PCS (Judicial) Previous Year Papers"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
@@ -16133,18 +15869,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "url": "/quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-02-literature-of-punjab-part-1.html",
    "url": "/quiz-gk-02-literature-of-punjab-part-1.html",
    "type": "quiz",
@@ -16699,6 +16423,66 @@
   {
    "id": "quiz-quant-06-problems-on-numbers-part-1.html",
    "url": "/quiz-quant-06-problems-on-numbers-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-1.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-2.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-3.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-4.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-4.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-5.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-5.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -18528,6 +18312,12 @@
   {
    "from": "archive-category-quantitative-aptitude.html",
    "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-quantitative-aptitude.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29892,6 +29682,12 @@
   {
    "from": "archives.html",
    "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49253,37 +49049,7 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-english-01-subject-and-predicate-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-02-clauses-and-phrases-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-02-literature-of-punjab-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-02-literature-of-punjab-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49332,6 +49098,36 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-4.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-5.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56687,6 +56483,12 @@
   },
   {
    "from": "material-maths-average-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-average-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -56801,6 +56603,12 @@
   },
   {
    "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -56909,6 +56717,12 @@
   },
   {
    "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -57011,7 +56825,109 @@
   },
   {
    "from": "material-maths-number-system-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-number-system-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "quiz-quant-07-problems-on-ages-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "study-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-decimal-fractions-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-simplification-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57114,6 +57030,12 @@
   {
    "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57222,6 +57144,12 @@
   {
    "from": "material-maths-simplification-notes-punjabi-english.html",
    "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-simplification-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58175,7 +58103,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58265,7 +58193,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -79108,24 +79036,6 @@
    "weight": 1
   },
   {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "pyq/chandigarh-police-constable/2013",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "pyq/chandigarh-police-constable/2018",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "pyq/chandigarh-police-constable/ch2023",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
    "from": "pyq/ppsc-building-inspector/index.html",
    "to": "author-gurpreet-singh",
    "rel": "contextual",
@@ -79402,18 +79312,6 @@
    "weight": 1
   },
   {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "pyq/psssb-clerk-accounts/2021",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "pyq/psssb-clerk-accounts/ca2022",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
    "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
    "to": "author-gurpreet-singh",
    "rel": "contextual",
@@ -79458,12 +79356,6 @@
   {
    "from": "pyq/psssb-clerk-it/index.html",
    "to": "pyq/psssb-clerk-it",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "pyq/psssb-clerk-it/2021",
    "rel": "contextual",
    "weight": 1
   },
@@ -79931,7 +79823,13 @@
   },
   {
    "from": "pyq/psssb-panchayat-secretary/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-panchayat-secretary/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79943,13 +79841,37 @@
   },
   {
    "from": "pyq/psssb-panchayat-secretary/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-panchayat-secretary/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-panchayat-secretary/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-panchayat-secretary/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-panchayat-secretary/index.html",
-   "to": "pyq/psssb-panchayat-secretary",
+   "to": "pyq/psssb-panchayat-secretary/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-panchayat-secretary/index.html",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79974,18 +79896,6 @@
   {
    "from": "pyq/psssb-patwari/index.html",
    "to": "pyq/psssb-patwari",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/2016-january",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/2016-november",
    "rel": "contextual",
    "weight": 1
   },
@@ -80165,7 +80075,13 @@
   },
   {
    "from": "pyq/psssb-veterinary-inspector/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-veterinary-inspector/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80177,31 +80093,49 @@
   },
   {
    "from": "pyq/psssb-veterinary-inspector/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-veterinary-inspector/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-veterinary-inspector/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/psssb-veterinary-inspector/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-veterinary-inspector/index.html",
-   "to": "pyq/psssb-veterinary-inspector",
+   "to": "pyq/psssb-veterinary-inspector/index.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-veterinary-inspector/index.html",
-   "to": "pyq/psssb-veterinary-inspector/2021",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-veterinary-inspector/index.html",
-   "to": "pyq/psssb-veterinary-inspector/2023",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/pstet/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/pstet/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80213,31 +80147,37 @@
   },
   {
    "from": "pyq/pstet/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/pstet/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/pstet/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/pstet/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/pstet/index.html",
-   "to": "pyq/pstet",
+   "to": "pyq/pstet/index.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/pstet/index.html",
-   "to": "pyq/pstet/2026-paper-1",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/pstet/index.html",
-   "to": "pyq/pstet/2026-paper-2-math-science",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/pstet/index.html",
-   "to": "pyq/pstet/2026-paper-2-social-studies",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80267,7 +80207,13 @@
   },
   {
    "from": "pyq/punjab-haryana-high-court-clerk/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80279,37 +80225,49 @@
   },
   {
    "from": "pyq/punjab-haryana-high-court-clerk/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-haryana-high-court-clerk/index.html",
-   "to": "pyq/punjab-haryana-high-court-clerk",
+   "to": "pyq/punjab-haryana-high-court-clerk/index.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-haryana-high-court-clerk/index.html",
-   "to": "pyq/punjab-haryana-high-court-clerk/2012",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
-   "to": "pyq/punjab-haryana-high-court-clerk/2017",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-haryana-high-court-clerk/index.html",
-   "to": "pyq/punjab-haryana-high-court-clerk/2019",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-master-cadre/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-master-cadre/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80321,31 +80279,49 @@
   },
   {
    "from": "pyq/punjab-master-cadre/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-master-cadre/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-master-cadre/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-master-cadre/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-master-cadre/index.html",
-   "to": "pyq/punjab-master-cadre",
+   "to": "pyq/punjab-master-cadre/index.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-master-cadre/index.html",
-   "to": "pyq/punjab-master-cadre/2022-mathematics",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-master-cadre/index.html",
-   "to": "pyq/punjab-master-cadre/2022-science",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-pcs-judicial/index.html",
-   "to": "author-gurpreet-singh",
+   "to": "archives.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-pcs-judicial/index.html",
+   "to": "expected-mcqs.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80357,13 +80333,37 @@
   },
   {
    "from": "pyq/punjab-pcs-judicial/index.html",
+   "to": "mock.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-pcs-judicial/index.html",
+   "to": "previous-year-questions.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-pcs-judicial/index.html",
+   "to": "punjab-exams.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-pcs-judicial/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-pcs-judicial/index.html",
-   "to": "pyq/punjab-pcs-judicial",
+   "to": "pyq/punjab-pcs-judicial/index.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "pyq/punjab-pcs-judicial/index.html",
+   "to": "study-gk.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -81264,6 +81264,12 @@
   {
    "from": "study-material.html",
    "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82307,6 +82313,7 @@
     "category-quant-04-simplification.html",
     "category-quant-05-average.html",
     "category-quant-06-problems-on-numbers.html",
+    "category-quant-07-problems-on-ages.html",
     "topic-quant-01-number-system-part-1.html",
     "topic-quant-01-number-system-part-2.html",
     "topic-quant-01-number-system-part-3.html",
@@ -82340,7 +82347,12 @@
     "topic-quant-06-problems-on-numbers-part-3.html",
     "topic-quant-06-problems-on-numbers-part-4.html",
     "topic-quant-06-problems-on-numbers-part-5.html",
-    "topic-quant-06-problems-on-numbers-part-6.html"
+    "topic-quant-06-problems-on-numbers-part-6.html",
+    "topic-quant-07-problems-on-ages-part-1.html",
+    "topic-quant-07-problems-on-ages-part-2.html",
+    "topic-quant-07-problems-on-ages-part-3.html",
+    "topic-quant-07-problems-on-ages-part-4.html",
+    "topic-quant-07-problems-on-ages-part-5.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

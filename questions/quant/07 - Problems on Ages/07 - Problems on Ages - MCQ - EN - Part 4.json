@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "chapter": {
+    "number": 7,
+    "title": "Problems on Ages"
+  },
+  "part": 4,
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": "07-076",
+      "number": 76,
+      "question": "In 4 years, the ages of a coach and a player will be in the ratio 8:5. 8 years ago, the ratio was 2:1. What was the coach’s age when the player was born, in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "24"
+        },
+        {
+          "label": "B",
+          "text": "18"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "20"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Equal gaps give past ratio 6:3 and future ratio 8:5. Two units take 12 years, so the constant gap is 3 × 6 = 18."
+    },
+    {
+      "id": "07-077",
+      "number": 77,
+      "question": "The total present age of 5 people is 164 years. What was their total age 3 years 6 months ago?",
+      "options": [
+        {
+          "label": "A",
+          "text": "160 years 6 months"
+        },
+        {
+          "label": "B",
+          "text": "149 years"
+        },
+        {
+          "label": "C",
+          "text": "143 years"
+        },
+        {
+          "label": "D",
+          "text": "146 years 6 months"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Total reduction = 5 × 3.5 = 17.5 years. Past total = 164 − 17.5 = 146.5 years."
+    },
+    {
+      "id": "07-078",
+      "number": 78,
+      "question": "8 employees have average age 35 years. 2 employees aged 29 and 41 are replaced by 2 others, and the average becomes 36.5 years. If 1 newcomer is 38, find the other’s age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "42"
+        },
+        {
+          "label": "B",
+          "text": "46"
+        },
+        {
+          "label": "C",
+          "text": "44"
+        },
+        {
+          "label": "D",
+          "text": "40"
+        }
+      ],
+      "answer": "C",
+      "explanation": "New pair’s total = 29 + 41 + 8 × 1.5 = 82. Other newcomer = 82 − 38 = 44."
+    },
+    {
+      "id": "07-079",
+      "number": 79,
+      "question": "P and Q have present ages in the ratio 13:8. Their combined age 6 years hence will be 96 years. What is P’s present age in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "52"
+        },
+        {
+          "label": "B",
+          "text": "48"
+        },
+        {
+          "label": "C",
+          "text": "60"
+        },
+        {
+          "label": "D",
+          "text": "56"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Present total = 96 − 12 = 84. P = 84 × 13 ÷ 21 = 52."
+    },
+    {
+      "id": "07-080",
+      "number": 80,
+      "question": "6 years ago, the sum of a father’s and son’s ages was 48 years. 6 years hence, the father will be twice as old as the son. Find the son’s present age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "20"
+        },
+        {
+          "label": "B",
+          "text": "24"
+        },
+        {
+          "label": "C",
+          "text": "16"
+        },
+        {
+          "label": "D",
+          "text": "18"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The total 6 years hence is 48 + 2 × 12 = 72. The son will then be 72 ÷ 3 = 24, so he is 18 now."
+    },
+    {
+      "id": "07-081",
+      "number": 81,
+      "question": "A brother’s age is 150% of his sister’s age. Their ages total 65 years. Find the sister’s age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "39"
+        },
+        {
+          "label": "B",
+          "text": "26"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "24"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ratio is 3:2, so the sister’s age is 65 × 2 ÷ 5 = 26."
+    },
+    {
+      "id": "07-082",
+      "number": 82,
+      "question": "A:B = 3:4 and C:B = 7:8. If B is 12 years older than A, find the average age of A, B and C in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "42"
+        },
+        {
+          "label": "B",
+          "text": "40"
+        },
+        {
+          "label": "C",
+          "text": "44"
+        },
+        {
+          "label": "D",
+          "text": "36"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Combine to get A:B:C = 6:8:7. Two units equal 12, so average = (6 + 8 + 7) × 6 ÷ 3 = 42."
+    },
+    {
+      "id": "07-083",
+      "number": 83,
+      "question": "7 children were born at equal intervals of 18 months. What is the age difference between the eldest and youngest in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10.5"
+        },
+        {
+          "label": "B",
+          "text": "7.5"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "12"
+        }
+      ],
+      "answer": "C",
+      "explanation": "There are 6 intervals: 6 × 18 = 108 months = 9 years."
+    },
+    {
+      "id": "07-084",
+      "number": 84,
+      "question": "A father is 48 and his son is 13 years old. In how many years will the father be 8/3 as old as his son?",
+      "options": [
+        {
+          "label": "A",
+          "text": "7"
+        },
+        {
+          "label": "B",
+          "text": "8"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The gap 35 is 5 units, so the son must be 3 × 7 = 21. Time = 21 − 13 = 8."
+    },
+    {
+      "id": "07-085",
+      "number": 85,
+      "question": "A couple’s average age at marriage was 25 years. Their child was born 3 years later. Today the average age of all 3 is 29 years. Find the child’s present age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 years 4 months"
+        },
+        {
+          "label": "B",
+          "text": "11 years 4 months"
+        },
+        {
+          "label": "C",
+          "text": "12 years 4 months"
+        },
+        {
+          "label": "D",
+          "text": "9 years 4 months"
+        }
+      ],
+      "answer": "A",
+      "explanation": "At birth the parents’ total was 50 + 6 = 56. If the child is x, current total is 56 + 3x = 87; x = 31/3 years = 10 years 4 months."
+    },
+    {
+      "id": "07-086",
+      "number": 86,
+      "question": "The product of 2 present ages is 630. 6 years ago their product was 360. Find the elder person’s present age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "35"
+        },
+        {
+          "label": "B",
+          "text": "28"
+        },
+        {
+          "label": "C",
+          "text": "30"
+        },
+        {
+          "label": "D",
+          "text": "27"
+        }
+      ],
+      "answer": "C",
+      "explanation": "From 360 = 630 − 6S + 36, the present sum S = 51. The factor pair 30 and 21 has this sum, so the elder is 30."
+    },
+    {
+      "id": "07-087",
+      "number": 87,
+      "question": "The age ratio of a grandmother to her granddaughter is 17:4. The granddaughter is 16 years old. Find the grandmother’s age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "64"
+        },
+        {
+          "label": "B",
+          "text": "72"
+        },
+        {
+          "label": "C",
+          "text": "60"
+        },
+        {
+          "label": "D",
+          "text": "68"
+        }
+      ],
+      "answer": "D",
+      "explanation": "One unit = 16 ÷ 4 = 4; grandmother = 17 × 4 = 68."
+    },
+    {
+      "id": "07-088",
+      "number": 88,
+      "question": "A group of 5 students has average age 19 years, while another group of 3 students has average age 27 years. Find the average age of all 8 students in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "23"
+        },
+        {
+          "label": "B",
+          "text": "24"
+        },
+        {
+          "label": "C",
+          "text": "22"
+        },
+        {
+          "label": "D",
+          "text": "21"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Use combined totals: (5 × 19 + 3 × 27) ÷ 8 = 176 ÷ 8 = 22."
+    },
+    {
+      "id": "07-089",
+      "number": 89,
+      "question": "A:B is 9:14 now and was 3:5, 3 years ago. In how many years from now will the ratio become 2:3?",
+      "options": [
+        {
+          "label": "A",
+          "text": "3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "9"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Equal gaps give past 15:25 and present 18:28, so the ages are 18 and 28. Their gap is 10; at 2:3, A must be 20, which takes 2 years."
+    },
+    {
+      "id": "07-090",
+      "number": 90,
+      "question": "A mother and son have present ages totalling 58 years. The mother’s present age is 5 times the son’s age 4 years ago. Which listed value can be the mother’s present age in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "38"
+        },
+        {
+          "label": "B",
+          "text": "44"
+        },
+        {
+          "label": "C",
+          "text": "52"
+        },
+        {
+          "label": "D",
+          "text": "45"
+        }
+      ],
+      "answer": "D",
+      "explanation": "For a mother aged 45, the son is 58 − 45 = 13; five times his past age is 5 × (13 − 4) = 45. Other candidates fail this equality."
+    },
+    {
+      "id": "07-091",
+      "number": 91,
+      "question": "A’s age is 3/2 of B’s age, while B is 4/5 as old as C. If C is 35 years old, find the difference between A’s and C’s ages in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "7"
+        },
+        {
+          "label": "B",
+          "text": "14"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "12"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A = 3/2 × 4/5 × 35 = 42. Difference = 42 − 35 = 7."
+    },
+    {
+      "id": "07-092",
+      "number": 92,
+      "question": "10 employees have average age 30 years. 4 years later, 2 employees then aged 38 and 46 leave. What is the average age of the remaining employees then?",
+      "options": [
+        {
+          "label": "A",
+          "text": "31"
+        },
+        {
+          "label": "B",
+          "text": "32"
+        },
+        {
+          "label": "C",
+          "text": "33"
+        },
+        {
+          "label": "D",
+          "text": "34"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Total after 4 years = 10 × 34 = 340. Remaining average = (340 − 38 − 46) ÷ 8 = 32."
+    },
+    {
+      "id": "07-093",
+      "number": 93,
+      "question": "The average ages of A and B, B and C, and A and C are 32, 35 and 29 years respectively. Find B’s age in years.",
+      "options": [
+        {
+          "label": "A",
+          "text": "32"
+        },
+        {
+          "label": "B",
+          "text": "35"
+        },
+        {
+          "label": "C",
+          "text": "38"
+        },
+        {
+          "label": "D",
+          "text": "41"
+        }
+      ],
+      "answer": "C",
+      "explanation": "B = average(A,B) + average(B,C) − average(A,C) = 32 + 35 − 29 = 38."
+    },
+    {
+      "id": "07-094",
+      "number": 94,
+      "question": "A woman is 34 years old and her sister is 22. What was the ratio of their ages when the elder sister was as old as the younger is now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "11:5"
+        },
+        {
+          "label": "B",
+          "text": "17:11"
+        },
+        {
+          "label": "C",
+          "text": "5:3"
+        },
+        {
+          "label": "D",
+          "text": "7:4"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Go back 34 − 22 = 12 years. The ages were 22 and 10, giving 22:10 = 11:5."
+    },
+    {
+      "id": "07-095",
+      "number": 95,
+      "question": "2 friends’ ages are in the ratio 6:7. Their average age is 32.5 years. What is the younger friend’s age in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "35"
+        },
+        {
+          "label": "B",
+          "text": "28"
+        },
+        {
+          "label": "C",
+          "text": "32"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Total = 2 × 32.5 = 65. Younger = 65 × 6 ÷ 13 = 30."
+    },
+    {
+      "id": "07-096",
+      "number": 96,
+      "question": "A mother is 41 years old. Her twins were born when she was 27. How many years ago was her age twice their combined age?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "6"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The twins are 14 each. Going back h years gives 41 − h = 2(28 − 2h), so 3h = 15 and h = 5."
+    },
+    {
+      "id": "07-097",
+      "number": 97,
+      "question": "The ages of 2 people are 24 and 54 years. Will their age ratio ever become 1:2 in the future? If so, after how many years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes, after 3 years"
+        },
+        {
+          "label": "B",
+          "text": "Yes, after 12 years"
+        },
+        {
+          "label": "C",
+          "text": "No, it is impossible"
+        },
+        {
+          "label": "D",
+          "text": "Yes, after 6 years"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The fixed gap is 30, so at ratio 1:2 the younger age is 30. It takes 30 − 24 = 6 years."
+    },
+    {
+      "id": "07-098",
+      "number": 98,
+      "question": "To find J’s present age, consider: I. J is 8 years older than K. II. 5 years hence, their age difference will be 8 years. Which statement is sufficient?",
+      "options": [
+        {
+          "label": "A",
+          "text": "I alone"
+        },
+        {
+          "label": "B",
+          "text": "II alone"
+        },
+        {
+          "label": "C",
+          "text": "Even both together are insufficient"
+        },
+        {
+          "label": "D",
+          "text": "Both together, neither alone"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Both statements give only the same fixed gap. Ages 20 and 12, or 30 and 22, satisfy both, so J is not uniquely fixed."
+    },
+    {
+      "id": "07-099",
+      "number": 99,
+      "question": "A person’s age 4 years hence will be 2 years less than 40. What was the person’s age 7 years ago in years?",
+      "options": [
+        {
+          "label": "A",
+          "text": "31"
+        },
+        {
+          "label": "B",
+          "text": "27"
+        },
+        {
+          "label": "C",
+          "text": "29"
+        },
+        {
+          "label": "D",
+          "text": "25"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Present age = 40 − 2 − 4 = 34. Seven years ago = 34 − 7 = 27."
+    },
+    {
+      "id": "07-100",
+      "number": 100,
+      "question": "The age ratio of 2 partners was 5:6 9 years ago and will be 8:9 after 6 years. How old will the younger partner be when the elder turns 50?",
+      "options": [
+        {
+          "label": "A",
+          "text": "44"
+        },
+        {
+          "label": "B",
+          "text": "40"
+        },
+        {
+          "label": "C",
+          "text": "46"
+        },
+        {
+          "label": "D",
+          "text": "45"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Three units take 15 years, so the fixed gap is 5 years. When the elder is 50, the younger will be 50 − 5 = 45."
+    }
+  ]
+}
