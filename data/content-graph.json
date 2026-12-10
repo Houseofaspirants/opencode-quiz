@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1110,
+  "nodes": 1114,
   "edges": 10917,
   "silos": 35,
-  "clusters": 268,
+  "clusters": 275,
   "pillars": 34
  },
  "nodes": [
@@ -14909,30 +14909,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-english-06-subject-verb-agreement-part-2.html",
-   "url": "/quiz-english-06-subject-verb-agreement-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-english-06-subject-verb-agreement-part-3.html",
-   "url": "/quiz-english-06-subject-verb-agreement-part-3.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
    "url": "/quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
    "type": "quiz",
@@ -15619,6 +15595,78 @@
   {
    "id": "quiz-reasoning-06-blood-relations-part-1.html",
    "url": "/quiz-reasoning-06-blood-relations-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-1.html",
+   "url": "/quiz-reasoning-07-directions-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-2.html",
+   "url": "/quiz-reasoning-07-directions-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-3.html",
+   "url": "/quiz-reasoning-07-directions-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-4.html",
+   "url": "/quiz-reasoning-07-directions-part-4.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-5.html",
+   "url": "/quiz-reasoning-07-directions-part-5.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-reasoning-07-directions-part-6.html",
+   "url": "/quiz-reasoning-07-directions-part-6.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -48041,42 +48089,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-english-03-types-of-sentences-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-04-simple-compound-and-complex-sentences-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-06-subject-verb-agreement-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-06-subject-verb-agreement-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-06-subject-verb-agreement-part-3.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-07-parts-of-speech-nouns-and-pronouns-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -48144,6 +48156,42 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-4.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-5.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-reasoning-07-directions-part-6.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -59999,6 +60047,12 @@
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "quiz-reasoning-07-directions-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
    "to": "study-material.html",
    "rel": "contextual",
    "weight": 1
@@ -60006,12 +60060,6 @@
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
    "to": "study-reasoning.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "material-reasoning-directions-notes-punjabi-english.html",
-   "to": "subject-reasoning.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -82305,6 +82353,7 @@
     "category-reasoning-04-coding-and-decoding.html",
     "category-reasoning-05-ranking-and-time-sequence-test.html",
     "category-reasoning-06-blood-relations.html",
+    "category-reasoning-07-directions.html",
     "topic-reasoning-01-number-series-part-1.html",
     "topic-reasoning-01-number-series-part-2.html",
     "topic-reasoning-01-number-series-part-3.html",
@@ -82334,7 +82383,13 @@
     "topic-reasoning-06-blood-relations-part-3.html",
     "topic-reasoning-06-blood-relations-part-4.html",
     "topic-reasoning-06-blood-relations-part-5.html",
-    "topic-reasoning-06-blood-relations-part-6.html"
+    "topic-reasoning-06-blood-relations-part-6.html",
+    "topic-reasoning-07-directions-part-1.html",
+    "topic-reasoning-07-directions-part-2.html",
+    "topic-reasoning-07-directions-part-3.html",
+    "topic-reasoning-07-directions-part-4.html",
+    "topic-reasoning-07-directions-part-5.html",
+    "topic-reasoning-07-directions-part-6.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
