@@ -5717,6 +5717,40 @@ def pyq_exam_page(exam):
       </div>
     </section>"""
 
+    # ---- paper analysis pages (pyq/<slug>/<paper>/index.html) -------------
+    # Hand-placed analysis pages sit one directory below the exam page. They
+    # are not generated, so this only lists what is really on disk: title
+    # from each page's own <title>, in folder order, trend reports first.
+    analysis = ""
+    _adir = ROOT / Path(file).parent
+    _found = []
+    if _adir.is_dir():
+        for _sub in sorted(p for p in _adir.iterdir() if p.is_dir()):
+            _idx = _sub / "index.html"
+            if not _idx.is_file():
+                continue
+            _t = re.search(r"<title>([^<]+)</title>",
+                           _idx.read_text(encoding="utf-8"))
+            _found.append((0 if "trend" in _sub.name else 1, _sub.name,
+                           (_t.group(1) if _t else _sub.name).strip()))
+    if _found:
+        _items = "".join(
+            f'<li><a href="{esc(Path(file).parent.as_posix())}/{esc(n)}/">{esc(t)}</a></li>'
+            for _, n, t in sorted(_found))
+        analysis = f"""    <section class="section" id="analysis" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><div>
+          <span class="eyebrow">Paper analysis</span>
+          <h2>Difficulty, chapter-wise questions and sample questions</h2>
+          <p>Our own breakdown of each paper: how hard it was, which
+             chapters the questions came from, and about 20 sample questions
+             with the official answer where a key was released.</p>
+        </div></div>
+        <ul class="part-list">{_items}</ul>
+      </div>
+    </section>"""
+
+    analysis_nl = analysis + "\n" if analysis else ""
     exam_page = f"exam-{exam.get('exam') or exam['id']}.html"
     cross = [a for a in (
         (exam_page, "Exam guide", "Syllabus, pattern and subjects"),
@@ -5746,7 +5780,7 @@ def pyq_exam_page(exam):
       </div>
     </section>
 {table_section}
-{others}
+{analysis_nl}{others}
 {overview}
     <section class="section" style="padding-top:0">
       <div class="container">
