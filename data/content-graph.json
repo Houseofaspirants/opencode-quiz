@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1114,
-  "edges": 10917,
+  "nodes": 1115,
+  "edges": 10920,
   "silos": 35,
   "clusters": 275,
   "pillars": 34
@@ -4774,6 +4774,18 @@
   {
    "id": "category-reasoning-06-blood-relations",
    "url": "/category-reasoning-06-blood-relations",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "category-reasoning-07-directions",
+   "url": "/category-reasoning-07-directions",
    "type": "landing",
    "template": "",
    "title": "",
@@ -59813,7 +59825,7 @@
   },
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
-   "to": "material-reasoning-number-series-notes-punjabi-english",
+   "to": "material-reasoning-directions-notes-punjabi-english",
    "rel": "contextual",
    "weight": 1
   },
@@ -60029,13 +60041,31 @@
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "category-reasoning-07-directions",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-blood-relations-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
    "to": "material-reasoning-directions-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-number-series-notes-punjabi-english",
    "rel": "contextual",
    "weight": 1
   },

@@ -129,4 +129,4 @@ P is the daughter of Q; Q is the wife of R → R is P's father → P is R's **da
 
 Ranking and family-tree diagrams use the same habit of drawing first; see [Ranking and Time Sequence](/material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english).
 
-Test yourself on this chapter with the [Blood Relations MCQs](/category-reasoning-06-blood-relations). Previous: [Ranking and Time Sequence](/material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english). Back to the start: [Number Series](/material-reasoning-number-series-notes-punjabi-english).
+Test yourself on this chapter with the [Blood Relations MCQs](/category-reasoning-06-blood-relations). Previous: [Ranking and Time Sequence](/material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english). Next: [Directions](/material-reasoning-directions-notes-punjabi-english).

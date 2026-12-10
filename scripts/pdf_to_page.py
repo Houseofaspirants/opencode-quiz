@@ -16,6 +16,11 @@ the headings, paragraphs, bullet lists and tables back together from where
 the words sit on the page, drops the cover, the welcome page, the contents
 page and the running header/footer, and writes the result as Markdown.
 
+A long PDF is never copied out in full. A study chapter over CHAPTER_LIMIT
+characters becomes a summary (chapter_summary(): the idea, the tables, the
+quickest method per question type, the common mistakes), a current-affairs
+issue becomes its highlights; the book itself is the PDF at the foot.
+
 A `.page.md` that already exists is never touched: a page somebody wrote or
 corrected by hand is always better than one read out of a file, so to
 regenerate one, delete it first (or pass --force with a path).
@@ -150,16 +155,45 @@ def span_text(span):
     return out
 
 
+# A raised "2" is a square, not a digit: without this "2³×3" is published as
+# "23×3" and "n²" as "n2". PyMuPDF marks a superscript span (flag 1); a
+# subscript is a small span sitting below the line.
+_SUP = str.maketrans("0123456789+-−=()nabcdeghijkmoprstuvxyz",
+                     "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ⁿᵃᵇᶜᵈᵉᵍʰⁱʲᵏᵐᵒᵖʳˢᵗᵘᵛˣʸᶻ")
+_SUB = str.maketrans("0123456789nix", "₀₁₂₃₄₅₆₇₈₉ₙᵢₓ")
+
+
+def script_text(span, spans, text):
+    """`text` of a span, raised or lowered when the page shows it so."""
+    t = text.strip()
+    if not t or len(t) > 6 or len(spans) < 2 or t.lower() in ("st", "nd", "rd", "th"):
+        return text
+    if span["flags"] & 1 and all(ord(c) in _SUP for c in t):
+        return text.translate(_SUP)
+    main = max(spans, key=lambda s: s["size"])
+    base = statistics.median(s["origin"][1] for s in spans if s["size"] == main["size"])
+    if span["size"] < main["size"] * 0.92 and span["origin"][1] > base + 1 \
+            and all(ord(c) in _SUB for c in t):
+        return text.translate(_SUB)
+    return text
+
+
+def span_origin(span):
+    span["origin"] = span.get("origin") or span["chars"][0]["origin"]
+    return span
+
+
 def page_lines(page):
     out = []
     for block in page.get_text("rawdict")["blocks"]:
         if block.get("type") != 0:
             continue
         for line in block["lines"]:
-            spans = [s for s in line["spans"] if s["size"] >= 3.0]
+            spans = [span_origin(s) for s in line["spans"]
+                     if s["size"] >= 3.0 and s["chars"]]
             if not spans:
                 continue
-            parts = [(s["font"], span_text(s)) for s in spans]
+            parts = [(s["font"], script_text(s, spans, span_text(s))) for s in spans]
             text = clean("".join(t for _, t in parts))
             if not text:
                 continue
@@ -821,6 +855,294 @@ def highlights(md):
     return "\n".join(lines).strip() + "\n"
 
 
+# ---------------------------------------------------------------------------
+# Chapter summary: a study chapter's page is a short summary, never the book.
+# ---------------------------------------------------------------------------
+
+CHAPTER_LIMIT = 9000        # characters; a chapter longer than this is
+                            # summarised - about the length of a hand-written
+                            # page (1,000-1,500 words)
+_GUR = re.compile(r"[਀-੿]")
+_S_SKIP = re.compile(r"practice|exercise|\bmcqs?\b|answer|solved|example|mixed|questions?\b|"
+                     r"grammar words notes|quick revision|at a glance|in this chapter|"
+                     r"ਅਭਿਆਸ|ਉੱਤਰ|ਜਵਾਬ|ਸਵਾਲ|ਪ੍ਰਸ਼ਨ|ਇਸ ਅਧਿਆਇ|ਇੱਕ ਨਜ਼ਰ", re.I)
+_S_TYPE = re.compile(r"^(?:- )?\*\*TYPE\s*(\d+)\s*:?\*\*:?\s*(.*)$", re.I)
+_S_HEAD = re.compile(r"^(#{2,6})\s+(.*)$")
+_S_NOISE = re.compile(r"^(why it works|limits?\b|when it does not|route:|scale:|examples?:|chapter \d|"
+                      r"here,|correct:|incorrect:|ਇੱਥੇ|ਸਹੀ:|ਗਲਤ:|ਉਦਾਹਰਨ|ਮਿਸਾਲ)", re.I)
+
+
+_S_REF = re.compile(r"\b(?:examples?|ex|figure|fig|page|lesson)\.?\s*\d|in the figure|"
+                    r"(?:ਮਿਸਾਲ|ਉਦਾਹਰਨ|ਪੰਨਾ)\s*\d", re.I)
+
+
+def _gurmukhi(text):
+    """Is this line Punjabi? (bilingual books set each idea in both)"""
+    letters = re.findall(r"[A-Za-z਀-੿]", text)
+    return bool(letters) and len(_GUR.findall(text)) > len(letters) * 0.35
+
+
+def _s_title(text):
+    """"5. Short cuts 5. ਛੋਟੇ ਤਰੀਕੇ" -> "Short cuts · ਛੋਟੇ ਤਰੀਕੇ"."""
+    text = text.replace("*", "").strip().rstrip(":")
+    text = re.sub(r"^\d{1,2}\.\s*", "", text)
+    m = re.match(r"^([^਀-੿]*[A-Za-z)][^਀-੿]*?)[\s·/]*(?:\d{1,2}\.\s*)?"
+                 r"([਀-੿].*)$", text)
+    if m and len(m.group(1).split()) >= 2:
+        return f"{m.group(1).strip(' ·,(')} · {m.group(2).strip()}"
+    return text
+
+
+def _s_clip(text, limit):
+    """Whole sentences up to `limit` characters; "" when not even the first
+    one fits or the text never finishes a sentence."""
+    out = ""
+    for part in re.split(r"(?<=[.।?!])\s+(?=[^a-z])", text.strip()):
+        if _S_REF.search(part):
+            continue                    # "see Example 10" means nothing here
+        if len(out) + len(part) + 1 > limit:
+            break
+        out = (out + " " + part).strip()
+    return out if re.search(r"[.।?!)]$", out) else ""
+
+
+def _s_parse(md):
+    """The written-out book as (kind, text) with tables and lines kept whole."""
+    out = []
+    for raw in md.split("\n\n"):
+        raw = raw.strip()
+        if not raw:
+            continue
+        if raw.startswith("|"):
+            out.append(("table", raw))
+            continue
+        for line in raw.split("\n"):
+            line = line.strip()
+            m = _S_TYPE.match(line)
+            if m:
+                out.append(("type", m.group(2).strip()))
+                continue
+            m = _S_HEAD.match(line)
+            if m:
+                out.append((f"h{min(len(m.group(1)), 4)}", m.group(2).strip()))
+                continue
+            m = re.match(r"^\*\*([^*]+)\*\*$", line)
+            if m:
+                out.append(("label", m.group(1).strip()))
+                continue
+            line = re.sub(r"^(?:[-•]|[✅✔☑])\s*", "", line).strip()
+            if line:
+                out.append(("text", line))
+    return out
+
+
+def _s_points(blocks, pa, limit, count):
+    """Up to `count` complete statements in one language. A statement broken
+    over several lines by the PDF is joined back before it is cut."""
+    lines = [t for k, t in blocks if k == "text" and _gurmukhi(t) == pa]
+    out, held = [], ""
+    for line in lines:
+        letters = re.sub(r"[^A-Za-z]", "", line.split("·")[0])
+        if not held and (len(line) < 25 or _S_NOISE.match(line)
+                         or (letters and letters.isupper())):
+            continue
+        held = join_wrapped(held, line) if held else line
+        if not re.search(r"[.।?!)]$", held) and len(held) < limit:
+            continue
+        point = _s_clip(re.sub(r"^\d{1,2}\.\s+", "", held), limit)
+        held = ""
+        if point:
+            out.append(point)
+        if len(out) == count:
+            break
+    return out
+
+
+def _s_table(raw, rows=14, chars=1300, cut=False):
+    """A table worth showing in a summary: small, and complete. With `cut`,
+    the first rows of a long numbered list (100 idioms) stand for it."""
+    lines = raw.split("\n")
+    if cut and len(lines) > rows + 2 and re.match(r"^\|\s*1\s*\|", lines[2]):
+        lines = lines[:rows + 2]
+        raw = "\n".join(lines)
+    cells = [c.strip() for c in lines[0].strip("|").split("|")]
+    if not 5 <= len(lines) <= rows + 2 or len(raw) > chars or len(cells) < 2 \
+            or not all(cells):
+        return ""
+    return raw
+
+
+def _s_tables(blocks, count):
+    out, head = [], ""
+    for kind, text in blocks:
+        if kind.startswith("h"):
+            head = text
+        elif kind == "table" and len(out) < count and not _S_SKIP.search(head):
+            table = _s_table(text)
+            title = _s_title(head)
+            if table and title and title not in [t for t, _ in out]:
+                out.append((title, table))
+    return out
+
+
+def _s_split(blocks, starts):
+    """[(title, blocks)] cut at every block whose kind is in `starts`."""
+    parts = []
+    for kind, text in blocks:
+        if kind in starts:
+            parts.append((text, []))
+        elif parts:
+            parts[-1][1].append((kind, text))
+    return parts
+
+
+def _s_under(blocks, pattern):
+    """What stands below the sub-heading (or the box label) matching
+    `pattern`, up to the next one or the first worked example."""
+    out, on = [], False
+    for kind, text in blocks:
+        if kind.startswith("h"):
+            on = bool(pattern.search(text))
+        elif kind == "label" and (pattern.search(text) or text.split("·")[0].isupper()):
+            on = on or bool(pattern.search(text))
+        elif re.match(r"^(ex|q|example)\.?\s*\d", text, re.I):
+            on = False
+        elif on:
+            out.append((kind, text))
+    return out
+
+
+def _types_summary(blocks, budget):
+    """A question-type book (Maths, Reasoning): the idea, the tables to
+    remember, the quickest method for every type, the usual mistakes."""
+    first = next(i for i, b in enumerate(blocks) if b[0] == "type")
+    basics, rest = blocks[:first], blocks[first:]
+    # "## Consecutive numbers" + "**TYPE 2**": the name stands above the label
+    parts, above = [], ""
+    for kind, text in basics + rest:
+        if kind == "type":
+            parts.append((text or above, []))
+        elif parts:
+            parts[-1][1].append((kind, text))
+        if kind in ("h2", "h3"):
+            above = text
+    start = next((i for i, (k, t) in enumerate(basics)
+                  if k.startswith("h") and re.search(r"basics", t, re.I)), 0)
+    basics = basics[start:]
+    intro = [p for pa in (False, True) for p in _s_points(basics, pa, 420, 1)]
+    short = re.compile(r"shortcut|ਸ਼ਾਰਟਕੱਟ|fastest", re.I)
+    idea = re.compile(r"key idea|basic concept|ਮੁੱਖ ਗੱਲ|core (idea|rule)", re.I)
+    what = re.compile(r"what is this type", re.I)
+    wrong = re.compile(r"mistake|ਗਲਤੀ", re.I)
+
+    def method(body, pa, size):
+        """The shortcut; else the key idea; else what the question asks."""
+        for pattern in (short, idea, what):
+            got = _s_points(_s_under(body, pattern), pa, size, 1)
+            if got:
+                return got
+        return []
+
+    def build(tables, both, size, traps):
+        out = ["## Chapter at a glance · ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ", *intro]
+        for title, table in _s_tables(basics, tables):
+            out += [f"## {title}", table]
+        rows = []
+        for name, body in parts:
+            name = _s_title(name)
+            en = method(body, False, size)
+            pa = method(body, True, size) if both else []
+            text = " ".join(en + pa)
+            rows.append(f"- **{name}:** {text}" if text else f"- **{name}**")
+        out += ["## Question types and the quickest method · ਸਵਾਲਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਅਤੇ ਸੌਖਾ ਤਰੀਕਾ",
+                "\n".join(rows)]
+        errs = [p for _, body in parts
+                for p in _s_points(_s_under(body, wrong), False, 190, 1)][:traps]
+        if errs:
+            out += ["## Common mistakes · ਆਮ ਗਲਤੀਆਂ", "\n".join(f"- {e}" for e in errs)]
+        out.append("The full method, the solved examples of every type and the practice "
+                   "MCQs with answers are in the PDF below. ਹਰ ਕਿਸਮ ਦਾ ਪੂਰਾ ਤਰੀਕਾ, ਹੱਲ "
+                   "ਕੀਤੀਆਂ ਮਿਸਾਲਾਂ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ ਹੇਠਾਂ PDF ਵਿੱਚ ਹਨ।")
+        return "\n\n".join(out)
+
+    md = ""
+    for plan in ((4, True, 300, 10), (4, False, 300, 10), (3, False, 260, 8),
+                 (2, False, 220, 8), (2, False, 170, 6), (1, False, 130, 5)):
+        md = build(*plan)
+        if len(md) <= budget:
+            break
+    return md
+
+
+def _sections_summary(blocks, md, budget):
+    """Any other chapter: each section's first points and its small table."""
+    pa_book = len(_GUR.findall(md)) > len(re.findall(r"[A-Za-z]", md))
+    parts = [(t, b) for t, b in _s_split(blocks, ("h2", "h3")) if not _S_SKIP.search(t)]
+    # "## Subject" + "### ਕਰਤਾ": one section titled in both languages
+    joined = []
+    for title, body in parts:
+        if joined and not joined[-1][1] and not _gurmukhi(joined[-1][0]) and _gurmukhi(title):
+            joined[-1] = (f"{joined[-1][0]} · {title}", body)
+        else:
+            joined.append((title, body))
+    parts = [(t, b) for t, b in joined if b]
+    langs = (True,) if pa_book else (False, True)
+
+    def build(count, size, with_tables, cut=False):
+        out = []
+        for title, body in parts:
+            got = [p for pa in langs for p in _s_points(body, pa, size, count)]
+            table = next((t for t in (_s_table(x, 25 if cut else 14, 2400 if cut else 1300, cut)
+                           for k, x in body if k == "table") if t), "") \
+                if with_tables else ""
+            if not got and not table:
+                continue
+            out.append(f"## {_s_title(title)}")
+            if got:
+                out.append(got[0] if len(got) == 1 else "\n".join(f"- {p}" for p in got))
+            if table:
+                out.append(table)
+        return out
+
+    note = ("ਪੂਰੀ ਵਿਆਖਿਆ, ਉਦਾਹਰਨਾਂ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ ਹੇਠਾਂ ਦਿੱਤੀ PDF ਵਿੱਚ ਹਨ।" if pa_book else
+            "The full explanation, examples and practice questions are in the PDF below.")
+    out = []
+    for plan in ((4, 320, True), (3, 280, True), (2, 240, True), (2, 220, False),
+                 (1, 200, False)):
+        out = build(*plan)
+        if sum(map(len, out)) <= budget:
+            break
+    if sum(map(len, out)) < 2500:       # a list chapter: its list is the point
+        out = build(5, 400, True, True)
+    while out and sum(map(len, out)) > budget:
+        out.pop()
+    while out and out[-1].startswith("## "):
+        out.pop()
+    return "\n\n".join(out + [note]) if out else ""
+
+
+def chapter_summary(md, budget=CHAPTER_LIMIT):
+    """The page of a long chapter: its idea, its tables, its methods and its
+    traps in about a thousand words, taken from the book's own sentences.
+    "" when the book has no readable structure."""
+    blocks = _s_parse(md)
+    if sum(k == "type" for k, _ in blocks) >= 3:
+        page = _types_summary(blocks, budget)
+    else:
+        page = _sections_summary(blocks, md, budget)
+    return page.strip() + "\n" if page else ""
+
+
+def page_text(pdf, md):
+    """What goes on the site for this PDF. The full text of a long PDF is
+    never published: a chapter gets its summary, a magazine its highlights,
+    and a file neither can read keeps its PDF preview ("")."""
+    study = COLLECTIONS[0] in rel(pdf).split("/")
+    if len(md) <= (CHAPTER_LIMIT if study else FULL_LIMIT):
+        return md
+    return ("" if study else highlights(md)) or chapter_summary(md)
+
+
 def garbled(md):
     """Why this text cannot go on a page, or "" when it can.
 
@@ -913,13 +1235,12 @@ def main():
     written = 0
     for pdf in todo:
         try:
-            md = convert(pdf)
-            if len(md) > FULL_LIMIT:
-                md = highlights(md) or md
+            full = convert(pdf)
+            md = page_text(pdf, full)
         except Exception as exc:          # one bad file never stops a publish
             print(f"  ⚠ could not read {pdf.relative_to(ROOT)}: {exc}")
             continue
-        broken = garbled(md)
+        broken = garbled(full)
         if broken or len(md) < 400:
             skipped[rel(pdf)] = fingerprint(pdf)
             save_skipped(skipped)
@@ -929,8 +1250,9 @@ def main():
                   f"source file (not \"Print to PDF\") and it will be written out.")
             continue
         if len(md) < 400:
-            print(f"  ⚠ {pdf.relative_to(ROOT)}: too little text in the PDF "
-                  f"(scanned?) - left as a PDF preview")
+            why = ("no headings to summarise it by" if len(full) > 2000
+                   else "too little text in the PDF (scanned?)")
+            print(f"  ⚠ {pdf.relative_to(ROOT)}: {why} - left as a PDF preview")
             continue
         if args.stdout:
             print(md)
