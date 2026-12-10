@@ -92,6 +92,7 @@ See `content/README.md` for the full front-matter contract. Key rules: `title` â
 - one paper: `/pyq/<exam>` is that paper's analysis. Trend + papers: the trend, then a card per paper at `/pyq/<exam>/<paper>`. Several papers, no trend: the cards. No analysis: the year-by-year PDF table.
 - Both parts of a paper share one page. The question paper and answer key PDFs always close the page; a PDF goes to the analysis that links it, else to the only paper of its year, else to "More PDFs" on the exam page, so none is ever dropped.
 - `sync_redirects()` rewrites the `/pyq/â€¦` rows of `vercel.json` on every build, so an exam that gains a second paper gets its own redirects right.
+- **Adding an analysis:** write `tags.txt` in the paper's folder (one line per question: number, answer, difficulty E/M/H, chapter code; plus the header, findings and sample questions) and run `python3 scripts/pyq_analysis_write.py [exam]`. It writes `index.html`, `paper-N.html` and, when every paper of the exam has a `tags.txt`, the trend page. The format and the chapter codes are documented in that script. Folders without `tags.txt` are older hand-made HTML and are left alone. To correct such a page, edit `tags.txt` and rerun; do not edit its HTML. For PSTET the owner wants only 2026 analysed; older years stay as PDFs.
 - An analysis states only what was counted in the real paper. Never invent a count, an answer or a key; where no official key exists, the page says so.
 
 ### PDFs are read on the page, never previewed

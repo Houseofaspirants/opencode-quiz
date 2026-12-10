@@ -1,0 +1,154 @@
+exam: PSSSB ਕਲਰਕ (IT)
+exam_en: PSSSB Clerk IT
+source: scan
+key: revised
+set: C
+date: 11 ਦਸੰਬਰ 2021, ਸ਼ਾਮ ਦੀ ਸ਼ਿਫ਼ਟ (ਸੈੱਟ C)
+date_en: 11 December 2021, evening shift (Set C)
+lead: 120 ਸਵਾਲ: ਪਹਿਲੇ 40 ਹਿਸਾਬ, ਰੀਜ਼ਨਿੰਗ, ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ ਦੇ; ਬਾਕੀ 80 ਵਿੱਚ ਕੰਪਿਊਟਰ ਸਾਇੰਸ ਸਭ ਤੋਂ ਭਾਰੀ ਰਿਹਾ, ਨਾਲ ਪੰਜਾਬ ਦਾ ਜੀ.ਕੇ. ਆਇਆ।
+lead_en: 120 questions: the first 40 on maths, reasoning, English and Punjabi; computer science led the other 80, along with Punjab GK.
+pdf: question ; 2021-question-paper-11-dec.pdf ; PSSSB Clerk IT, 11 December 2021 – question paper (Set C)
+pdf: key ; 2021-official-answer-key.pdf ; Revised answer key – Clerk IT, Sets A to D
+part: 1-120 ; ਪੂਰਾ ਪੇਪਰ ; Full paper ; ਕੰਪਿਊਟਰ ਸਾਇੰਸ, ਪੰਜਾਬ ਜੀ.ਕੇ., ਰੀਜ਼ਨਿੰਗ ਤੇ ਭਾਸ਼ਾਵਾਂ (120 ਸਵਾਲ) ; Computer science, Punjab GK, reasoning and languages (120 questions)
+find 1: ਡਾਟਾਬੇਸ ਦੇ 8 ਸਵਾਲ ਆਏ (Q43, Q45, Q52, Q86, Q87, Q88, Q90, Q103): ਟੂਪਲ, ਫੀਲਡ, ਡਾਟਾ ਡਿਕਸ਼ਨਰੀ ਤੇ ਨਾਰਮਲ ਫਾਰਮ।|Databases had 8 questions (Q43, Q45, Q52, Q86, Q87, Q88, Q90, Q103): tuple, field, data dictionary and normal forms.
+find 1: C ਦੇ ਕੋਡ ਵਾਲੇ ਸਵਾਲਾਂ ਵਿੱਚ ਸਿੱਧਾ ਆਊਟਪੁੱਟ ਪੁੱਛਿਆ ਗਿਆ (Q48, Q74); ਛੋਟੇ ਪ੍ਰੋਗਰਾਮ ਹੱਥ ਨਾਲ ਚਲਾ ਕੇ ਦੇਖਣ ਦਾ ਅਭਿਆਸ ਕਰੋ।|C questions asked straight for the output (Q48, Q74); practise tracing short programs by hand.
+1 B M sint
+2 C M pct
+3 C M avg
+4 A M speed
+5 B M dint
+6 B M dint
+7 B M code
+8 B E speed
+9 C E nops
+10 D M pct
+11 C M ratio
+12 C M nser
+13 A E blood
+14 D E wana
+15 X E odd
+16 B E dirn
+17 D M numq
+18 B E order
+19 A E order
+20 C M nser
+21 A E ensyn
+22 D M enplu
+23 C E ensyn
+24 D E enprep
+25 A E ennar
+26 B E enplu
+27 A E enerr
+28 C E enspell
+29 X M ennar
+30 D M enidi
+31 C M pos
+32 C E pos
+33 A E wform
+34 A M pos
+35 B M pos
+36 B E pos
+37 A M idiom
+38 D M pos
+39 D E lipi
+40 B M pos
+41 A E medi
+42 C M phis
+43 A E dbms
+44 A H netw
+45 B M dbms
+46 D M folk
+47 C E pers
+48 C E prog
+49 D E softw
+50 A E netw
+51 A E pcul
+52 B E dbms
+53 C M netw
+54 A H netw
+55 B M dsa
+56 D E ppt
+57 B M oss
+58 A E phys
+59 D E netw
+60 B E gurus
+61 D M pgeo
+62 B M medi
+63 C E sraj
+64 D M dsa
+65 D M excel
+66 A M misc
+67 A E word
+68 C M ecob
+69 C M dsa
+70 A M oss
+71 D M folk
+72 B M pgeo
+73 D M oss
+74 C M prog
+75 A M pcul
+76 C M netw
+77 C M pers
+78 A E prog
+79 D M hw
+80 D M prog
+81 D M dlog
+82 D H hw
+83 C M medi
+84 A E phis
+85 A M gurus
+86 D M dbms
+87 B M dbms
+88 A M dbms
+89 D E sport
+90 C H dbms
+91 B E web
+92 B E softw
+93 C E pgeo
+94 C M dsa
+95 B M pers
+96 C M pgeo
+97 C M folk
+98 A M gurus
+99 C M netw
+100 C H pgeo
+101 A H oss
+102 D M phys
+103 B M dbms
+104 A M softw
+105 B M dsa
+106 A M dsa
+107 B M excel
+108 C E oss
+109 C H netw
+110 D E word
+111 D M excel
+112 C M pcul
+113 D M netw
+114 B M dlog
+115 C M dsa
+116 D H prog
+117 A M hw
+118 A E cons
+119 C M dlog
+120 D E phis
+Q1 | The compound interest on a sum for 2 years at 10% is Rs 525. The simple interest on it for double the time at half the rate is | 400 | 500 | 600 | 800
+Q8 | A 150-metre train runs at 68 kmph. In what time will it pass a man running at 8 kmph in the same direction? | 8 second | 9 second | 10 second | 11 second
+Q11 | Money is divided among 160 males and some females in the ratio 16 : 21. Each male gets Rs 4 and each female Rs 3. The number of females is | 198 | 270 | 280 | 284
+Q12 | 500, 484, 459, ?, 374 | 384 | 418 | 423 | 432
+Q28 | Which of the following words is correctly spelt? | Occurance | Occurence | Occurrence | Occurrance
+Q37 | 'ਮੁੱਛ ਦਾ ਵਾਲ' ਮੁਹਾਵਰੇ ਦਾ ਕੀ ਅਰਥ ਹੈ? | ਪੱਕਾ ਮਿੱਤਰ | ਦੁਸ਼ਮਣ | ਬਜ਼ੁਰਗ ਵਿਅਕਤੀ | ਨੌਜਵਾਨ
+Q42 | In which year was the Kirti Movement started? | 1925 | 1926 | 1927 | 1928
+Q44 | In sliding window flow control, if the window size is 63, the range of sequence number is | 0 to 63 | 0 to 64 | 1 to 63 | 1 to 64
+Q55 | The algorithm which solves the all-pair shortest path problem is | Dijkstra's algorithm | Floyd's algorithm | Prim's algorithm | Warshall's algorithm
+Q56 | Which key is used to insert a new blank slide in MS PowerPoint? | Ctrl + n | Ctrl + p | Ctrl + h | Ctrl + m
+Q61 | Takhni Rehmapur Wildlife Sanctuary is situated in | Jalandhar | Kapurthala | Ropar | Hoshiarpur
+Q64 | Which is useful in traversing a given graph by breadth first search? | Stack | Set | List | Queue
+Q69 | A full binary tree with n leaves contains | n nodes | log2 n nodes | 2n - 1 nodes | 2^n nodes
+Q71 | Hariballabh Sangeet Mela is held in which city of Punjab? | Ludhiana | Ropar | Pathankot | Jalandhar
+Q75 | Which of the following is the state flower of Punjab? | Gladiolus | Nobel Orchid | Glory Lily | Jasmine
+Q77 | Which was the first Punjabi newspaper? | Daily Ajit | Punjabi Tribune | Khalsa Akhbar | Jagbani
+Q98 | In which year was the Battle of Bhangani fought? | 1686 | 1640 | 1786 | 1740
+Q103 | If every non-key attribute is functionally dependent on the primary key, the relation is in | First | Second | Third | Fourth
+Q110 | Which term is used for removing the unwanted part of an image in MS Word? | Hiding | Cutting | Bordering | Cropping
+Q119 | What is the minimum number of two-input NAND gates used to perform a 2-input OR gate? | 1 | 2 | 3 | 4

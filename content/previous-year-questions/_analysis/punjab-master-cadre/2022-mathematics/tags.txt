@@ -1,0 +1,185 @@
+exam: ਪੰਜਾਬ ਮਾਸਟਰ ਕੇਡਰ
+exam_en: Punjab Master Cadre
+source: scan
+label: 2022 ਗਣਿਤ
+label_en: 2022 Mathematics
+date: 28 ਅਗਸਤ 2022 (ਸੈੱਟ C)
+date_en: 28 August 2022 (Set C)
+set: C
+key: revised
+neg: 
+neg_en: 
+lead: ਮਾਸਟਰ ਕੇਡਰ ਗਣਿਤ ਦਾ 150 ਸਵਾਲਾਂ ਦਾ ਪੇਪਰ, ਗ੍ਰੈਜੂਏਸ਼ਨ ਪੱਧਰ ਦਾ। ਸੋਧੀ ਕੀ ਵਿੱਚ 12 ਸਵਾਲ ਰੱਦ ਕੀਤੇ ਗਏ।
+lead_en: The 150-question Master Cadre Mathematics paper, at graduation level. The revised key drops 12 questions.
+pdf: question ; 2022-question-paper-mathematics.pdf ; Master Cadre Mathematics 2022 – question paper (Set C)
+pdf: key ; 2022-official-answer-key-mathematics-revised.pdf ; Revised answer key – Mathematics, Sets A to D
+part: 1-150 ; ਗਣਿਤ ; Mathematics ; ਕੈਲਕੁਲਸ, ਬੀਜ-ਗਣਿਤ, ਗਰੁੱਪ ਥਿਊਰੀ, ਜਿਓਮੈਟਰੀ ਤੇ ਵਿਹਾਰਕ ਗਣਿਤ (1–150) ; Calculus, algebra, group theory, geometry and applied maths (1–150)
+find 1: ਸੋਧੀ ਕੀ ਵਿੱਚ 12 ਸਵਾਲ ਰੱਦ ਹੋਏ (ਕੀ ਵਿੱਚ ✕), ਅਤੇ Q103 ਦੇ ਦੋ ਜਵਾਬ ਮੰਨੇ ਗਏ।|The revised key drops 12 questions (✕ in the key) and accepts two answers for Q103.
+find 1: B.Sc. ਵਾਲੇ ਵਿਸ਼ੇ ਛੱਡੇ ਨਹੀਂ ਜਾ ਸਕਦੇ: ਗਰੁੱਪ ਤੇ ਰਿੰਗ, ਡਿਫਰੈਂਸ਼ੀਅਲ ਸਮੀਕਰਨ, ਸੰਖਿਆਤਮਕ ਵਿਧੀਆਂ ਤੇ ਲੀਨੀਅਰ ਪ੍ਰੋਗ੍ਰਾਮਿੰਗ ਦੇ ਸਵਾਲ ਪੂਰੇ ਪੇਪਰ ਵਿੱਚ ਖਿੰਡੇ ਹੋਏ ਸਨ।|B.Sc. topics cannot be skipped: groups and rings, differential equations, numerical methods and linear programming were spread through the whole paper.
+1 B H mcoo
+2 C H mcplx
+3 B E mcoo
+4 D M mcplx
+5 B M mint
+6 B M mlpp
+7 C H mpde
+8 D M mlim
+9 D H mvec
+10 A H mlim
+11 A E msta
+12 C E mlpp
+13 D M mder
+14 X E mmec
+15 A H mlim
+16 C E mset
+17 C E mnm
+18 D M mmat
+19 B H mperm
+20 X M mcplx
+21 A E mlim
+22 A M mnm
+23 A M mpro
+24 C M mmat
+25 X M mcoo
+26 D H mcplx
+27 X M mder
+28 X M mprog
+29 D M mvec
+30 A E mnm
+31 A M mcoo
+32 A M mtrig
+33 C M mode
+34 B E mgrp
+35 A M mode
+36 A M mvec
+37 A M nser
+38 X M mint
+39 D E mvec
+40 X E mlim
+41 B M mint
+42 C M mgrp
+43 D E mquad
+44 B M mlim
+45 A M mcplx
+46 D M mvec
+47 C M mmec
+48 C M mquad
+49 B H mpro
+50 B E mpro
+51 C E mcoo
+52 A M mquad
+53 D E mset
+54 D M mvec
+55 A M mvec
+56 D H mder
+57 C E mlpp
+58 X M mcplx
+59 A M mreal
+60 B E mset
+61 X H mcoo
+62 B M mnum
+63 B H mint
+64 C M mnm
+65 B M mperm
+66 A M mmat
+67 A E mgrp
+68 A M mgrp
+69 A M mint
+70 B M mpro
+71 C E mlim
+72 X M mode
+73 A M mcoo
+74 A H mcplx
+75 C E mnm
+76 A H mcplx
+77 X H mint
+78 C M mlim
+79 B M mcplx
+80 C M mode
+81 B M mint
+82 B M mode
+83 B M mvec
+84 B H mpde
+85 A M mlim
+86 A E mgrp
+87 B H mtrig
+88 A M mreal
+89 A M mtrig
+90 B M mlpp
+91 C M mmat
+92 A M mgrp
+93 D E msta
+94 B M mapd
+95 A E mode
+96 B M mquad
+97 A M mapd
+98 C M mprog
+99 D M mcplx
+100 D M mset
+101 C M msta
+102 A E msta
+103 A,C M mmat
+104 C M mgrp
+105 C M mgrp
+106 A H mtrig
+107 C M mnm
+108 A E mode
+109 C M mlin
+110 D E mnm
+111 C M mode
+112 C M mapd
+113 D E mode
+114 C M mbin
+115 A M mint
+116 B M mprog
+117 A M mint
+118 A E mbin
+119 B M mcoo
+120 B E mmec
+121 B M mcoo
+122 C M mgrp
+123 A E mset
+124 B M mpro
+125 A M mvec
+126 C E mmat
+127 A M mlin
+128 D M mgrp
+129 B M mlim
+130 B M mmat
+131 A M mode
+132 A M mlim
+133 B M mreal
+134 X E mbin
+135 B M mquad
+136 A H mpde
+137 C E mmat
+138 B E mmat
+139 B M mder
+140 C M msta
+141 C H mquad
+142 D M mprog
+143 D E mmec
+144 C M mapd
+145 C E dirn
+146 B M mcplx
+147 B M mlin
+148 B M mapd
+149 B E mset
+150 B M mtrig
+Q11 | The mean deviation from the mean for the data 6, 7, 10, 12, 13, 4, 8 and 20 is | 3.75 | 3 | 3.05 | 5
+Q16 | Each student in Liberal Arts at some college has a mathematics requirement A and a science requirement B. Out of 140 students, 60 completed A, 40 completed B and 20 completed both A and B. The number of students who have completed neither A nor B is | 40 | 50 | 60 | 70
+Q17 | Order of convergence of Newton's method is | 1 | 3 | 2 | 1.5
+Q23 | A class has 10 boys and 5 girls. Three students are selected at random one after another. The probability that the first two are boys and the third is a girl is | 15/91 | 12/91 | 14/91 | 17/91
+Q43 | The longest side of a triangle is 2 times the shortest side and the third side is 4 cm shorter than the longest side. If the perimeter of the triangle is at least 61 cm, find the minimum length of the shortest side. | 7 | 9 | 11 | 13
+Q53 | Assuming that everyone in a group of 36 persons drinks tea or coffee or both. A total of 16 drink tea while 9 drink tea but not coffee. How many persons in this group drink coffee but not tea? | 4 | 11 | 13 | 20
+Q62 | A bakery sells cookies in three boxes. The three boxes contain 50, 80 and 120 cookies. The baker wants to sell all the cookies in any of the three boxes. The least number of cookies that he can bake in a day is | 1100 | 1200 | 1300 | 1400
+Q65 | Digits 1, 2, 3, 4, 5 are written in random order without repetition to form a five-digit number. How many of these are divisible by 4? | 12 | 24 | 48 | 96
+Q68 | The number of generators of a cyclic group of order 219 is | 144 | 124 | 56 | 218
+Q75 | For interpolation of data with unequal intervals, which of the formula can be used? | Newton forward interpolation formula | Newton backward interpolation formula | Newton divided difference formula | Gauss interpolation formula
+Q93 | A cooperative bank has two branches employing 50 and 70 workers respectively. The average salaries paid by the two branches are Rs. 360 and Rs. 390 per month. The mean of the salaries of all the employees is | 370 | 370.5 | 377 | 377.5
+Q104 | What is the identity element in the group G = {2, 4, 6, 8} under multiplication modulo 10? | 5 | 9 | 6 | 12
+Q110 | Taking the infinite series of log x up to the fourth term causes which type of error? | Absolute error | Relative error | Round-off error | Truncation error
+Q118 | The value of (101)^4 by binomial theorem is | 104060401 | 104060404 | 100000400 | 104560400
+Q123 | If A = {1, 2, 3, 4, 5}, then the number of proper subsets of A is | 31 | 32 | 38 | 48
+Q137 | If A is a Hermitian matrix, then iA is | Hermitian | Symmetric | Skew-Hermitian | Skew-symmetric
+Q145 | From point A, Ram moves 100 m in north-east direction, he again turns and moves 100 m in south-east direction. He again turns and covers 100 m south-west and finally covers 100 m in north-west direction. In which direction is he now with respect to A? | West | South-west | At point A | East

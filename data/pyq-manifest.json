@@ -89,10 +89,14 @@
       "url": "https://houseofaspirants.in/pyq/chandigarh-police-constable",
       "hub": "previous-year-questions.html",
       "analysis": {
-        "kind": "paper",
-        "papers": 1,
-        "questions": 100,
-        "pages": []
+        "kind": "papers",
+        "papers": 3,
+        "questions": 285,
+        "pages": [
+          "pyq/chandigarh-police-constable/ch2023/index.html",
+          "pyq/chandigarh-police-constable/2018/index.html",
+          "pyq/chandigarh-police-constable/2013/index.html"
+        ]
       }
     },
     {
@@ -766,10 +770,13 @@
       "url": "https://houseofaspirants.in/pyq/psssb-clerk-accounts",
       "hub": "previous-year-questions.html",
       "analysis": {
-        "kind": "paper",
-        "papers": 1,
-        "questions": 120,
-        "pages": []
+        "kind": "papers",
+        "papers": 2,
+        "questions": 240,
+        "pages": [
+          "pyq/psssb-clerk-accounts/ca2022/index.html",
+          "pyq/psssb-clerk-accounts/2021/index.html"
+        ]
       }
     },
     {
@@ -1053,11 +1060,12 @@
       "hub": "previous-year-questions.html",
       "analysis": {
         "kind": "trend",
-        "papers": 2,
-        "questions": 270,
+        "papers": 3,
+        "questions": 390,
         "pages": [
           "pyq/psssb-clerk-it/cit2026/index.html",
-          "pyq/psssb-clerk-it/cit2022/index.html"
+          "pyq/psssb-clerk-it/cit2022/index.html",
+          "pyq/psssb-clerk-it/2021/index.html"
         ]
       }
     },
@@ -3216,7 +3224,16 @@
       "keyFiles": 3,
       "file": "pyq/psssb-veterinary-inspector/index.html",
       "url": "https://houseofaspirants.in/pyq/psssb-veterinary-inspector",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "trend",
+        "papers": 2,
+        "questions": 270,
+        "pages": [
+          "pyq/psssb-veterinary-inspector/2023/index.html",
+          "pyq/psssb-veterinary-inspector/2021/index.html"
+        ]
+      }
     },
     {
       "id": "pstet",
@@ -3896,7 +3913,17 @@
       "keyFiles": 14,
       "file": "pyq/pstet/index.html",
       "url": "https://houseofaspirants.in/pyq/pstet",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "papers",
+        "papers": 3,
+        "questions": 450,
+        "pages": [
+          "pyq/pstet/2026-paper-1/index.html",
+          "pyq/pstet/2026-paper-2-math-science/index.html",
+          "pyq/pstet/2026-paper-2-social-studies/index.html"
+        ]
+      }
     },
     {
       "id": "punjab-haryana-high-court-clerk",
@@ -3980,7 +4007,17 @@
       "keyFiles": 0,
       "file": "pyq/punjab-haryana-high-court-clerk/index.html",
       "url": "https://houseofaspirants.in/pyq/punjab-haryana-high-court-clerk",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "trend",
+        "papers": 3,
+        "questions": 300,
+        "pages": [
+          "pyq/punjab-haryana-high-court-clerk/2019/index.html",
+          "pyq/punjab-haryana-high-court-clerk/2017/index.html",
+          "pyq/punjab-haryana-high-court-clerk/2012/index.html"
+        ]
+      }
     },
     {
       "id": "punjab-ett-teacher",
@@ -4246,7 +4283,16 @@
       "keyFiles": 5,
       "file": "pyq/punjab-master-cadre/index.html",
       "url": "https://houseofaspirants.in/pyq/punjab-master-cadre",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "papers",
+        "papers": 2,
+        "questions": 400,
+        "pages": [
+          "pyq/punjab-master-cadre/2022-mathematics/index.html",
+          "pyq/punjab-master-cadre/2022-science/index.html"
+        ]
+      }
     },
     {
       "id": "psssb-panchayat-secretary",
@@ -4292,7 +4338,13 @@
       "keyFiles": 0,
       "file": "pyq/psssb-panchayat-secretary/index.html",
       "url": "https://houseofaspirants.in/pyq/psssb-panchayat-secretary",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "paper",
+        "papers": 1,
+        "questions": 100,
+        "pages": []
+      }
     },
     {
       "id": "psssb-patwari",
@@ -4487,12 +4539,14 @@
       "hub": "previous-year-questions.html",
       "analysis": {
         "kind": "trend",
-        "papers": 3,
-        "questions": 390,
+        "papers": 5,
+        "questions": 590,
         "pages": [
           "pyq/psssb-patwari/2023-joint-exam/index.html",
           "pyq/psssb-patwari/2021-paper-1/index.html",
-          "pyq/psssb-patwari/2021-paper-2/index.html"
+          "pyq/psssb-patwari/2021-paper-2/index.html",
+          "pyq/psssb-patwari/2016-january/index.html",
+          "pyq/psssb-patwari/2016-november/index.html"
         ]
       }
     },
@@ -4540,7 +4594,13 @@
       "keyFiles": 0,
       "file": "pyq/punjab-pcs-judicial/index.html",
       "url": "https://houseofaspirants.in/pyq/punjab-pcs-judicial",
-      "hub": "previous-year-questions.html"
+      "hub": "previous-year-questions.html",
+      "analysis": {
+        "kind": "paper",
+        "papers": 1,
+        "questions": 125,
+        "pages": []
+      }
     },
     {
       "id": "punjab-police-constable",

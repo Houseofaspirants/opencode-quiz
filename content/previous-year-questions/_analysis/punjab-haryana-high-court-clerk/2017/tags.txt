@@ -1,0 +1,87 @@
+exam: ਪੰਜਾਬ-ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਕਲਰਕ
+exam_en: Punjab & Haryana High Court Clerk
+source: scan
+date: 2017 ਦੀ ਭਰਤੀ (ਸੀਰੀਜ਼ B)
+date_en: 2017 recruitment (series B)
+set: B
+key: none
+neg: ਹਰ ਗਲਤ ਜਵਾਬ ਦਾ 0.25 ਅੰਕ ਕੱਟਦਾ ਹੈ।
+neg_en: Each wrong answer costs 0.25 mark.
+lead: 100 ਅੰਕ, ਡੇਢ ਘੰਟਾ: 50 ਜਨਰਲ ਗਿਆਨ ਤੇ 20 ਅੰਗਰੇਜ਼ੀ ਦੇ ਚੋਣ ਵਾਲੇ ਸਵਾਲ, ਫਿਰ 30 ਅੰਕਾਂ ਦਾ ਲਿਖਤੀ ਭਾਗ (ਲੇਖ, ਸੰਖੇਪ ਰਚਨਾ, ਅਨੁਵਾਦ)।
+lead_en: 100 marks in an hour and a half: 50 general knowledge and 20 English objective questions, then a 30-mark written part (essay, précis, translation).
+pdf: question ; 2017-question-paper.pdf ; High Court Clerk 2017 – question paper
+part: 1-70 ; ਚੋਣ ਵਾਲੇ ਸਵਾਲ ; Objective paper ; ਜਨਰਲ ਗਿਆਨ (1–50) ਤੇ ਅੰਗਰੇਜ਼ੀ (51–70) ; General knowledge (1–50) and English (51–70)
+find 1: ਜਨਰਲ ਗਿਆਨ ਦੇ ਸ਼ੁਰੂ ਦੇ 14 ਸਵਾਲਾਂ ਵਿੱਚੋਂ 12 ਉਸ ਸਾਲ ਦੀਆਂ ਖਬਰਾਂ ਵਿੱਚੋਂ ਸਨ (ਨਿਯੁਕਤੀਆਂ, ਖੇਡਾਂ, ਯੋਜਨਾਵਾਂ)।|12 of the first 14 general knowledge questions came from that year's news (appointments, sports, schemes).
+1 - M caawd
+2 - E hw
+3 - M casport
+4 - M caapp
+5 - E lan
+6 - M caenv
+7 - M catech
+8 - M caenv
+9 - M casport
+10 - M casport
+11 - M caapp
+12 - M caeco
+13 - M casch
+14 - M casch
+15 - E wana
+16 - M epol
+17 - M laws
+18 - E chem
+19 - M biol
+20 - E misc
+21 - M cultp
+22 - M env
+23 - E phys
+24 - M cultp
+25 - E biol
+26 - M misc
+27 - M misc
+28 - E defe
+29 - E abbr
+30 - M env
+31 - E pgeo
+32 - E biol
+33 - M pcul
+34 - M sport
+35 - E gurus
+36 - M phy
+37 - M biol
+38 - M laws
+39 - E cultp
+40 - E bank
+41 - M caapp
+42 - E world
+43 - M modi
+44 - M modi
+45 - E bank
+46 - M phys
+47 - E phys
+48 - E cultp
+49 - M env
+50 - M casport
+51-60 | encloze | E M M H M E M M E E
+61-62 | enone | M M
+63-64 | enidi | M M
+65-65 | enspell | M
+66-66 | enjum | M
+67-70 | ensyn | H M M M
+Q5 | The First Computer Network of the world is : | I net | NSF net | V net | Arpanet
+Q17 | The Consumer Protection Act was enacted in : | 1989 | 1984 | 1986 | 1988
+Q18 | All acids contain the following element: | Hydrogen | Chlorine | Oxygen | Sulphur
+Q19 | Bone ossification test is conducted to ascertain human's | Brain efficiency | Tentative age | Tentative height | Drug addiction
+Q23 | The largest river island of the world is in: | Assam | Nagaland | Sikkim | Kerala
+Q24 | The oldest form of composition of Hindustani Vocal music is : | Dhrupad | Thumri | Ghazal | None of the above
+Q31 | Which is the state animal of Punjab? | Tiger | Deer | Black Buck | Lion
+Q33 | Which is stated to be the first Punjabi Film : | Lacchi | Sheela | Posti | Heer
+Q35 | Which Sikh Guru started Langar system? | Guru Nanak Dev | Guru Gobind Singh | Guru Hargobind | Guru Angad Dev
+Q36 | Which of the following is most elastic: | Rubber | Wet clay | Steel | Plastic
+Q37 | The body temperature is regulated by : | Pituitary Gland | Hypothalamus | Pineal Gland | Thyroid Gland
+Q42 | The strait which separates Asia from North America is : | The Bering Strait | The Palk Strait | The Strait of Gibraltar | The Strait of Malacca
+Q45 | Which Bank was earlier called as Imperial Bank? | State Bank of India | Punjab National Bank | ICICI Bank | State Bank of Patiala
+Q61 | A person who helps you break the law: | Spy | Collaborator | Ally | Accomplice
+Q62 | Food which agrees with one's taste : | Pungent | Palatable | Sensuous | Edible
+Q63 | To accept the Gauntlet: | To accept defeat | To accept a challenge | To suffer humiliation | To accept an honour
+Q68 | Choose the suitable synonym for the word ‘CAVEAT’ : | Dispute | Challenge | Advice | Warning

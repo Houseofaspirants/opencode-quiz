@@ -6366,13 +6366,8 @@
       "statusCode": 301
     },
     {
-      "source": "/pyq/chandigarh-police-constable/ch2023",
-      "destination": "/pyq/chandigarh-police-constable",
-      "statusCode": 301
-    },
-    {
       "source": "/pyq/chandigarh-police-constable/ch2023/paper-1",
-      "destination": "/pyq/chandigarh-police-constable",
+      "destination": "/pyq/chandigarh-police-constable/ch2023",
       "statusCode": 301
     },
     {
@@ -6451,13 +6446,8 @@
       "statusCode": 301
     },
     {
-      "source": "/pyq/psssb-clerk-accounts/ca2022",
-      "destination": "/pyq/psssb-clerk-accounts",
-      "statusCode": 301
-    },
-    {
       "source": "/pyq/psssb-clerk-accounts/ca2022/paper-1",
-      "destination": "/pyq/psssb-clerk-accounts",
+      "destination": "/pyq/psssb-clerk-accounts/ca2022",
       "statusCode": 301
     },
     {
