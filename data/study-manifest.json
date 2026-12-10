@@ -723,9 +723,9 @@
       "color": "#0ea5e9",
       "description": "Percentage, Profit & Loss, Time Speed Distance, DI and Arithmetic.",
       "order": 5,
-      "count": 6,
-      "newest": "2026-11-28",
-      "totalSize": 29097763,
+      "count": 7,
+      "newest": "2026-12-10",
+      "totalSize": 34019098,
       "languages": [
         {
           "id": "pa",
@@ -740,7 +740,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 6,
+          "count": 7,
           "chapters": [
             {
               "id": "01 - Number System",
@@ -807,13 +807,24 @@
                 }
               ],
               "pages": 137
+            },
+            {
+              "id": "07 - Problems on Ages",
+              "name": "Chapter 7: Problems on Ages",
+              "parts": [
+                {
+                  "file": "material-maths-problems-on-ages-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 119
             }
           ]
         }
       ],
-      "chapters": 6,
+      "chapters": 7,
       "counts": {
-        "en": 6,
+        "en": 7,
         "pa": 0
       },
       "pages": {
@@ -3251,6 +3262,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 117,
+  "total": 118,
   "generatedBy": "scripts/study_material.py"
 }

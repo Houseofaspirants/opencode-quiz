@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1188,
-  "edges": 10738,
+  "nodes": 1194,
+  "edges": 10763,
   "silos": 35,
-  "clusters": 275,
+  "clusters": 281,
   "pillars": 34
  },
  "nodes": [
@@ -9313,6 +9313,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-maths-problems-on-ages-notes-punjabi-english",
+   "url": "/material-maths-problems-on-ages-notes-punjabi-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "url": "/material-maths-problems-on-ages-notes-punjabi-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 7: Problems on Ages (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-maths-problems-on-numbers-notes-punjabi-english",
    "url": "/material-maths-problems-on-numbers-notes-punjabi-english",
    "type": "document",
@@ -15845,18 +15869,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "url": "/quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-02-literature-of-punjab-part-1.html",
    "url": "/quiz-gk-02-literature-of-punjab-part-1.html",
    "type": "quiz",
@@ -16411,6 +16423,66 @@
   {
    "id": "quiz-quant-06-problems-on-numbers-part-1.html",
    "url": "/quiz-quant-06-problems-on-numbers-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-1.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-2.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-3.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-3.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-4.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-4.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-quant-07-problems-on-ages-part-5.html",
+   "url": "/quiz-quant-07-problems-on-ages-part-5.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -18240,6 +18312,12 @@
   {
    "from": "archive-category-quantitative-aptitude.html",
    "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-quantitative-aptitude.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29604,6 +29682,12 @@
   {
    "from": "archives.html",
    "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -48965,37 +49049,7 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-english-01-subject-and-predicate-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-english-02-clauses-and-phrases-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-01-punjabi-language-script-calendar-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-01-punjabi-language-script-calendar-part-2.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-02-literature-of-punjab-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-02-literature-of-punjab-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49044,6 +49098,36 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-punjabi-08-parnaanv-pronoun-mcq-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-3.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-4.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-quant-07-problems-on-ages-part-5.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56399,6 +56483,12 @@
   },
   {
    "from": "material-maths-average-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-average-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -56513,6 +56603,12 @@
   },
   {
    "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-decimal-fractions-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -56621,6 +56717,12 @@
   },
   {
    "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -56723,7 +56825,109 @@
   },
   {
    "from": "material-maths-number-system-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-number-system-notes-punjabi-english.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "quiz-quant-07-problems-on-ages-part-1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "study-quant.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-decimal-fractions-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-hcf-and-lcm-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-number-system-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-simplification-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -56826,6 +57030,12 @@
   {
    "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-numbers-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -56934,6 +57144,12 @@
   {
    "from": "material-maths-simplification-notes-punjabi-english.html",
    "to": "material-maths-average-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-simplification-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57887,7 +58103,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57977,7 +58193,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-english.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -81053,6 +81269,12 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-maths-problems-on-numbers-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
@@ -82091,6 +82313,7 @@
     "category-quant-04-simplification.html",
     "category-quant-05-average.html",
     "category-quant-06-problems-on-numbers.html",
+    "category-quant-07-problems-on-ages.html",
     "topic-quant-01-number-system-part-1.html",
     "topic-quant-01-number-system-part-2.html",
     "topic-quant-01-number-system-part-3.html",
@@ -82124,7 +82347,12 @@
     "topic-quant-06-problems-on-numbers-part-3.html",
     "topic-quant-06-problems-on-numbers-part-4.html",
     "topic-quant-06-problems-on-numbers-part-5.html",
-    "topic-quant-06-problems-on-numbers-part-6.html"
+    "topic-quant-06-problems-on-numbers-part-6.html",
+    "topic-quant-07-problems-on-ages-part-1.html",
+    "topic-quant-07-problems-on-ages-part-2.html",
+    "topic-quant-07-problems-on-ages-part-3.html",
+    "topic-quant-07-problems-on-ages-part-4.html",
+    "topic-quant-07-problems-on-ages-part-5.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

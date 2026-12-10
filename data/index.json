@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T05:24:40.923Z",
+  "generatedAt": "2026-12-10T17:59:07.294Z",
   "stats": {
     "subjects": 7,
-    "categories": 67,
-    "topics": 197,
-    "quizzes": 197,
-    "questions": 4660,
+    "categories": 68,
+    "topics": 202,
+    "quizzes": 202,
+    "questions": 4785,
     "studentsPracticed": 12500
   },
   "site": {
@@ -4928,6 +4928,156 @@
           "landing": "/quiz-quant-01-number-system-part-4"
         },
         {
+          "id": "07 - Problems on Ages - MCQ - EN - Part 1",
+          "name": "Problems on Ages MCQ – Part 1",
+          "description": "",
+          "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 1.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796925427479,
+          "category": "07-problems-on-ages",
+          "language": "en",
+          "variants": {
+            "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 1.json",
+            "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 1.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Problems on Ages MCQ – Part 1",
+            "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-quant-07-problems-on-ages-part-1"
+        },
+        {
+          "id": "07 - Problems on Ages - MCQ - EN - Part 2",
+          "name": "Problems on Ages MCQ – Part 2",
+          "description": "",
+          "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 2.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796925427479,
+          "category": "07-problems-on-ages",
+          "language": "en",
+          "variants": {
+            "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 2.json",
+            "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 2.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Problems on Ages MCQ – Part 2",
+            "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-quant-07-problems-on-ages-part-2"
+        },
+        {
+          "id": "07 - Problems on Ages - MCQ - EN - Part 3",
+          "name": "Problems on Ages MCQ – Part 3",
+          "description": "",
+          "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 3.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796925427479,
+          "category": "07-problems-on-ages",
+          "language": "en",
+          "variants": {
+            "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 3.json",
+            "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 3.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Problems on Ages MCQ – Part 3",
+            "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-quant-07-problems-on-ages-part-3"
+        },
+        {
+          "id": "07 - Problems on Ages - MCQ - EN - Part 4",
+          "name": "Problems on Ages MCQ – Part 4",
+          "description": "",
+          "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 4.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796925427479,
+          "category": "07-problems-on-ages",
+          "language": "en",
+          "variants": {
+            "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 4.json",
+            "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 4.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Problems on Ages MCQ – Part 4",
+            "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-quant-07-problems-on-ages-part-4"
+        },
+        {
+          "id": "07 - Problems on Ages - MCQ - EN - Part 5",
+          "name": "Problems on Ages MCQ – Part 5",
+          "description": "",
+          "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 5.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796925427479,
+          "category": "07-problems-on-ages",
+          "language": "en",
+          "variants": {
+            "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 5.json",
+            "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 5.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Problems on Ages MCQ – Part 5",
+            "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 5"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-quant-07-problems-on-ages-part-5"
+        },
+        {
           "id": "06 - Problems on Numbers - MCQ - EN - Part 1",
           "name": "Problems on Numbers MCQ – Part 1",
           "description": "",
@@ -6422,6 +6572,165 @@
             }
           ],
           "landing": "/category-quant-06-problems-on-numbers"
+        },
+        {
+          "id": "07-problems-on-ages",
+          "name": "07   Problems On Ages",
+          "folder": "07 - Problems on Ages",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "07 - Problems on Ages - MCQ - EN - Part 1",
+              "name": "Problems on Ages MCQ – Part 1",
+              "description": "",
+              "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 1.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796925427479,
+              "category": "07-problems-on-ages",
+              "language": "en",
+              "variants": {
+                "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 1.json",
+                "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 1.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Problems on Ages MCQ – Part 1",
+                "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-quant-07-problems-on-ages-part-1"
+            },
+            {
+              "id": "07 - Problems on Ages - MCQ - EN - Part 2",
+              "name": "Problems on Ages MCQ – Part 2",
+              "description": "",
+              "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 2.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796925427479,
+              "category": "07-problems-on-ages",
+              "language": "en",
+              "variants": {
+                "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 2.json",
+                "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 2.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Problems on Ages MCQ – Part 2",
+                "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-quant-07-problems-on-ages-part-2"
+            },
+            {
+              "id": "07 - Problems on Ages - MCQ - EN - Part 3",
+              "name": "Problems on Ages MCQ – Part 3",
+              "description": "",
+              "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 3.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796925427479,
+              "category": "07-problems-on-ages",
+              "language": "en",
+              "variants": {
+                "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 3.json",
+                "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 3.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Problems on Ages MCQ – Part 3",
+                "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-quant-07-problems-on-ages-part-3"
+            },
+            {
+              "id": "07 - Problems on Ages - MCQ - EN - Part 4",
+              "name": "Problems on Ages MCQ – Part 4",
+              "description": "",
+              "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 4.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796925427479,
+              "category": "07-problems-on-ages",
+              "language": "en",
+              "variants": {
+                "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 4.json",
+                "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 4.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Problems on Ages MCQ – Part 4",
+                "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-quant-07-problems-on-ages-part-4"
+            },
+            {
+              "id": "07 - Problems on Ages - MCQ - EN - Part 5",
+              "name": "Problems on Ages MCQ – Part 5",
+              "description": "",
+              "file": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 5.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796925427479,
+              "category": "07-problems-on-ages",
+              "language": "en",
+              "variants": {
+                "en": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 5.json",
+                "pa": "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - PA - Part 5.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Problems on Ages MCQ – Part 5",
+                "pa": "ਉਮਰ ਸੰਬੰਧੀ ਸਵਾਲ MCQ – Part 5"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-quant-07-problems-on-ages-part-5"
+            }
+          ],
+          "landing": "/category-quant-07-problems-on-ages"
         }
       ],
       "landing": "/subject-quant"
@@ -12990,6 +13299,26 @@
     "questions/quant/06 - Problems on Numbers/06 - Problems on Numbers - MCQ - EN - Part 6.json": [
       "c084e7386e0d25d0",
       1795835384008
+    ],
+    "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 1.json": [
+      "73e5d3151d9fa412",
+      1796925427479
+    ],
+    "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 2.json": [
+      "012d3ab1018303e2",
+      1796925427479
+    ],
+    "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 3.json": [
+      "d7fb285bd5a72b5e",
+      1796925427479
+    ],
+    "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 4.json": [
+      "c2c46e00f2cd4dc7",
+      1796925427479
+    ],
+    "questions/quant/07 - Problems on Ages/07 - Problems on Ages - MCQ - EN - Part 5.json": [
+      "70430b9d7ebe3886",
+      1796925427479
     ],
     "questions/reasoning/01 - Number Series/01 - Number Series - MCQ - EN - Part 1.json": [
       "377cb5b0593c1210",
