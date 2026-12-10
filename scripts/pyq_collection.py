@@ -37,6 +37,8 @@ import json
 import re
 from pathlib import Path
 
+import pyq_analysis
+
 ROOT = Path(__file__).resolve().parents[1]
 COLL = "previous-year-questions"
 CONTENT = ROOT / "content" / COLL
@@ -312,6 +314,9 @@ def build(drops, err, warn, info=None):
             "url": f"{DOMAIN}/pyq/{slug}",
             "hub": "previous-year-questions.html",
         }
+        analysis = pyq_analysis.summary(slug)
+        if analysis:                      # pyq.html labels the card by it
+            exam["analysis"] = analysis
         exams.append(exam)
 
     if not exams:

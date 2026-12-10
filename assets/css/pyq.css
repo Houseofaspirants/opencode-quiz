@@ -1,0 +1,165 @@
+/* ============================================================================
+   pyq.css | House of Aspirants - paper analysis pages (/pyq/<exam>[/<paper>])
+   Loaded only by the pages scripts/pyq_analysis.py builds. Everything is
+   scoped to .pya and drawn from the tokens in style.css, so the light and the
+   dark theme both work. The class names are the ones the analyses are written
+   with (content/previous-year-questions/_analysis/).
+   ========================================================================== */
+.pya {
+  --pe: #16a34a; --pm: #d97706; --ph: #e11d48;
+  --tint: color-mix(in srgb, var(--brand) 9%, transparent);
+  --ink: var(--brand);                       /* brand colour as text */
+}
+html[data-theme="dark"] .pya { --ink: #a5b4fc; --tint: color-mix(in srgb, var(--brand) 22%, transparent); }
+.pya .eyebrow, .pya .btn-soft { color: var(--ink); }
+html:not([data-lang="en"]) .pya .en,
+html[data-lang="en"] .pya .pa { display: none; }
+
+/* head */
+.pya .page-hero .muted { max-width: 760px; }
+.pya .facts { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.pya .fact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 10px 16px; min-width: 96px; }
+.pya .fact b { display: block; font-size: 1.35rem; line-height: 1.25; color: var(--text); }
+.pya .fact > span { font-size: .82rem; color: var(--muted); }
+.pya-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.pya-nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-weight: 600; font-size: .92rem; text-decoration: none; }
+.pya-nav a:hover { border-color: var(--brand); color: var(--ink); }
+
+/* sections */
+.pya-body { padding-bottom: 56px; }
+.pya-sec, .pya-part { scroll-margin-top: calc(var(--header-h) + 14px); }
+.pya-sec { margin: 0 0 40px; min-width: 0; }
+.pya-sec h2, .pya-part .pya-sec > h3 { font-size: clamp(1.25rem, 2.6vw, 1.6rem); margin: 4px 0 14px; }
+.pya-part { border-top: 3px solid var(--brand); padding-top: 22px; margin-top: 14px; }
+.pya-part-head { background: var(--tint); border-radius: var(--r-md); padding: 20px 22px; margin-bottom: 30px; }
+.pya-part-head h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); margin: 0 0 6px; }
+.pya-part-head p { color: var(--text-2); margin: 0; max-width: 780px; }
+.pya .lead { color: var(--text-2); margin: 0 0 16px; max-width: 780px; font-size: 1rem; }
+.pya .sub { font-size: 1.1rem; margin: 26px 0 10px; }
+
+/* findings, notes */
+.pya .fnd2, .pya .fnd, .pya .note, .pya .tk > div, .pya .dgc { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 14px 18px; color: var(--text-2); }
+.pya .fnd2 { margin: 10px 0; }
+.pya .fnd2 b, .pya .fnd b, .pya .tk b { color: var(--text); }
+.pya .note { border-left: 4px solid var(--brand-3); margin: 0 0 18px; }
+.pya .tk, .pya .cols3, .pya .dg { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.pya .tk .n, .pya .fnd .n { display: block; font-size: 1.7rem; font-weight: 800; line-height: 1.2; color: var(--ink); margin-bottom: 4px; }
+
+/* difficulty bars */
+.pya .split { display: flex; height: 22px; border-radius: 7px; overflow: hidden; background: var(--bg-2); }
+.pya .split i { display: flex; align-items: center; justify-content: center; font-style: normal; font-size: .75rem; color: #fff; min-width: 0; }
+.pya .split i.e { background: var(--pe); } .pya .split i.m { background: var(--pm); } .pya .split i.h { background: var(--ph); }
+.pya .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; color: var(--text-2); margin: 8px 0 0; }
+.pya .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; }
+.pya .dgc h3, .pya .dgc h4 { font-size: 1rem; margin: 0 0 8px; }
+.pya .dgc .v { font-size: .86rem; color: var(--muted); margin-bottom: 10px; }
+.pya .sb { display: grid; grid-template-columns: 210px 1fr 80px; gap: 12px; align-items: center; margin: 9px 0; }
+.pya .sbn { font-size: .92rem; } .pya .sbv { font-weight: 800; } .pya .sbv small { color: var(--muted); font-weight: 500; }
+@media (max-width: 640px) { .pya .sb { grid-template-columns: 1fr 70px; } .pya .sbn { grid-column: 1 / -1; } }
+
+/* tables */
+.pya .tw { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); margin: 8px 0 18px; }
+.pya .tw table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+.pya .tw table:not(.gt):not(.hm) { min-width: 560px; }
+.pya .tw th, .pya .tw td { padding: 9px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+.pya .tw tr:last-child td { border-bottom: 0; }
+.pya .tw th { background: var(--surface-2); color: var(--text-2); font-size: .8rem; font-weight: 700; }
+.pya .gt tr.s td { background: var(--tint); font-weight: 800; }
+.pya .gt tr.ss td { color: var(--ink); font-weight: 700; }
+.pya .gt td.n, .pya .gt th.n { text-align: right; font-weight: 800; width: 48px; }
+.pya .gt td.sp { width: 38%; }
+.pya .hm th, .pya .hm td.c { text-align: center; } .pya .hm th:first-child { text-align: left; }
+.pya .hm td.c { font-weight: 700; } .pya .hm td.z { color: var(--muted); font-weight: 400; }
+.pya .hm td.grp { color: var(--ink); font-weight: 800; background: var(--surface-2); }
+@media (max-width: 560px) {
+  .pya .tw th, .pya .tw td { padding: 8px 9px; }
+  .pya .gt td[style*="28px"] { padding-left: 16px !important; }
+}
+
+/* answer key */
+.pya .kg { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; margin-top: 10px; }
+.pya .kg div { display: flex; justify-content: space-between; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: .88rem; }
+.pya .kg b { color: var(--ink); } .pya .kg .dr b { color: var(--pm); }
+
+/* questions */
+.pya .chips, .pya .chipset { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.pya .chip { background: var(--surface); border: 1px solid var(--border); color: var(--text-2); border-radius: 999px; padding: 7px 15px; font: inherit; font-size: .9rem; cursor: pointer; }
+.pya .chip.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+.pya .sqs { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.pya .sq { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 16px 18px; margin: 0 0 12px; }
+.pya .sqs .sq { margin: 0; }
+.pya .sqh { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; font-size: .84rem; color: var(--muted); font-weight: 600; }
+.pya .sqh em { font-style: normal; }
+.pya .tag, .pya .sqh em { background: var(--bg-2); color: var(--text-2); border-radius: 999px; padding: 2px 11px; font-size: .84rem; font-weight: 600; }
+.pya .dp, .pya .sqh .dE, .pya .sqh .dM, .pya .sqh .dH { font-style: normal; border-radius: 999px; padding: 2px 11px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.pya .dp.e, .pya .dE { background: color-mix(in srgb, var(--success) 14%, transparent); color: var(--success-text); }
+.pya .dp.m, .pya .dM { background: color-mix(in srgb, var(--warning) 16%, transparent); color: var(--warning-text); }
+.pya .dp.h, .pya .dH { background: color-mix(in srgb, var(--danger) 13%, transparent); color: var(--danger-text); }
+.pya .sqt, .pya .qt { font-weight: 600; margin: 0 0 8px; white-space: pre-line; overflow-wrap: anywhere; }
+.pya .sq ol { list-style: none; margin: 0; padding: 0; }
+.pya .sq ol li { padding: 6px 11px; border-radius: 8px; margin: 4px 0; background: var(--surface-2); font-size: .95rem; }
+.pya .sq ol li.ok { background: color-mix(in srgb, var(--success) 14%, transparent); outline: 1px solid color-mix(in srgb, var(--success) 45%, transparent); }
+.pya .sq details { margin-top: 10px; }
+.pya .sq summary { cursor: pointer; color: var(--ink); font-weight: 700; font-size: .93rem; }
+.pya .sq details p { margin: 8px 0 0; } .pya .sx { margin: 10px 0 0; font-size: .93rem; color: var(--text-2); }
+.pya .sx b, .pya .sq details b { color: var(--success-text); }
+
+/* chapter cards (Excise) */
+.pya .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+.pya .cards .card { padding: 18px; }
+.pya .card header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.pya .card h3, .pya .card h4 { font-size: 1.08rem; }
+.pya .big { font-size: 1.6rem; font-weight: 800; color: var(--ink); white-space: nowrap; } .pya .big small { font-size: .8rem; color: var(--muted); font-weight: 500; }
+.pya .ch { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 28px; gap: 4px 10px; align-items: center; margin-top: 11px; font-size: .92rem; }
+.pya .chb { height: 9px; background: var(--bg-2); border-radius: 6px; overflow: hidden; } .pya .chf { height: 100%; background: var(--brand); border-radius: 6px; }
+.pya .chv { font-weight: 800; text-align: right; } .pya .chq { grid-column: 1 / -1; font-size: .78rem; color: var(--muted); }
+.pya .pill { display: inline-block; margin-left: 8px; border-radius: 999px; padding: 2px 11px; font-size: .8rem; background: var(--tint); color: var(--ink); letter-spacing: 0; text-transform: none; }
+.pya .take { background: var(--tint); border-radius: var(--r-md); padding: 20px 22px; margin-top: 22px; }
+.pya .take ol { list-style: decimal; margin: 10px 0 0; padding-left: 22px; } .pya .take li { margin: 8px 0; color: var(--text-2); } .pya .take li b { color: var(--text); }
+.pya .rep { list-style: disc; padding-left: 20px; } .pya .rep li { margin: 6px 0; color: var(--text-2); }
+
+/* faq, method, documents */
+.pya .faq { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 13px 18px; margin: 10px 0; }
+.pya .faq summary { cursor: pointer; font-weight: 700; } .pya .faq > p { color: var(--text-2); margin: 10px 0 0; } .pya .faq .tw { margin-top: 14px; }
+.pya .meth { list-style: disc; color: var(--text-2); max-width: 820px; padding-left: 20px; margin: 0 0 14px; } .pya .meth li { margin: 6px 0; }
+.pya-docs { list-style: disc; padding-left: 20px; } .pya-docs small { color: var(--muted); }
+
+/* paper cards and PDF downloads */
+.pya-cards, .pya-dls { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+.pya-card, .pya-dl { display: flex; flex-direction: column; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 18px 20px; color: var(--text); text-decoration: none; }
+.pya-card:hover { border-color: var(--brand); }
+.pya-card b, .pya-dl b { font-size: 1.04rem; line-height: 1.4; overflow-wrap: anywhere; }
+.pya-card .split { height: 8px; } .pya-card small, .pya-dl small { color: var(--muted); font-size: .85rem; }
+.pya-go { color: var(--ink); font-weight: 700; font-size: .93rem; margin-top: auto; }
+.pya-dl-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+.pya-dls + .fnd2 { margin-top: 14px; }
+
+/* timed test */
+.pya .ttcard { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; background: var(--tint); border: 1px solid var(--border); border-radius: var(--r-md); padding: 20px 22px; }
+.pya .ttcard h2, .pya .ttcard h3 { font-size: 1.15rem; margin: 0 0 4px; } .pya .ttcard p { margin: 0; color: var(--text-2); max-width: 600px; }
+.pya.tt { display: none; position: fixed; inset: 0; z-index: 2000; overflow: auto; background: var(--bg); color: var(--text); }
+.pya.tt.on { display: block; }
+.pya .ttw { max-width: 820px; margin: 0 auto; padding: 28px 18px 80px; }
+.pya .ttw h2 { margin: 0 0 14px; font-size: 1.4rem; } .pya .ttw h3 { margin: 26px 0 8px; font-size: 1.08rem; }
+.pya .btn.o { background: transparent; border: 1px solid var(--border); color: var(--text); }
+.pya button.btn:not(.o):not(.btn-soft):not(.btn-ghost) { background: var(--brand); color: #fff; }
+.pya .ttsteps { list-style: decimal; color: var(--text-2); padding-left: 20px; } .pya .ttsteps li { margin: 6px 0; }
+.pya .ttset { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0; }
+.pya .ttset label { display: flex; flex-direction: column; gap: 6px; font-size: .86rem; color: var(--muted); font-weight: 700; }
+.pya .ttset input, .pya .ttset select { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; font-size: 1rem; min-width: 150px; }
+.pya .ttnote { color: var(--text-2); font-size: .92rem; margin: 10px 0; }
+.pya .ttact { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.pya .ttbar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 10px 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
+.pya .ttclock { font-size: 1.7rem; font-weight: 800; font-variant-numeric: tabular-nums; } .pya .ttclock.low { color: var(--danger-text); }
+.pya .ttcount { color: var(--text-2); font-size: .92rem; }
+.pya .ttgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 8px; }
+.pya .ttq { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 7px 10px; }
+.pya .ttn { width: 44px; font-size: .86rem; font-weight: 800; color: var(--muted); }
+.pya .bub { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--border); background: transparent; color: var(--text-2); font: inherit; font-weight: 800; cursor: pointer; }
+.pya .bub.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+.pya .clr { margin-left: auto; background: none; border: 0; color: var(--muted); font-size: 1.3rem; cursor: pointer; min-width: 30px; }
+.pya .ttscore { display: flex; flex-wrap: wrap; gap: 18px; align-items: baseline; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 16px 20px; }
+.pya .ttscore > div > b { font-size: 2.6rem; } .pya .ttsm { color: var(--text-2); } .pya .ttscore .ttsm b { font-size: inherit; color: var(--text); }
+.pya .tt-t { width: 100%; border-collapse: collapse; font-size: .92rem; } .pya .tt-t th, .pya .tt-t td { padding: 7px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+.pya .mini { display: inline-block; width: 60px; height: 7px; border-radius: 99px; background: var(--bg-2); vertical-align: middle; } .pya .mini i { display: block; height: 100%; border-radius: 99px; background: var(--pe); }
+.pya .ttmiss { color: var(--text-2); padding-left: 18px; font-size: .92rem; } .pya .ttmiss li { margin: 4px 0; } .pya .ttweak { margin: 12px 0; color: var(--text-2); }

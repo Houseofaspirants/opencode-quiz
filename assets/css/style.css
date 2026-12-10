@@ -3955,7 +3955,7 @@ body.rbv-open { overflow: hidden; }
 .pyq-file { display: inline-block; margin-left: 8px; font-size: 0.85rem; font-weight: 600; }
 .pyq-dl-row { display: block; }
 .pyq-dl-row + .pyq-dl-row { margin-top: 10px; }
-.pyq-exam .btn-row { flex-wrap: nowrap; gap: 8px; }
+.pyq-exam .btn-row { flex-wrap: nowrap; gap: 8px; margin-top: 14px; }
 .pyq-exam .btn-row .btn { flex: 1 1 0; min-width: 0; justify-content: center; padding-left: 10px; padding-right: 10px; }
 
 /* Hub language folders: one language of guides at a time. */

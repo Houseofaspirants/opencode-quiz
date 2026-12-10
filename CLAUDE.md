@@ -85,6 +85,15 @@ Gurpreet set these rules on 4 Dec 2026. Follow them whenever anything is added o
 
 See `content/README.md` for the full front-matter contract. Key rules: `title` ≤ 60 chars and `description` 140–160 chars (both required); `author` must exist in `data/authors.json`; unknown keys warn, missing required keys fail; `draft: true` / `status: draft|archived` publish nowhere; raw HTML in Markdown is escaped. Nothing is written to disk unless every file validates. A PDF dropped into a collection folder publishes from its file name alone.
 
+### Previous year papers: one page per paper analysis
+
+`scripts/pyq_analysis.py` (called by `build_content.py`) builds everything under `/pyq/<exam>` from hand-placed HTML in `content/previous-year-questions/_analysis/<exam slug>/<paper>/` (`index.html` = the paper's name, summary and part names; `paper-1.html`, `paper-2.html` = the analysis; `trend-<years>/index.html` = the trend report). The paper's folder name must contain its year. **Never put analysis HTML into `pyq/` itself**; that folder is generated. The page kind follows from what is on disk:
+
+- one paper: `/pyq/<exam>` is that paper's analysis. Trend + papers: the trend, then a card per paper at `/pyq/<exam>/<paper>`. Several papers, no trend: the cards. No analysis: the year-by-year PDF table.
+- Both parts of a paper share one page. The question paper and answer key PDFs always close the page; a PDF goes to the analysis that links it, else to the only paper of its year, else to "More PDFs" on the exam page, so none is ever dropped.
+- `sync_redirects()` rewrites the `/pyq/…` rows of `vercel.json` on every build, so an exam that gains a second paper gets its own redirects right.
+- An analysis states only what was counted in the real paper. Never invent a count, an answer or a key; where no official key exists, the page says so.
+
 ### PDFs are read on the page, never previewed
 
 A PDF under `content/study-material/` or `content/current-affairs/` is shown as text: when `<stem>.page.md` sits beside it, `hand_page()` in `build_content.py` makes that Markdown the page body and the PDF a single download at the foot (no preview, no in-page reader). `scripts/pdf_to_page.py` (run first by `publish.sh`, so by the watcher too) writes that file for every PDF that has none, using PyMuPDF from a git-ignored `.venv-pdf/` it creates itself. **The full text of a long PDF is never published** (the owner's rule): a study chapter over `CHAPTER_LIMIT` characters is written as a ~1,000–1,500 word summary (`chapter_summary()`: intro, key tables, quickest method per question type, common mistakes), a current-affairs issue as its highlights, and a file neither can read keeps its preview. It never overwrites an existing `.page.md`, so a hand-corrected page is safe; delete it (or use `--force <pdf>`) to regenerate. A scanned PDF with no text layer is skipped with a warning and keeps its preview.

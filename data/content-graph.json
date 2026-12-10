@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1182,
-  "edges": 10987,
+  "nodes": 1188,
+  "edges": 10738,
   "silos": 35,
   "clusters": 275,
   "pillars": 34
@@ -2938,6 +2938,18 @@
    "exams": [],
    "tags": [],
    "hub": "archives.html"
+  },
+  {
+   "id": "author-gurpreet-singh",
+   "url": "/author-gurpreet-singh",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "author-gurpreet-singh.html",
@@ -13895,8 +13907,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/chandigarh-police-constable/ch2023/",
-   "url": "/pyq/chandigarh-police-constable/ch2023/",
+   "id": "pyq/chandigarh-police-constable",
+   "url": "/pyq/chandigarh-police-constable",
    "type": "page",
    "template": "",
    "title": "",
@@ -13911,18 +13923,18 @@
    "url": "/pyq/chandigarh-police-constable/index.html",
    "type": "page",
    "template": "",
-   "title": "Chandigarh Police Constable Previous Year Papers",
+   "title": "Chandigarh Police Constable 2023 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Chandigarh Police Constable Previous Year Papers"
+    "Chandigarh Police Constable 2023 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-building-inspector/bi2022/",
-   "url": "/pyq/ppsc-building-inspector/bi2022/",
+   "id": "pyq/ppsc-building-inspector",
+   "url": "/pyq/ppsc-building-inspector",
    "type": "page",
    "template": "",
    "title": "",
@@ -13937,18 +13949,18 @@
    "url": "/pyq/ppsc-building-inspector/index.html",
    "type": "page",
    "template": "",
-   "title": "PPSC Building Inspector Previous Year Papers",
+   "title": "PPSC Building Inspector 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PPSC Building Inspector Previous Year Papers"
+    "PPSC Building Inspector 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-cooperative-inspector/ci2022/",
-   "url": "/pyq/ppsc-cooperative-inspector/ci2022/",
+   "id": "pyq/ppsc-cooperative-inspector",
+   "url": "/pyq/ppsc-cooperative-inspector",
    "type": "page",
    "template": "",
    "title": "",
@@ -13963,18 +13975,18 @@
    "url": "/pyq/ppsc-cooperative-inspector/index.html",
    "type": "page",
    "template": "",
-   "title": "PPSC Cooperative Inspector Previous Year Papers",
+   "title": "PPSC Cooperative Inspector 2022 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PPSC Cooperative Inspector Previous Year Papers"
+    "PPSC Cooperative Inspector 2022 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-draftsman/dr2022/",
-   "url": "/pyq/ppsc-draftsman/dr2022/",
+   "id": "pyq/ppsc-draftsman",
+   "url": "/pyq/ppsc-draftsman",
    "type": "page",
    "template": "",
    "title": "",
@@ -13989,18 +14001,18 @@
    "url": "/pyq/ppsc-draftsman/index.html",
    "type": "page",
    "template": "",
-   "title": "PPSC Draftsman & Head Draftsman Previous Year Papers",
+   "title": "PPSC Draftsman & Head Draftsman 2022 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PPSC Draftsman & Head Draftsman Previous Year Papers"
+    "PPSC Draftsman & Head Draftsman 2022 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-functional-manager/fm2022/",
-   "url": "/pyq/ppsc-functional-manager/fm2022/",
+   "id": "pyq/ppsc-functional-manager",
+   "url": "/pyq/ppsc-functional-manager",
    "type": "page",
    "template": "",
    "title": "",
@@ -14015,32 +14027,44 @@
    "url": "/pyq/ppsc-functional-manager/index.html",
    "type": "page",
    "template": "",
-   "title": "PPSC Functional Manager Previous Year Papers",
+   "title": "PPSC Functional Manager 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PPSC Functional Manager Previous Year Papers"
+    "PPSC Functional Manager 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
+  },
+  {
+   "id": "pyq/ppsc-junior-auditor",
+   "url": "/pyq/ppsc-junior-auditor",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "pyq/ppsc-junior-auditor/index.html",
    "url": "/pyq/ppsc-junior-auditor/index.html",
    "type": "page",
    "template": "",
-   "title": "PPSC Junior Auditor Previous Year Papers",
+   "title": "PPSC Junior Auditor 2024: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PPSC Junior Auditor Previous Year Papers"
+    "PPSC Junior Auditor 2024: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-junior-auditor/ja2024/",
-   "url": "/pyq/ppsc-junior-auditor/ja2024/",
+   "id": "pyq/ppsc-naib-tehsildar",
+   "url": "/pyq/ppsc-naib-tehsildar",
    "type": "page",
    "template": "",
    "title": "",
@@ -14065,8 +14089,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/ppsc-naib-tehsildar/nt2022/",
-   "url": "/pyq/ppsc-naib-tehsildar/nt2022/",
+   "id": "pyq/ppsc-naib-tehsildar/nt2022",
+   "url": "/pyq/ppsc-naib-tehsildar/nt2022",
    "type": "page",
    "template": "",
    "title": "",
@@ -14077,20 +14101,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/ppsc-naib-tehsildar/nt2023/",
-   "url": "/pyq/ppsc-naib-tehsildar/nt2023/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/ppsc-naib-tehsildar/trend-2022-2023/",
-   "url": "/pyq/ppsc-naib-tehsildar/trend-2022-2023/",
+   "id": "pyq/ppsc-naib-tehsildar/nt2023",
+   "url": "/pyq/ppsc-naib-tehsildar/nt2023",
    "type": "page",
    "template": "",
    "title": "",
@@ -14115,8 +14127,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-anganwadi-supervisor/an2022/",
-   "url": "/pyq/psssb-anganwadi-supervisor/an2022/",
+   "id": "pyq/psssb-anganwadi-supervisor",
+   "url": "/pyq/psssb-anganwadi-supervisor",
    "type": "page",
    "template": "",
    "title": "",
@@ -14131,18 +14143,30 @@
    "url": "/pyq/psssb-anganwadi-supervisor/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Anganwadi Supervisor Previous Year Papers",
+   "title": "PSSSB Anganwadi Supervisor 2022 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Anganwadi Supervisor Previous Year Papers"
+    "PSSSB Anganwadi Supervisor 2022 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk-accounts/ca2022/",
-   "url": "/pyq/psssb-clerk-accounts/ca2022/",
+   "id": "pyq/psssb-clerk",
+   "url": "/pyq/psssb-clerk",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-clerk-accounts",
+   "url": "/pyq/psssb-clerk-accounts",
    "type": "page",
    "template": "",
    "title": "",
@@ -14157,18 +14181,18 @@
    "url": "/pyq/psssb-clerk-accounts/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Clerk Accounts Previous Year Papers",
+   "title": "PSSSB Clerk Accounts 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Clerk Accounts Previous Year Papers"
+    "PSSSB Clerk Accounts 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk-cum-data-entry-operator/cd2023/",
-   "url": "/pyq/psssb-clerk-cum-data-entry-operator/cd2023/",
+   "id": "pyq/psssb-clerk-cum-data-entry-operator",
+   "url": "/pyq/psssb-clerk-cum-data-entry-operator",
    "type": "page",
    "template": "",
    "title": "",
@@ -14183,18 +14207,18 @@
    "url": "/pyq/psssb-clerk-cum-data-entry-operator/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Clerk cum Data Entry Operator Papers",
+   "title": "PSSSB Clerk cum Data Entry Operator 2023 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Clerk cum Data Entry Operator Papers"
+    "PSSSB Clerk cum Data Entry Operator 2023 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk-it/cit2022/",
-   "url": "/pyq/psssb-clerk-it/cit2022/",
+   "id": "pyq/psssb-clerk-it",
+   "url": "/pyq/psssb-clerk-it",
    "type": "page",
    "template": "",
    "title": "",
@@ -14205,8 +14229,20 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk-it/cit2026/",
-   "url": "/pyq/psssb-clerk-it/cit2026/",
+   "id": "pyq/psssb-clerk-it/cit2022",
+   "url": "/pyq/psssb-clerk-it/cit2022",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-clerk-it/cit2026",
+   "url": "/pyq/psssb-clerk-it/cit2026",
    "type": "page",
    "template": "",
    "title": "",
@@ -14231,20 +14267,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk-it/trend-2022-2026/",
-   "url": "/pyq/psssb-clerk-it/trend-2022-2026/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-clerk-legal/cl2023/",
-   "url": "/pyq/psssb-clerk-legal/cl2023/",
+   "id": "pyq/psssb-clerk-legal",
+   "url": "/pyq/psssb-clerk-legal",
    "type": "page",
    "template": "",
    "title": "",
@@ -14259,18 +14283,18 @@
    "url": "/pyq/psssb-clerk-legal/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Clerk Legal Previous Year Papers",
+   "title": "PSSSB Clerk Legal 2023: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Clerk Legal Previous Year Papers"
+    "PSSSB Clerk Legal 2023: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk/2021-evening/",
-   "url": "/pyq/psssb-clerk/2021-evening/",
+   "id": "pyq/psssb-clerk/2021-evening",
+   "url": "/pyq/psssb-clerk/2021-evening",
    "type": "page",
    "template": "",
    "title": "",
@@ -14281,8 +14305,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk/2021-morning/",
-   "url": "/pyq/psssb-clerk/2021-morning/",
+   "id": "pyq/psssb-clerk/2021-morning",
+   "url": "/pyq/psssb-clerk/2021-morning",
    "type": "page",
    "template": "",
    "title": "",
@@ -14293,8 +14317,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk/2023/",
-   "url": "/pyq/psssb-clerk/2023/",
+   "id": "pyq/psssb-clerk/2023",
+   "url": "/pyq/psssb-clerk/2023",
    "type": "page",
    "template": "",
    "title": "",
@@ -14305,8 +14329,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk/2024/",
-   "url": "/pyq/psssb-clerk/2024/",
+   "id": "pyq/psssb-clerk/2024",
+   "url": "/pyq/psssb-clerk/2024",
    "type": "page",
    "template": "",
    "title": "",
@@ -14317,8 +14341,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-clerk/2026/",
-   "url": "/pyq/psssb-clerk/2026/",
+   "id": "pyq/psssb-clerk/2026",
+   "url": "/pyq/psssb-clerk/2026",
    "type": "page",
    "template": "",
    "title": "",
@@ -14343,20 +14367,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-clerk/trend-2021-2026/",
-   "url": "/pyq/psssb-clerk/trend-2021-2026/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/psssb-dairy-development-inspector/dairy2022/",
-   "url": "/pyq/psssb-dairy-development-inspector/dairy2022/",
+   "id": "pyq/psssb-dairy-development-inspector",
+   "url": "/pyq/psssb-dairy-development-inspector",
    "type": "page",
    "template": "",
    "title": "",
@@ -14371,18 +14383,18 @@
    "url": "/pyq/psssb-dairy-development-inspector/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Dairy Development Inspector Papers",
+   "title": "PSSSB Dairy Development Inspector 2022 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Dairy Development Inspector Papers"
+    "PSSSB Dairy Development Inspector 2022 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-driver/dr2023/",
-   "url": "/pyq/psssb-driver/dr2023/",
+   "id": "pyq/psssb-driver",
+   "url": "/pyq/psssb-driver",
    "type": "page",
    "template": "",
    "title": "",
@@ -14397,14 +14409,38 @@
    "url": "/pyq/psssb-driver/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Driver Previous Year Papers",
+   "title": "PSSSB Driver 2023: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Driver Previous Year Papers"
+    "PSSSB Driver 2023: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
+  },
+  {
+   "id": "pyq/psssb-excise-taxation-inspector",
+   "url": "/pyq/psssb-excise-taxation-inspector",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-excise-taxation-inspector/2026",
+   "url": "/pyq/psssb-excise-taxation-inspector/2026",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
   },
   {
    "id": "pyq/psssb-excise-taxation-inspector/index.html",
@@ -14421,8 +14457,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-fireman/fm2023/",
-   "url": "/pyq/psssb-fireman/fm2023/",
+   "id": "pyq/psssb-fireman",
+   "url": "/pyq/psssb-fireman",
    "type": "page",
    "template": "",
    "title": "",
@@ -14437,18 +14473,18 @@
    "url": "/pyq/psssb-fireman/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Fireman Previous Year Papers",
+   "title": "PSSSB Fireman 2023: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Fireman Previous Year Papers"
+    "PSSSB Fireman 2023: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-forest-guard/fg2022/",
-   "url": "/pyq/psssb-forest-guard/fg2022/",
+   "id": "pyq/psssb-forest-guard",
+   "url": "/pyq/psssb-forest-guard",
    "type": "page",
    "template": "",
    "title": "",
@@ -14463,18 +14499,18 @@
    "url": "/pyq/psssb-forest-guard/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Forest Guard Previous Year Papers",
+   "title": "PSSSB Forest Guard 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Forest Guard Previous Year Papers"
+    "PSSSB Forest Guard 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-forester/forester2022/",
-   "url": "/pyq/psssb-forester/forester2022/",
+   "id": "pyq/psssb-forester",
+   "url": "/pyq/psssb-forester",
    "type": "page",
    "template": "",
    "title": "",
@@ -14489,18 +14525,18 @@
    "url": "/pyq/psssb-forester/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Forester Previous Year Papers",
+   "title": "PSSSB Forester 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Forester Previous Year Papers"
+    "PSSSB Forester 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-group-d/gd2026/",
-   "url": "/pyq/psssb-group-d/gd2026/",
+   "id": "pyq/psssb-group-d",
+   "url": "/pyq/psssb-group-d",
    "type": "page",
    "template": "",
    "title": "",
@@ -14515,18 +14551,18 @@
    "url": "/pyq/psssb-group-d/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Group D Previous Year Papers",
+   "title": "PSSSB Group D 2026: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Group D Previous Year Papers"
+    "PSSSB Group D 2026: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-horticulture-supervisor/horticulture2022/",
-   "url": "/pyq/psssb-horticulture-supervisor/horticulture2022/",
+   "id": "pyq/psssb-horticulture-supervisor",
+   "url": "/pyq/psssb-horticulture-supervisor",
    "type": "page",
    "template": "",
    "title": "",
@@ -14541,18 +14577,18 @@
    "url": "/pyq/psssb-horticulture-supervisor/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Supervisor (Horticulture) Previous Year Papers",
+   "title": "PSSSB Supervisor (Horticulture) 2022 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Supervisor (Horticulture) Previous Year Papers"
+    "PSSSB Supervisor (Horticulture) 2022 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-hostel-superintendent/hs2022/",
-   "url": "/pyq/psssb-hostel-superintendent/hs2022/",
+   "id": "pyq/psssb-hostel-superintendent",
+   "url": "/pyq/psssb-hostel-superintendent",
    "type": "page",
    "template": "",
    "title": "",
@@ -14563,8 +14599,20 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-hostel-superintendent/hs2026/",
-   "url": "/pyq/psssb-hostel-superintendent/hs2026/",
+   "id": "pyq/psssb-hostel-superintendent/hs2022",
+   "url": "/pyq/psssb-hostel-superintendent/hs2022",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-hostel-superintendent/hs2026",
+   "url": "/pyq/psssb-hostel-superintendent/hs2026",
    "type": "page",
    "template": "",
    "title": "",
@@ -14589,8 +14637,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-instructor/in2025/",
-   "url": "/pyq/psssb-instructor/in2025/",
+   "id": "pyq/psssb-instructor",
+   "url": "/pyq/psssb-instructor",
    "type": "page",
    "template": "",
    "title": "",
@@ -14605,18 +14653,18 @@
    "url": "/pyq/psssb-instructor/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Instructor Previous Year Papers",
+   "title": "PSSSB Instructor 2025: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Instructor Previous Year Papers"
+    "PSSSB Instructor 2025: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-27-aug-shift-1/",
-   "url": "/pyq/psssb-jail-warder/2021-27-aug-shift-1/",
+   "id": "pyq/psssb-jail-warder",
+   "url": "/pyq/psssb-jail-warder",
    "type": "page",
    "template": "",
    "title": "",
@@ -14627,8 +14675,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-27-aug-shift-2/",
-   "url": "/pyq/psssb-jail-warder/2021-27-aug-shift-2/",
+   "id": "pyq/psssb-jail-warder/2021-27-aug-shift-1",
+   "url": "/pyq/psssb-jail-warder/2021-27-aug-shift-1",
    "type": "page",
    "template": "",
    "title": "",
@@ -14639,8 +14687,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-28-aug-shift-1/",
-   "url": "/pyq/psssb-jail-warder/2021-28-aug-shift-1/",
+   "id": "pyq/psssb-jail-warder/2021-27-aug-shift-2",
+   "url": "/pyq/psssb-jail-warder/2021-27-aug-shift-2",
    "type": "page",
    "template": "",
    "title": "",
@@ -14651,8 +14699,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-28-aug-shift-2/",
-   "url": "/pyq/psssb-jail-warder/2021-28-aug-shift-2/",
+   "id": "pyq/psssb-jail-warder/2021-28-aug-shift-1",
+   "url": "/pyq/psssb-jail-warder/2021-28-aug-shift-1",
    "type": "page",
    "template": "",
    "title": "",
@@ -14663,8 +14711,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-29-aug-shift-1/",
-   "url": "/pyq/psssb-jail-warder/2021-29-aug-shift-1/",
+   "id": "pyq/psssb-jail-warder/2021-28-aug-shift-2",
+   "url": "/pyq/psssb-jail-warder/2021-28-aug-shift-2",
    "type": "page",
    "template": "",
    "title": "",
@@ -14675,8 +14723,20 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-jail-warder/2021-29-aug-shift-2/",
-   "url": "/pyq/psssb-jail-warder/2021-29-aug-shift-2/",
+   "id": "pyq/psssb-jail-warder/2021-29-aug-shift-1",
+   "url": "/pyq/psssb-jail-warder/2021-29-aug-shift-1",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-jail-warder/2021-29-aug-shift-2",
+   "url": "/pyq/psssb-jail-warder/2021-29-aug-shift-2",
    "type": "page",
    "template": "",
    "title": "",
@@ -14701,22 +14761,34 @@
    "hub": "previous-year-questions.html"
   },
   {
+   "id": "pyq/psssb-junior-draftsman",
+   "url": "/pyq/psssb-junior-draftsman",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "pyq/psssb-junior-draftsman/index.html",
    "url": "/pyq/psssb-junior-draftsman/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Junior Draftsman (Civil) Previous Year Papers",
+   "title": "PSSSB Junior Draftsman (Civil) 2021 Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Junior Draftsman (Civil) Previous Year Papers"
+    "PSSSB Junior Draftsman (Civil) 2021 Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-junior-draftsman/jd2021/",
-   "url": "/pyq/psssb-junior-draftsman/jd2021/",
+   "id": "pyq/psssb-lab-attendant",
+   "url": "/pyq/psssb-lab-attendant",
    "type": "page",
    "template": "",
    "title": "",
@@ -14731,26 +14803,14 @@
    "url": "/pyq/psssb-lab-attendant/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Lab Attendant Previous Year Papers",
+   "title": "PSSSB Lab Attendant 2025: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Lab Attendant Previous Year Papers"
+    "PSSSB Lab Attendant 2025: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
-  },
-  {
-   "id": "pyq/psssb-lab-attendant/la2025/",
-   "url": "/pyq/psssb-lab-attendant/la2025/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
   },
   {
    "id": "pyq/psssb-panchayat-secretary/index.html",
@@ -14767,8 +14827,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-patwari/2021-paper-1/",
-   "url": "/pyq/psssb-patwari/2021-paper-1/",
+   "id": "pyq/psssb-patwari",
+   "url": "/pyq/psssb-patwari",
    "type": "page",
    "template": "",
    "title": "",
@@ -14779,8 +14839,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-patwari/2021-paper-2/",
-   "url": "/pyq/psssb-patwari/2021-paper-2/",
+   "id": "pyq/psssb-patwari/2021-paper-1",
+   "url": "/pyq/psssb-patwari/2021-paper-1",
    "type": "page",
    "template": "",
    "title": "",
@@ -14791,8 +14851,20 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-patwari/2023-joint-exam/",
-   "url": "/pyq/psssb-patwari/2023-joint-exam/",
+   "id": "pyq/psssb-patwari/2021-paper-2",
+   "url": "/pyq/psssb-patwari/2021-paper-2",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-patwari/2023-joint-exam",
+   "url": "/pyq/psssb-patwari/2023-joint-exam",
    "type": "page",
    "template": "",
    "title": "",
@@ -14817,8 +14889,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-patwari/trend-2021-2023/",
-   "url": "/pyq/psssb-patwari/trend-2021-2023/",
+   "id": "pyq/psssb-restorer-lab-assistant",
+   "url": "/pyq/psssb-restorer-lab-assistant",
    "type": "page",
    "template": "",
    "title": "",
@@ -14843,8 +14915,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-restorer-lab-assistant/re2023/",
-   "url": "/pyq/psssb-restorer-lab-assistant/re2023/",
+   "id": "pyq/psssb-school-librarian",
+   "url": "/pyq/psssb-school-librarian",
    "type": "page",
    "template": "",
    "title": "",
@@ -14859,18 +14931,18 @@
    "url": "/pyq/psssb-school-librarian/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB School Librarian Previous Year Papers",
+   "title": "PSSSB School Librarian 2022: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB School Librarian Previous Year Papers"
+    "PSSSB School Librarian 2022: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-school-librarian/sl2022/",
-   "url": "/pyq/psssb-school-librarian/sl2022/",
+   "id": "pyq/psssb-senior-technical-assistant",
+   "url": "/pyq/psssb-senior-technical-assistant",
    "type": "page",
    "template": "",
    "title": "",
@@ -14895,8 +14967,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-senior-technical-assistant/sta-chem2022/",
-   "url": "/pyq/psssb-senior-technical-assistant/sta-chem2022/",
+   "id": "pyq/psssb-senior-technical-assistant/sta-chem2022",
+   "url": "/pyq/psssb-senior-technical-assistant/sta-chem2022",
    "type": "page",
    "template": "",
    "title": "",
@@ -14907,8 +14979,20 @@
    "hub": ""
   },
   {
-   "id": "pyq/psssb-senior-technical-assistant/sta-math2022/",
-   "url": "/pyq/psssb-senior-technical-assistant/sta-math2022/",
+   "id": "pyq/psssb-senior-technical-assistant/sta-math2022",
+   "url": "/pyq/psssb-senior-technical-assistant/sta-math2022",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/psssb-steno-typist",
+   "url": "/pyq/psssb-steno-typist",
    "type": "page",
    "template": "",
    "title": "",
@@ -14933,8 +15017,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-steno-typist/st2023/",
-   "url": "/pyq/psssb-steno-typist/st2023/",
+   "id": "pyq/psssb-surveyor",
+   "url": "/pyq/psssb-surveyor",
    "type": "page",
    "template": "",
    "title": "",
@@ -14949,18 +15033,18 @@
    "url": "/pyq/psssb-surveyor/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Surveyor Previous Year Papers",
+   "title": "PSSSB Surveyor 2025: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Surveyor Previous Year Papers"
+    "PSSSB Surveyor 2025: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/psssb-surveyor/su2025/",
-   "url": "/pyq/psssb-surveyor/su2025/",
+   "id": "pyq/psssb-technical-assistant",
+   "url": "/pyq/psssb-technical-assistant",
    "type": "page",
    "template": "",
    "title": "",
@@ -14975,26 +15059,14 @@
    "url": "/pyq/psssb-technical-assistant/index.html",
    "type": "page",
    "template": "",
-   "title": "PSSSB Technical Assistant Previous Year Papers",
+   "title": "PSSSB Technical Assistant 2021: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "PSSSB Technical Assistant Previous Year Papers"
+    "PSSSB Technical Assistant 2021: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
-  },
-  {
-   "id": "pyq/psssb-technical-assistant/ta2021/",
-   "url": "/pyq/psssb-technical-assistant/ta2021/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
   },
   {
    "id": "pyq/psssb-veterinary-inspector/index.html",
@@ -15025,8 +15097,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-ett-teacher/2023/",
-   "url": "/pyq/punjab-ett-teacher/2023/",
+   "id": "pyq/punjab-ett-teacher",
+   "url": "/pyq/punjab-ett-teacher",
    "type": "page",
    "template": "",
    "title": "",
@@ -15041,11 +15113,11 @@
    "url": "/pyq/punjab-ett-teacher/index.html",
    "type": "page",
    "template": "",
-   "title": "Punjab ETT Teacher Previous Year Papers",
+   "title": "Punjab ETT Teacher 2023: Previous Year Paper Analysis",
    "lang": "en",
    "subjects": [],
    "exams": [
-    "Punjab ETT Teacher Previous Year Papers"
+    "Punjab ETT Teacher 2023: Previous Year Paper Analysis"
    ],
    "tags": [],
    "hub": "previous-year-questions.html"
@@ -15093,8 +15165,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-police-constable-intelligence-investigation/ii2021/",
-   "url": "/pyq/punjab-police-constable-intelligence-investigation/ii2021/",
+   "id": "pyq/punjab-police-constable",
+   "url": "/pyq/punjab-police-constable",
    "type": "page",
    "template": "",
    "title": "",
@@ -15105,8 +15177,32 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-constable-intelligence-investigation/ii2022/",
-   "url": "/pyq/punjab-police-constable-intelligence-investigation/ii2022/",
+   "id": "pyq/punjab-police-constable-intelligence-investigation",
+   "url": "/pyq/punjab-police-constable-intelligence-investigation",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/punjab-police-constable-intelligence-investigation/ii2021",
+   "url": "/pyq/punjab-police-constable-intelligence-investigation/ii2021",
+   "type": "page",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "pyq/punjab-police-constable-intelligence-investigation/ii2022",
+   "url": "/pyq/punjab-police-constable-intelligence-investigation/ii2022",
    "type": "page",
    "template": "",
    "title": "",
@@ -15131,8 +15227,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-police-constable-intelligence-investigation/trend-2021-2022/",
-   "url": "/pyq/punjab-police-constable-intelligence-investigation/trend-2021-2022/",
+   "id": "pyq/punjab-police-constable/constable2021",
+   "url": "/pyq/punjab-police-constable/constable2021",
    "type": "page",
    "template": "",
    "title": "",
@@ -15143,8 +15239,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-constable/constable2021/",
-   "url": "/pyq/punjab-police-constable/constable2021/",
+   "id": "pyq/punjab-police-constable/constable2023",
+   "url": "/pyq/punjab-police-constable/constable2023",
    "type": "page",
    "template": "",
    "title": "",
@@ -15155,8 +15251,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-constable/constable2023/",
-   "url": "/pyq/punjab-police-constable/constable2023/",
+   "id": "pyq/punjab-police-constable/constable2024",
+   "url": "/pyq/punjab-police-constable/constable2024",
    "type": "page",
    "template": "",
    "title": "",
@@ -15167,20 +15263,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-constable/constable2024/",
-   "url": "/pyq/punjab-police-constable/constable2024/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-police-constable/constable2025/",
-   "url": "/pyq/punjab-police-constable/constable2025/",
+   "id": "pyq/punjab-police-constable/constable2025",
+   "url": "/pyq/punjab-police-constable/constable2025",
    "type": "page",
    "template": "",
    "title": "",
@@ -15205,8 +15289,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-police-constable/trend-2021-2025/",
-   "url": "/pyq/punjab-police-constable/trend-2021-2025/",
+   "id": "pyq/punjab-police-head-constable",
+   "url": "/pyq/punjab-police-head-constable",
    "type": "page",
    "template": "",
    "title": "",
@@ -15217,8 +15301,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-head-constable/2021/",
-   "url": "/pyq/punjab-police-head-constable/2021/",
+   "id": "pyq/punjab-police-head-constable/2021",
+   "url": "/pyq/punjab-police-head-constable/2021",
    "type": "page",
    "template": "",
    "title": "",
@@ -15229,8 +15313,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-head-constable/2022/",
-   "url": "/pyq/punjab-police-head-constable/2022/",
+   "id": "pyq/punjab-police-head-constable/2022",
+   "url": "/pyq/punjab-police-head-constable/2022",
    "type": "page",
    "template": "",
    "title": "",
@@ -15255,8 +15339,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-police-head-constable/trend-2021-2022/",
-   "url": "/pyq/punjab-police-head-constable/trend-2021-2022/",
+   "id": "pyq/punjab-police-sub-inspector",
+   "url": "/pyq/punjab-police-sub-inspector",
    "type": "page",
    "template": "",
    "title": "",
@@ -15267,8 +15351,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-sub-inspector/2022/",
-   "url": "/pyq/punjab-police-sub-inspector/2022/",
+   "id": "pyq/punjab-police-sub-inspector/2022",
+   "url": "/pyq/punjab-police-sub-inspector/2022",
    "type": "page",
    "template": "",
    "title": "",
@@ -15293,8 +15377,8 @@
    "hub": "previous-year-questions.html"
   },
   {
-   "id": "pyq/punjab-police-sub-inspector/si2021/",
-   "url": "/pyq/punjab-police-sub-inspector/si2021/",
+   "id": "pyq/punjab-police-sub-inspector/si2021",
+   "url": "/pyq/punjab-police-sub-inspector/si2021",
    "type": "page",
    "template": "",
    "title": "",
@@ -15305,20 +15389,8 @@
    "hub": ""
   },
   {
-   "id": "pyq/punjab-police-sub-inspector/si2023/",
-   "url": "/pyq/punjab-police-sub-inspector/si2023/",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pyq/punjab-police-sub-inspector/trend-2021-2023/",
-   "url": "/pyq/punjab-police-sub-inspector/trend-2021-2023/",
+   "id": "pyq/punjab-police-sub-inspector/si2023",
+   "url": "/pyq/punjab-police-sub-inspector/si2023",
    "type": "page",
    "template": "",
    "title": "",
@@ -78725,37 +78797,13 @@
   },
   {
    "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/chandigarh-police-constable/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78767,55 +78815,19 @@
   },
   {
    "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "pyq/chandigarh-police-constable/ch2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "pyq/chandigarh-police-constable/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/chandigarh-police-constable/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/chandigarh-police-constable",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-building-inspector/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78827,55 +78839,19 @@
   },
   {
    "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "pyq/ppsc-building-inspector/bi2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "pyq/ppsc-building-inspector/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-building-inspector/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-building-inspector",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-cooperative-inspector/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78887,55 +78863,19 @@
   },
   {
    "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "pyq/ppsc-cooperative-inspector/ci2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "pyq/ppsc-cooperative-inspector/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-cooperative-inspector/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-cooperative-inspector",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-draftsman/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-draftsman/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -78947,55 +78887,19 @@
   },
   {
    "from": "pyq/ppsc-draftsman/index.html",
-   "to": "pyq/ppsc-draftsman/dr2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "pyq/ppsc-draftsman/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-draftsman/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-draftsman",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-functional-manager/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79007,55 +78911,19 @@
   },
   {
    "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "pyq/ppsc-functional-manager/fm2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "pyq/ppsc-functional-manager/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-functional-manager/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-functional-manager",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-junior-auditor/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79067,61 +78935,19 @@
   },
   {
    "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "pyq/ppsc-junior-auditor/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "pyq/ppsc-junior-auditor/ja2024/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-junior-auditor/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-junior-auditor",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "exam-naib-tehsildar.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -79139,31 +78965,19 @@
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "pyq/ppsc-naib-tehsildar/index.html",
+   "to": "pyq/ppsc-naib-tehsildar",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "pyq/ppsc-naib-tehsildar/nt2022/",
+   "to": "pyq/ppsc-naib-tehsildar/nt2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "pyq/ppsc-naib-tehsildar/nt2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "pyq/ppsc-naib-tehsildar/trend-2022-2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/ppsc-naib-tehsildar/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/ppsc-naib-tehsildar/nt2023",
    "rel": "contextual",
    "weight": 1
   },
@@ -79235,43 +79049,7 @@
   },
   {
    "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "category-computer-01-fundamentals-of-computers",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "category-gk-culture-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "category-quant-01-number-system",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "category-reasoning-01-number-series",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79283,79 +79061,19 @@
   },
   {
    "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "pyq/psssb-anganwadi-supervisor/an2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "pyq/psssb-anganwadi-supervisor/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-anganwadi-supervisor/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-anganwadi-supervisor",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "category-english-06-subject-verb-agreement",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "category-punjabi-16-shudh-ashudh-spelling",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "category-reasoning-01-number-series",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "exam-clerk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79367,61 +79085,19 @@
   },
   {
    "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "pyq/psssb-clerk-accounts/ca2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "pyq/psssb-clerk-accounts/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-accounts/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-clerk-accounts",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "exam-clerk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79433,61 +79109,19 @@
   },
   {
    "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "pyq/psssb-clerk-cum-data-entry-operator/cd2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-cum-data-entry-operator/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-clerk-cum-data-entry-operator",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-it/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "exam-clerk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79499,73 +79133,31 @@
   },
   {
    "from": "pyq/psssb-clerk-it/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-it/index.html",
-   "to": "pyq/psssb-clerk-it/cit2022/",
+   "to": "pyq/psssb-clerk-it",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-it/index.html",
-   "to": "pyq/psssb-clerk-it/cit2026/",
+   "to": "pyq/psssb-clerk-it/cit2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-it/index.html",
-   "to": "pyq/psssb-clerk-it/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "pyq/psssb-clerk-it/trend-2022-2026/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-it/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-clerk-it/cit2026",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "exam-clerk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79577,61 +79169,19 @@
   },
   {
    "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "pyq/psssb-clerk-legal/cl2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "pyq/psssb-clerk-legal/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk-legal/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-clerk-legal",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "exam-clerk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79643,85 +79193,49 @@
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/2021-evening/",
+   "to": "pyq/psssb-clerk",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/2021-morning/",
+   "to": "pyq/psssb-clerk/2021-evening",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/2023/",
+   "to": "pyq/psssb-clerk/2021-morning",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/2024/",
+   "to": "pyq/psssb-clerk/2023",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/2026/",
+   "to": "pyq/psssb-clerk/2024",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "pyq/psssb-clerk/trend-2021-2026/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-clerk/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-clerk/2026",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79733,67 +79247,19 @@
   },
   {
    "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "pyq/psssb-dairy-development-inspector/dairy2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "pyq/psssb-dairy-development-inspector/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-dairy-development-inspector/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-dairy-development-inspector",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-driver/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "category-gk-history-of-punjab",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "category-punjabi-16-shudh-ashudh-spelling",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79805,61 +79271,19 @@
   },
   {
    "from": "pyq/psssb-driver/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-driver/index.html",
-   "to": "pyq/psssb-driver/dr2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "pyq/psssb-driver/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-driver/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-driver",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "exam-excise-inspector.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79871,49 +79295,25 @@
   },
   {
    "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-excise-taxation-inspector/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "pyq/psssb-excise-taxation-inspector/index.html",
+   "to": "pyq/psssb-excise-taxation-inspector",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-excise-taxation-inspector/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-excise-taxation-inspector/2026",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-fireman/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -79925,85 +79325,25 @@
   },
   {
    "from": "pyq/psssb-fireman/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-fireman/index.html",
-   "to": "pyq/psssb-fireman/fm2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
-   "to": "pyq/psssb-fireman/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-fireman/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-fireman",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-forest-guard/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "exam-forest-guard.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-forest-guard/index.html",
    "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "punjab-exams.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -80021,31 +79361,13 @@
   },
   {
    "from": "pyq/psssb-forest-guard/index.html",
-   "to": "pyq/psssb-forest-guard/fg2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "pyq/psssb-forest-guard/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forest-guard/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-forest-guard",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-forester/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80057,55 +79379,19 @@
   },
   {
    "from": "pyq/psssb-forester/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-forester/index.html",
-   "to": "pyq/psssb-forester/forester2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
-   "to": "pyq/psssb-forester/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-forester/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-forester",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-group-d/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80117,55 +79403,19 @@
   },
   {
    "from": "pyq/psssb-group-d/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-group-d/index.html",
-   "to": "pyq/psssb-group-d/gd2026/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
-   "to": "pyq/psssb-group-d/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-group-d/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-group-d",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80177,55 +79427,19 @@
   },
   {
    "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "pyq/psssb-horticulture-supervisor/horticulture2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "pyq/psssb-horticulture-supervisor/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-horticulture-supervisor/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-horticulture-supervisor",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80237,61 +79451,31 @@
   },
   {
    "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-hostel-superintendent/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "pyq/psssb-hostel-superintendent/hs2022/",
+   "to": "pyq/psssb-hostel-superintendent",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "pyq/psssb-hostel-superintendent/hs2026/",
+   "to": "pyq/psssb-hostel-superintendent/hs2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "pyq/psssb-hostel-superintendent/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-hostel-superintendent/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-hostel-superintendent/hs2026",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-instructor/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80303,61 +79487,19 @@
   },
   {
    "from": "pyq/psssb-instructor/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-instructor/index.html",
-   "to": "pyq/psssb-instructor/in2025/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
-   "to": "pyq/psssb-instructor/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-instructor/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-instructor",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
-   "to": "exam-punjab-police-jail-warder.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80369,85 +79511,55 @@
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-27-aug-shift-1/",
+   "to": "pyq/psssb-jail-warder",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-27-aug-shift-2/",
+   "to": "pyq/psssb-jail-warder/2021-27-aug-shift-1",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-28-aug-shift-1/",
+   "to": "pyq/psssb-jail-warder/2021-27-aug-shift-2",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-28-aug-shift-2/",
+   "to": "pyq/psssb-jail-warder/2021-28-aug-shift-1",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-29-aug-shift-1/",
+   "to": "pyq/psssb-jail-warder/2021-28-aug-shift-2",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/2021-29-aug-shift-2/",
+   "to": "pyq/psssb-jail-warder/2021-29-aug-shift-1",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-jail-warder/index.html",
-   "to": "pyq/psssb-jail-warder/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-jail-warder/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-jail-warder/2021-29-aug-shift-2",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80459,55 +79571,19 @@
   },
   {
    "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "pyq/psssb-junior-draftsman/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "pyq/psssb-junior-draftsman/jd2021/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-junior-draftsman/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-junior-draftsman",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80519,43 +79595,13 @@
   },
   {
    "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "pyq/psssb-lab-attendant/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "pyq/psssb-lab-attendant/la2025/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-lab-attendant/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-lab-attendant",
    "rel": "contextual",
    "weight": 1
   },
@@ -80615,19 +79661,7 @@
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "exam-patwari.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80639,73 +79673,37 @@
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/2021-paper-1/",
+   "to": "pyq/psssb-patwari",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/2021-paper-2/",
+   "to": "pyq/psssb-patwari/2021-paper-1",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/2023-joint-exam/",
+   "to": "pyq/psssb-patwari/2021-paper-2",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "pyq/psssb-patwari/trend-2021-2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-patwari/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-patwari/2023-joint-exam",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80717,73 +79715,19 @@
   },
   {
    "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "pyq/psssb-restorer-lab-assistant/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "pyq/psssb-restorer-lab-assistant/re2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-restorer-lab-assistant/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-restorer-lab-assistant",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-school-librarian/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "category-english-06-subject-verb-agreement",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "category-punjabi-16-shudh-ashudh-spelling",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "category-reasoning-01-number-series",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80795,55 +79739,19 @@
   },
   {
    "from": "pyq/psssb-school-librarian/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-school-librarian/index.html",
-   "to": "pyq/psssb-school-librarian/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "pyq/psssb-school-librarian/sl2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-school-librarian/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-school-librarian",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80855,61 +79763,31 @@
   },
   {
    "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-senior-technical-assistant/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "pyq/psssb-senior-technical-assistant/index.html",
+   "to": "pyq/psssb-senior-technical-assistant",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "pyq/psssb-senior-technical-assistant/sta-chem2022/",
+   "to": "pyq/psssb-senior-technical-assistant/sta-chem2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "pyq/psssb-senior-technical-assistant/sta-math2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-senior-technical-assistant/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-senior-technical-assistant/sta-math2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-steno-typist/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80921,55 +79799,19 @@
   },
   {
    "from": "pyq/psssb-steno-typist/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-steno-typist/index.html",
-   "to": "pyq/psssb-steno-typist/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
-   "to": "pyq/psssb-steno-typist/st2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-steno-typist/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-steno-typist",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-surveyor/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -80981,55 +79823,19 @@
   },
   {
    "from": "pyq/psssb-surveyor/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-surveyor/index.html",
-   "to": "pyq/psssb-surveyor/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
-   "to": "pyq/psssb-surveyor/su2025/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-surveyor/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-surveyor",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81041,43 +79847,13 @@
   },
   {
    "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "pyq/psssb-technical-assistant/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "pyq/psssb-technical-assistant/ta2021/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/psssb-technical-assistant/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/psssb-technical-assistant",
    "rel": "contextual",
    "weight": 1
   },
@@ -81191,13 +79967,7 @@
   },
   {
    "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81209,43 +79979,13 @@
   },
   {
    "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "pyq/punjab-ett-teacher/2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "pyq/punjab-ett-teacher/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-ett-teacher/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/punjab-ett-teacher",
    "rel": "contextual",
    "weight": 1
   },
@@ -81413,13 +80153,7 @@
   },
   {
    "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81431,73 +80165,31 @@
   },
   {
    "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "pyq/punjab-police-constable-intelligence-investigation/ii2021/",
+   "to": "pyq/punjab-police-constable-intelligence-investigation",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "pyq/punjab-police-constable-intelligence-investigation/ii2022/",
+   "to": "pyq/punjab-police-constable-intelligence-investigation/ii2021",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "pyq/punjab-police-constable-intelligence-investigation/trend-2021-2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable-intelligence-investigation/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/punjab-police-constable-intelligence-investigation/ii2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "exam-punjab-police-constable.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81509,85 +80201,43 @@
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/constable2021/",
+   "to": "pyq/punjab-police-constable",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/constable2023/",
+   "to": "pyq/punjab-police-constable/constable2021",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/constable2024/",
+   "to": "pyq/punjab-police-constable/constable2023",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/constable2025/",
+   "to": "pyq/punjab-police-constable/constable2024",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "pyq/punjab-police-constable/trend-2021-2025/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-constable/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/punjab-police-constable/constable2025",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "exam-punjab-police-head-constable.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81599,73 +80249,31 @@
   },
   {
    "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "pyq/punjab-police-head-constable/2021/",
+   "to": "pyq/punjab-police-head-constable",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "pyq/punjab-police-head-constable/2022/",
+   "to": "pyq/punjab-police-head-constable/2021",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "pyq/punjab-police-head-constable/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "pyq/punjab-police-head-constable/trend-2021-2022/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-head-constable/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/punjab-police-head-constable/2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "archives.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "exam-punjab-police-sub-inspector.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "expected-mcqs.html",
+   "to": "author-gurpreet-singh",
    "rel": "contextual",
    "weight": 1
   },
@@ -81677,61 +80285,31 @@
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "mock.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "previous-year-questions.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "punjab-exams.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
    "to": "pyq.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "pyq/punjab-police-sub-inspector/2022/",
+   "to": "pyq/punjab-police-sub-inspector",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "pyq/punjab-police-sub-inspector/index.html",
+   "to": "pyq/punjab-police-sub-inspector/2022",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "pyq/punjab-police-sub-inspector/si2021/",
+   "to": "pyq/punjab-police-sub-inspector/si2021",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "pyq/punjab-police-sub-inspector/si2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "pyq/punjab-police-sub-inspector/trend-2021-2023/",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pyq/punjab-police-sub-inspector/index.html",
-   "to": "study-gk.html",
+   "to": "pyq/punjab-police-sub-inspector/si2023",
    "rel": "contextual",
    "weight": 1
   },

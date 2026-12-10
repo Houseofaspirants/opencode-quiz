@@ -13,7 +13,7 @@
  * skipWaiting() and activate clients.claim(), so the new worker takes over
  * that same visit; nothing reloads the page, so there is no reload loop.
  * ========================================================================== */
-const VERSION = "hoa-v127";
+const VERSION = "hoa-v128";
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
@@ -73,6 +73,7 @@ const SHELL_FILES = [
   "./assets/css/style.css",
   "./assets/css/quiz.css",
   "./assets/css/leaderboard.css",
+  "./assets/css/pyq.css",
   "./assets/js/core.js",
   "./assets/js/auth.js",
   "./assets/js/content.js",
@@ -93,6 +94,7 @@ const SHELL_FILES = [
   "./assets/js/books.js",
   "./assets/js/revision.js",
   "./assets/js/pyq.js",
+  "./assets/js/pyq-paper.js",
   "./assets/js/proof.js",
   "./assets/js/study.js",
   "./assets/js/practice.js",

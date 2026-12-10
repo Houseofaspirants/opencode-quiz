@@ -74,12 +74,14 @@ import datetime
 import json
 import os
 import re
+import shutil
 import sys
 from pathlib import Path
 from urllib.parse import quote, unquote
 
 import study_material            # data/study-manifest.json (Study's subject list)
 import proof_documents           # data/proof-manifest.json (the Blueprint's scans)
+import pyq_analysis              # paper analyses under pyq/<exam>/
 import pyq_collection            # data/pyq-manifest.json (the PYQ exam folders)
 import current_affairs           # current-affairs/<language>/<Month YYYY>/ -> nested pages
 import exam_hubs                 # content/strategy/ -> exams/<slug> hubs + part pages
@@ -5573,6 +5575,53 @@ def _pyq_row(paper):
             f'</tr>')
 
 
+def pyq_analysis_html(page, exam):
+    """One page of scripts/pyq_analysis.py inside the site's page scaffold."""
+    url = f"{DOMAIN}{page['path']}"
+    crumbs = {"id": f"{url}#breadcrumb",
+              "items": [("Home", f"{DOMAIN}/"),
+                        ("Previous Year Questions", f"{DOMAIN}/pyq")]
+                       + [(name, f"{DOMAIN}{u}") for name, u in page["crumbs"]]}
+    article = {
+        "@type": "Article",
+        "@id": f"{url}#article",
+        "headline": page["title"],
+        "description": page["description"],
+        "inLanguage": ["pa", "en"],
+        "datePublished": page["date"],
+        "dateModified": page["date"],
+        "author": {"@type": "Person", "name": "Gurpreet Singh",
+                   "url": f"{DOMAIN}/author-gurpreet-singh"},
+        "publisher": {"@id": f"{DOMAIN}/#organization"},
+        "image": OG_ABS,
+        "mainEntityOfPage": {"@id": f"{url}#webpage"},
+    }
+    jsonld = graph([webpage_node(url, page["title"], page["description"],
+                                 f"{url}#breadcrumb"),
+                    breadcrumb_node(crumbs), article])
+    keywords = ", ".join(dict.fromkeys([
+        page["title"], exam["title"], f'{exam["organization"]} paper analysis',
+        "previous year question paper PDF", "answer key PDF"]))[:300]
+    html = head(page["title"], page["description"], keywords, url, "article",
+                jsonld, nested=True)
+    html = html.replace("</head>", '  <link rel="stylesheet" href="assets/css/pyq.css">\n</head>', 1)
+    html += pyq_analysis.main_html(page, exam)
+    return html + TAIL.replace(
+        "</body>", '  <script src="assets/js/pyq-paper.js" defer></script>\n</body>', 1)
+
+
+def pyq_search_pages(exam):
+    """What an exam contributes to the search index: one row per page."""
+    pages = pyq_analysis.build(exam, pdf_href, lambda o: "")
+    if not pages:
+        return [{"file": exam["file"], "title": exam["title"],
+                 "description": exam["description"], "body": ""}]
+    return [{"file": p["file"], "title": p["title"],
+             "description": p["description"],
+             "body": f'{p["lead"][0]} {p["lead"][1]} {plain_text(p["html"])}'}
+            for p in pages]
+
+
 def pyq_exam_page(exam):
     """content/previous-year-questions/<exam>/ -> pyq/<slug>/index.html.
 
@@ -5717,40 +5766,6 @@ def pyq_exam_page(exam):
       </div>
     </section>"""
 
-    # ---- paper analysis pages (pyq/<slug>/<paper>/index.html) -------------
-    # Hand-placed analysis pages sit one directory below the exam page. They
-    # are not generated, so this only lists what is really on disk: title
-    # from each page's own <title>, in folder order, trend reports first.
-    analysis = ""
-    _adir = ROOT / Path(file).parent
-    _found = []
-    if _adir.is_dir():
-        for _sub in sorted(p for p in _adir.iterdir() if p.is_dir()):
-            _idx = _sub / "index.html"
-            if not _idx.is_file():
-                continue
-            _t = re.search(r"<title>([^<]+)</title>",
-                           _idx.read_text(encoding="utf-8"))
-            _found.append((0 if "trend" in _sub.name else 1, _sub.name,
-                           (_t.group(1) if _t else _sub.name).strip()))
-    if _found:
-        _items = "".join(
-            f'<li><a href="{esc(Path(file).parent.as_posix())}/{esc(n)}/">{esc(t)}</a></li>'
-            for _, n, t in sorted(_found))
-        analysis = f"""    <section class="section" id="analysis" style="padding-top:0">
-      <div class="container">
-        <div class="section-head reveal"><div>
-          <span class="eyebrow">Paper analysis</span>
-          <h2>Difficulty, chapter-wise questions and sample questions</h2>
-          <p>Our own breakdown of each paper: how hard it was, which
-             chapters the questions came from, and about 20 sample questions
-             with the official answer where a key was released.</p>
-        </div></div>
-        <ul class="part-list">{_items}</ul>
-      </div>
-    </section>"""
-
-    analysis_nl = analysis + "\n" if analysis else ""
     exam_page = f"exam-{exam.get('exam') or exam['id']}.html"
     cross = [a for a in (
         (exam_page, "Exam guide", "Syllabus, pattern and subjects"),
@@ -5780,7 +5795,7 @@ def pyq_exam_page(exam):
       </div>
     </section>
 {table_section}
-{analysis_nl}{others}
+{others}
 {overview}
     <section class="section" style="padding-top:0">
       <div class="container">
@@ -7354,7 +7369,8 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
                     f'<p class="text-sm">{e["count"]} paper'
                     f'{"s" if e["count"] != 1 else ""} · {e.get("keyFiles", e["keys"])} answer key'
                     f'{"s" if e.get("keyFiles", e["keys"]) != 1 else ""}</p>'
-                    f'<p class="ilink">Open &rarr;</p></a>')
+                    f'<p class="ilink">'
+                    f'{"Paper analysis" if e.get("analysis") else "Open"} &rarr;</p></a>')
         org_order = ["Punjab Police", "PSSSB", "PPSC"]
         orgs = {}
         for e in pyq_exams:
@@ -7371,8 +7387,10 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
             cards = "".join(_pyq_card(e) for e in group)
             papers_n = sum(e["count"] for e in group)
             intro = ("""
-          <p>Each exam is a folder: its question papers and the official answer
-             keys beside them, one row per year, with a download for each file.</p>"""
+          <p>Open an exam to see its papers analysed: questions per chapter,
+             difficulty, real sample questions, and the question paper and
+             answer key PDFs at the foot of each page. An exam not analysed yet
+             lists its PDFs year by year.</p>"""
                      if n == 0 else "")
             browse = ('<a class="btn btn-soft" href="pyq.html">Browse every paper</a>'
                       if n == 0 else "")
@@ -8148,24 +8166,27 @@ def write_search_index(items, index, pyq_exams=()):
     for ex in (pyq_exams or []):
         overview = re.sub(r"^#+\s*", "", " ".join(
             ex.get("overview", {}).values() or []), flags=re.M)
-        corpus.append({
-            "u": "/" + ex["file"],
-            "t": ex["title"],
-            "d": ex["description"],
-            "b": plain_text(overview)[:BODY_LIMIT],
-            "k": "previous-year-questions",
-            "l": "en",
-            "c": str(ex.get("category") or ""),
-            "g": [],
-            "s": [],
-            "e": [n for n in (exam_names.get(str(ex.get("id", ""))),) if n],
-            "m": str(ex.get("description") or "")[:220],
-            "w": [str(w) for w in (ex.get("title"), ex.get("organization"),
-                                   ex.get("category"), "Previous Year Questions",
-                                   "official answer key") if w][:12],
-            "a": BYLINE,
-            "f": "",
-        })
+        # An analysed exam is searched by what its pages say; only an exam that
+        # is still a PDF table is searched by its overview.
+        for _pg in pyq_search_pages(ex):
+            corpus.append({
+                "u": "/" + _pg["file"],
+                "t": _pg["title"],
+                "d": _pg["description"],
+                "b": (_pg["body"] or plain_text(overview))[:BODY_LIMIT],
+                "k": "previous-year-questions",
+                "l": "en",
+                "c": str(ex.get("category") or ""),
+                "g": [],
+                "s": [],
+                "e": [n for n in (exam_names.get(str(ex.get("id", ""))),) if n],
+                "m": _pg["description"][:220],
+                "w": [str(w) for w in (ex.get("title"), ex.get("organization"),
+                                       ex.get("category"), "Previous Year Questions",
+                                       "official answer key") if w][:12],
+                "a": BYLINE,
+                "f": "",
+            })
     corpus = [row for row in corpus if row["u"] not in ("", "/")]
     corpus.sort(key=lambda row: row["u"])
     payload = json.dumps({"version": 1, "count": len(corpus), "items": corpus},
@@ -9412,8 +9433,26 @@ def main():
     # sitemap, the SEO gate and the search corpus all pick it up in this run -
     # and each carries the same "generated, do not edit" marker as the rest.
     pyq_page_entries = []
+    pyq_paper_pages = []
     for _exam in pyq_exams:
-        _html = pyq_exam_page(_exam)
+        # An exam whose papers are analysed publishes the analyses; the PDF
+        # table is the page only while there is none (scripts/pyq_analysis.py).
+        _pages = pyq_analysis.build(
+            _exam, pdf_href,
+            lambda o: f'pyq-{pdf_slug_from_name(Path(o["filename"]).stem)}.html')
+        for _p in _pages[1:]:
+            _h = pyq_analysis_html(_p, _exam)
+            (ROOT / _p["file"]).parent.mkdir(parents=True, exist_ok=True)
+            (ROOT / _p["file"]).write_text(_h, encoding="utf-8")
+            expected.add(_p["file"])
+            pyq_paper_pages.append({
+                "file": _p["file"], "url": f"{DOMAIN}{_p['path']}",
+                "title": _p["title"], "description": _p["description"]})
+        if _pages:
+            _exam = {**_exam, "title": _pages[0]["title"],
+                     "description": _pages[0]["description"]}
+        _html = (pyq_analysis_html(_pages[0], _exam) if _pages
+                 else pyq_exam_page(_exam))
         _path = ROOT / _exam["file"]
         _path.parent.mkdir(parents=True, exist_ok=True)
         _path.write_text(_html, encoding="utf-8")
@@ -9431,8 +9470,12 @@ def main():
             "hub": _exam["hub"],
         }))
     if pyq_page_entries:
-        info(f"pyq pages: {len(pyq_page_entries)} exam page(s) written under "
-             f"pyq/")
+        info(f"pyq pages: {len(pyq_page_entries)} exam page(s) and "
+             f"{len(pyq_paper_pages)} paper analysis page(s) written under pyq/")
+    pyq_page_entries += pyq_paper_pages
+    if pyq_exams and pyq_analysis.sync_redirects(
+            pyq_exams, {e["url"][len(DOMAIN):] for e in pyq_page_entries}):
+        info("vercel.json: redirects of old paper analysis addresses updated")
 
     # ---- Current Affairs section pages ------------------------------------
     # One page per language and one per month, written into their own
@@ -9533,6 +9576,14 @@ def main():
                     if fn.endswith(".html") and rel not in expected:
                         (sub / fn).unlink()
                         removed.append(rel)
+                    elif (sub / fn).is_dir():      # pyq/<exam>/<paper>/
+                        for f2 in sorted((sub / fn).glob("*.html")):
+                            rel = f"pyq/{name}/{fn}/{f2.name}"
+                            if rel not in expected:
+                                f2.unlink()
+                                removed.append(rel)
+                        if not any(not n.startswith(".") for n in os.listdir(sub / fn)):
+                            shutil.rmtree(sub / fn)
                 if not [n for n in os.listdir(sub)
                         if n != ".DS_Store" and not n.startswith(".")]:
                     sub.rmdir()

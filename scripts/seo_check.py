@@ -998,8 +998,15 @@ if CONTENT_MANIFEST.exists():
                     errors.append(f"{f}: not linked from archives.html")
             elif f.startswith("pyq/"):
                 # A nested collection page hangs off its own hub, never off the
-                # global chrome: the hub is the page that lists it.
-                if f'href="{f}"' not in pyq_hub_src:
+                # global chrome: the hub is the page that lists it. A paper
+                # analysis (pyq/<exam>/<paper>/) hangs off its exam's page.
+                if len(f.split("/")) == 4:
+                    exam_pg = ROOT / "pyq" / f.split("/")[1] / "index.html"
+                    if not exam_pg.is_file() or not re.search(
+                            rf'href="/?{re.escape(f)}"',
+                            read_audit_source(exam_pg, encoding="utf-8")):
+                        errors.append(f"{f}: not linked from its exam page")
+                elif f'href="{f}"' not in pyq_hub_src:
                     errors.append(f"{f}: not linked from {PYQ_HUB}")
             elif f.startswith("current-affairs/"):
                 # Same rule, one level deeper. current-affairs.html lists the
@@ -1110,6 +1117,8 @@ if CONTENT_MANIFEST.exists():
                              | {"/" + str(e.get("file", ""))
                                 for e in (pyq_data.get("exams") or [])
                                 if e.get("file")}
+                             | {"/" + pg for e in (pyq_data.get("exams") or [])
+                                for pg in (e.get("analysis") or {}).get("pages", [])}
                              | guide_urls | exam_urls)
                 got_urls = {str(r.get("u", "")) for r in rows}
                 for u in sorted(got_urls - want_urls):

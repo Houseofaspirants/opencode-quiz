@@ -7,8 +7,8 @@
  * One source: data/pyq-manifest.json (written by scripts/pyq_collection.py).
  * Each exam folder under content/previous-year-questions/<exam>/ is one card,
  * filed under its organisation (Punjab Police, PSSSB, PPSC), with the years on
- * record, a count of papers and answer keys, a link to that exam's year-by-year
- * table (pyq/<slug>/index.html) and a direct download of its newest paper.
+ * record and one button to pyq/<slug>/index.html, named after what that page
+ * is: the paper's analysis, the trend with every paper, or the PDF table.
  * A new folder or a new PDF shows up here on the next publish - nothing on
  * this page is written by hand.
  * ========================================================================== */
@@ -53,30 +53,38 @@
     return i < 0 ? ORDER.length : i;
   };
 
-  /** @param {any} e */
-  function newest(e) {
-    for (const row of e.papers || []) {
-      if (row.papers && row.papers.length) return { year: row.year, file: row.papers[0] };
-    }
-    return null;
+  /** What the card opens, in one button: the paper's analysis, the trend with
+   *  every paper, the paper cards, or the PDF table. @param {any} e */
+  function action(e) {
+    const a = e.analysis;
+    if (!a) return pa ? "PDF ਡਾਊਨਲੋਡ" : "Download PDFs";
+    if (a.kind === "trend") return pa ? "ਟਰੈਂਡ ਤੇ ਸਾਰੇ ਪੇਪਰ" : "Trend and all papers";
+    if (a.kind === "papers") return pa ? "ਸਾਰੇ ਪੇਪਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ" : "Analysis of every paper";
+    return pa ? "ਪੇਪਰ ਵਿਸ਼ਲੇਸ਼ਣ" : "Paper analysis";
   }
 
   /** @param {any} e */
   function card(e) {
-    const years = (e.papers || []).map((/** @type {any} */ p) => p.year);
+    const years = (e.papers || [])
+      .filter((/** @type {any} */ p) => p.papers && p.papers.length)
+      .map((/** @type {any} */ p) => p.year);
     const keys = e.keyFiles != null ? e.keyFiles : e.keys;
-    const latest = newest(e);
     const chips = years.length
       ? years.map((/** @type {string} */ y) => `<span class="pyq-year">${esc(y)}</span>`).join("")
-      : `<span class="pyq-year pyq-year-none">Syllabus only</span>`;
+      : `<span class="pyq-year pyq-year-none">${pa ? "ਸਿਰਫ਼ ਸਿਲੇਬਸ" : "Syllabus only"}</span>`;
+    const facts = e.analysis
+      ? pa
+        ? `${e.analysis.questions} ਸਵਾਲਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ · ${e.count + keys} PDF`
+        : `${e.analysis.questions} questions analysed · ${e.count + keys} PDFs`
+      : pa
+        ? `${e.count} ਪੇਪਰ · ${keys} ਆਂਸਰ ਕੀ`
+        : `${e.count} paper${e.count === 1 ? "" : "s"} · ${keys} answer key${keys === 1 ? "" : "s"}`;
     return `<article class="card card-pad pyq-exam">
       <h3><a href="${esc(e.file)}">${esc(e.title.replace(/ (Previous Year Papers|Papers & Syllabus|Papers)$/, ""))}</a></h3>
       <div class="pyq-years" aria-label="Years on record">${chips}</div>
-      <p class="text-sm muted">${e.count} paper${e.count === 1 ? "" : "s"} · ${keys} answer key${keys === 1 ? "" : "s"}${
-        e.others && e.others.length ? ` · ${e.others.length} more document${e.others.length === 1 ? "" : "s"}` : ""}</p>
+      <p class="text-sm muted"${pa ? ' lang="pa"' : ""}>${facts}</p>
       <p class="btn-row" style="margin-bottom:0">
-        <a class="btn btn-soft" href="${esc(e.file)}">All papers &rarr;</a>
-        ${latest ? `<a class="btn btn-soft" href="${esc(latest.file.path)}" download>${esc(latest.year)} paper ↓</a>` : ""}
+        <a class="btn ${e.analysis ? "btn-primary" : "btn-soft"}" href="${esc(e.file)}"${pa ? ' lang="pa"' : ""}>${action(e)} &rarr;</a>
       </p>
     </article>`;
   }
@@ -159,7 +167,14 @@
       exams = (m && m.exams) || [];
       if (stats && m) {
         const keys = exams.reduce((s, e) => s + (e.keyFiles != null ? e.keyFiles : e.keys), 0);
-        stats.textContent = `${exams.length} exams · ${m.papers} question papers · ${keys} answer keys, all ready to download`;
+        const done = exams.reduce((s, e) => s + (e.analysis ? e.analysis.papers : 0), 0);
+        const paint = () => {
+          stats.textContent = pa
+            ? `${exams.length} ਇਮਤਿਹਾਨ · ${done} ਪੇਪਰਾਂ ਦਾ ਪੂਰਾ ਵਿਸ਼ਲੇਸ਼ਣ · ${m.papers} ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਤੇ ${keys} ਆਂਸਰ ਕੀ ਡਾਊਨਲੋਡ ਲਈ`
+            : `${exams.length} exams · ${done} papers fully analysed · ${m.papers} question papers and ${keys} answer keys to download`;
+        };
+        paint();
+        document.addEventListener("hoa:lang", paint);
       }
       renderChips();
       render();
