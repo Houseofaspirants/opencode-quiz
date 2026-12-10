@@ -606,9 +606,9 @@
       "color": "#f59e0b",
       "description": "Analogy, Coding, Blood Relations, Syllogism and Puzzles.",
       "order": 4,
-      "count": 6,
-      "newest": "2026-11-27",
-      "totalSize": 32622759,
+      "count": 7,
+      "newest": "2026-12-10",
+      "totalSize": 38180000,
       "languages": [
         {
           "id": "pa",
@@ -623,7 +623,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 6,
+          "count": 7,
           "chapters": [
             {
               "id": "01 - Number Series",
@@ -690,13 +690,24 @@
                 }
               ],
               "pages": 129
+            },
+            {
+              "id": "07 - Directions",
+              "name": "Chapter 7: Directions",
+              "parts": [
+                {
+                  "file": "material-reasoning-directions-notes-punjabi-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 166
             }
           ]
         }
       ],
-      "chapters": 6,
+      "chapters": 7,
       "counts": {
-        "en": 6,
+        "en": 7,
         "pa": 0
       },
       "pages": {
@@ -3240,6 +3251,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 116,
+  "total": 117,
   "generatedBy": "scripts/study_material.py"
 }

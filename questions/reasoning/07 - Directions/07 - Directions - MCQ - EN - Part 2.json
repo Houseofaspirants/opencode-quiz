@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "language": "en",
+  "chapter": {
+    "number": 7,
+    "title": "Directions"
+  },
+  "part": 2,
+  "total_questions": 25,
+  "questions": [
+    {
+      "id": "07-026",
+      "number": 26,
+      "question": "Kirti faces North-East and wants to face South with the smallest possible turn. Which turn should she make?",
+      "options": [
+        {
+          "label": "A",
+          "text": "225° clockwise"
+        },
+        {
+          "label": "B",
+          "text": "135° clockwise"
+        },
+        {
+          "label": "C",
+          "text": "135° anticlockwise"
+        },
+        {
+          "label": "D",
+          "text": "225° anticlockwise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Going clockwise from North-East to South takes 135°; anticlockwise takes 225°. The smaller turn is 135° clockwise."
+    },
+    {
+      "id": "07-027",
+      "number": 27,
+      "question": "At 7:00 am on a clear day, Harleen's shadow falls exactly behind her. Which direction is she facing now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "East"
+        },
+        {
+          "label": "B",
+          "text": "South"
+        },
+        {
+          "label": "C",
+          "text": "North"
+        },
+        {
+          "label": "D",
+          "text": "West"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The sun is in the east, so the shadow points West. With the shadow behind her, she faced East."
+    },
+    {
+      "id": "07-028",
+      "number": 28,
+      "question": "A drone operated by Gagan flies 6√2 km North-West, then 3 km East, then 2 km South. How far is the drone from its take-off point, and in which direction?",
+      "options": [
+        {
+          "label": "A",
+          "text": "5 km, North-East"
+        },
+        {
+          "label": "B",
+          "text": "5 km, South-East"
+        },
+        {
+          "label": "C",
+          "text": "7 km, North-West"
+        },
+        {
+          "label": "D",
+          "text": "5 km, North-West"
+        }
+      ],
+      "answer": "D",
+      "explanation": "6√2 km along a diagonal gives 6 km on each axis. Net: 3 km west and 4 km north; distance = √(3² + 4²) = 5 km, North-West."
+    },
+    {
+      "id": "07-029",
+      "number": 29,
+      "question": "A drill instructor makes Sukhdev, who faces South, take 10 right turns and 12 left turns of 90° each in random order, followed by one about-turn. Which direction does he face at the end?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South"
+        },
+        {
+          "label": "B",
+          "text": "North"
+        },
+        {
+          "label": "C",
+          "text": "East"
+        },
+        {
+          "label": "D",
+          "text": "West"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Order does not matter: net = 10 − 12 = -2 right turns, which is 2 right turn(s) after removing full circles plus 180°. The final facing is South."
+    },
+    {
+      "id": "07-030",
+      "number": 30,
+      "question": "Gurdit walks 5 m, turns left and walks 4 m, then turns left and walks 2 m. His starting direction is not known. Which conclusion is definitely correct?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Neither the distance nor the direction from the start can be determined."
+        },
+        {
+          "label": "B",
+          "text": "He is 5 m from the start, but the compass direction cannot be determined."
+        },
+        {
+          "label": "C",
+          "text": "He is 5 m North-West of the start."
+        },
+        {
+          "label": "D",
+          "text": "He is 11 m from the start."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Turns fix the shape of the path, so the straight distance is √(4² + 3²) = 5 m. Without the first direction, the whole path can point anywhere, so the direction is unknown."
+    },
+    {
+      "id": "07-031",
+      "number": 31,
+      "question": "Harleen turns 225° anticlockwise, then 495° anticlockwise, then 225° anticlockwise. She now faces West. In which direction was she facing at the beginning?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South-West"
+        },
+        {
+          "label": "B",
+          "text": "South-East"
+        },
+        {
+          "label": "C",
+          "text": "North-East"
+        },
+        {
+          "label": "D",
+          "text": "North-West"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Net turn = -945° = 135° clockwise. Undo it: West − 135° = South-East."
+    },
+    {
+      "id": "07-032",
+      "number": 32,
+      "question": "Sukhdev stands facing West at a crossing and then turns left. Which direction is now directly on his right-hand side?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South"
+        },
+        {
+          "label": "B",
+          "text": "East"
+        },
+        {
+          "label": "C",
+          "text": "North"
+        },
+        {
+          "label": "D",
+          "text": "West"
+        }
+      ],
+      "answer": "D",
+      "explanation": "After the turn he faces South. For someone facing South, the direction on the right-hand side is West."
+    },
+    {
+      "id": "07-033",
+      "number": 33,
+      "question": "Jaswant and Parneet start together from the railway crossing. Jaswant walks 5 km north, turns left and walks 3 km. Parneet walks 15 km south, turns left and walks 12 km. What is the distance between them, and where is Parneet from Jaswant?",
+      "options": [
+        {
+          "label": "A",
+          "text": "25 km; South-West"
+        },
+        {
+          "label": "B",
+          "text": "25 km; North-West"
+        },
+        {
+          "label": "C",
+          "text": "35 km; South-East"
+        },
+        {
+          "label": "D",
+          "text": "25 km; South-East"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Take the start as origin: Jaswant ends at (-3, 5) and Parneet at (12, -15), east and north positive. The gap is 15 and 20, so distance = 25 km, South-East."
+    },
+    {
+      "id": "07-034",
+      "number": 34,
+      "question": "Sahil and Navkiran leave the school together. Sahil goes 12 m south, turns right and goes 11 m, and waits. Navkiran goes 16 m west. Which straight walk will now take Navkiran to Sahil?",
+      "options": [
+        {
+          "label": "A",
+          "text": "13 m towards South-East"
+        },
+        {
+          "label": "B",
+          "text": "17 m towards South-East"
+        },
+        {
+          "label": "C",
+          "text": "13 m towards South-West"
+        },
+        {
+          "label": "D",
+          "text": "13 m towards North-West"
+        }
+      ],
+      "answer": "A",
+      "explanation": "With the start as origin, Sahil is at (-11, -12) and Navkiran at (-16, 0). Navkiran must cover 5 m and 12 m, i.e. 13 m towards South-East."
+    },
+    {
+      "id": "07-035",
+      "number": 35,
+      "question": "A tourist map lies on a table so that its top edge points actually South. On the map, Kharar is drawn to the top of Anandpur. In which actual direction is Kharar from Anandpur?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North-West"
+        },
+        {
+          "label": "B",
+          "text": "West"
+        },
+        {
+          "label": "C",
+          "text": "South"
+        },
+        {
+          "label": "D",
+          "text": "North"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The page's top is South, so every page direction is turned 180° clockwise from normal. The top of the page is therefore South."
+    },
+    {
+      "id": "07-036",
+      "number": 36,
+      "question": "The main gate of Jasleen's house faces South. She comes out of the gate and walks straight ahead 13 m, turns right and walks 4 m, turns right and walks 23 m. In which direction is her house from her now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South-East"
+        },
+        {
+          "label": "B",
+          "text": "North-East"
+        },
+        {
+          "label": "C",
+          "text": "South-West"
+        },
+        {
+          "label": "D",
+          "text": "North-West"
+        }
+      ],
+      "answer": "A",
+      "explanation": "She ends 4 m west and 10 m north of the house. The house is in the opposite direction from her: South-East."
+    },
+    {
+      "id": "07-037",
+      "number": 37,
+      "question": "At 7:00 am on a clear day, Kirti's shadow falls exactly in front of her. Which direction is she facing now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "West"
+        },
+        {
+          "label": "B",
+          "text": "North"
+        },
+        {
+          "label": "C",
+          "text": "East"
+        },
+        {
+          "label": "D",
+          "text": "South"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The sun is in the east, so the shadow points West. With the shadow in front, she faced West."
+    },
+    {
+      "id": "07-038",
+      "number": 38,
+      "question": "In a parade ground, Karan stands 7 m east of Imran; Farhan stands 8 m north of Karan; Sahil stands 6 m east of Imran; Rajveer stands 9 m east of Karan. In which direction is Farhan from Rajveer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North-East"
+        },
+        {
+          "label": "B",
+          "text": "South-East"
+        },
+        {
+          "label": "C",
+          "text": "South-West"
+        },
+        {
+          "label": "D",
+          "text": "North-West"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Using coordinates, Farhan is 9 m west and 8 m north of Rajveer. Hence the direction is North-West."
+    },
+    {
+      "id": "07-039",
+      "number": 39,
+      "question": "Starting from a tubewell, Kirti faces West and walks 19 m, turns left and walks 29 m, turns left and walks 9 m and then turns right and walks 17 m. Considering only the east–west line, how far and on which side of the tubewell is she now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "10 m West"
+        },
+        {
+          "label": "B",
+          "text": "28 m East"
+        },
+        {
+          "label": "C",
+          "text": "10 m East"
+        },
+        {
+          "label": "D",
+          "text": "28 m West"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Add only the east–west legs: net = 10 m West. The north–south legs do not affect this line."
+    },
+    {
+      "id": "07-040",
+      "number": 40,
+      "question": "Jasleen starts from the post office facing West. She walks 9 m, turns right and walks 10 m, turns right and walks 8 m, turns right and walks 2 m and then turns right and walks 14 m. How far and in which direction is she now from the post office?",
+      "options": [
+        {
+          "label": "A",
+          "text": "17 m, South-East"
+        },
+        {
+          "label": "B",
+          "text": "23 m, North-West"
+        },
+        {
+          "label": "C",
+          "text": "17 m, North-West"
+        },
+        {
+          "label": "D",
+          "text": "17 m, North-East"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Net displacement is 15 m west and 8 m north. Distance = √(15² + 8²) = 17 m, towards North-West."
+    },
+    {
+      "id": "07-041",
+      "number": 41,
+      "question": "Rohit is facing West. He takes an about-turn, then takes an about-turn, then turns 45° anticlockwise. Which direction is he facing now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South-East"
+        },
+        {
+          "label": "B",
+          "text": "South-West"
+        },
+        {
+          "label": "C",
+          "text": "North-West"
+        },
+        {
+          "label": "D",
+          "text": "North-East"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Take clockwise as positive: the net turn is 315°, i.e. 315° clockwise. West turned 315° clockwise gives South-West."
+    },
+    {
+      "id": "07-042",
+      "number": 42,
+      "question": "A storm turned a signboard at a crossing on its pole. Its arrow marked 'South-East' now actually points North-West. A traveller to Nakodar follows the arrow marked 'South'. In which actual direction does the traveller go?",
+      "options": [
+        {
+          "label": "A",
+          "text": "East"
+        },
+        {
+          "label": "B",
+          "text": "South-East"
+        },
+        {
+          "label": "C",
+          "text": "North"
+        },
+        {
+          "label": "D",
+          "text": "South"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The whole board turned 180° clockwise (South-East → North-West). So the 'South' arrow points North."
+    },
+    {
+      "id": "07-043",
+      "number": 43,
+      "question": "On a district map, Jagraon is 13 km south of Nabha; Anandpur is 8 km west of Jagraon; Dhuri is 7 km north of Anandpur. What is the straight-line distance of Dhuri from Nabha, and in which direction does it lie?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14 km, South-West"
+        },
+        {
+          "label": "B",
+          "text": "10 km, North-East"
+        },
+        {
+          "label": "C",
+          "text": "10 km, South-West"
+        },
+        {
+          "label": "D",
+          "text": "10 km, North-West"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Placing Nabha at the origin, Dhuri is 8 km west and 6 km south. Distance = √(8² + 6²) = 10 km, South-West."
+    },
+    {
+      "id": "07-044",
+      "number": 44,
+      "question": "On a sunny morning, Balraj and Neha stand facing each other while talking. Balraj's shadow falls exactly to his right. Which direction is Neha facing?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North"
+        },
+        {
+          "label": "B",
+          "text": "East"
+        },
+        {
+          "label": "C",
+          "text": "West"
+        },
+        {
+          "label": "D",
+          "text": "South"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The shadow points West. It is on Balraj's right, so Balraj faces South; Neha faces the opposite way, North."
+    },
+    {
+      "id": "07-045",
+      "number": 45,
+      "question": "A searchlight on a watchtower points North. It is rotated 450° clockwise, then 315° clockwise, then 450° clockwise. In which direction does it point now?",
+      "options": [
+        {
+          "label": "A",
+          "text": "South-West"
+        },
+        {
+          "label": "B",
+          "text": "South-East"
+        },
+        {
+          "label": "C",
+          "text": "South"
+        },
+        {
+          "label": "D",
+          "text": "North-West"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Net rotation = +1215°, equivalent to 135° clockwise. North + 135° = South-East."
+    },
+    {
+      "id": "07-046",
+      "number": 46,
+      "question": "In a code, every direction is renamed by one fixed rotation and West is called North-East. A guide tells Ravi to walk towards 'North-West'. In which actual direction does Ravi walk?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North"
+        },
+        {
+          "label": "B",
+          "text": "North-West"
+        },
+        {
+          "label": "C",
+          "text": "South"
+        },
+        {
+          "label": "D",
+          "text": "East"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The name is the actual direction shifted 135° clockwise. Undo that shift: 'North-West' is actually South."
+    },
+    {
+      "id": "07-047",
+      "number": 47,
+      "question": "In which direction is Abohar from Nabha? I. Khanna is 11 km south of Jagraon. II. Abohar is 4√2 km North-East of Nabha. Decide which statement(s) are sufficient to answer.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Statement I alone is sufficient"
+        },
+        {
+          "label": "B",
+          "text": "Statement II alone is sufficient"
+        },
+        {
+          "label": "C",
+          "text": "Both statements together are needed"
+        },
+        {
+          "label": "D",
+          "text": "Even both statements together are not sufficient"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The statement giving Abohar directly relative to Nabha answers the question; the other only relates Khanna and Jagraon."
+    },
+    {
+      "id": "07-048",
+      "number": 48,
+      "question": "A clock lies flat on a table so that at 3:00 its hour hand points North. At 7:30, in which direction does its hour hand point?",
+      "options": [
+        {
+          "label": "A",
+          "text": "North-West"
+        },
+        {
+          "label": "B",
+          "text": "South-West"
+        },
+        {
+          "label": "C",
+          "text": "North-East"
+        },
+        {
+          "label": "D",
+          "text": "South-East"
+        }
+      ],
+      "answer": "D",
+      "explanation": "At 3:00 the hour hand is at 90° on the dial and points North, so the dial is turned 270°. The hour hand is at 225°; adding 270° gives South-East."
+    },
+    {
+      "id": "07-049",
+      "number": 49,
+      "question": "From Morinda, Simran rides a scooter 14 km north, 2 km west, 2 km north, 14 km east, in that order. Which straight route brings her directly back to Morinda?",
+      "options": [
+        {
+          "label": "A",
+          "text": "28 km towards South-West"
+        },
+        {
+          "label": "B",
+          "text": "20 km towards South-East"
+        },
+        {
+          "label": "C",
+          "text": "20 km towards South-West"
+        },
+        {
+          "label": "D",
+          "text": "20 km towards North-East"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The end point is 12 km east and 16 km north of Morinda, i.e. 20 km to its North-East. The return route is 20 km towards South-West."
+    },
+    {
+      "id": "07-050",
+      "number": 50,
+      "question": "In a code, 'P ★n Q' means P is n m north of Q; 'P #n Q' means P is n m east of Q; 'P *n Q' means P is n m south of Q; 'P ©n Q' means P is n m west of Q. If 'J ©9 S *8 K #3 C', what is the distance and direction of J from C?",
+      "options": [
+        {
+          "label": "A",
+          "text": "14 m, South-West"
+        },
+        {
+          "label": "B",
+          "text": "10 m, South-East"
+        },
+        {
+          "label": "C",
+          "text": "10 m, North-East"
+        },
+        {
+          "label": "D",
+          "text": "10 m, South-West"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Read each link from C back to J: J is 6 m west and 8 m south of C. Distance = √(6² + 8²) = 10 m, South-West."
+    }
+  ]
+}

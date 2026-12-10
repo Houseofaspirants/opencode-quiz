@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1108,
-  "edges": 10892,
+  "nodes": 1110,
+  "edges": 10917,
   "silos": 35,
   "clusters": 268,
   "pillars": 34
@@ -10153,6 +10153,30 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-reasoning-directions-notes-punjabi-english",
+   "url": "/material-reasoning-directions-notes-punjabi-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-reasoning-directions-notes-punjabi-english.html",
+   "url": "/material-reasoning-directions-notes-punjabi-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 7: Directions (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-reasoning-number-series-notes-punjabi-english",
    "url": "/material-reasoning-number-series-notes-punjabi-english",
    "type": "document",
@@ -17322,6 +17346,12 @@
   {
    "from": "archive-category-reasoning.html",
    "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-reasoning.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -28854,6 +28884,12 @@
   {
    "from": "archives.html",
    "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -56921,7 +56957,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -57011,7 +57047,7 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-decline-of-sikh-empire-anglo-sikh-wars-notes-punjabi.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59693,6 +59729,12 @@
   },
   {
    "from": "material-reasoning-analogy-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-analogy-notes-punjabi-english.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -59796,6 +59838,12 @@
   {
    "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
    "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -59915,6 +59963,108 @@
   },
   {
    "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "study-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "subject-reasoning.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-analogy-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-number-series-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-verbal-classification-notes-punjabi-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-directions-notes-punjabi-english.html",
    "to": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
@@ -60018,6 +60168,12 @@
   {
    "from": "material-reasoning-number-series-notes-punjabi-english.html",
    "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-number-series-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -60142,6 +60298,12 @@
    "weight": 1
   },
   {
+   "from": "material-reasoning-ranking-and-time-sequence-test-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
    "to": "ca-current-affairs-november-2026-punjabi.html",
    "rel": "contextual",
@@ -60240,6 +60402,12 @@
   {
    "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
    "to": "material-reasoning-blood-relations-notes-punjabi-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-reasoning-verbal-classification-notes-punjabi-english.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -81234,6 +81402,12 @@
   {
    "from": "study-material.html",
    "to": "material-reasoning-coding-and-decoding-notes-punjabi-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-reasoning-directions-notes-punjabi-english.html",
    "rel": "contextual",
    "weight": 1
   },

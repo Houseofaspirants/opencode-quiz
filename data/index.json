@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T19:06:27.894Z",
+  "generatedAt": "2026-12-10T05:24:40.923Z",
   "stats": {
     "subjects": 7,
-    "categories": 66,
-    "topics": 191,
-    "quizzes": 191,
-    "questions": 4510,
+    "categories": 67,
+    "topics": 197,
+    "quizzes": 197,
+    "questions": 4660,
     "studentsPracticed": 12500
   },
   "site": {
@@ -6916,6 +6916,186 @@
           "landing": "/quiz-reasoning-04-coding-and-decoding-part-6"
         },
         {
+          "id": "07 - Directions - MCQ - EN - Part 1",
+          "name": "Directions MCQ – Part 1",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 1.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 1.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 1.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 1",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-1"
+        },
+        {
+          "id": "07 - Directions - MCQ - EN - Part 2",
+          "name": "Directions MCQ – Part 2",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 2.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 2.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 2.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 2",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-2"
+        },
+        {
+          "id": "07 - Directions - MCQ - EN - Part 3",
+          "name": "Directions MCQ – Part 3",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 3.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 3.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 3.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 3",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 3"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-3"
+        },
+        {
+          "id": "07 - Directions - MCQ - EN - Part 4",
+          "name": "Directions MCQ – Part 4",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 4.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 4.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 4.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 4",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 4"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-4"
+        },
+        {
+          "id": "07 - Directions - MCQ - EN - Part 5",
+          "name": "Directions MCQ – Part 5",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 5.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 5.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 5.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 5",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 5"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-5"
+        },
+        {
+          "id": "07 - Directions - MCQ - EN - Part 6",
+          "name": "Directions MCQ – Part 6",
+          "description": "",
+          "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 6.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1796880276170,
+          "category": "07-directions",
+          "language": "en",
+          "variants": {
+            "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 6.json",
+            "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 6.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Directions MCQ – Part 6",
+            "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 6"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-reasoning-07-directions-part-6"
+        },
+        {
           "id": "01 - Number Series - MCQ - EN - Part 1",
           "name": "Number Series MCQ – Part 1",
           "description": "",
@@ -8290,6 +8470,195 @@
             }
           ],
           "landing": "/category-reasoning-06-blood-relations"
+        },
+        {
+          "id": "07-directions",
+          "name": "07   Directions",
+          "folder": "07 - Directions",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "07 - Directions - MCQ - EN - Part 1",
+              "name": "Directions MCQ – Part 1",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 1.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 1.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 1.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 1",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-1"
+            },
+            {
+              "id": "07 - Directions - MCQ - EN - Part 2",
+              "name": "Directions MCQ – Part 2",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 2.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 2.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 2.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 2",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-2"
+            },
+            {
+              "id": "07 - Directions - MCQ - EN - Part 3",
+              "name": "Directions MCQ – Part 3",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 3.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 3.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 3.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 3",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 3"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-3"
+            },
+            {
+              "id": "07 - Directions - MCQ - EN - Part 4",
+              "name": "Directions MCQ – Part 4",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 4.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 4.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 4.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 4",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 4"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-4"
+            },
+            {
+              "id": "07 - Directions - MCQ - EN - Part 5",
+              "name": "Directions MCQ – Part 5",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 5.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 5.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 5.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 5",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 5"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-5"
+            },
+            {
+              "id": "07 - Directions - MCQ - EN - Part 6",
+              "name": "Directions MCQ – Part 6",
+              "description": "",
+              "file": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 6.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1796880276170,
+              "category": "07-directions",
+              "language": "en",
+              "variants": {
+                "en": "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 6.json",
+                "pa": "questions/reasoning/07 - Directions/07 - Directions - MCQ - PA - Part 6.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Directions MCQ – Part 6",
+                "pa": "ਦਿਸ਼ਾ ਗਿਆਨ MCQ – Part 6"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-reasoning-07-directions-part-6"
+            }
+          ],
+          "landing": "/category-reasoning-07-directions"
         }
       ],
       "landing": "/subject-reasoning"
@@ -12741,6 +13110,30 @@
     "questions/reasoning/06 - Blood Relations/06 - Blood Relations - MCQ - EN - Part 6.json": [
       "deac917e96c8d910",
       1795777113691
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 1.json": [
+      "1b44ef7c69bd4cc3",
+      1796880276170
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 2.json": [
+      "2fda9909c2e8047b",
+      1796880276170
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 3.json": [
+      "5407029eb0bb3fa5",
+      1796880276170
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 4.json": [
+      "37921f9ff9a2c4e3",
+      1796880276170
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 5.json": [
+      "6311e33f638d8324",
+      1796880276170
+    ],
+    "questions/reasoning/07 - Directions/07 - Directions - MCQ - EN - Part 6.json": [
+      "295531636ee26b9a",
+      1796880276170
     ]
   }
 }
