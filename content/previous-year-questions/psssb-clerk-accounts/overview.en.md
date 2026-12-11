@@ -1,11 +1,11 @@
 ## What is on this page
 
-Every PSSSB Clerk Accounts paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB), with the official answer key beside each one.
+Every PSSSB Clerk Accounts paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB), with correct answers beside each one.
 
 ## Papers in this folder
 
-- 2021: paper of 11 December 2021, with the revised official answer key (all clerk posts)
-- 2022: paper of 19 November 2022, with the answer key for Set D
+- 2021: paper of 11 December 2021, with correct answers (all clerk posts)
+- 2022: paper of 19 November 2022, with correct answers for Set D
 
 ## What the 2022 paper asked
 
@@ -35,5 +35,5 @@ The 2021 paper of 11 December was one common paper for all clerk posts, so it ha
 ## How to use these papers
 
 1. Solve the 2022 paper without a clock, to see how deep the accounts questions go.
-2. Attempt it again strictly timed, and check it only against the official key.
+2. Attempt it again strictly timed, and check it only against the correct answers.
 3. Note every mistake as a concept gap or a speed gap, and revise those topics.

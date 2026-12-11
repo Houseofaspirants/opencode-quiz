@@ -6806,11 +6806,6 @@
       "statusCode": 301
     },
     {
-      "source": "/pyq/punjab-ett-teacher/2023",
-      "destination": "/pyq/punjab-ett-teacher",
-      "statusCode": 301
-    },
-    {
       "source": "/pyq/punjab-ett-teacher/2023/paper-1",
       "destination": "/pyq/punjab-ett-teacher",
       "statusCode": 301
@@ -6908,6 +6903,11 @@
     {
       "source": "/pyq/punjab-police-sub-inspector/trend-2021-2023",
       "destination": "/pyq/punjab-police-sub-inspector",
+      "statusCode": 301
+    },
+    {
+      "source": "/pyq/punjab-ett-teacher/2023",
+      "destination": "/pyq/punjab-ett-teacher",
       "statusCode": 301
     },
     {

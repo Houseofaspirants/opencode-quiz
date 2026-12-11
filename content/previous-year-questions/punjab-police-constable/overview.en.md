@@ -1,8 +1,8 @@
 ## What is on this page
 
 Every Punjab Police Constable question paper published here, one row per year,
-with the official answer key beside it and a download for each file. The
-answer-key cell reads *Not published* until the conducting body releases one -
+with correct answers beside it and a download for each file. The
+correct answers cell reads *Not published* until the conducting body releases one -
 it is never reconstructed from memory, and a paper appears as soon as it
 exists rather than waiting for its key.
 
@@ -11,9 +11,9 @@ exists rather than waiting for its key.
 - 2021: question paper, all shifts
 - 2023: question papers, all shifts combined
 - 2024: every shift held from 1 July to 16 August 2024, in three parts, with the
-  final answer key marked on each question
+  correct answers marked on each question
 - 2025: every shift held from 4 May to 18 June 2025, in four parts, with the
-  answer key marked on each question
+  correct answers marked on each question
 
 The 2024 and 2025 papers are large because they cover every shift. Each part
 starts at the beginning of a shift, so you can download one part at a time.

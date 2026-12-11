@@ -857,8 +857,10 @@ HUBS = {
             "the official paper itself, with the exam and year named, listed "
             "only when that paper exists."
         ),
-        "keywords": ("Punjab Police previous year questions, PSSSB previous "
-                     "papers, PPSC PYQ, Punjab exam solved papers"),
+        "keywords": ("previous year question papers, previous years question "
+                     "papers PDF, PYQ, Punjab Police previous year questions, "
+                     "PSSSB previous year question paper, PPSC PYQ, Punjab "
+                     "exam old papers"),
         "lead": (
             "A previous year question is evidence, not a prediction. Everything "
             "in this section names the exam and the year it came from and points "
@@ -5570,9 +5572,18 @@ def _pyq_download(cells):
 def _pyq_row(paper):
     return (f'<tr><th scope="row" data-label="Year">{esc(paper["year"])}</th>'
             f'<td data-label="Question Paper">{_pyq_download(paper["papers"])}</td>'
-            f'<td data-label="Official Answer Key">'
+            f'<td data-label="Correct answers">'
             f'{_pyq_download(paper.get("keys") or ([paper["key"]] if paper["key"] else []))}</td>'
             f'</tr>')
+
+
+def pyq_keywords(exam):
+    """What people type for these papers, for the exam they are on."""
+    short = re.sub(r" (Previous Year Papers|Papers & Syllabus|Papers)$", "", exam["title"])
+    return [f"{short} previous year question paper", f"{short} previous years question papers PDF",
+            f"{short} PYQ", f"{short} old question paper", f"{short} paper analysis",
+            f"{short} solved paper", "previous year question paper in Punjabi",
+            "ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪ੍ਰਸ਼ਨ ਪੱਤਰ"]
 
 
 def pyq_analysis_html(page, exam):
@@ -5600,8 +5611,7 @@ def pyq_analysis_html(page, exam):
                                  f"{url}#breadcrumb"),
                     breadcrumb_node(crumbs), article])
     keywords = ", ".join(dict.fromkeys([
-        page["title"], exam["title"], f'{exam["organization"]} paper analysis',
-        "previous year question paper PDF", "answer key PDF"]))[:300]
+        page["title"], *pyq_keywords(exam)]))[:420]
     html = head(page["title"], page["description"], keywords, url, "article",
                 jsonld, nested=True)
     html = html.replace("</head>", '  <link rel="stylesheet" href="assets/css/pyq.css">\n</head>', 1)
@@ -5643,9 +5653,7 @@ def pyq_exam_page(exam):
     jsonld = graph([webpage_node(url, title, desc, f"{url}#breadcrumb"),
                     breadcrumb_node(crumbs)])
     keywords = ", ".join(dict.fromkeys([
-        title, f'{exam["organization"]} previous year questions',
-        str(exam["category"]), "Punjab exam question papers",
-        "official answer key", "House of Aspirants"]))[:300]
+        title, *pyq_keywords(exam)]))[:420]
 
     # ---- overview: one block per language, shown one at a time -------------
     # The table is what a reader came for, so it opens the page and the
@@ -5714,11 +5722,11 @@ def pyq_exam_page(exam):
         rows = "".join(_pyq_row(p) for p in exam["papers"])
         listing = f"""<div class="pyq-table-wrap">
         <table class="pyq-papers">
-          <caption class="sr-only">{esc(title)} - question papers and official
-            answer keys, newest year first</caption>
+          <caption class="sr-only">{esc(title)} - question papers and their
+            correct answers, newest year first</caption>
           <thead>
             <tr><th scope="col">Year</th><th scope="col">Question Paper</th>
-                <th scope="col">Official Answer Key</th></tr>
+                <th scope="col">Correct answers</th></tr>
           </thead>
           <tbody>{rows}</tbody>
         </table>
@@ -5740,9 +5748,9 @@ def pyq_exam_page(exam):
       <div class="container">
         <div class="section-head reveal"><div>
           <span class="eyebrow">By year</span>
-          <h2>Papers and answer keys</h2>
-          <p>One row per year: the question paper, and the official answer
-             key beside it once the conducting body releases one.</p>
+          <h2>Previous year question papers</h2>
+          <p>One row per year: the question paper, and its correct answers
+             beside it once the conducting body releases them.</p>
         </div></div>
         {listing}
       </div>
@@ -5786,8 +5794,8 @@ def pyq_exam_page(exam):
         </nav>
         <span class="eyebrow">{esc(exam["organization"])} &middot; {esc(exam["category"])}</span>
         <h1>{esc(title)}</h1>
-        <p class="muted">Official papers only, newest year first, with the
-           conducting body's answer key beside each one.</p>
+        <p class="muted">Official previous year question papers only, newest
+           year first, ready to download.</p>
         <div class="doc-actions">
           <a class="btn btn-soft" href="#about">About this exam &darr;</a>
           <a class="btn btn-soft" href="pyq.html">All previous year papers</a>
@@ -7367,8 +7375,7 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
                     f'<h3>{esc(e["title"])}</h3>'
                     f'<p class="text-sm muted">{esc(years) or "Papers coming soon"}</p>'
                     f'<p class="text-sm">{e["count"]} paper'
-                    f'{"s" if e["count"] != 1 else ""} · {e.get("keyFiles", e["keys"])} answer key'
-                    f'{"s" if e.get("keyFiles", e["keys"]) != 1 else ""}</p>'
+                    f'{"s" if e["count"] != 1 else ""} · {e["count"] + e.get("keyFiles", e["keys"])} PDFs</p>'
                     f'<p class="ilink">'
                     f'{"Paper analysis" if e.get("analysis") else "Open"} &rarr;</p></a>')
         org_order = ["Punjab Police", "PSSSB", "PPSC"]
@@ -7388,9 +7395,12 @@ def hub_page(coll, cfg, items, index, exams, pyq_exams=(), ca_section=None):
             papers_n = sum(e["count"] for e in group)
             intro = ("""
           <p>Open an exam to see its papers analysed: questions per chapter,
-             difficulty, real sample questions, and the question paper and
-             answer key PDFs at the foot of each page. An exam not analysed yet
-             lists its PDFs year by year.</p>"""
+             difficulty, real sample questions, and the previous year question
+             paper PDFs at the foot of each page. An exam not analysed yet
+             lists its PDFs year by year.</p>
+          <p><a class="ilink" href="pyq/psssb-punjabi-qualifying-paper">PSSSB
+             Punjabi qualifying paper (Paper 1): every exam read together
+             &rarr;</a></p>"""
                      if n == 0 else "")
             browse = ('<a class="btn btn-soft" href="pyq.html">Browse every paper</a>'
                       if n == 0 else "")
@@ -8183,7 +8193,7 @@ def write_search_index(items, index, pyq_exams=()):
                 "m": _pg["description"][:220],
                 "w": [str(w) for w in (ex.get("title"), ex.get("organization"),
                                        ex.get("category"), "Previous Year Questions",
-                                       "official answer key") if w][:12],
+                                       "previous year question paper", "PYQ") if w][:12],
                 "a": BYLINE,
                 "f": "",
             })
@@ -9469,6 +9479,16 @@ def main():
             "subjects": [], "exams": [_exam["title"]], "tags": [],
             "hub": _exam["hub"],
         }))
+    # Paper 1 of every PSSSB exam, read as one (scripts/pyq_analysis.py).
+    _q = pyq_analysis.qualifying() if pyq_exams else None
+    if _q:
+        _p, _exam = _q
+        (ROOT / _p["file"]).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / _p["file"]).write_text(pyq_analysis_html(_p, _exam), encoding="utf-8")
+        expected.add(_p["file"])
+        pyq_paper_pages.append({
+            "file": _p["file"], "url": f"{DOMAIN}{_p['path']}",
+            "title": _p["title"], "description": _p["description"]})
     if pyq_page_entries:
         info(f"pyq pages: {len(pyq_page_entries)} exam page(s) and "
              f"{len(pyq_paper_pages)} paper analysis page(s) written under pyq/")

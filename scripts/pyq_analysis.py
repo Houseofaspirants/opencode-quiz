@@ -32,6 +32,8 @@ from html import escape, unescape
 from pathlib import Path
 from urllib.parse import unquote
 
+import pyq_template as T
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "previous-year-questions" / "_analysis"
 PDF_ROOT = "content/previous-year-questions/"
@@ -169,7 +171,30 @@ def _papers(slug):
                        for k in ("Easy", "Medium", "Hard")]
         papers.append(page)
     papers.sort(key=lambda p: (-int(p["year"]), p["id"]))
+    for page in [p for p in papers] + [x for p in papers for x in p["parts"]] + (
+            [trend] if trend else []):
+        page["lead"] = T.unkey_lead(page["lead"])
+    for p in papers:
+        for part in p["parts"]:
+            part["name"] = T.label(slug, p, part)
     return trend, papers
+
+
+def _trend(slug, trend, papers):
+    """The exam's trend page: the hand-written one where the papers carry no
+    chapter table of their own (Excise), else the one counted from them."""
+    if trend:
+        return trend
+    got = T.trend(slug, papers, slug)
+    if not got:
+        return None
+    y = got["years"]
+    span = y[0] if len(y) == 1 else f"{y[0]}–{y[-1]}"
+    return {**got, "computed": True, "span": span,
+            "date": max(p["date"] for p in papers),
+            "facts": [(str(got["papers"]), ("ਪੇਪਰ", "Papers")),
+                      (str(got["n"]), ("ਸਵਾਲ ਗਿਣੇ", "Questions read")),
+                      (span, ("ਸਾਲ", "Years"))]}
 
 
 def summary(slug):
@@ -177,6 +202,7 @@ def summary(slug):
     trend, papers = _papers(slug)
     if not papers and not trend:
         return None
+    trend = _trend(slug, trend, papers)
     return {"kind": "paper" if len(papers) == 1 and not trend
             else "trend" if trend else "papers",
             "papers": len(papers),
@@ -245,12 +271,14 @@ def _card(path, label, files, href_of):
     if kind is None:
         kind = "key" if "answer-key" in name else "paper"
     what = (bi("ਪ੍ਰਸ਼ਨ ਪੱਤਰ PDF", "Question paper PDF") if kind == "paper"
-            else bi("ਆਂਸਰ ਕੀ PDF", "Answer key PDF"))
+            else bi("ਸਹੀ ਜਵਾਬਾਂ ਦੀ PDF", "Correct answers PDF"))
     if not label:
         if cell:
             label = escape(str(cell.get("title") or name))
         else:
             label = escape(Path(name).stem.replace("-", " "))
+    label = re.sub(r"(?:Official |Final |Provisional |Revised )*(?:answer[ -]?)?keys?\b", "Correct Answers",
+                   label, flags=re.I)
     meta = []
     if cell and cell.get("pages"):
         meta.append(bi(f'{cell["pages"]} ਪੰਨੇ', f'{cell["pages"]} pages'))
@@ -271,12 +299,9 @@ def _downloads(items, notes, files, href_of, anchor="downloads", title=None, lea
     items = sorted(items, key=lambda i: (
         -int((files.get(i[0]) or (0, 0, "0"))[2] or 0),
         order.get((files.get(i[0]) or (0, "key" if "answer-key" in i[0] else "paper"))[1], 1)))
-    has_key = any((files.get(p) or (0, "key" if "answer-key" in p else ""))[1] == "key"
-                  for p, _ in items)
-    # "We do not have the key" stands only while that is true of every set.
-    notes = [] if has_key else notes
+    notes = [n for n in notes if not T.KEY_EN.search(n)]
     cards = "".join(_card(p, l, files, href_of) for p, l in items)
-    title = title or bi("ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਤੇ ਆਂਸਰ ਕੀ ਦੇ PDF", "Question paper and answer key PDFs")
+    title = title or bi("ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਦੇ PDF", "Question paper PDFs")
     return (f'<section class="pya-sec" id="{anchor}"><div class="eyebrow">'
             f'{bi("ਡਾਊਨਲੋਡ", "Downloads")}</div><h2>{title}</h2>'
             + (f'<p class="lead">{lead}</p>' if lead else "")
@@ -292,14 +317,29 @@ def _facts(facts):
         for v, (pa, en) in facts) + "</div>") if facts else ""
 
 
-def _sections(page, suffix="", demote=False, drop=("downloads", "method")):
+def _unkeyed(inner):
+    """A hand-written section without its answer-key lines and columns."""
+    inner = re.sub(r'<details class="faq">(?:(?!</details>).)*?</details>',
+                   lambda m: "" if T.KEY_EN.search(re.sub(r"</summary>.*", "", m[0], flags=re.S))
+                   else m[0], inner, flags=re.S)
+    inner = re.sub(r'<p class="lead">(?:(?!</p>).)*?answer.key.*?</p>', "", inner, flags=re.S | re.I)
+    # the tag sheet keeps question, subject, chapter and level
+    def sheet(m):
+        t = m[0]
+        if '<span class="en">Key</span></th></tr>' not in t:
+            return t
+        return re.sub(r"<t([hd])[^>]*>(?:(?!<t[hd]).)*?</t\1></tr>", "</tr>", t, flags=re.S)
+    return re.sub(r"<table>.*?</table>", sheet, inner, flags=re.S)
+
+
+def _sections(page, suffix="", demote=False, drop=("downloads", "method", "key")):
     html, seen = [], set()
     for sec in page["sections"]:
         inner = _inner(sec)
         kind = _kind(inner)
         if kind in drop:
             continue
-        inner = _tidy(inner)
+        inner = _unkeyed(_tidy(inner))
         if demote:
             inner = _demote(inner)
         anchor = f"{kind}{suffix}"
@@ -324,6 +364,7 @@ def _method(pages):
                     continue
                 m = re.search(rf'<ul class="meth {lang}">(.*?)</ul>', inner, re.S)
                 for li in re.findall(r"<li>.*?</li>", _tidy(m.group(1)) if m else "", re.S):
+                    li = T.unkey(li)
                     if li not in points:
                         points.append(li)
         out[lang] = "".join(points)
@@ -344,7 +385,7 @@ NAV = {
     "findings": ("ਮੁੱਖ ਨਤੀਜੇ", "Key findings"), "subjects": ("ਵਿਸ਼ੇ", "Subjects"),
     "chapters": ("ਚੈਪਟਰ", "Chapters"), "level": ("ਮੁਸ਼ਕਲ ਪੱਧਰ", "Difficulty"),
     "heatmap": ("ਚੈਪਟਰ ਨਕਸ਼ਾ", "Chapter map"), "questions": ("ਅਸਲੀ ਸਵਾਲ", "Real questions"),
-    "key": ("ਆਂਸਰ ਕੀ", "Answer key"), "papers": ("ਸਾਰੇ ਪੇਪਰ", "All papers"),
+    "papers": ("ਸਾਰੇ ਪੇਪਰ", "All papers"),
     "downloads": ("PDF ਡਾਊਨਲੋਡ", "PDF downloads"),
 }
 
@@ -356,17 +397,30 @@ def _nav(path, links):
         for a, (pa, en) in links) + "</nav>")
 
 
-def _paper_body(paper, path, own, notes, files, href_of):
+def _part_sections(slug, paper, part, suffix=""):
+    """A part in the model layout; the hand-written model keeps its own."""
+    many = len(paper["parts"]) > 1
+    if not T.parse(part):
+        return _sections(part, suffix, demote=many)
+    who = T.role(slug, paper, part)
+    split_paper = any(T.role(slug, paper, p) == "qualifying" for p in paper["parts"])
+    html, seen = T.sections(part, who, suffix, 3 if many else 2, split_paper, paper)
+    if part.get("test"):
+        html += ('<script type="application/json" data-pyq-test>' + part["test"] + "</script>")
+    return html, seen
+
+
+def _paper_body(slug, paper, path, own, notes, files, href_of):
     """(nav, html) of one paper: every part stacked, then method, then PDFs."""
     parts = paper["parts"]
     if len(parts) == 1:
-        html, seen = _sections(parts[0])
-        links = [(k, NAV[k]) for k in ("findings", "chapters", "key", "questions")
+        html, seen = _part_sections(slug, paper, parts[0])
+        links = [(k, NAV[k]) for k in ("findings", "subjects", "chapters", "questions")
                  if k in seen]
     else:
         blocks, links = [], []
         for n, part in enumerate(parts, 1):
-            inner, _ = _sections(part, f"-{n}", demote=True)
+            inner, _ = _part_sections(slug, paper, part, f"-{n}")
             blocks.append(
                 f'<div class="pya-part" id="part-{n}"><div class="pya-part-head">'
                 f'<h2>{bi(escape(part["name"][0]), escape(part["name"][1]))}</h2>'
@@ -433,7 +487,8 @@ def _others(exam, doc_href):
 def _title(raw, limit=60):
     """The analysis' own title, shortened only when a search result would cut
     it: the bracketed detail goes first, then the long joint names."""
-    t = raw
+    t = re.sub(r"(?: –)? Paper Analysis$", "", raw)
+    t = f"{t} Question Paper & Analysis" if not t.endswith("Paper") else f"{t} & Analysis"
     for step in (lambda s: s,
                  lambda s: s.replace("Senior Technical Assistant (", "STA ("),
                  lambda s: re.sub(r"\s*\((?!20\d\d)[^()]*\)", "", s),
@@ -463,6 +518,68 @@ EXTRAS = [" Every question counted.", " Question paper PDF included.",
           " Real sample questions.", " Free to read.", " With PDFs."]
 
 
+_QUALIFY = None
+
+
+def _qualifying():
+    """Every PSSSB Punjabi qualifying paper we have counted, newest first."""
+    global _QUALIFY
+    if _QUALIFY is None:
+        _QUALIFY = []
+        for d in sorted(SRC.glob("psssb-*")):
+            papers = _papers(d.name)[1]
+            many = len(papers) > 1 or any(d.glob("trend-*"))
+            for p in papers:
+                for n, part in enumerate(p["parts"], 1):
+                    if T.parse(part) and T.role(d.name, p, part) == "qualifying":
+                        url = f"/pyq/{d.name}" + (f"/{p['id']}" if many else "")
+                        _QUALIFY.append((_name(p)[1], p["year"],
+                                         url + (f"#part-{n}" if len(p["parts"]) > 1 else ""),
+                                         T.parse(part), p["date"]))
+        _QUALIFY.sort(key=lambda r: (-int(r[1]), r[0]))
+    return _QUALIFY
+
+
+def _pointer(slug, papers):
+    """The note about the qualifying paper, for the PSSSB exams whose analysed
+    papers were set before the rule."""
+    if not slug.startswith("psssb-") or not papers or max(int(p["year"]) for p in papers) > 2022:
+        return ""
+    got = _qualifying()
+    return T.qualifying_pointer(len(got), sum(r[3]["n"] for r in got)) if got else ""
+
+
+def qualifying():
+    """(page, exam) of /pyq/psssb-punjabi-qualifying-paper, or None."""
+    got = _qualifying()
+    if len(got) < 2:
+        return None
+    html, data = T.qualifying_page([r[:4] for r in got])
+    years = sorted({r[1] for r in got})
+    span = f"{years[0]}–{years[-1]}"
+    path, k, n = T.QUALIFY_URL, len(got), data["n"]
+    title = "PSSSB Punjabi Qualifying Paper: Previous Year Questions"
+    exam = {"title": "PSSSB Punjabi Qualifying Paper", "organization": "PSSSB",
+            "slug": path.rsplit("/", 1)[1]}
+    links = [("findings", NAV["findings"]), ("subjects", NAV["subjects"]),
+             ("chapters", NAV["chapters"]), ("papers", NAV["papers"])]
+    return {
+        "path": path, "file": path.strip("/") + "/index.html", "title": title,
+        "crumbs": [("Punjabi Qualifying Paper", path)],
+        "h1": ("PSSSB ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਇੰਗ ਪੇਪਰ: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਸਵਾਲਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ",
+               "PSSSB Punjabi qualifying paper: previous year questions analysed"),
+        "lead": (f"{span} ਦੇ {k} ਇਮਤਿਹਾਨਾਂ ਦਾ ਪੇਪਰ 1 (ਭਾਗ A) ਇੱਕੋ ਥਾਂ: {n} ਸਵਾਲ ਕਿਹੜੇ ਚੈਪਟਰਾਂ ਤੋਂ ਆਏ ਅਤੇ ਕਿਹੜੇ ਚੈਪਟਰ ਹਰ ਵਾਰ ਆਉਂਦੇ ਹਨ।",
+                 f"Paper 1 (Part A) of {k} exams from {span} in one place: which chapters the {n} questions came from, and which chapters come every time."),
+        "facts": [(str(k), ("ਪੇਪਰ", "Papers")), (str(n), ("ਸਵਾਲ", "Questions")),
+                  ("50%", ("ਪਾਸ ਹੋਣ ਲਈ", "To qualify")), (span, ("ਸਾਲ", "Years"))],
+        "date": max(r[4] for r in got), "nav": _nav(path, links), "html": html,
+        "tail": "", "test": False,
+        "description": _desc(
+            f"PSSSB Punjabi qualifying paper (Part A): {n} previous year questions from {k} exams, "
+            f"counted chapter by chapter.", EXTRAS),
+    }, exam
+
+
 def build(exam, href_of, doc_href):
     """-> [page, ...] for an exam that has an analysis, [] for one that does
     not. The first page is the exam's own (/pyq/<slug>)."""
@@ -470,18 +587,19 @@ def build(exam, href_of, doc_href):
     trend, papers = _papers(slug)
     if not trend and not papers:
         return []
+    trend = _trend(slug, trend, papers)
     files, owned, notes, rest = _owned(exam, papers)
     short = re.sub(r" (Previous Year Papers|Papers & Syllabus|Papers)$", "", exam["title"])
     path = f"/pyq/{slug}"
     pages = []
 
     def paper_page(p, url_path, title, crumbs, extra=""):
-        nav, html, tail = _paper_body(p, url_path, owned[p["id"]], notes[p["id"]],
+        nav, html, tail = _paper_body(slug, p, url_path, owned[p["id"]], notes[p["id"]],
                                       files, href_of)
         single = p["parts"][0] if len(p["parts"]) == 1 else None
         total = p["n"]
         parts = f" in {len(p['parts'])} parts" if len(p["parts"]) > 1 else ""
-        base = _title(p["title"]).replace(" Paper Analysis", "")
+        base = re.sub(r" (Question )?(Paper )?& Analysis$", "", _title(p["title"]))
         year = p["year"]
         subject = base if year in base else f"{base} {year}"
         return {
@@ -491,29 +609,45 @@ def build(exam, href_of, doc_href):
             "date": p["date"], "nav": nav, "html": html + extra, "tail": tail,
             "test": any(x.get("test") for x in p["parts"]),
             "description": _desc(
-                f"{subject} paper analysis: {total} questions{parts}, sorted by "
-                f"chapter and difficulty, with key findings.", EXTRAS),
+                f"{subject} previous year question paper: {total} questions{parts}, "
+                f"counted by chapter and difficulty.", EXTRAS),
         }
 
     if len(papers) == 1 and not trend:
         p = papers[0]
-        extra = _others(exam, doc_href)
+        extra = _pointer(slug, papers) + _others(exam, doc_href)
         page = paper_page(p, path, "", [(short, path)], extra)
-        with_word = f"{short} {p['year']}: Previous Year Paper Analysis"
-        page["title"] = (with_word if len(with_word) <= 60
-                         else f"{short} {p['year']} Paper Analysis"
-                         if len(f"{short} {p['year']} Paper Analysis") <= 60
-                         else exam["title"])
+        page["title"] = next((x for x in (
+            f"{short} {p['year']} Previous Year Question Paper (PYQ)",
+            f"{short} {p['year']} Previous Year Question Paper",
+            f"{short} {p['year']} Question Paper & Analysis",
+            f"{short} {p['year']} Question Paper",
+            f"{short} Question Paper {p['year']}") if len(x) <= 60), exam["title"])
         if rest:
             page["tail"] += _downloads(rest, [], files, href_of, "more-pdfs",
-                                       bi("ਇਸ ਇਮਤਿਹਾਨ ਦੇ ਹੋਰ PDF", "More PDFs of this exam"))
+                                       bi("ਇਸ ਇਮਤਿਹਾਨ ਦੇ ਹੋਰ PDF", "More question paper PDFs of this exam"))
         pages.append(page)
         return pages
 
+    main_title = next((x for x in (
+        f"{short} Previous Year Question Papers (PYQ)",
+        f"{short} Previous Year Question Papers",
+        f"{short} Previous Year Papers (PYQ)") if len(x) <= 60), exam["title"])
     years = sorted({p["year"] for p in papers})
     span = years[0] if len(years) == 1 else f"{years[0]}–{years[-1]}"
     total = sum(p["n"] for p in papers)
-    if trend:
+    if trend and trend.get("computed"):
+        cards = _cards(slug, papers)
+        links = [("papers", NAV["papers"])] + trend["links"]
+        html = cards + "\n" + trend["html"] + "\n" + _method([x for p in papers for x in p["parts"]])
+        n = trend["papers"]
+        h1 = (f"{short}: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰ ਤੇ ਰੁਝਾਨ", f"{short}: previous year question papers (PYQ) and trend")
+        lead = (f"{trend['span']} ਦੇ {n} ਪੇਪਰ, {trend['n']} ਸਵਾਲ ਪੜ੍ਹ ਕੇ ਗਿਣੇ: ਕਿਹੜੇ ਚੈਪਟਰ ਵਾਰ-ਵਾਰ ਆਏ, ਕਿਹੜਾ ਵਿਸ਼ਾ ਵਧਿਆ "
+                f"ਤੇ ਪੇਪਰ ਕਿੰਨਾ ਔਖਾ ਹੋਇਆ।",
+                f"{n} papers from {trend['span']}, {trend['n']} questions read and counted: which chapters keep "
+                f"coming, which subject grew and how hard the paper became.")
+        facts, date, total = trend["facts"], trend["date"], trend["n"]
+    elif trend:
         body, seen = _sections(trend, drop=("method", "downloads"))
         links = [("papers", NAV["papers"])] + [
             (k, NAV[k]) for k in ("findings", "subjects", "level", "heatmap") if k in seen]
@@ -532,7 +666,7 @@ def build(exam, href_of, doc_href):
             [x for p in papers for x in p["parts"]])
         n = len(papers)
         yr = span
-        h1 = (f"{short}: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ", f"{short}: previous year paper analysis")
+        h1 = (f"{short}: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪੇਪਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ", f"{short}: previous year question papers (PYQ) and analysis")
         lead = (f"{yr} ਦੇ {n} ਪੇਪਰ, {total} ਸਵਾਲ। ਹਰ ਪੇਪਰ ਵੱਖਰੇ ਪੰਨੇ 'ਤੇ ਹੈ: ਕਿਸ ਚੈਪਟਰ ਤੋਂ ਕਿੰਨੇ "
                 f"ਸਵਾਲ ਆਏ, ਕਿੰਨੇ ਔਖੇ ਸਨ, ਅਤੇ ਅਸਲੀ ਸਵਾਲ।",
                 f"{n} papers from {yr}, {total} questions. Each paper has its own page: how many "
@@ -540,25 +674,24 @@ def build(exam, href_of, doc_href):
         facts = [(str(n), ("ਪੇਪਰ", "Papers")), (str(total), ("ਸਵਾਲ", "Questions")),
                  (span, ("ਸਾਲ", "Years"))]
         date = max(p["date"] for p in papers)
-    html += _others(exam, doc_href)
+    html += _pointer(slug, papers) + _others(exam, doc_href)
     tail = ""
     if rest:
         links.append(("downloads", NAV["downloads"]))
         tail = _downloads(
             rest, [], files, href_of, "downloads",
-            bi("ਇਸ ਇਮਤਿਹਾਨ ਦੇ ਹੋਰ PDF", "More PDFs of this exam"),
+            bi("ਇਸ ਇਮਤਿਹਾਨ ਦੇ ਹੋਰ PDF", "More question paper PDFs of this exam"),
             bi("ਹਰ ਪੇਪਰ ਦਾ ਆਪਣਾ PDF ਉਸ ਦੇ ਵਿਸ਼ਲੇਸ਼ਣ ਵਾਲੇ ਪੰਨੇ ਦੇ ਥੱਲੇ ਹੈ। ਬਾਕੀ ਫ਼ਾਈਲਾਂ ਇੱਥੇ ਹਨ।",
                "Each analysed paper has its own PDF at the foot of its page. The remaining files are here."))
     pages.append({
-        "path": path, "file": f"pyq/{slug}/index.html", "title": exam["title"],
+        "path": path, "file": f"pyq/{slug}/index.html", "title": main_title,
         "crumbs": [(short, path)], "h1": h1, "lead": lead, "facts": facts, "date": date,
         "nav": _nav(path, links), "html": html, "tail": tail, "test": False,
         "description": _desc(
-            f"{short} papers {span.replace('–', ' to ')}: {total} questions"
-            + (" compared across years by subject, chapter and difficulty."
-               if trend else " analysed paper by paper, by chapter and difficulty."),
+            f"{short} previous year question papers, {span.replace('–', ' to ')}: {total} questions"
+            + (" compared by subject and chapter." if trend else " counted by chapter."),
             EXTRAS)})
-    titles = {exam["title"]}
+    titles = {main_title}
     for p in papers:
         url = f"{path}/{p['id']}"
         title = _title(p["title"])

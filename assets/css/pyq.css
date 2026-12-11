@@ -54,8 +54,10 @@ html[data-lang="en"] .pya .pa { display: none; }
 .pya .dgc h3, .pya .dgc h4 { font-size: 1rem; margin: 0 0 8px; }
 .pya .dgc .v { font-size: .86rem; color: var(--muted); margin-bottom: 10px; }
 .pya .sb { display: grid; grid-template-columns: 210px 1fr 80px; gap: 12px; align-items: center; margin: 9px 0; }
+.pya .sb .split { min-width: 26px; }
 .pya .sbn { font-size: .92rem; } .pya .sbv { font-weight: 800; } .pya .sbv small { color: var(--muted); font-weight: 500; }
-@media (max-width: 640px) { .pya .sb { grid-template-columns: 1fr 70px; } .pya .sbn { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .pya .sb { grid-template-columns: 1fr 70px; } .pya .sb .split { min-width: 26px; }
+.pya .sbn { grid-column: 1 / -1; } }
 
 /* tables */
 .pya .tw { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); margin: 8px 0 18px; }
@@ -111,6 +113,8 @@ html[data-lang="en"] .pya .pa { display: none; }
 .pya .card h3, .pya .card h4 { font-size: 1.08rem; }
 .pya .big { font-size: 1.6rem; font-weight: 800; color: var(--ink); white-space: nowrap; } .pya .big small { font-size: .8rem; color: var(--muted); font-weight: 500; }
 .pya .ch { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 28px; gap: 4px 10px; align-items: center; margin-top: 11px; font-size: .92rem; }
+.pya .chg { color: var(--ink); font-size: .95rem; font-weight: 700; margin: 18px 0 2px; } .pya .chg small { color: var(--muted); }
+.pya .card > .split { height: 16px; margin-bottom: 4px; } .pya .dgc .split { margin-bottom: 2px; }
 .pya .chb { height: 9px; background: var(--bg-2); border-radius: 6px; overflow: hidden; } .pya .chf { height: 100%; background: var(--brand); border-radius: 6px; }
 .pya .chv { font-weight: 800; text-align: right; } .pya .chq { grid-column: 1 / -1; font-size: .78rem; color: var(--muted); }
 .pya .pill { display: inline-block; margin-left: 8px; border-radius: 999px; padding: 2px 11px; font-size: .8rem; background: var(--tint); color: var(--ink); letter-spacing: 0; text-transform: none; }

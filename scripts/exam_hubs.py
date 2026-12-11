@@ -82,8 +82,8 @@ SUB = {
                            "ਕੱਦ, ਦੌੜ ਅਤੇ ਫਿਜ਼ੀਕਲ ਟੈਸਟ"),
     "preparation": ("Study plan & what to do first",
                     "ਪੜ੍ਹਾਈ ਪਲਾਨ ਅਤੇ ਪਹਿਲਾ ਕਦਮ"),
-    "previous-papers": ("Official question papers & answer keys",
-                        "official ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਅਤੇ ਉੱਤਰ ਕੁੰਜੀਆਂ"),
+    "previous-papers": ("Previous year question papers & analysis",
+                        "ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਅਤੇ ਵਿਸ਼ਲੇਸ਼ਣ"),
     "mock-tests": ("Timed full-length mock test on the exam pattern",
                    "ਪੇਪਰ ਪੈਟਰਨ ਉੱਤੇ ਸਮਾਂ-ਬੱਧ ਪੂਰਾ ਮੌਕ ਟੈਸਟ"),
 }

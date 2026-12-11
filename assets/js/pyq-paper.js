@@ -94,13 +94,13 @@
     store('hoa-tt-'+CFG.id,{score:score,date:new Date().toLocaleDateString()});
     function tbl(map,order){var keys=order||Object.keys(map).sort(function(a,b){var x=map[a],y=map[b];return (x.ok/x.tot)-(y.ok/y.tot)||y.tot-x.tot;});
       return '<table class="tt-t"><thead><tr><th></th><th>'+t('ਸਹੀ','Right')+'</th><th>'+t('ਭਰੇ','Tried')+'</th><th>'+t('ਕੁੱਲ','Total')+'</th><th>%</th></tr></thead><tbody>'+keys.filter(function(k){return map[k]}).map(function(k){var b=map[k],p=Math.round(100*b.ok/b.tot);return '<tr><td>'+t(b.lab[0],b.lab[1])+'</td><td>'+b.ok+'</td><td>'+b.att+'</td><td>'+b.tot+'</td><td><span class="mini"><i style="width:'+p+'%"></i></span> '+p+'%</td></tr>';}).join('')+'</tbody></table>';}
-    var missHtml=miss.map(function(r){var a=S.ans[r.q];return '<li><b>Q'+r.q+'</b> · '+t(r.cp,r.ce)+' · '+(a===undefined?t('ਛੱਡਿਆ','skipped'):t('ਤੁਹਾਡਾ','yours')+' '+'ABCD'[a])+' → '+t('ਸਹੀ','key')+' <b>'+'ABCD'[r.k]+'</b></li>';}).join('');
+    var missHtml=miss.map(function(r){var a=S.ans[r.q];return '<li><b>Q'+r.q+'</b> · '+t(r.cp,r.ce)+' · '+(a===undefined?t('ਛੱਡਿਆ','skipped'):t('ਤੁਹਾਡਾ','yours')+' '+'ABCD'[a])+' → '+t('ਸਹੀ','correct')+' <b>'+'ABCD'[r.k]+'</b></li>';}).join('');
     var weak=Object.keys(byCh).filter(function(k){return byCh[k].tot>=2}).sort(function(a,b){return (byCh[a].ok/byCh[a].tot)-(byCh[b].ok/byCh[b].tot)}).slice(0,3);
     root.querySelector('.ttb').innerHTML=
     '<h2>'+t('ਤੁਹਾਡਾ ਨਤੀਜਾ','Your result')+'</h2>'+
     '<div class="ttscore"><div><b>'+score+'</b><span> / '+CFG.n+'</span></div><div class="ttsm">'+t('ਸਹੀ','Right')+' <b>'+ok+'</b> · '+t('ਗ਼ਲਤ','Wrong')+' <b>'+wrong+'</b> · '+t('ਛੱਡੇ','Skipped')+' <b>'+skip+'</b> · '+t('ਸਮਾਂ','Time')+' <b>'+fmt(used)+'</b> / '+fmt(S.total)+'</div></div>'+
     (CFG.qualifying?'<p class="ttnote">'+t('ਇਹ ਕੁਆਲੀਫਾਇੰਗ ਪੇਪਰ ਹੈ: ਪਾਸ ਅੰਕ ਅਧਿਸੂਚਨਾ ਵਿੱਚ ਦੇਖੋ। ਇਸਦੇ ਅੰਕ ਮੈਰਿਟ ਵਿੱਚ ਨਹੀਂ ਜੁੜਦੇ।','This is a qualifying paper: check the notification for the pass mark. Its marks are not added to merit.')+'</p>':'')+
-    (CFG.hasDropped?'<p class="ttnote">'+t('ਜਿਸ ਸਵਾਲ ਦੀ key ਵਿੱਚ ** ਹੈ, ਉਸਦਾ ਅੰਕ ਸਾਰਿਆਂ ਨੂੰ ਮੰਨਿਆ ਗਿਆ ਹੈ।','A question marked ** in the key is counted right for everyone.')+'</p>':'')+
+    (CFG.hasDropped?'<p class="ttnote">'+t('ਜਿਸ ਸਵਾਲ ਅੱਗੇ ** ਹੈ, ਉਸਦਾ ਅੰਕ ਸਾਰਿਆਂ ਨੂੰ ਮੰਨਿਆ ਗਿਆ ਹੈ।','A question marked ** is counted right for everyone.')+'</p>':'')+
     (weak.length?'<div class="ttweak">'+t('ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਚੈਪਟਰ','Weakest chapters')+': '+weak.map(function(k){return '<span class="tag">'+t(byCh[k].lab[0],byCh[k].lab[1])+' · '+byCh[k].ok+'/'+byCh[k].tot+'</span>'}).join(' ')+'</div>':'')+
     '<h3>'+t('ਵਿਸ਼ਾ-ਵਾਰ','By subject')+'</h3>'+tbl(bySub)+'<h3>'+t('ਮੁਸ਼ਕਲ ਪੱਧਰ ਮੁਤਾਬਕ','By difficulty')+'</h3>'+tbl(byD,['E','M','H'])+'<h3>'+t('ਚੈਪਟਰ-ਵਾਰ','By chapter')+'</h3>'+tbl(byCh)+
     '<h3>'+t('ਗ਼ਲਤ ਤੇ ਛੱਡੇ ਸਵਾਲ','Wrong and skipped questions')+' ('+miss.length+')</h3><ul class="ttmiss">'+(missHtml||'<li>'+t('ਸਾਰੇ ਸਹੀ!','All correct!')+'</li>')+'</ul>'+

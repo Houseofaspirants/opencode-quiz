@@ -7,8 +7,8 @@
 A person (or Claude) reads the paper and writes one line per question in
 content/previous-year-questions/_analysis/<exam>/<paper>/tags.txt. Every count
 on the page is added up from those lines, so no number is ever typed by hand.
-An exam with two or more tagged papers also gets its trend report. The site
-pages are then built by build_content.py (scripts/pyq_analysis.py).
+The site pages, and the trend of an exam with several papers, are then built
+from those counts by build_content.py (scripts/pyq_analysis.py).
 
 tags.txt
     name: PSSSB Veterinary Inspector 2023 | PSSSB ਵੈਟਰਨਰੀ ਇੰਸਪੈਕਟਰ 2023
@@ -16,6 +16,9 @@ tags.txt
     key: official | first | none          source: scan | text
     neg / neg_en                          negative-marking sentence (leave out when the paper prints no rule)
     pdf: question|key ; file name ; link text          (repeatable)
+    from: 2                               the parts here are paper-2.html, paper-3.html ...;
+                                          the parts before them and index.html are written by hand
+    restart: yes                          every part starts again at Q1
     part: <first Q>-<last Q> ; name pa ; name en ; about pa ; about en
     find <part>: <pa> | <en>                           an extra finding
     <Q> <answer A-D, * = full marks, - = no key> <E|M|H> <chapter code>
@@ -48,6 +51,8 @@ S = {
     "ac": "ਲੇਖਾਕਾਰੀ ਤੇ ਟੈਕਸ|Accounts & Taxation", "ag": "ਖੇਤੀਬਾੜੀ|Agriculture",
 }
 G = {
+    "redi": "ਡੇਟਾ ਇੰਟਰਪ੍ਰਿਟੇਸ਼ਨ|Data Interpretation",
+    "comp": "ਸਮਝ ਤੇ ਅਨੁਵਾਦ|Comprehension & Translation",
     "gram": "ਵਿਆਕਰਨ|Grammar", "voc": "ਸ਼ਬਦ-ਭੰਡਾਰ|Vocabulary", "lang": "ਭਾਸ਼ਾ ਤੇ ਉਪ-ਭਾਸ਼ਾਵਾਂ|Language & Dialects",
     "sikh": "ਸਿੱਖ ਇਤਿਹਾਸ ਤੇ ਬਾਣੀ|Sikh History & Gurbani", "cult": "ਸੱਭਿਆਚਾਰ ਤੇ ਸਾਹਿਤ|Culture & Literature",
     "ca": "ਕਰੰਟ ਅਫੇਅਰਜ਼|Current Affairs", "hist": "ਇਤਿਹਾਸ|History", "geo": "ਭੂਗੋਲ|Geography", "pol": "ਰਾਜਨੀਤੀ|Polity",
@@ -299,6 +304,15 @@ CH = {
     "softw": ("co", "cs", "ਸਾਫਟਵੇਅਰ ਤੇ ਫਲੋਅ ਚਾਰਟ|Software & Flow Charts"),
     "netw": ("co", "secu", "ਨੈੱਟਵਰਕ ਤੇ ਪ੍ਰੋਟੋਕੋਲ|Networks & Protocols"),
     "virus": ("co", "secu", "ਵਾਇਰਸ ਤੇ ਸੁਰੱਖਿਆ|Viruses & Security"),
+    "dtab": ("re", "redi", "ਟੇਬਲ|Table"), "dbar": ("re", "redi", "ਬਾਰ ਚਾਰਟ|Bar Chart"),
+    "dpie": ("re", "redi", "ਪਾਈ ਚਾਰਟ|Pie Chart"), "dlin": ("re", "redi", "ਲਾਈਨ ਗ੍ਰਾਫ਼|Line Graph"),
+    "dsuf": ("re", "anal", "ਡੇਟਾ ਪੂਰਤੀ|Data Sufficiency"), "cgen": ("co", "hard", "ਕੰਪਿਊਟਰ ਪੀੜ੍ਹੀਆਂ|Computer Generations"),
+    "intl": ("la", "lpub", "ਅੰਤਰਰਾਸ਼ਟਰੀ ਕਾਨੂੰਨ|International Law"),
+    "trans": ("pb", "comp", "ਅਨੁਵਾਦ|Translation"), "entr": ("en", "read", "ਪੰਜਾਬੀ→ਅੰਗਰੇਜ਼ੀ|Punjabi→English"),
+    "puzz": ("re", "anal", "ਬੈਠਣ/ਪਸੰਦ ਪਹੇਲੀ|Arrangement Puzzle"), "setc": ("re", "anal", "ਡੇਟਾ ਗਿਣਤੀ|Set Counting"),
+    "repas": ("re", "verb", "ਪੈਰ੍ਹਾ (ਸੰਵਿਧਾਨ)|Passage (Constitution)"),
+    "social": ("co", "net", "ਸੋਸ਼ਲ ਮੀਡੀਆ|Social Media"), "mobile": ("co", "net", "ਮੋਬਾਈਲ / ਐਂਡਰਾਇਡ|Mobile & Android"),
+    "encr": ("co", "secu", "ਇਨਕ੍ਰਿਪਸ਼ਨ|Encryption"),
     "enphr": ("en", "voc", "ਫਰੇਜ਼ਲ ਵਰਬ|Phrasal Verbs"),
     "enplu": ("en", "gram", "ਵਚਨ ਤੇ ਡਿਗਰੀ|Number & Degrees"),
     "itax": ("ac", "atax", "ਆਮਦਨ ਕਰ|Income Tax"),
@@ -489,7 +503,9 @@ def part_page(m, n):
         for g in s[3]:
             rows += f'<tr class="ss"><td>{bi(g[0])}</td><td class="sp">{split(g[2])}</td><td class="n">{g[1]}</td></tr>'
             for c in g[3]:
-                rows += (f'<tr><td style="padding-left:28px">{bi(c[0])}</td><td class="sp">{split(c[2])}</td>'
+                nums = ", ".join(str(num(q)) for q, v in qs.items() if names(v[2])[2] == c[0]
+                                 and names(v[2])[1] == g[0] and names(v[2])[0] == s[0])
+                rows += (f'<tr><td style="padding-left:28px" data-q="{nums}">{bi(c[0])}</td><td class="sp">{split(c[2])}</td>'
                          f'<td class="n">{c[1]}</td></tr>')
     body = sec("ਮੁੱਖ ਨਤੀਜੇ|Key findings", "ਇਸ ਭਾਗ ਤੋਂ ਕੀ ਸਿੱਖੀਏ|What this part tells you", finds(items))
     body += sec("ਵਿਸ਼ਾ → ਉਪ-ਵਿਸ਼ਾ → ਚੈਪਟਰ|Subject → sub-subject → chapter",
@@ -560,71 +576,6 @@ def index_page(m):
                  f'<section><div class="wrap"><div class="hub">{hub}</div></div></section>' + method(m))
 
 
-def trend_page(ms):
-    ep, ee = ms[0]["exam"], ms[0]["exam_en"]
-    ys = [m["dir"][:4] for m in ms]
-    n = [len(m["q"]) for m in ms]
-    subj = [Counter(names(v[2])[0] for v in m["q"].values()) for m in ms]
-    chap = [Counter((names(v[2])[0], names(v[2])[1], names(v[2])[2]) for v in m["q"].values()) for m in ms]
-    emh = [[sum(1 for v in m["q"].values() if v[1] == k) for k in "EMH"] for m in ms]
-    pct = lambda i, s: round(subj[i][s] * 100 / n[i])
-    allsub = sorted(set().union(*subj), key=lambda s: -sum(c[s] for c in subj))
-    moves = sorted(allsub, key=lambda s: subj[-1][s] / n[-1] - subj[-2][s] / n[-2])
-    up, dn = moves[-1], moves[0]
-    tot = sum(chap, Counter())
-    every = sorted((c for c in tot if all(x[c] for x in chap)), key=lambda c: -tot[c])
-    lst = lambda cs, i: ", ".join(c[2].split("|")[i] for c in cs)
-    top = tot.most_common(4)
-    once = sum(1 for c in tot if tot[c] == 1)
-    items = [
-        f"{ys[-2]} ਤੋਂ {ys[-1]} ਤੱਕ ਸਭ ਤੋਂ ਵੱਧ ਵਧਿਆ: {up.split('|')[0]} ({pct(-2, up)}% → {pct(-1, up)}%)। ਸਭ ਤੋਂ ਵੱਧ ਘਟਿਆ: {dn.split('|')[0]} ({pct(-2, dn)}% → {pct(-1, dn)}%)।|"
-        f"From {ys[-2]} to {ys[-1]}, biggest rise: {up.split('|')[1]} ({pct(-2, up)}% → {pct(-1, up)}%). Biggest fall: {dn.split('|')[1]} ({pct(-2, dn)}% → {pct(-1, dn)}%).",
-        f"ਇਹ ਚੈਪਟਰ ਹਰ ਵਾਰ ਆਏ: {lst(every[:8], 0)}। ਇਨ੍ਹਾਂ ਨੂੰ ਪਹਿਲਾਂ ਪੱਕਾ ਕਰੋ।|Chapters that appeared every time: {lst(every[:8], 1)}. Lock these in first.",
-        "ਕੁੱਲ ਮਿਲਾ ਕੇ ਸਭ ਤੋਂ ਵੱਧ ਸਵਾਲ ਇਨ੍ਹਾਂ ਤੋਂ: " + ", ".join(f"{c[2].split('|')[0]} ({k})" for c, k in top) + "।|"
-        "Most questions overall came from: " + ", ".join(f"{c[2].split('|')[1]} ({k})" for c, k in top) + ".",
-        "ਔਖੇ ਸਵਾਲਾਂ ਦੀ ਗਿਣਤੀ (ਸਾਡੀ ਰੇਟਿੰਗ): " + " → ".join(str(e[2]) for e in emh) + "।|Hard questions by our rating: " + " → ".join(str(e[2]) for e in emh) + ".",
-        f"ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਆਏ ਚੈਪਟਰ: {once} (ਇਹ ਘੱਟ ਤਰਜੀਹ ਵਾਲੇ ਹਨ)।|Chapters seen only once: {once} (lower priority)."]
-    for m in ms:
-        items += m["find"].get(0, [])
-    body = sec("ਮੁੱਖ ਨਤੀਜੇ|Key findings", "ਰੁਝਾਨ ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ|The trend at a glance", finds(items))
-    head = "".join(f'<th>{y}<br><small style="text-transform:none;letter-spacing:0">{k} {bi("ਸਵਾਲ|Q")}</small></th>' for y, k in zip(ys, n))
-    rows = "".join(f"<tr><td>{bi(s)}</td>" + "".join(
-        f"<td>{subj[i][s]} · {pct(i, s)}%</td>" if subj[i][s] else '<td class="z">–</td>' for i in range(len(ms))) + "</tr>" for s in allsub)
-    body += sec("ਵਿਸ਼ਾ-ਵਾਰ|By subject", "ਹਰ ਪੇਪਰ ਵਿੱਚ ਕਿਸ ਵਿਸ਼ੇ ਦੇ ਕਿੰਨੇ ਸਵਾਲ|Questions per subject in each paper",
-                f'<div class="tw"><table><tr><th>{bi("ਵਿਸ਼ਾ|Subject")}</th>{head}</tr>{rows}</table></div>')
-    lv = ""
-    for y, e, k in zip(ys, emh, n):
-        p = [round(x * 100 / k) for x in e]
-        lv += (f'<div style="margin:14px 0"><b>{y}</b>{split(e)}<div class="legend">{bi("ਆਸਾਨ|Easy")} {p[0]}% · '
-               f'{bi("ਦਰਮਿਆਨੇ|Medium")} {p[1]}% · {bi("ਔਖੇ|Hard")} {p[2]}%</div></div>')
-    body += sec("ਮੁਸ਼ਕਲ ਪੱਧਰ|Difficulty", "ਪੇਪਰ ਦਾ ਪੱਧਰ ਕਿਵੇਂ ਬਦਲਿਆ|How the level changed", lv)
-    hm = f'<tr><th>{bi("ਚੈਪਟਰ|Chapter")}</th>' + "".join(f"<th>{y}</th>" for y in ys) + f'<th>{bi("ਵਾਰ|Seen")}</th></tr>'
-    groups = OrderedDict()
-    for c in sorted(tot, key=lambda c: (-sum(v for k, v in tot.items() if k[:2] == c[:2]), c[:2], -tot[c])):
-        groups.setdefault(c[:2], []).append(c)
-    big = max(tot.values())
-    for g, cs in groups.items():
-        hm += f'<tr><td class="grp" colspan="{len(ms) + 2}">{bi(g[1])}</td></tr>'
-        for c in cs:
-            seen = sum(1 for x in chap if x[c])
-            rgb = "249,115,22" if seen == len(ms) else "99,102,241"
-            hm += f"<tr><td>{bi(c[2])}</td>" + "".join(
-                f'<td class="c" style="background:rgba({rgb},{0.2 + 0.6 * x[c] / big:.2f})">{x[c]}</td>' if x[c]
-                else '<td class="c z">–</td>' for x in chap) + f'<td class="c">{seen}/{len(ms)}</td></tr>'
-    body += sec("ਹੀਟਮੈਪ|Heatmap", "ਚੈਪਟਰ-ਵਾਰ ਨਕਸ਼ਾ|Chapter heatmap", f'<div class="tw"><table>{hm}</table></div>',
-                "ਸੰਤਰੀ: ਹਰ ਪੇਪਰ ਵਿੱਚ ਆਇਆ; ਨੀਲਾ: ਕੁਝ ਪੇਪਰਾਂ ਵਿੱਚ।|Orange: came in every paper; blue: in some papers.")
-    body += faq([("ਕਿਹੜੇ ਚੈਪਟਰ ਪਹਿਲਾਂ ਕਰੀਏ?|Which chapters should I start with?",
-                  f"ਜੋ ਹਰ ਪੇਪਰ ਵਿੱਚ ਆਏ: {lst(every[:5], 0)}।|The ones that came in every paper: {lst(every[:5], 1)}."),
-                 ("ਕੀ ਇਹ ਅਗਲੇ ਪੇਪਰ ਦੀ ਭਵਿੱਖਬਾਣੀ ਹੈ?|Is this a prediction?",
-                  "ਨਹੀਂ। ਇਹ ਸਿਰਫ਼ ਪਿਛਲੇ ਪੇਪਰਾਂ ਦਾ ਰੁਝਾਨ ਦਿਖਾਉਂਦਾ ਹੈ; ਸਿਲੇਬਸ ਹਮੇਸ਼ਾ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ।|No. It only shows past patterns; the official syllabus always comes first.")])
-    body += method(ms[0], trend=True)
-    yl = ", ".join(ys[:-1])
-    return shell(f"{ee} Trend {ys[0]}-{ys[-1]}", f"{ee} papers compared.", f"{ep} · ਰੁਝਾਨ ਤੇ ਵਿਸ਼ਲੇਸ਼ਣ|{ee} · trend and analysis",
-                 f"{yl} ਤੇ {ys[-1]} ਦੇ ਪੇਪਰਾਂ ਦੀ ਤੁਲਨਾ: ਕਿਹੜੇ ਵਿਸ਼ੇ ਵਧੇ-ਘਟੇ ਤੇ ਕਿਹੜੇ ਚੈਪਟਰ ਹਰ ਵਾਰ ਆਏ।|"
-                 f"The {yl} and {ys[-1]} papers compared: which subjects grew or shrank and which chapters came every time.",
-                 [(len(ms), "ਪੇਪਰ|Papers"), (sum(n), "ਸਵਾਲ ਪੜ੍ਹੇ|Questions read"), (f"{ys[0]}–{ys[-1]}", "ਸਾਲ|Years")], body)
-
-
 def main():
     only = sys.argv[1] if len(sys.argv) > 1 else "*"
     exams = OrderedDict()
@@ -633,17 +584,12 @@ def main():
     for slug, ms in exams.items():
         for m in ms:
             d = SRC / slug / m["dir"]
-            (d / "index.html").write_text(index_page(m), encoding="utf-8")
+            first = int(m.get("from", 1))
+            if first == 1:
+                (d / "index.html").write_text(index_page(m), encoding="utf-8")
             for i in range(1, len(m["part"]) + 1):
-                (d / f"paper-{i}.html").write_text(part_page(m, i), encoding="utf-8")
+                (d / f"paper-{i + first - 1}.html").write_text(part_page(m, i), encoding="utf-8")
             print(f"  {slug}/{m['dir']}: {len(m['q'])} questions, {len(m['part'])} part(s)")
-        # no trend where an older paper of the exam was analysed by hand: it would be left out of the counts
-        every = all((d / "tags.txt").exists() for d in (SRC / slug).iterdir() if d.is_dir() and not d.name.startswith("trend"))
-        if every and len(ms) > 1 and len({m["dir"][:4] for m in ms}) > 1:
-            d = SRC / slug / f"trend-{ms[0]['dir'][:4]}-{ms[-1]['dir'][:4]}"
-            d.mkdir(exist_ok=True)
-            (d / "index.html").write_text(trend_page(ms), encoding="utf-8")
-            print(f"  {slug}/{d.name}: trend")
 
 
 if __name__ == "__main__":

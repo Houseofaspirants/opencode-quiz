@@ -191,8 +191,8 @@ def _description(title, organization):
     in. Built from the sidecar's own fields only - never from a year count,
     which changes the moment a paper lands and would rewrite the page's meta
     description on every publish."""
-    return (f"{title} from {organization} - question papers and official "
-            f"answer keys by year, with a download for each document.")
+    return (f"{title} from {organization} - previous year question papers "
+            f"(PYQ) listed by year, with a PDF download for each one.")
 
 
 def build(drops, err, warn, info=None):

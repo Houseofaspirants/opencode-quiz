@@ -1,7 +1,7 @@
 ## What is on this page
 
 One row for every year this exam has been held: the question paper and the
-official answer key beside it, each with a download. The files are the ones
+correct answers beside it, each with a download. The files are the ones
 the conducting body released. Where a key has not been published yet the cell
 reads *Not published* - it is never filled in from memory, and a paper is
 never held back while it waits for its key.

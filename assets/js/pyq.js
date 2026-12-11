@@ -77,8 +77,8 @@
         ? `${e.analysis.questions} ਸਵਾਲਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ · ${e.count + keys} PDF`
         : `${e.analysis.questions} questions analysed · ${e.count + keys} PDFs`
       : pa
-        ? `${e.count} ਪੇਪਰ · ${keys} ਆਂਸਰ ਕੀ`
-        : `${e.count} paper${e.count === 1 ? "" : "s"} · ${keys} answer key${keys === 1 ? "" : "s"}`;
+        ? `${e.count} ਪੇਪਰ · ${e.count + keys} PDF`
+        : `${e.count} paper${e.count === 1 ? "" : "s"} · ${e.count + keys} PDF${e.count + keys === 1 ? "" : "s"}`;
     return `<article class="card card-pad pyq-exam">
       <h3><a href="${esc(e.file)}">${esc(e.title.replace(/ (Previous Year Papers|Papers & Syllabus|Papers)$/, ""))}</a></h3>
       <div class="pyq-years" aria-label="Years on record">${chips}</div>
@@ -166,12 +166,11 @@
     .then((m) => {
       exams = (m && m.exams) || [];
       if (stats && m) {
-        const keys = exams.reduce((s, e) => s + (e.keyFiles != null ? e.keyFiles : e.keys), 0);
         const done = exams.reduce((s, e) => s + (e.analysis ? e.analysis.papers : 0), 0);
         const paint = () => {
           stats.textContent = pa
-            ? `${exams.length} ਇਮਤਿਹਾਨ · ${done} ਪੇਪਰਾਂ ਦਾ ਪੂਰਾ ਵਿਸ਼ਲੇਸ਼ਣ · ${m.papers} ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਤੇ ${keys} ਆਂਸਰ ਕੀ ਡਾਊਨਲੋਡ ਲਈ`
-            : `${exams.length} exams · ${done} papers fully analysed · ${m.papers} question papers and ${keys} answer keys to download`;
+            ? `${exams.length} ਇਮਤਿਹਾਨ · ${done} ਪੇਪਰਾਂ ਦਾ ਪੂਰਾ ਵਿਸ਼ਲੇਸ਼ਣ · ${m.papers} ਪ੍ਰਸ਼ਨ ਪੱਤਰ ਡਾਊਨਲੋਡ ਲਈ`
+            : `${exams.length} exams · ${done} papers fully analysed · ${m.papers} previous year question papers to download`;
         };
         paint();
         document.addEventListener("hoa:lang", paint);

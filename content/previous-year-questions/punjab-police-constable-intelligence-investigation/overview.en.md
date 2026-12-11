@@ -1,6 +1,6 @@
 ## What is on this page
 
-Every Punjab Police Constable (Intelligence and Investigation cadre) question paper we have, one row per year, with a download for each file. Where an official answer key has not been released, the cell says so.
+Every Punjab Police Constable (Intelligence and Investigation cadre) question paper we have, one row per year, with a download for each file. Where correct answers has not been released, the cell says so.
 
 ## How to use these papers
 

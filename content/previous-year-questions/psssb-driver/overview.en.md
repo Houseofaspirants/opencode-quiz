@@ -1,11 +1,11 @@
 ## What is on this page
 
-Every PSSSB Driver paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB). Each row is one year: the question paper, and the official answer key beside it where one was released. Where no key was released, the cell says so.
+Every PSSSB Driver paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB). Each row is one year: the question paper, and correct answers beside it where they were released. Where no key was released, the cell says so.
 
 ## Papers in this folder
 
 - 2023: paper of 9 July 2023
-- 2026: Official answer keys (Final / Provisional)
+- 2026: Correct answers (Final / Provisional)
 
 ## What the 2023 paper asked
 
@@ -31,5 +31,5 @@ The paper prints a 0.25 negative mark for each wrong answer in Part B.
 ## How to use these papers
 
 1. Solve the paper without a clock, to see which topics the board really asks.
-2. Attempt it again strictly timed, and check it only against the official key.
+2. Attempt it again strictly timed, and check it only against the correct answers.
 3. Note every mistake as a concept gap or a speed gap, and revise those topics.

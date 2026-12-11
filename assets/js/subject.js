@@ -489,7 +489,7 @@
       {
         eyebrow: "3 · What the paper really asks",
         title: "Previous Year Questions",
-        body: "Exam-wise old papers, year by year, with solved versions and official answer keys.",
+        body: "Exam-wise old papers, year by year, sorted by chapter and difficulty.",
         href: "pyq.html",
       },
       {

@@ -1,10 +1,10 @@
 ## What is on this page
 
-Every PSSSB Anganwadi Supervisor paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB), with the official answer key.
+Every PSSSB Anganwadi Supervisor paper we have, as released by the Punjab Subordinate Services Selection Board (PSSSB), with correct answers.
 
 ## Papers in this folder
 
-- 2022: paper of 25 September 2022 (Set C), with the final answer key
+- 2022: paper of 25 September 2022 (Set C), with correct answers
 
 ## What the 2022 paper asked
 
@@ -31,5 +31,5 @@ We went through the Set C paper question by question. It has 100 questions. By o
 ## How to use these papers
 
 1. Solve the paper without a clock, to see which topics the board really asks.
-2. Attempt it again strictly timed, and check it only against the official key.
+2. Attempt it again strictly timed, and check it only against the correct answers.
 3. Note every mistake as a concept gap or a speed gap, and revise those topics.

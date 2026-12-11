@@ -3773,7 +3773,7 @@ def build_exam(e):
     if ex_pyq:
         body.append(card_section(
             "Previous year papers", f"{name} previous year question papers",
-            "Real papers and official answer keys, ready to open.",
+            "Real question papers, with a chapter-wise analysis where we have counted them.",
             [(x["title"], "Papers from "
               + ", ".join(sorted({str(g.get("year")) for g in (x.get("papers") or [])
                                   if g.get("year")}, reverse=True)[:4]),
