@@ -23,16 +23,16 @@
       "color": "#8b5cf6",
       "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security.",
       "order": 1,
-      "count": 14,
-      "newest": "2026-11-21",
-      "totalSize": 48307879,
+      "count": 16,
+      "newest": "2026-12-11",
+      "totalSize": 54889356,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "01 - ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
@@ -110,6 +110,17 @@
                 }
               ],
               "pages": 13
+            },
+            {
+              "id": "08 - ਸਾਫਟਵੇਅਰ (Software)",
+              "name": "ਅਧਿਆਇ 8: ਸਾਫਟਵੇਅਰ (Software)",
+              "parts": [
+                {
+                  "file": "material-computer-software-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 13
             }
           ]
         },
@@ -118,7 +129,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 7,
+          "count": 8,
           "chapters": [
             {
               "id": "01 - Fundamentals of Computers",
@@ -196,14 +207,25 @@
                 }
               ],
               "pages": 12
+            },
+            {
+              "id": "08 - Software",
+              "name": "Chapter 8: Software",
+              "parts": [
+                {
+                  "file": "material-computer-software-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
             }
           ]
         }
       ],
-      "chapters": 14,
+      "chapters": 16,
       "counts": {
-        "en": 7,
-        "pa": 7
+        "en": 8,
+        "pa": 8
       },
       "pages": {
         "en": "study-computer.html",
@@ -3262,6 +3284,6 @@
       "page": "study-punjab-gk.html"
     }
   ],
-  "total": 118,
+  "total": 120,
   "generatedBy": "scripts/study_material.py"
 }

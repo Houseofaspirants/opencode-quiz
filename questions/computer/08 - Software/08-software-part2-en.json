@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Removing temporary files, cache files and Recycle Bin contents to free disk space is done by:",
+    "options": [
+      "Disk Compression",
+      "Backup Program",
+      "Debugger",
+      "Disk Cleanup"
+    ],
+    "answer": 3,
+    "explanation": "Disk Cleanup removes unnecessary files (temporary files, cache files, Recycle Bin contents) to free disk space.",
+    "tags": [
+      "Software",
+      "Utility Software"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Which utility compresses data to store more information in less space?",
+    "options": [
+      "Disk Formatting",
+      "Disk Cleanup",
+      "Disk Compression",
+      "File System"
+    ],
+    "answer": 2,
+    "explanation": "Disk Compression compresses data to store more information in less space.",
+    "tags": [
+      "Software",
+      "Utility Software"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "Google Drive Backup is an example of which utility program?",
+    "options": [
+      "Disk Cleanup",
+      "Backup Program",
+      "Debugger",
+      "Disk Defragmentation"
+    ],
+    "answer": 1,
+    "explanation": "A Backup Program creates copies of files and data for recovery; example: Google Drive Backup.",
+    "tags": [
+      "Software",
+      "Utility Software"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "Software used to detect and remove errors (bugs) from programs is called a:",
+    "options": [
+      "Compiler",
+      "Device Driver",
+      "Debugger",
+      "Boot Program"
+    ],
+    "answer": 2,
+    "explanation": "A Debugger is software used to detect and remove errors (bugs) from programs.",
+    "tags": [
+      "Software",
+      "Debugger"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "In computer terminology, a 'Bug' means:",
+    "options": [
+      "An error in a program",
+      "A small software update",
+      "A computer virus only",
+      "A hardware port"
+    ],
+    "answer": 0,
+    "explanation": "Bug: an error in a program.",
+    "tags": [
+      "Software",
+      "Debugger"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "A small software update used to fix bugs is called a:",
+    "options": [
+      "Driver",
+      "Patch",
+      "Boot",
+      "Plug-in"
+    ],
+    "answer": 1,
+    "explanation": "Patch: a small software update used to fix bugs.",
+    "tags": [
+      "Software",
+      "Debugger"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Which utility rearranges fragmented files on a hard disk to improve performance?",
+    "options": [
+      "Disk Formatting",
+      "Disk Compression",
+      "Backup Program",
+      "Disk Defragmentation"
+    ],
+    "answer": 3,
+    "explanation": "Disk Defragmentation rearranges fragmented files on a hard disk for faster file access and improved efficiency.",
+    "tags": [
+      "Software",
+      "Disk Defragmentation"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Hard",
+    "question": "Disk defragmentation is primarily useful for:",
+    "options": [
+      "HDDs, not SSDs",
+      "SSDs, not HDDs",
+      "Pen drives only",
+      "Memory cards only"
+    ],
+    "answer": 0,
+    "explanation": "Note: Disk defragmentation is primarily useful for HDDs, not SSDs.",
+    "tags": [
+      "Software",
+      "Disk Defragmentation"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Which of the following is an example of a file system?",
+    "options": [
+      "NTFS",
+      "BIOS",
+      "POST",
+      "PATA"
+    ],
+    "answer": 0,
+    "explanation": "A File System stores, organizes and manages files; examples are FAT32, NTFS and exFAT.",
+    "tags": [
+      "Software",
+      "File System"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "POST stands for:",
+    "options": [
+      "Power-Off System Test",
+      "Power-On Self-Test",
+      "Primary Operating System Test",
+      "Program On Startup Test"
+    ],
+    "answer": 1,
+    "explanation": "POST stands for Power-On Self-Test.",
+    "tags": [
+      "Software",
+      "POST"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "POST is a built-in diagnostic test that:",
+    "options": [
+      "Removes bugs from programs",
+      "Translates programs line by line",
+      "Checks hardware like RAM, keyboard and processor before booting",
+      "Compresses data on the hard disk"
+    ],
+    "answer": 2,
+    "explanation": "Exam Point: POST checks hardware (RAM, Keyboard, Processor, Storage) before booting.",
+    "tags": [
+      "Software",
+      "POST"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "The process of loading the operating system into memory (RAM) when the computer starts is called:",
+    "options": [
+      "Debugging",
+      "Formatting",
+      "Compiling",
+      "Booting"
+    ],
+    "answer": 3,
+    "explanation": "Booting is the process of loading the operating system into memory (RAM) when the computer starts.",
+    "tags": [
+      "Software",
+      "Booting"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "Starting a computer when it is completely powered off is called:",
+    "options": [
+      "Warm Boot",
+      "Restart",
+      "Debugging",
+      "Cold Boot"
+    ],
+    "answer": 3,
+    "explanation": "Cold Boot: starting a computer when it is completely powered off, e.g. pressing the power button after shutdown.",
+    "tags": [
+      "Software",
+      "Booting"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Using the 'Restart' option to restart a computer without switching off the power is an example of:",
+    "options": [
+      "Warm Boot",
+      "Cold Boot",
+      "POST",
+      "Disk Cleanup"
+    ],
+    "answer": 0,
+    "explanation": "Warm Boot: restarting a computer without switching off the power, e.g. using the Restart option.",
+    "tags": [
+      "Software",
+      "Booting"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "Software designed to perform specific tasks for end users is called:",
+    "options": [
+      "System Software",
+      "BIOS",
+      "Application Software",
+      "Device Driver"
+    ],
+    "answer": 2,
+    "explanation": "Application Software is designed to perform specific tasks for end users; it is user-oriented and task-specific.",
+    "tags": [
+      "Software",
+      "Application Software"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Hard",
+    "question": "VLC Media Player is an example of which type of application software?",
+    "options": [
+      "Graphics Software",
+      "Multimedia Software",
+      "Productivity Software",
+      "Browsers"
+    ],
+    "answer": 1,
+    "explanation": "Application software examples: Productivity (MS Word, Excel, PowerPoint), Multimedia (VLC), Graphics (Photoshop), Browsers (Chrome, Firefox).",
+    "tags": [
+      "Software",
+      "Application Software"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Hard",
+    "question": "Lotus 1-2-3 is a:",
+    "options": [
+      "Spreadsheet",
+      "Word Processing software",
+      "Presentation software",
+      "Database System"
+    ],
+    "answer": 0,
+    "explanation": "Lotus 1-2-3 is listed under Spreadsheet, along with MS-Excel, K-spread, Open calc and Star calc.",
+    "tags": [
+      "Software",
+      "Important Application Software"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "According to the System vs Application Software comparison, which is true for application software?",
+    "options": [
+      "It is optional and starts after the OS",
+      "It is necessary for computer operation",
+      "It starts first when the computer is on",
+      "It controls the hardware"
+    ],
+    "answer": 0,
+    "explanation": "Application software performs user tasks, is optional and starts after the OS; system software controls hardware and starts first.",
+    "tags": [
+      "Software",
+      "System vs Application Software"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Programming Software, which helps programmers create, edit, test and debug software, is also called:",
+    "options": [
+      "Service Programs",
+      "Software Development Tools",
+      "Device Drivers",
+      "Utility Programs"
+    ],
+    "answer": 1,
+    "explanation": "Programming Software is also called Programming Tools or Software Development Tools.",
+    "tags": [
+      "Software",
+      "Programming Software"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Hard",
+    "question": "Eclipse is a programming tool mainly used for:",
+    "options": [
+      "Mac Code Editing",
+      "Java Development",
+      "Image Editing",
+      "Web Browsing"
+    ],
+    "answer": 1,
+    "explanation": "Eclipse – Java Development; Coda – Mac Code Editor; Notepad++ – Windows Code Editor; Sublime Text – Cross-platform Editor.",
+    "tags": [
+      "Software",
+      "Programming Software"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "The unauthorized copying, distribution or use of software without the owner's permission is called:",
+    "options": [
+      "Debugging",
+      "Defragmentation",
+      "Software Piracy",
+      "Booting"
+    ],
+    "answer": 2,
+    "explanation": "Software Piracy is the unauthorized copying, distribution or use of software; it is illegal.",
+    "tags": [
+      "Software",
+      "Software Piracy"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Easy",
+    "question": "Which of the following is an example of open-source software?",
+    "options": [
+      "Adobe Acrobat Reader",
+      "Skype",
+      "WinRAR",
+      "Linux"
+    ],
+    "answer": 3,
+    "explanation": "Open source software has publicly available, modifiable source code; examples: Linux, Mozilla Firefox, LibreOffice.",
+    "tags": [
+      "Software",
+      "Open Source Software"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Software that is available free of cost but whose source code is NOT available is called:",
+    "options": [
+      "Freeware",
+      "Open Source Software",
+      "Shareware",
+      "Nagware"
+    ],
+    "answer": 0,
+    "explanation": "Freeware is free of cost but its source code is not available, e.g. Adobe Acrobat Reader, Skype, Google Chrome.",
+    "tags": [
+      "Software",
+      "Freeware"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Software provided free for a limited trial period that later requires payment, such as WinRAR, is called:",
+    "options": [
+      "Freeware",
+      "Open Source Software",
+      "Shareware",
+      "System Software"
+    ],
+    "answer": 2,
+    "explanation": "Shareware is free for a limited trial period and later requires payment; the comparison table gives WinRAR as an example.",
+    "tags": [
+      "Software",
+      "Shareware"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Software - Part 2",
+    "difficulty": "Medium",
+    "question": "Software that repeatedly reminds users, through frequent pop-ups, to purchase the full version is called:",
+    "options": [
+      "Freeware",
+      "Open Source Software",
+      "Utility Software",
+      "Nagware"
+    ],
+    "answer": 3,
+    "explanation": "Nagware repeatedly reminds users to purchase the full version, with a trial version and frequent pop-up reminders.",
+    "tags": [
+      "Software",
+      "Nagware"
+    ]
+  }
+]

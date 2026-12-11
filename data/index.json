@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-10T18:03:00.297Z",
   "stats": {
     "subjects": 7,
-    "categories": 68,
-    "topics": 202,
-    "quizzes": 202,
-    "questions": 4785,
+    "categories": 69,
+    "topics": 204,
+    "quizzes": 204,
+    "questions": 4835,
     "studentsPracticed": 12500
   },
   "site": {
@@ -10966,6 +10966,66 @@
             "pa": 25
           },
           "landing": "/quiz-computer-05-output-devices-part2"
+        },
+        {
+          "id": "08-software-part1",
+          "name": "Software - Part 1",
+          "description": "",
+          "file": "questions/computer/08 - Software/08-software-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797009016278,
+          "category": "08-software",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/08 - Software/08-software-part1-en.json",
+            "pa": "questions/computer/08 - Software/08-software-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Software - Part 1",
+            "pa": "Software - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-08-software-part1"
+        },
+        {
+          "id": "08-software-part2",
+          "name": "Software - Part 2",
+          "description": "",
+          "file": "questions/computer/08 - Software/08-software-part2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1797009016278,
+          "category": "08-software",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/08 - Software/08-software-part2-en.json",
+            "pa": "questions/computer/08 - Software/08-software-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Software - Part 2",
+            "pa": "Software - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-08-software-part2"
         }
       ],
       "categories": [
@@ -11391,6 +11451,75 @@
             }
           ],
           "landing": "/category-computer-07-computer-system"
+        },
+        {
+          "id": "08-software",
+          "name": "08   Software",
+          "folder": "08 - Software",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "08-software-part1",
+              "name": "Software - Part 1",
+              "description": "",
+              "file": "questions/computer/08 - Software/08-software-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797009016278,
+              "category": "08-software",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/08 - Software/08-software-part1-en.json",
+                "pa": "questions/computer/08 - Software/08-software-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Software - Part 1",
+                "pa": "Software - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-08-software-part1"
+            },
+            {
+              "id": "08-software-part2",
+              "name": "Software - Part 2",
+              "description": "",
+              "file": "questions/computer/08 - Software/08-software-part2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1797009016278,
+              "category": "08-software",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/08 - Software/08-software-part2-en.json",
+                "pa": "questions/computer/08 - Software/08-software-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Software - Part 2",
+                "pa": "Software - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-08-software-part2"
+            }
+          ],
+          "landing": "/category-computer-08-software"
         }
       ],
       "landing": "/subject-computer"
@@ -12703,6 +12832,14 @@
     "questions/computer/07 - Computer System/07-computer-system-part2-en.json": [
       "cd8e5fa29772da08",
       1795954276717
+    ],
+    "questions/computer/08 - Software/08-software-part1-en.json": [
+      "7ea37a41df3af05c",
+      1797009016278
+    ],
+    "questions/computer/08 - Software/08-software-part2-en.json": [
+      "03fe481988a78341",
+      1797009016278
     ],
     "questions/current-affairs/august/current-affairs-august-2026-part1-punjab-national-states-en.json": [
       "cae96f986328f5c4",

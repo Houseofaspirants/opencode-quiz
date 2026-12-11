@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1219,
-  "edges": 10764,
+  "nodes": 1223,
+  "edges": 10802,
   "silos": 35,
-  "clusters": 281,
+  "clusters": 284,
   "pillars": 34
  },
  "nodes": [
@@ -8233,6 +8233,54 @@
    "hub": "study-material.html"
   },
   {
+   "id": "material-computer-software-notes-english",
+   "url": "/material-computer-software-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-software-notes-english.html",
+   "url": "/material-computer-software-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 8: Software (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
+   "id": "material-computer-software-notes-punjabi",
+   "url": "/material-computer-software-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-software-notes-punjabi.html",
+   "url": "/material-computer-software-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਅਧਿਆਇ 8: ਸਾਫਟਵੇਅਰ (Software)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study-material.html"
+  },
+  {
    "id": "material-computer-system-notes-english",
    "url": "/material-computer-system-notes-english",
    "type": "document",
@@ -15821,6 +15869,30 @@
    "hub": ""
   },
   {
+   "id": "quiz-computer-08-software-part1.html",
+   "url": "/quiz-computer-08-software-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-08-software-part2.html",
+   "url": "/quiz-computer-08-software-part2.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-current-affairs-current-affairs-august-2026-part1-punjab-national-states.html",
    "url": "/quiz-current-affairs-current-affairs-august-2026-part1-punjab-national-states.html",
    "type": "quiz",
@@ -16169,18 +16241,6 @@
    "hub": ""
   },
   {
-   "id": "quiz-gk-02-literature-of-punjab-part-1.html",
-   "url": "/quiz-gk-02-literature-of-punjab-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
    "id": "quiz-gk-02-literature-of-punjab-part-2.html",
    "url": "/quiz-gk-02-literature-of-punjab-part-2.html",
    "type": "quiz",
@@ -16459,18 +16519,6 @@
   {
    "id": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
    "url": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
-   "type": "quiz",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-2.html",
-   "url": "/quiz-gk-literary-awards-and-gharanas-of-punjab-part-2.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -17358,6 +17406,18 @@
   {
    "from": "archive-category-computer.html",
    "to": "material-computer-output-devices-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archive-category-computer.html",
+   "to": "material-computer-software-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -29712,6 +29772,18 @@
   {
    "from": "archives.html",
    "to": "material-computer-output-devices-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "archives.html",
+   "to": "material-computer-software-notes-punjabi.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -49325,6 +49397,18 @@
   },
   {
    "from": "expected-mcqs.html",
+   "to": "quiz-computer-08-software-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
+   "to": "quiz-computer-08-software-part2.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "expected-mcqs.html",
    "to": "quiz-current-affairs-current-affairs-november-2026-part1-punjab-national-states.html",
    "rel": "contextual",
    "weight": 1
@@ -49349,12 +49433,6 @@
   },
   {
    "from": "expected-mcqs.html",
-   "to": "quiz-gk-02-literature-of-punjab-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
    "to": "quiz-gk-decline-of-the-sikh-empire-and-the-anglo-sikh-wars-part-1.html",
    "rel": "contextual",
    "weight": 1
@@ -49368,12 +49446,6 @@
   {
    "from": "expected-mcqs.html",
    "to": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "expected-mcqs.html",
-   "to": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-2.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -51575,19 +51647,19 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51683,19 +51755,19 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-fundamentals-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51791,19 +51863,19 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-input-devices-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-input-devices-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -51899,19 +51971,19 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-input-devices-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-input-devices-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52007,19 +52079,19 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52115,19 +52187,211 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-output-devices-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
-   "from": "material-computer-output-devices-notes-punjabi.html",
+   "from": "material-computer-software-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-computer-software-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "quiz-computer-08-software-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-computer-fundamentals-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-generations-of-computer-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "material-computer-system-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
    "to": "material-computer-system-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
-   "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "pa/study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "quiz-computer-08-software-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "study-material.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-fundamentals-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-system-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-system-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52223,19 +52487,19 @@
   },
   {
    "from": "material-computer-system-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-system-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-system-notes-english.html",
    "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52331,19 +52595,19 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-system-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-system-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52439,19 +52703,19 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-cpu-central-processing-unit-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-cpu-central-processing-unit-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -52547,19 +52811,19 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54113,19 +54377,19 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-evolution-of-computers-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54221,19 +54485,19 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-evolution-of-computers-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54557,19 +54821,19 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-generations-of-computer-notes-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-generations-of-computer-notes-english.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -54665,19 +54929,19 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-generations-of-computer-notes-punjabi.html",
    "to": "material-computer-system-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-system-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-cpu-central-processing-unit-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58403,13 +58667,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-computer-software-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -58493,13 +58757,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-computer-software-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-reasoning-directions-notes-punjabi-english.html",
+   "to": "material-computer-software-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -81305,6 +81569,18 @@
   },
   {
    "from": "study-material.html",
+   "to": "material-computer-software-notes-english.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
+   "to": "material-computer-software-notes-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "study-material.html",
    "to": "material-computer-system-notes-english.html",
    "rel": "contextual",
    "weight": 1
@@ -82190,6 +82466,7 @@
     "category-computer-05-output-devices.html",
     "category-computer-06-central-processing-unit.html",
     "category-computer-07-computer-system.html",
+    "category-computer-08-software.html",
     "topic-computer-01-fundamentals-of-computers-part1.html",
     "topic-computer-01-fundamentals-of-computers-part2.html",
     "topic-computer-02-evolution-of-computers-part1.html",
@@ -82201,7 +82478,9 @@
     "topic-computer-05-output-devices-part2.html",
     "topic-computer-06-central-processing-unit-part1.html",
     "topic-computer-07-computer-system-part1.html",
-    "topic-computer-07-computer-system-part2.html"
+    "topic-computer-07-computer-system-part2.html",
+    "topic-computer-08-software-part1.html",
+    "topic-computer-08-software-part2.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",

@@ -3902,6 +3902,50 @@
       }
     },
     {
+      "id": "08-software-part1",
+      "subject": "computer",
+      "category": "08-software",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Software - Part 1",
+        "pa": "Software - Part 1"
+      },
+      "variants": {
+        "en": "questions/computer/08 - Software/08-software-part1-en.json",
+        "pa": "questions/computer/08 - Software/08-software-part1-pa.json"
+      }
+    },
+    {
+      "id": "08-software-part2",
+      "subject": "computer",
+      "category": "08-software",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Software - Part 2",
+        "pa": "Software - Part 2"
+      },
+      "variants": {
+        "en": "questions/computer/08 - Software/08-software-part2-en.json",
+        "pa": "questions/computer/08 - Software/08-software-part2-pa.json"
+      }
+    },
+    {
       "id": "current-affairs-november-2026-part1-punjab-national-states",
       "subject": "current-affairs",
       "category": "november",

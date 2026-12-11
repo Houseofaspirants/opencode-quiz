@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "A collection of programs, instructions and procedures that tell a computer what to do is called:",
+    "options": [
+      "Software",
+      "Hardware",
+      "Motherboard",
+      "Port"
+    ],
+    "answer": 0,
+    "explanation": "Software is a collection of programs, instructions and procedures that tell a computer what to do.",
+    "tags": [
+      "Software",
+      "Definition"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "A set of instructions written in a programming language that directs the computer to perform a specific task is called a:",
+    "options": [
+      "Port",
+      "Register",
+      "Chipset",
+      "Program"
+    ],
+    "answer": 3,
+    "explanation": "A Program is a set of instructions written in a programming language that directs the computer to perform a specific task.",
+    "tags": [
+      "Software",
+      "Definition"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Software is broadly classified into:",
+    "options": [
+      "System, Application and Programming Software",
+      "Hardware, Firmware and Malware",
+      "Input, Output and Storage Software",
+      "Freeware, Hardware and Shareware"
+    ],
+    "answer": 0,
+    "explanation": "Software is classified into System Software, Application Software and Programming Software.",
+    "tags": [
+      "Software",
+      "Classification of Software"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Software that controls and manages computer hardware and provides a platform for application software to run is called:",
+    "options": [
+      "Application Software",
+      "Shareware",
+      "System Software",
+      "Nagware"
+    ],
+    "answer": 2,
+    "explanation": "System Software controls and manages the computer hardware and provides a platform for application software.",
+    "tags": [
+      "Software",
+      "System Software"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is an example of system software?",
+    "options": [
+      "MS Word",
+      "Device Drivers",
+      "VLC Media Player",
+      "Adobe Photoshop"
+    ],
+    "answer": 1,
+    "explanation": "Examples of system software: Windows, Linux, macOS, Android, BIOS and Device Drivers.",
+    "tags": [
+      "Software",
+      "System Software"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "A computer cannot function without which type of software?",
+    "options": [
+      "Application Software",
+      "Programming Software",
+      "System Software",
+      "Freeware"
+    ],
+    "answer": 2,
+    "explanation": "A computer cannot function without system software; it can run without application software.",
+    "tags": [
+      "Software",
+      "System Software"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "An Operating System acts as an interface between:",
+    "options": [
+      "The CPU and the SMPS",
+      "The compiler and the interpreter",
+      "The user and the computer hardware",
+      "Two application programs only"
+    ],
+    "answer": 2,
+    "explanation": "An OS is system software that acts as an interface (bridge) between the user and the computer hardware.",
+    "tags": [
+      "Software",
+      "Operating System"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is NOT a function of the Operating System?",
+    "options": [
+      "Memory Management",
+      "Compiling source code into object code",
+      "File Management",
+      "Process Management"
+    ],
+    "answer": 1,
+    "explanation": "OS functions: Memory, File, Device, Process and Security Management; compiling is done by a compiler.",
+    "tags": [
+      "Software",
+      "Operating System"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Which of the following is an example of an Operating System?",
+    "options": [
+      "MS Excel",
+      "Notepad++",
+      "Eclipse",
+      "Android"
+    ],
+    "answer": 3,
+    "explanation": "Examples of OS: Microsoft Windows, Linux, macOS, Android and iOS.",
+    "tags": [
+      "Software",
+      "Operating System"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "BIOS stands for:",
+    "options": [
+      "Binary Input Output System",
+      "Basic Input Output System",
+      "Basic Internal Operating System",
+      "Built-in Input Output Software"
+    ],
+    "answer": 1,
+    "explanation": "BIOS stands for Basic Input Output System.",
+    "tags": [
+      "Software",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Which is the first software that runs when a computer is switched on?",
+    "options": [
+      "BIOS",
+      "MS Word",
+      "Device Driver",
+      "Debugger"
+    ],
+    "answer": 0,
+    "explanation": "BIOS is the first software that runs when a computer is switched on.",
+    "tags": [
+      "Software",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "BIOS is stored in:",
+    "options": [
+      "RAM",
+      "Hard Disk",
+      "Registers",
+      "ROM (or Flash Memory in modern systems)"
+    ],
+    "answer": 3,
+    "explanation": "BIOS is system software stored in ROM, or Flash Memory in modern systems.",
+    "tags": [
+      "Software",
+      "BIOS"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Hard",
+    "question": "When a computer is powered on, the BIOS loads the boot program into:",
+    "options": [
+      "ROM",
+      "CMOS",
+      "Recycle Bin",
+      "RAM"
+    ],
+    "answer": 3,
+    "explanation": "When a computer is powered on, BIOS loads the boot program into RAM; the boot program then loads the OS.",
+    "tags": [
+      "Software",
+      "Boot Program"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "A small program that starts the operating system is called a:",
+    "options": [
+      "Device Driver",
+      "Patch",
+      "Boot Program",
+      "Debugger"
+    ],
+    "answer": 2,
+    "explanation": "A Boot Program is a small program that starts the operating system.",
+    "tags": [
+      "Software",
+      "Boot Program"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Which system software enables the operating system to communicate with hardware devices like a printer or scanner?",
+    "options": [
+      "Device Driver",
+      "Compiler",
+      "Debugger",
+      "Web Browser"
+    ],
+    "answer": 0,
+    "explanation": "A Device Driver enables the OS to communicate with hardware devices, e.g. Printer, Scanner, Graphics and Audio drivers.",
+    "tags": [
+      "Software",
+      "Device Driver"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "A software program that converts human-readable source code into machine-readable object code is called a:",
+    "options": [
+      "Translator",
+      "Device Driver",
+      "Utility Program",
+      "File System"
+    ],
+    "answer": 0,
+    "explanation": "A Translator converts source code (human-readable) into machine-readable object code.",
+    "tags": [
+      "Software",
+      "Language Translators"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "Programs written by humans must be translated into machine language because computers understand only:",
+    "options": [
+      "English words",
+      "Decimal digits 0 to 9",
+      "Assembly language",
+      "0 and 1"
+    ],
+    "answer": 3,
+    "explanation": "Computers understand only 0 and 1, so programs must be translated into machine language (0 and 1).",
+    "tags": [
+      "Software",
+      "Language Translators"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "An Assembler converts:",
+    "options": [
+      "Assembly language into machine language",
+      "Machine language into assembly language",
+      "The entire high-level program at once into object code",
+      "One high-level statement at a time and executes it"
+    ],
+    "answer": 0,
+    "explanation": "An Assembler converts Assembly Language into Machine Language.",
+    "tags": [
+      "Software",
+      "Assembler"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Which translator translates the entire source code into object code at once?",
+    "options": [
+      "Interpreter",
+      "Debugger",
+      "Compiler",
+      "Device Driver"
+    ],
+    "answer": 2,
+    "explanation": "A Compiler translates the entire source code into object code at once (Compiler = Complete Program).",
+    "tags": [
+      "Software",
+      "Compiler"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "Which translator reports all errors together after translating the whole program?",
+    "options": [
+      "Interpreter",
+      "Compiler",
+      "Debugger",
+      "Device Driver"
+    ],
+    "answer": 1,
+    "explanation": "Compiler features: translates whole program, reports all errors together and produces object code.",
+    "tags": [
+      "Software",
+      "Compiler"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Which translator translates and executes one statement (line) at a time?",
+    "options": [
+      "Compiler",
+      "Interpreter",
+      "Assembler",
+      "Linker"
+    ],
+    "answer": 1,
+    "explanation": "An Interpreter translates and executes one statement at a time (Interpreter = Individual Lines).",
+    "tags": [
+      "Software",
+      "Interpreter"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Hard",
+    "question": "Which statement about an interpreter is correct?",
+    "options": [
+      "It translates the whole program at once",
+      "It reports all errors together",
+      "It converts assembly language into machine language",
+      "It stops when an error occurs and generates no separate object code"
+    ],
+    "answer": 3,
+    "explanation": "Interpreter features: line-by-line translation, stops when an error occurs, no object code generated separately.",
+    "tags": [
+      "Software",
+      "Interpreter"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is an example of an interpreter?",
+    "options": [
+      "C Compiler",
+      "C++ Compiler",
+      "Python Interpreter",
+      "Notepad++"
+    ],
+    "answer": 2,
+    "explanation": "Examples of interpreters: Python Interpreter and JavaScript Interpreter; C and C++ use compilers.",
+    "tags": [
+      "Software",
+      "Interpreter"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Hard",
+    "question": "Utility programs, which help maintain, manage and optimize computer resources, are also called:",
+    "options": [
+      "Boot Programs",
+      "Service Programs",
+      "Application Programs",
+      "Nagware"
+    ],
+    "answer": 1,
+    "explanation": "Utility Programs are small system programs that maintain and optimize resources; they are also called Service Programs.",
+    "tags": [
+      "Software",
+      "Utility Software"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Software - Part 1",
+    "difficulty": "Easy",
+    "question": "Formatting a pen drive before use, which prepares it by creating a file system, is an example of:",
+    "options": [
+      "Disk Formatting",
+      "Disk Cleanup",
+      "Disk Compression",
+      "Disk Defragmentation"
+    ],
+    "answer": 0,
+    "explanation": "Disk Formatting prepares a storage device for use by creating a file system, e.g. formatting a Pen Drive.",
+    "tags": [
+      "Software",
+      "Utility Software"
+    ]
+  }
+]
