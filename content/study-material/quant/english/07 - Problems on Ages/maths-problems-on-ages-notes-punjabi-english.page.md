@@ -1,60 +1,135 @@
 ## Chapter at a glance · ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ
 
-An age problem is a time story, not a memory test. Read slowly once, label the people and place every age under its date. Start with the untimed full method. After it becomes reliable, practise the quick method with a clock. A 30–40-second target comes from recognition and repeated correct practice, not from skipping checks.
+A problem on ages is a word problem about the same people at two or three different times. One fact solves most of them: **everyone grows older by the same number of years, so the difference between two ages never changes.** Write each age under its date, use that fixed difference, and check the answer once.
 
-ਉਮਰ ਦਾ ਸਵਾਲ ਸਮੇਂ ਦੀ ਕਹਾਣੀ ਹੈ। ਇੱਕ ਵਾਰ ਧੀਰੇ ਪੜ੍ਹੋ, ਵਿਅਕਤੀ ਦੇ ਨਾਂ ਲਿਖੋ ਅਤੇ ਉਮਰ ਸਹੀ ਸਮੇਂ ਹੇਠ ਰੱਖੋ। ਪਹਿਲਾਂ ਬਿਨਾਂ ਘੜੀ ਪੂਰਾ ਤਰੀਕਾ ਸਿੱਖੋ। ਜਦੋਂ ਸਹੀ ਹੱਲ ਆਉਣ ਲੱਗੇ, shortcut ਨਾਲ ਸਮਾਂ ਲਗਾਓ। 30–40 ਸਕਿੰਟ ਦੀ ਰਫ਼ਤਾਰ ਪਛਾਣ ਅਤੇ ਸਹੀ ਅਭਿਆਸ ਨਾਲ ਆਉਂਦੀ ਹੈ।
+ਉਮਰ ਦੇ ਸਵਾਲ ਵਿੱਚ ਉਹੀ ਬੰਦੇ ਵੱਖ-ਵੱਖ ਸਮੇਂ ਉੱਤੇ ਹੁੰਦੇ ਹਨ। ਇੱਕ ਗੱਲ ਲਗਭਗ ਹਰ ਸਵਾਲ ਹੱਲ ਕਰਦੀ ਹੈ: **ਸਭ ਦੀ ਉਮਰ ਬਰਾਬਰ ਵਧਦੀ ਹੈ, ਇਸ ਲਈ ਦੋ ਉਮਰਾਂ ਦਾ ਫ਼ਰਕ ਕਦੇ ਨਹੀਂ ਬਦਲਦਾ।** ਹਰ ਉਮਰ ਨੂੰ ਉਸ ਦੇ ਸਮੇਂ ਹੇਠ ਲਿਖੋ ਅਤੇ ਅੰਤ ਵਿੱਚ ਜਵਾਬ ਜਾਂਚੋ।
 
-## Words into equations · ਗੱਲ ਨੂੰ equation ਬਣਾਉਣਾ
-
-| Phrase / ਗੱਲ | Equation / equation | Read it correctly / ਸਹੀ ਅਰਥ |
+| With time | What happens | ਸਮੇਂ ਨਾਲ |
 |---|---|---|
-| A is 7 years older than B A, B ਤੋਂ 7 ਸਾਲ ਵੱਡਾ | A=B+7; A−B=7 | Add 7 to B, not to A. B ਵਿੱਚ 7 ਜੋੜ ਕੇ A ਬਣੇਗਾ। |
-| A is 5 years younger than B A, B ਤੋਂ 5 ਸਾਲ ਛੋਟਾ | A=B−5 | A is the smaller age. A ਛੋਟੀ ਉਮਰ ਹੈ। |
-| A is three times as old as B A ਦੀ ਉਮਰ B ਦੀ ਤਿੰਨ ਗੁਣਾ | A=3B | A:B=3:1; gap=2B. ਫ਼ਰਕ 2B ਹੈ। |
-| A is two-fifths of B A, B ਦਾ 2/5 ਹਿੱਸਾ | A=(2/5)B; 5A=2B | A:B=2:5. Ratio 2:5 ਹੈ। |
-| A is 25% older than B A, B ਤੋਂ 25% ਵੱਡਾ | A=(125/100)B=(5/4)B | A:B=5:4; B is the base. 25% B ਦਾ ਲੈਣਾ ਹੈ। |
-| After 6 years A is twice B then 6 ਸਾਲ ਬਾਅਦ A, ਉਦੋਂ ਦੇ B ਦੀ ਦੁੱਗਣੀ | A+6=2(B+6) | Brackets shift both ages. ਦੋਵਾਂ ਦੀ ਉਮਰ 6 ਵਧੇਗੀ। |
-| A after 6 years is twice B 4 years ago A ਦੀ 6 ਸਾਲ ਬਾਅਦ ਦੀ ਉਮਰ, B ਦੀ 4 ਪਹਿਲਾਂ ਦੀ ਦੁੱਗਣੀ | A+6=2(B−4) | Two different dates. ਇੱਥੇ ਦੋ ਵੱਖ ਸਮੇਂ ਹਨ। |
-| Four times A exceeds twice B by 10 A ਦੀ ਚਾਰ ਗੁਣਾ ਉਮਰ, B ਦੀ ਦੁੱਗਣੀ ਤੋਂ 10 ਵੱਧ | 4A−2B=10 | Subtract the smaller expression. ਵੱਡੇ ਵਿੱਚੋਂ ਛੋਟਾ expression ਘਟਾਓ। |
+| Difference of two ages | Never changes | ਫ਼ਰਕ ਨਹੀਂ ਬਦਲਦਾ |
+| Ratio of two ages | Changes every year | ਅਨੁਪਾਤ ਬਦਲਦਾ ਹੈ |
+| Total age of n people | Rises by n every year | ਕੁੱਲ ਉਮਰ ਹਰ ਸਾਲ n ਵਧਦੀ ਹੈ |
+| Average age of the same group | Rises by 1 every year | ਔਸਤ ਹਰ ਸਾਲ 1 ਵਧਦੀ ਹੈ |
 
-## Memory aids that actually help · ਕੰਮ ਦੀਆਂ ਯਾਦ ਰੱਖਣ ਵਾਲੀਆਂ ਗੱਲਾਂ
+## Words into equations · ਸ਼ਬਦਾਂ ਤੋਂ ਸਮੀਕਰਨ
 
-| Fraction / ਭਿੰਨ | Percentage / ਪ੍ਰਤੀਸ਼ਤ | Age relation / ਉਮਰ Ratio |
+| Words | ਪੰਜਾਬੀ | Equation |
 |---|---|---|
-| 1/2 | 50% | A is half of B → 1:2 |
-| 1/3; 2/3 | 33⅓%; 66⅔% | A=(2/3)B → 2:3 |
-| 1/4; 3/4 | 25%; 75% | A is 25% older → 5:4 |
-| 1/5; 2/5; 3/5; 4/5 | 20%; 40%; 60%; 80% | A is 20% younger → 4:5 |
-| 1/8; 3/8 | 12.5%; 37.5% | A is 12.5% older → 9:8 |
+| A is 7 years older than B | A, B ਤੋਂ 7 ਸਾਲ ਵੱਡਾ | A = B + 7 |
+| A is three times as old as B | A ਦੀ ਉਮਰ B ਤੋਂ ਤਿੰਨ ਗੁਣਾ | A = 3B, difference = 2B |
+| A is two-fifths of B | A, B ਦਾ 2/5 | A : B = 2 : 5 |
+| A is 25% older than B | A, B ਤੋਂ 25% ਵੱਡਾ | A : B = 5 : 4 |
+| After 6 years A will be twice B | 6 ਸਾਲ ਬਾਅਦ A, B ਤੋਂ ਦੁੱਗਣਾ | A + 6 = 2(B + 6) |
+| A after 6 years is twice what B was 4 years ago | 6 ਸਾਲ ਬਾਅਦ A, 4 ਸਾਲ ਪਹਿਲਾਂ ਦੇ B ਤੋਂ ਦੁੱਗਣਾ | A + 6 = 2(B − 4) |
 
-## Question types and the quickest method · ਸਵਾਲਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਅਤੇ ਸੌਖਾ ਤਰੀਕਾ
+> **Remember:** add the years to **both** people before you multiply. "Twice B after 6 years" is 2(B + 6), not 2B + 6. ਸਾਲ ਪਹਿਲਾਂ ਜੋੜੋ, ਗੁਣਾ ਬਾਅਦ ਵਿੱਚ ਕਰੋ।
 
-- **Present, past and future ages:** Jump directly between the two stated dates. From 4 years ago to 5 years hence is a 9-year journey. For n people, shift a total by n×9. It works because time adds equally to each age. It does not permit treating a newborn as having a negative age before birth.
-- **Multiples and fractions of ages:** Use “extra copies”: three times as old means the gap contains 3−1=2 copies of the smaller age. For fractional multiples, first convert to a whole-number ratio. This works only when both ages in that ratio refer to the same date; cross-time comparisons need a separate timeline.
-- **Ratio with sum, difference or a known age:** The unit method avoids simultaneous equations. For 4:7 and gap 15, three units=15, one unit=5, ages=20 and 35. It works because the same multiplier scales both ratio terms. It cannot produce actual ages from a ratio alone.
-- **Ratios at two dates: ratio-difference method:** For 2:5 changing to 1:2, gaps 3 and 1 must be equalised: 2:5 → 3:6. Each gains one unit. If 6 years pass, one unit=6 years. Never compare raw numerator increases before equalising gaps. The method fails for a changed pair of people or comparisons made at different dates within one ratio.
-- **How many years ago or hence?:** Target ages first, time second: gap 12 and target 3:5 give unit=6 and ages 18,30. If younger is 24 now, this was 6 years ago. It avoids a time equation. Reject a past solution before either person’s birth; a mathematically negative age is not admissible.
-- **Three or more linked ages:** Use the shared-person LCM instead of fractions. For 2:3 and 4:5, shared units 3 and 4 become 12, giving 8:12:15. This works only for relations at the same date. First translate any past/future condition to a common date.
-- **Family events, births and combined children’s ages:** For a parent versus r children’s total, track the excess P−mT. Each year it falls by mr−1 because the parent gains 1 and m times the children’s total gains mr. Divide excess by that yearly fall. This assumes the same r children throughout; a new birth changes the group.
-- **Average age of an unchanged group:** Use a convenient base mean L: combined mean=L+[sum of count×(group mean−L)]/total count. It works by separating a shared base from each group’s excess. Do not average two group means equally unless the group sizes are equal.
-- **Joining, leaving and replacement averages:** Replacement: total change=n×mean change, so new age=old age+n×change. Joining: entrant=old mean+new count×rise. These work because unchanged members cancel. Do not use the replacement shortcut when count changes, or before adjusting elapsed time.
-- **Equally spaced ages and birth intervals:** Odd count: mean is the middle child’s age. Even count: mean is halfway between the two middle ages. Five children 3 years apart have youngest=mean−6. Symmetry proves it. It does not work for irregular birth intervals.
-- **Products and squares of ages:** Use a factor pair or a ratio square: ratio 2:3 and product 216 give k²=216/6=36, k=6. For square differences, divide by the gap to get the sum. These shortcuts need the extra relationship; product alone normally leaves several pairs.
-- **Cross-time comparisons and “when I was your age”:** “When elder was younger’s current age” means go back exactly the present gap: younger then=2B−A. It works because the gap is invariant. If 2B−A<0, the younger was not born; the proposed event is invalid for an ordinary age question.
-- **Option substitution and elimination:** Check the restrictive condition first: a product, small ratio or exact historical multiple often rejects candidates immediately. With a monotonic test, a middle numerical option can reveal which direction to search.
-- **Data sufficiency and quantity comparison:** Stop once uniqueness is established; full numerical solving is unnecessary in sufficiency. Repeated proportional equations are one condition, not two. However, counting equations alone is unsafe: the requested ratio may already be fixed, or positive-age restrictions may remove a root.
+## Type 1: present, past and future · ਹੁਣ, ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ
+
+Jump straight from one date to the other. For n people, the total moves by n × years.
+
+*Example:* five years ago the total age of a family of 4 was 90. What will it be 3 years from now?
+From 5 years ago to 3 years ahead is 8 years. 90 + 4 × 8 = **122**.
+
+## Type 2: one age is a multiple of the other · ਗੁਣਾ ਵਾਲੇ ਸਵਾਲ
+
+"Four times as old" means the difference is 4 − 1 = 3 parts.
+
+*Example:* a father is 4 times as old as his son and 36 years older. Find both ages.
+3 parts = 36, so 1 part = 12. Son **12**, father **48**.
+
+## Type 3: ratio with a sum or a difference · ਅਨੁਪਾਤ
+
+Sum uses the **sum** of the ratio terms. Difference uses their **difference**.
+
+*Example:* two ages are in the ratio 5 : 8 and add up to 52.
+5 + 8 = 13 parts = 52, so 1 part = 4. Ages **20 and 32**.
+
+## Type 4: the ratio at two dates · ਦੋ ਸਮਿਆਂ ਦਾ ਅਨੁਪਾਤ
+
+This is the most useful shortcut of the chapter. The age difference is fixed, so first make the **gap** of both ratios equal. Then the rise in either term is the number of years.
+
+*Example 1, gaps already equal:* the ratio is 3 : 5 now and will be 5 : 7 after 8 years.
+Both gaps are 2. Each term rises by 2 parts = 8 years, so 1 part = 4. Present ages **12 and 20**.
+
+*Example 2, gaps not equal:* the ratio is 1 : 3 now and will be 1 : 2 after 6 years.
+Gaps are 2 and 1, so write 1 : 2 as 2 : 4. Now 1 : 3 becomes 2 : 4, a rise of 1 part = 6 years. Present ages **6 and 18**.
+
+ਪਹਿਲਾਂ ਦੋਵਾਂ ਅਨੁਪਾਤਾਂ ਦਾ ਫ਼ਰਕ ਬਰਾਬਰ ਕਰੋ, ਫਿਰ ਵਧੇ ਹੋਏ ਹਿੱਸੇ = ਬੀਤੇ ਸਾਲ।
+
+## Type 5: how many years ago or from now · ਕਿੰਨੇ ਸਾਲ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ
+
+Find the ages at the target moment first, then count the years.
+
+*Example:* a mother is 40 and her daughter is 16. When was the mother 4 times as old?
+The difference is 24 = 3 parts, so the daughter was 8 then. 16 − 8 = **8 years ago**. Check: 32 = 4 × 8.
+When will the mother be twice as old? 24 = 1 part, so the daughter will be 24: **8 years from now**.
+
+## Type 6: three linked ages · ਤਿੰਨ ਉਮਰਾਂ
+
+Make the shared person equal in both ratios.
+
+*Example:* A : B = 3 : 4, B : C = 6 : 7, and the total is 70.
+B is 4 and 6, so take 12. A : B : C = 9 : 12 : 14 = 35 parts = 70. Ages **18, 24 and 28**.
+
+## Type 7: average age, joining and replacement · ਔਸਤ ਉਮਰ
+
+| Case | Formula | ਮਤਲਬ |
+|---|---|---|
+| Same group, t years later | average + t | ਔਸਤ ਵਿੱਚ t ਜੋੜੋ |
+| One person replaced | new person = old person + n × change | n = ਬੰਦਿਆਂ ਦੀ ਗਿਣਤੀ |
+| One person joins | new person = new total − old total | ਨਵੀਂ ਗਿਣਤੀ ਵਰਤੋ |
+
+*Example, replacement:* the average age of 8 people rises by 2 when a man of 24 is replaced. New man = 24 + 8 × 2 = **40**.
+
+*Example, joining:* the average age of 10 students is 15. When the teacher joins, it becomes 17. Teacher = 17 × 11 − 15 × 10 = 187 − 150 = **37**.
+
+## Type 8: children born at equal gaps · ਬਰਾਬਰ ਫ਼ਰਕ ਵਾਲੇ ਬੱਚੇ
+
+The average is the middle child's age.
+
+*Example:* five children are born 2 years apart and their ages add up to 60. Middle child = 60 ÷ 5 = 12. Ages are 8, 10, 12, 14, 16, so the youngest is **8**. Five children have only **4** gaps between them.
+
+## Type 9: product of two ages · ਉਮਰਾਂ ਦਾ ਗੁਣਨਫਲ
+
+*Example:* two ages are in the ratio 3 : 4 and their product is 300.
+3k × 4k = 12k² = 300, so k² = 25 and k = 5. Ages **15 and 20**.
+
+## Type 10: "when I was your age" · "ਜਦੋਂ ਮੈਂ ਤੇਰੀ ਉਮਰ ਦਾ ਸੀ"
+
+Go back by exactly the present difference. If the elder is A and the younger is B, the younger was **2B − A** at that time.
+
+*Example:* A is 40 and B is 28. When A was 28, B was 2 × 28 − 40 = **16**.
+
+## Asked in real papers · ਅਸਲੀ ਪੇਪਰਾਂ ਵਿੱਚ ਪੁੱਛੇ ਸਵਾਲ
+
+We found these in the question papers kept on this site. The solutions are ours; the Sub Inspector answer matches the official response sheet.
+
+**PPSC Cooperative Inspector 2022.** A man's age is three times the sum of his two sons' ages. After 5 years it will be double that sum. Find his present age.
+Let the sons' total be S, so the man is 3S. Two sons gain 10 years together: 3S + 5 = 2(S + 10), so S = 15. The man is **45**. The trap is adding 5 instead of 10 for two sons.
+
+**PPSC Naib Tehsildar 2022.** Maria, now 58, tells her daughter, "I was your present age when you were born." How old was the daughter 10 years ago?
+The difference equals the daughter's present age, so she is half of 58 = 29. Ten years ago she was **19**.
+
+**Punjab Police Sub Inspector 2021.** Six years ago two ages were in the ratio 6 : 5. Four years from now the ratio will be 11 : 10. Find the younger one's present age.
+Both gaps are 1. Each term rises by 5 parts over 6 + 4 = 10 years, so 1 part = 2. The younger was 5 × 2 = 10 six years ago, so he is **16** now.
 
 ## Common mistakes · ਆਮ ਗਲਤੀਆਂ
 
-- Subtracting t only once from the total of several people. Subtract nt.
-- Writing A+5=2B+5 instead of 2(B+5)=2B+10.
-- Dividing the total by the difference of ratio terms. Total uses a+b; gap uses abs(a−b).
-- Scaling only one term. Multiply both terms of each ratio.
-- Reporting a negative number of “years hence” without interpreting it as past.
-- Joining 2:3 and 4:5 as 2:3:5. The common units 3 and 4 do not match.
-- Comparing father at one child’s birth with mother at another birth without adjusting the birth interval.
-- Treating the average as the total. Average 20 for six people means total 120.
-- Multiplying a joining mean increase by the old count instead of the new count.
-- Using n gaps for n children. There are only n−1.
+1. Taking t years off a total only once. For n people take off n × t.
+2. Writing A + 5 = 2B + 5 instead of 2(B + 5).
+3. Dividing a sum by the difference of the ratio terms, or the other way round.
+4. Comparing two ratios before making their gaps equal.
+5. Answering the present age when the question asks for an age in the past.
+6. Counting 5 gaps between 5 children.
 
-The full method, the solved examples of every type and the practice MCQs with answers are in the PDF below. ਹਰ ਕਿਸਮ ਦਾ ਪੂਰਾ ਤਰੀਕਾ, ਹੱਲ ਕੀਤੀਆਂ ਮਿਸਾਲਾਂ ਅਤੇ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨ ਹੇਠਾਂ PDF ਵਿੱਚ ਹਨ।
+## Quick revision · ਝਟਪਟ ਦੁਹਰਾਈ
+
+- The difference of two ages is always the same. ਫ਼ਰਕ ਪੱਕਾ ਹੈ।
+- n times as old: difference = (n − 1) parts.
+- Two ratios: equal gaps first, then rise in parts = years.
+- Total of n people changes by n × years.
+- Replacement: old person + n × change in average.
+- Stuck? Put the options in the question, starting with the ratio or multiple: most options fail at once.
+
+Practise now: [Problems on Ages MCQs](/category-quant-07-problems-on-ages). Before this chapter: [Problems on Numbers](/material-maths-problems-on-numbers-notes-punjabi-english). For more on Type 7: [Average](/material-maths-average-notes-punjabi-english).

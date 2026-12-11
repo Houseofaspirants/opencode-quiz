@@ -49,6 +49,13 @@ hierarchy the site renders:
 Nothing else appears at any step. A subject with no folder yet still shows its
 language cards, saying plainly that there is nothing filed yet.
 
+### What goes on the page
+
+The PDF is never copied out. What to take from it, and what to leave in it, is
+the rule **"Study chapter pages"** in `CLAUDE.md`. `scripts/pdf_to_page.py`
+writes the first version of the page by that rule on publish, and
+`python3 scripts/chapter_page_check.py --todo` lists what still needs a hand.
+
 ### Adding things
 
 | You want | You do |

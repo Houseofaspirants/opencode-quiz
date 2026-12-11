@@ -2874,6 +2874,143 @@ def stamp_study_languages(records):
                  + ", ".join(r["path"] for r in en + pa) + " - no hreflang")
 
 
+# ---------------------------------------------------------------------------
+# What a search result says about a study chapter. The on-page title stays the
+# short "Chapter 8: Software (English)"; Google gets the words people type
+# ("Software Notes in English: Computer Chapter 8") and a description made of
+# the chapter's own section headings. Derived for every file, so a PDF dropped
+# tomorrow has it too; a metadata.json beside the file still wins.
+# ---------------------------------------------------------------------------
+STUDY_SEO_SUBJECT = {
+    "en": {"english": "English Grammar", "quant": "Maths", "polity": "Indian Polity"},
+    "pa": {"punjabi": "ਪੰਜਾਬੀ ਵਿਆਕਰਨ", "english": "ਅੰਗਰੇਜ਼ੀ ਵਿਆਕਰਨ"},
+}
+_SEO_SKIP_HEAD = re.compile(
+    r"at a glance|revision|trap|mistake|worked example|practice|practise|mcq|exam|"
+    r"how to solve|grammar words|question|in this chapter|memory aid|ਇਸ ਅਧਿਆਇ|key facts|important facts|full (notes|issue)|"
+    r"ਨਜ਼ਰ|ਦੁਹਰਾਈ|ਗ਼?ਲਤੀ|ਅਭਿਆਸ|ਪ੍ਰੀਖਿਆ|ਇਮਤਿਹਾਨ|ਪੇਪਰ|ਸਵਾਲ|ਪ੍ਰਸ਼ਨ|ਮਿਸਾਲ|ਵਰਤੋਂ|ਹੱਲ ਕਰਨ|ਨੁਕਤੇ|"
+    r"ਮੁੱਖ ਤੱਥ", re.I)
+
+
+# Chapter names that a file or folder name spells badly or cuts off.
+_SEO_NAME_FIX = (
+    (r"\bArrival of European\b(?!s)", "Arrival of Europeans"),
+    (r"^Economic Planning Five\b", "Economic Planning and Five"),
+    (r"^Decline of the Sikh Empire and the Anglo[ -]Sikh(?: Wars)?$",
+     "Decline of Sikh Empire and Anglo-Sikh Wars"),
+    (r"^Regions Administration\b", "Regions, Administration"),
+    (r"(?: (?:through|and|the|of|in|for|to|with))+$", ""),   # a cut-off ending
+)
+
+
+def study_page_topics(page, pa, name=""):
+    """The chapter's own subjects, read off its `##` headings (`###` when it
+    has too few), without numbering, "Part A:" labels or bracketed glosses."""
+    out = []
+    for level in ("##", "###"):
+        for raw in re.findall(rf"^{level} (.+)$", page, re.M):
+            t = re.sub(r"[*_`]", "", raw).split(" · ")[0]
+            t = re.sub(r"^(?:\(?\d{1,2}[.)]|Part [A-Z]:|ਭਾਗ \S+:|(?:Guru|ਗੁਰੂ) \d+:)\s*", "", t.strip())
+            t = re.sub(r"\s*\([^)]*\)", "", t).strip(" :.-?")
+            t = re.sub(r"(?<= )\d{1,2}\. ", "", t)
+            if t.lower() == name.lower():
+                continue
+            if re.fullmatch(r"[A-Z0-9 ,&'/-]{9,}", t):
+                t = t.capitalize()
+            if not 3 <= len(t) <= 48 or _SEO_SKIP_HEAD.search(raw) \
+                    or (_gurmukhi_share(t) < 0.5) == pa and not re.search(r"\d", t) \
+                    or t.lower() in (x.lower() for x in out):
+                continue
+            out.append(t)
+        if len(out) >= 4:
+            break
+    return out
+
+
+def stamp_study_search(records):
+    """seoTitle and description of every study chapter (see above)."""
+    used = set()
+    for rec in records:
+        own = study_overrides(ROOT / rec["path"])
+        pa = rec.get("pageLang") == "pa"
+        lang = "pa" if pa else "en"
+        sid = str(rec.get("studySubject") or "")
+        subject = (STUDY_SEO_SUBJECT[lang].get(sid)
+                   or (STUDY_SUBJECT_PA.get(sid) if pa else "")
+                   or str(rec.get("subjectName") or ""))
+        chapter = str(rec.get("studyChapter") or "").split("/")[-1]
+        num = study_chapter_number(chapter)
+        n = f"{num[1][0]}{num[1][1]}" if num else ""
+        parts = int(rec.get("studyParts") or 1)
+        name = str(rec["title"] if own.get("title") or parts > 1
+                   else rec.get("studyChapterName") or rec["title"])
+        name = re.sub(r"\s+-\s+(?:Part \d+|Full PDF|ਭਾਗ \d+|ਪੂਰੀ PDF)(?=\s*\(|$)", "", name)
+        name = re.sub(r"\s*\((?:English|Punjabi|ਪੰਜਾਬੀ|Punjabi \+ English)\)\s*$", "", name)
+        name = _CH_PREFIX.sub("", name).strip()
+        name = re.sub(r"\b(?:Hcf|Lcm|Dpsp)\b", lambda m: m.group(0).upper(), name)
+        for bad, good in _SEO_NAME_FIX:
+            name = re.sub(bad, good, name, flags=re.I)
+        name = re.sub(r"\b(\w+) \1 ", r"\1 and \1 ", name)      # `Money & Money Supply`
+        if pa:                              # an English gloss goes in brackets
+            name = re.sub(r"(?<=[\u0a00-\u0a7f]) ([A-Z][A-Za-z]+(?: [A-Za-z]+)+)$", r" (\1)", name)
+            name = re.sub(r"(?<=[\u0a00-\u0a7f]) [A-Z][a-z]+$", "", name)
+        named = bool(re.search(r"\bnotes\b|ਨੋਟਸ", name, re.I))
+        both = "punjabi-english" in Path(rec["path"]).stem.lower()
+        if pa:
+            tail = "" if sid == "punjabi" else " ਪੰਜਾਬੀ ਵਿੱਚ"
+            where = f"{subject} ਅਧਿਆਇ {n}" if n else subject
+            forms = (f"{name} ਨੋਟਸ{tail}: {where}", f"{name} ਨੋਟਸ: {where}",
+                     f"{name} ਨੋਟਸ: {subject}", f"{name} ਨੋਟਸ", name)
+        else:
+            tail = (" in Punjabi & English" if both else
+                    "" if sid == "english" else " in English")
+            where = f"{subject} Chapter {n}" if n else subject
+            forms = (f"{name} Notes{tail}: {where}", f"{name} Notes{tail} ({subject})",
+                     f"{name} Notes: {where}", f"{name} Notes{tail}", f"{name} Notes", name)
+        if not named and not own.get("seoTitle"):
+            rec["seoTitle"] = next((f for f in forms if len(f) <= 60
+                                    and f.lower() not in used), rec["title"])
+        used.add(str(rec.get("seoTitle") or rec["title"]).lower())
+        if own.get("description") or rec.get("canonicalUrl"):
+            continue
+        topics = study_page_topics(hand_page(rec["path"]), pa, name)
+        if len(topics) < 2:
+            continue
+        if pa:
+            lead = f"{name} ਦੇ ਨੋਟਸ: "
+            ends = (" ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਤੇ PPSC ਲਈ ਮੁਫ਼ਤ ਨੋਟਸ, PDF ਸਮੇਤ।",
+                    " ਪੰਜਾਬ ਪੁਲਿਸ ਤੇ PSSSB ਲਈ ਮੁਫ਼ਤ, PDF ਸਮੇਤ।", " PSSSB ਤੇ PPSC ਲਈ, PDF ਸਮੇਤ।")
+            stop = "।"
+        else:
+            lead = f"{name} notes: "
+            ends = (" Free for Punjab Police, PSSSB and PPSC exams, with PDF download.",
+                    " Free notes for Punjab Police, PSSSB and PPSC, with PDF.",
+                    " Free for Punjab Police and PSSSB, with PDF.",
+                    " For Punjab Police and PSSSB, with PDF.")
+            stop = "."
+        best = ""
+        for k in range(len(topics), 1, -1):  # most topics that fit 140-160
+            best = next((text for end in ends if 140 <= len(
+                text := lead + ", ".join(topics[:k]) + stop + end) <= 160), "")
+            if best:
+                break
+        if not best:                        # topics too long or too few: pad or trim whole
+            body = lead + ", ".join(topics) + stop
+            while len(body) > 160 and len(topics) > 2:
+                topics = topics[:-1]
+                body = lead + ", ".join(topics) + stop
+            fill = ((" ਪੰਜਾਬ ਪੁਲਿਸ, PSSSB ਤੇ PPSC ਪ੍ਰੀਖਿਆਵਾਂ ਲਈ।", " ਆਨਲਾਈਨ ਪੜ੍ਹੋ ਜਾਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ।",
+                     " ਬਿਲਕੁਲ ਮੁਫ਼ਤ।", " ਟੇਬਲ ਅਤੇ ਦੁਹਰਾਈ ਸਮੇਤ।", " ਮੁਫ਼ਤ।") if pa else
+                    (" For Punjab Police, PSSSB and PPSC exams.", " Read online or download the PDF.",
+                     " With tables and quick revision.", " Free, no sign-up.", " Free PDF.", " Free."))
+            for clause in fill:
+                if len(body) < 140 and len(body) + len(clause) <= 160:
+                    body += clause
+            best = body if 140 <= len(body) <= 160 else ""
+        if best:
+            rec["description"] = rec["meta"]["description"] = best
+
+
 def study_language_label(code):
     """How one language code is written on screen.
 
@@ -6175,6 +6312,8 @@ PA_UI_FRAGMENTS = [
     (">⬇ Download</a>", ">⬇ ਡਾਊਨਲੋਡ</a>"),
     ('<span class="share-label">Share</span>', '<span class="share-label">ਸਾਂਝਾ ਕਰੋ</span>'),
     ("🔗 Copy link", "🔗 ਲਿੰਕ ਕਾਪੀ ਕਰੋ"),
+    (">Frequently asked questions</h2>", ">ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ</h2>"),
+    ('<span class="eyebrow">Straight answers</span>', '<span class="eyebrow">ਸਿੱਧੇ ਜਵਾਬ</span>'),
     ("<h2>In this page</h2>", "<h2>ਇਸ ਪੰਨੇ ਵਿੱਚ</h2>"),
     ("📖 Start reading", "📖 ਪੜ੍ਹਨਾ ਸ਼ੁਰੂ ਕਰੋ"),
     ("<b>Finished reading?</b> Check what you remember with a quick MCQ test.",
@@ -9158,6 +9297,7 @@ def main():
     stamp_study_pages(all_records[STUDY_DIR])
     stamp_ca_languages(all_records.get("current-affairs", []))
     dedupe_pdf_titles(all_records)
+    stamp_study_search(all_records[STUDY_DIR])
     link_related_pdfs(all_records, punjabi)
     # Part order and the chapters beside them: derived from the records above,
     # so a part page always knows what comes next and which chapter to read

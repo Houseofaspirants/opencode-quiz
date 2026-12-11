@@ -80,7 +80,7 @@ def ensure_pymupdf():
         if r.returncode != 0:
             return False
     env = dict(os.environ, HOA_PDF_VENV="1")
-    sys.exit(subprocess.run([str(py), __file__, *sys.argv[1:]],
+    sys.exit(subprocess.run([str(py), sys.argv[0], *sys.argv[1:]],
                             env=env).returncode)
 
 
@@ -1121,6 +1121,171 @@ def _sections_summary(blocks, md, budget):
     return "\n\n".join(out + [note]) if out else ""
 
 
+_O_JUNK = re.compile(r"[│├└─┌┐┘┬┴┼]|^[\s|↓↑→←✓✔]*$|^[\s\u0a3c-\u0a51ੰੱ,]*\S?$")
+_O_LABEL = re.compile(r"^(examples?|functions?|features?|types?|uses?|advantages?|disadvantages?|"
+                      r"characteristics|controls|stored in|location|note|removes|important terms|also called|"
+                      r"ਸਥਾਨ|ਨੋਟ|ਹਟਾਉਂਦਾ ਹੈ|ਇੱਥੇ ਸਟੋਰ ਹੁੰਦਾ ਹੈ|ਮਹੱਤਵਪੂਰਨ ਸ਼ਬਦ|ਉਦਾਹਰਨ(?:ਾਂ)?|checks|definition|ਪਰਿਭਾਸ਼ਾ|ਕੰਮ|ਕਾਰਜ|ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ|ਲਾਭ|ਫਾਇਦੇ|"
+                      r"ਨੁਕਸਾਨ|ਕਿਸਮਾਂ|ਵਰਤੋਂ)\s*:?$", re.I)
+_O_FACTS = re.compile(r"important (facts|points)|key (facts|points)|one[- ]line|revision|"
+                      r"ਮਹੱਤਵਪੂਰਨ ਤੱਥ|ਮੁੱਖ ਤੱਥ|ਇੱਕ[- ]ਲਾਈਨ|ਇਕ[- ]ਲਾਈਨ|ਦੁਹਰਾਈ", re.I)
+_O_ACRONYM = re.compile(r"^(?:[A-Z]{2,3}|BIOS|ASCII|MICR|NTFS|LASER|[A-Z]*\d[A-Z0-9]*)$")
+
+
+def _o_title(text):
+    """A heading as a person would type it: no number, no ALL CAPS."""
+    text = _s_title(re.sub(r"^[✓✔•\s]+", "", text))
+    letters = re.sub(r"[^A-Za-z]", "", text)
+    if len(letters) > 4 and letters.isupper():
+        small = {"OF", "THE", "AND", "FOR", "IN", "TO", "ON", "BY", "IS", "AS", "AT", "OR", "VS"}
+        words = [w if _O_ACRONYM.match(w.strip("()")) and w not in small else w.lower()
+                 for w in text.split()]
+        text = " ".join(words)
+        text = text[:1].upper() + text[1:]
+        text = re.sub(r"\(([a-z])", lambda m: "(" + m.group(1).upper(), text)
+    return text
+
+
+def _o_blocks(blocks):
+    """Some books set their sub-headings as bold or ALL-CAPS lines: read them
+    as `####`, but keep "Examples" and a numbered item as what they are."""
+    out = []
+    for kind, text in blocks:
+        plain = re.sub(r"^[✓✔•]\s*", "", text).strip()
+        latin = re.sub(r"[^A-Za-z]", "", plain)
+        caps = len(latin) > 5 and latin.isupper() and " " in plain and len(plain) <= 70
+        if kind == "label" and not _O_LABEL.match(plain) \
+                and (caps or not re.match(r"^\d{1,2}\.", plain)) and not _O_JUNK.match(plain):
+            out.append(("h4", plain))
+        elif kind == "text" and (caps or re.search(r" vs\.? ", plain)) \
+                and not re.search(r"[.।?!:]$", plain) and len(plain) <= 70:
+            out.append(("h4", plain))
+        else:
+            out.append(("text" if kind == "label" else kind, plain if kind != "table" else text))
+    return out
+
+
+def _o_lines(body, deep):
+    """One section's statements, each whole: a definition stays a sentence, a
+    numbered mini-heading takes the line under it, a list of examples becomes
+    one line. `deep` is how many of them to keep."""
+    texts = [(k, re.sub(r"\s*[✓✔]\s*", " ", t).strip()) for k, t in body
+             if k in ("text", "label") and not _O_JUNK.match(t)]
+    out, i = [], 0
+    while i < len(texts) and len(texts[i][1]) <= 42 and not _O_LABEL.match(texts[i][1]) \
+            and not re.search(r"[.।:=→]|^\d", texts[i][1]):
+        i += 1
+    if i >= 3:                              # the heading's own list
+        names = [t for _, t in texts[:min(i, 8)]]
+        out.append(", ".join(names) + ("।" if _gurmukhi(" ".join(names)) else "."))
+    else:
+        i = 0
+    while i < len(texts):
+        line = texts[i][1]
+        nxt = texts[i + 1][1] if i + 1 < len(texts) else ""
+        num = re.match(r"^\d{1,2}\.\s+(.{3,48})$", line)
+        if _O_LABEL.match(line):
+            items, j = [], i + 1
+            while j < len(texts) and len(texts[j][1]) <= 42 and not _O_LABEL.match(texts[j][1]) \
+                    and not re.match(r"^\d{1,2}\.\s", texts[j][1]) and "=" not in texts[j][1]:
+                items.append(texts[j][1].rstrip(" .।"))
+                j += 1
+            if len(items) >= 2:
+                end = "।" if _gurmukhi(" ".join(items)) else "."
+                out.append(f"**{line.rstrip(': ').capitalize()}:** {', '.join(items[:7])}{end}")
+            i = max(j, i + 1)
+            continue
+        if num and re.search(r"[.।]$", nxt) and not re.match(r"^\d", nxt) and len(nxt) <= 260:
+            out.append(f"**{_o_title(num.group(1))}:** {nxt}")
+            i += 2
+            continue
+        if re.search(r"[.।?!]$", line) and 25 <= len(line) <= 330 \
+                and not _S_NOISE.match(line) and not _S_REF.search(line):
+            out.append(line)
+        i += 1
+    seen, keep = set(), []
+    for line in out:
+        key = norm(line)
+        if key not in seen:
+            seen.add(key)
+            keep.append(line)
+    return keep[:deep]
+
+
+def _outline_summary(blocks, md, budget):
+    """A chapter whose ideas sit under small sub-headings (`####`): every
+    sub-heading stays on the page as `###`, with its definition, its list in
+    one line and its table. This follows "Study chapter pages" in CLAUDE.md;
+    the questions, the real papers and the FAQ are added by hand."""
+    pa_book = len(_GUR.findall(md)) > len(re.findall(r"[A-Za-z]", md))
+    tree, facts = [], []
+    blocks = _o_blocks(blocks)
+    for kind, text in blocks:
+        if kind in ("h2", "h3", "h4"):
+            if any(k == "facts" and len(b) > 3 for k, _, b in tree) and kind == "h4":
+                tree.append(("skip", "", []))   # diagrams repeated at the end
+            elif _S_SKIP.search(text) and not _O_FACTS.search(text):
+                tree.append(("skip", "", []))
+            elif _O_FACTS.search(text):
+                tree.append(("facts", "", []))
+            else:
+                tree.append(("sub" if kind == "h4" else "top", _o_title(text), []))
+        elif tree:
+            tree[-1][2].append((kind, text))
+    for kind, _, body in tree:
+        if kind == "facts" and not facts:       # two fact lists say one thing
+            facts = [t for t in (re.sub(r"\s*[✓✔]\s*", " ", t).strip() for k, t in body if k == "text")
+                     if 15 <= len(t) <= 160 and re.search(r"[.।]$", t)][:8]
+
+    def build(deep, with_tables):
+        out, last = [], ""
+        for kind, title, body in tree:
+            if kind not in ("top", "sub"):
+                continue
+            lines = _o_lines(body, deep)
+            table = next((t for t in (_s_table(x) for k, x in body if k == "table") if t), "") \
+                if with_tables else ""
+            if kind == "sub" and not lines and not table:
+                continue
+            if norm(title) == last:
+                title = ""
+            if title:
+                out.append(f"{'##' if kind == 'top' else '###'} {title}")
+                last = norm(title)
+            prose = [x for x in lines if not x.startswith("**")]
+            marked = [x for x in lines if x.startswith("**")]
+            if prose:
+                out.append(" ".join(prose))
+            if marked:
+                out.append("\n".join(f"- {x}" for x in marked) if len(marked) > 1 else marked[0])
+            if table:
+                out.append(table)
+        done = []
+        tip = "ਪ੍ਰੀਖਿਆ ਨੁਕਤਾ" if pa_book else "Exam tip"
+        for i, x in enumerate(out):             # a heading with nothing under it
+            after = out[i + 1] if i + 1 < len(out) else "## "
+            if x.startswith("### ") and after.startswith("#") \
+                    or x.startswith("## ") and after.startswith("## "):
+                continue
+            if re.match(r"### (exam (point|tip)|ਪ੍ਰੀਖਿਆ (ਨੁਕਤਾ|ਲਈ))", x, re.I):
+                continue
+            if i and re.match(r"### (exam (point|tip)|ਪ੍ਰੀਖਿਆ (ਨੁਕਤਾ|ਲਈ))", out[i - 1], re.I):
+                x = f"> **{tip}:** {x}"
+            done.append(x)
+        return done
+
+    out = []
+    for plan in ((8, True), (6, True), (4, True), (3, True), (2, True), (2, False), (1, False)):
+        out = build(*plan)
+        if sum(map(len, out)) <= budget - 900:
+            break
+    if sum(x.startswith("#") for x in out) < 6 or sum(map(len, out)) > budget:
+        return ""
+    if facts:
+        out += ["## ਝਟਪਟ ਦੁਹਰਾਈ" if pa_book else "## Quick revision",
+                "\n".join(f"- {f}" for f in facts)]
+    return "\n\n".join(out)
+
+
 def chapter_summary(md, budget=CHAPTER_LIMIT):
     """The page of a long chapter: its idea, its tables, its methods and its
     traps in about a thousand words, taken from the book's own sentences.
@@ -1129,7 +1294,12 @@ def chapter_summary(md, budget=CHAPTER_LIMIT):
     if sum(k == "type" for k, _ in blocks) >= 3:
         page = _types_summary(blocks, budget)
     else:
-        page = _sections_summary(blocks, md, budget)
+        page = ""
+        if sum(k == "h4" for k, _ in _o_blocks(blocks)) >= 4:
+            # never the whole book: at most three quarters
+            page = _outline_summary(blocks, md, min(budget, len(md) * 3 // 4))
+        if len(page) < 4000:
+            page = max(page, _sections_summary(blocks, md, budget), key=len)
     return page.strip() + "\n" if page else ""
 
 

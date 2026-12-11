@@ -102,6 +102,31 @@ See `content/README.md` for the full front-matter contract. Key rules: `title` �
 
 A PDF under `content/study-material/` or `content/current-affairs/` is shown as text: when `<stem>.page.md` sits beside it, `hand_page()` in `build_content.py` makes that Markdown the page body and the PDF a single download at the foot (no preview, no in-page reader). `scripts/pdf_to_page.py` (run first by `publish.sh`, so by the watcher too) writes that file for every PDF that has none, using PyMuPDF from a git-ignored `.venv-pdf/` it creates itself. **The full text of a long PDF is never published** (the owner's rule): a study chapter over `CHAPTER_LIMIT` characters is written as a ~1,000–1,500 word summary (`chapter_summary()`: intro, key tables, quickest method per question type, common mistakes), a current-affairs issue as its highlights, and a file neither can read keeps its preview. It never overwrites an existing `.page.md`, so a hand-corrected page is safe; delete it (or use `--force <pdf>`) to regenerate. A scanned PDF with no text layer is skipped with a warning and keeps its preview.
 
+### Study chapter pages: what to take from the PDF (the owner's rule)
+
+Set on 11 Dec 2026 for search traffic and AdSense. It applies to every chapter added to `content/study-material/` and to every older page that is weak. The page must be worth reading for someone who never opens the PDF.
+
+**On the page, in this order** (`<stem>.page.md` beside the PDF):
+
+1. `## Chapter at a glance` (PA `## ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ`): a 40-60 word direct answer to "what is <chapter>", then the one table that sums the chapter up.
+2. One `##` per idea, worded the way people search ("Compiler vs interpreter", not "LANGUAGE TRANSLATORS"), sentence case. Definition, why it matters, an everyday example, in our own words.
+3. Comparison tables for every pair the exam confuses, and the memory trick for it.
+4. `## Asked in real papers` (PA `## ਅਸਲੀ ਪੇਪਰਾਂ ਵਿੱਚ ਪੁੱਛੇ ਸਵਾਲ`): only questions found with `python3 scripts/pyq_search.py "<words>"`, each with exam, year, answer and a one-line reason. `[OFFICIAL]` marks the official answer; where there is none, say the answer is ours. Nothing found: leave the section out. Never invent a question, a count or a year.
+5. `## Common mistakes`, then `## Quick revision` (5-10 lines), then links: the chapter's MCQs, the next chapter, at most five in all.
+6. FAQ: 4-6 real search questions as `"faq": [{"q", "a"}]` in `metadata.json` beside the PDF. It prints on the page and as FAQPage data. No question that a heading above already answers word for word.
+
+**Maths and reasoning:** one worked example, with our own numbers, for every question type.
+
+**Length:** about 900-1,500 words. **Both languages** state the same facts. Correct the PDF's slips and dated examples on the page, and tell the owner which ones.
+
+**Stays only in the PDF:** promo and contents pages, long example lists, full one-liner lists, practice sets.
+
+**Never on a page:** ALL-CAPS headings, ✓ or tree characters, glued lines, two fact lists that say the same thing, "the full explanation is in the PDF".
+
+**Title and description:** `stamp_study_search()` in `build_content.py` writes them from the chapter's name and headings. Override with `seoTitle` (≤ 60) and `description` (140-160) in `metadata.json` only when you can do better.
+
+What runs by itself when a PDF is dropped: `pdf_to_page.py` writes the page from the PDF's definitions, lists, tables and facts, and the title and description follow. What needs a person or Claude: points 3, 4 and 6, and own wording. `python3 scripts/chapter_page_check.py` lists weak pages (`--todo` adds the good ones still to finish); it fails `ci.sh` only when a page that has a FAQ turns weak. When asked to "apply the rule" to a chapter, do both languages.
+
 ### Publishing flow
 
 `publish.sh` builds, gates and commits as `publish content`. `scripts/watch_content.mjs` watches `content/` for PDF changes (3 s debounce, batched), runs publish, and pushes `main` over SSH.

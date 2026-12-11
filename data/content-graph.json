@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1223,
-  "edges": 10802,
+  "nodes": 1226,
+  "edges": 10811,
   "silos": 35,
   "clusters": 284,
   "pillars": 34
@@ -4724,6 +4724,18 @@
    "hub": ""
   },
   {
+   "id": "category-quant-07-problems-on-ages",
+   "url": "/category-quant-07-problems-on-ages",
+   "type": "landing",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "category-reasoning-01-number-series",
    "url": "/category-reasoning-01-number-series",
    "type": "landing",
@@ -7793,7 +7805,7 @@
    "url": "/material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
    "type": "study-material",
    "template": "",
-   "title": "Literary Awards and Gharanas of Punjab - ਭਾਗ 3",
+   "title": "ਪੰਜਾਬ ਦੇ ਸਾਹਿਤਕ ਪੁਰਸਕਾਰ ਅਤੇ ਘਰਾਣੇ - ਭਾਗ 3",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -9377,7 +9389,7 @@
    "url": "/material-maths-problems-on-ages-notes-punjabi-english.html",
    "type": "study-material",
    "template": "",
-   "title": "Chapter 7: Problems on Ages (English)",
+   "title": "Chapter 7: Problems on Ages (Punjabi + English)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -15869,8 +15881,32 @@
    "hub": ""
   },
   {
+   "id": "quiz-computer-08-software-part1",
+   "url": "/quiz-computer-08-software-part1",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
    "id": "quiz-computer-08-software-part1.html",
    "url": "/quiz-computer-08-software-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-08-software-part2",
+   "url": "/quiz-computer-08-software-part2",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -50153,13 +50189,13 @@
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "to": "practice.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-03-literary-awards-and-gharanas-of-punjab-notes-punjabi.html",
-   "to": "quiz-gk-literary-awards-and-gharanas-of-punjab-part-1.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -52223,13 +52259,31 @@
   },
   {
    "from": "material-computer-software-notes-english.html",
+   "to": "material-computer-system-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
    "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-english.html",
+   "to": "quiz-computer-08-software-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
    "to": "quiz-computer-08-software-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-english.html",
+   "to": "quiz-computer-08-software-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -52319,6 +52373,12 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
+   "to": "material-computer-system-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
    "to": "pa/study-computer.html",
    "rel": "contextual",
    "weight": 1
@@ -52331,7 +52391,19 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
+   "to": "quiz-computer-08-software-part1",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
    "to": "quiz-computer-08-software-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-software-notes-punjabi.html",
+   "to": "quiz-computer-08-software-part2",
    "rel": "contextual",
    "weight": 1
   },
@@ -57407,13 +57479,31 @@
   },
   {
    "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "category-quant-07-problems-on-ages",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "to": "exams/upsc-cse.html",
    "rel": "contextual",
    "weight": 1
   },
   {
    "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-average-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
    "to": "material-maths-problems-on-ages-notes-punjabi-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-maths-problems-on-ages-notes-punjabi-english.html",
+   "to": "material-maths-problems-on-numbers-notes-punjabi-english",
    "rel": "contextual",
    "weight": 1
   },

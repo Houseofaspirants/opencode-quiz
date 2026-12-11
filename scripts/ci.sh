@@ -122,6 +122,7 @@ step "6/7 gates"
 python3 scripts/seo_check.py
 python3 scripts/rich_results_check.py
 python3 scripts/site_check.py           # no 404 link, no empty study edition, no Devanagari in Gurmukhi
+python3 scripts/chapter_page_check.py   # lists weak study pages; fails only on a finished page gone weak
 python3 scripts/url_ledger.py --check   # no published URL ever stops answering (config/published-urls.txt)
 
 step "7/7 committed tree matches the builders"

@@ -1,0 +1,37 @@
+{
+  "computer-software-notes-english.pdf": {
+    "title": "Chapter 8: Software (English)",
+    "seoTitle": "Software: Types, BIOS, Booting & Compiler Notes (Computer)",
+    "description": "Computer software notes: system vs application software, BIOS, POST and booting, compiler vs interpreter, freeware vs shareware, with real exam questions.",
+    "keywords": [
+      "types of software",
+      "system software and application software",
+      "BIOS and booting",
+      "compiler vs interpreter",
+      "freeware and shareware",
+      "Punjab Police computer notes"
+    ],
+    "faq": [
+      {
+        "q": "Is Windows system software or application software?",
+        "a": "Windows is system software, because it is an operating system. MS Word, which runs on top of Windows, is application software. The Intelligence Assistant 2021 paper asked exactly this."
+      },
+      {
+        "q": "Which software runs first when a computer is switched on?",
+        "a": "The BIOS. It is read from ROM or flash memory, tests the hardware (POST) and then loads the boot program, which loads the operating system."
+      },
+      {
+        "q": "Can a computer work without application software?",
+        "a": "Yes. With only system software the computer starts and runs, but it cannot do a user's task such as typing a letter. Without system software it cannot work at all."
+      },
+      {
+        "q": "Is antivirus system software or application software?",
+        "a": "Exam books usually place antivirus under utility software, and utility software is a part of system software. It protects the computer; it does not do the user's own work."
+      },
+      {
+        "q": "Is Python a compiler or an interpreter?",
+        "a": "Python is a programming language, not a translator. Its programs are usually run by an interpreter, so in exams Python is given as an example of an interpreted language."
+      }
+    ]
+  }
+}
