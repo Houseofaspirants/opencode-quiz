@@ -163,10 +163,6 @@ def _papers(slug):
             name = page["hub"][n] if n < len(page["hub"]) else None
             part["name"] = _pair(name[0]) if name else part["h1"]
             part["about"] = _pair(name[1]) if name else ("", "")
-            img = (T.parse(part) or {}).get("img", 0)
-            if img:     # the old pages rated the pictures "medium" unread
-                part["facts"] = [(str(_num([f], "Medium") - img), f[1]) if f[1][1] == "Medium" else f
-                                 for f in part["facts"]]
             parts.append(part)
         page["parts"] = parts
         page["year"] = (re.search(r"20\d\d", d.name) or ["0"])[0]

@@ -129,47 +129,18 @@ def parse(part):
                 tree[-1][3].append((name, n, emh, []))
             else:
                 tree[-1][3][-1][3].append((name, n, emh, qs[1] if qs else ""))
-        tree, img = _images(tree)
         total = [sum(s[2][i] for s in tree) for i in range(3)]
-        got = {"n": sum(s[1] for s in tree), "emh": total, "img": img,
-               "rated": sum(total) + img == sum(s[1] for s in tree), "tree": tree}
+        got = {"n": sum(s[1] for s in tree), "emh": total,
+               "rated": sum(total) == sum(s[1] for s in tree), "tree": tree}
         break
     part["_parsed"] = got
     return got
 
 
-# Questions a police response sheet prints as a picture: their section is known,
-# their chapter and level were never read. They count in the subject's total and
-# nowhere else, so no subject seems to grow only because its text was readable.
-IMG = ("ਤਸਵੀਰ ਵਾਲੇ ਸਵਾਲ (ਚੈਪਟਰ ਨਹੀਂ ਗਿਣਿਆ)", "Picture questions (chapter not counted)")
-IMG_SUBJECT = {"GK": ("ਜਨਰਲ ਅਵੇਅਰਨੈਸ", "General Awareness"),
-               "Punjabi": ("ਪੰਜਾਬੀ ਭਾਸ਼ਾ", "Punjabi Language"),
-               "Quant": ("ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਚਿਊਡ", "Quantitative Aptitude")}
-
-
-def _images(tree):
-    pics = [c for s in tree if s[0][1].startswith("Image-based") for g in s[3] for c in g[3]]
-    tree = [s for s in tree if not s[0][1].startswith("Image-based")]
-    for name, n, _, _ in pics:
-        to = IMG_SUBJECT[name[1].split(" ")[0]]
-        i = next((i for i, s in enumerate(tree) if s[0][1] == to[1]), None)
-        if i is None:
-            tree.append((to, 0, [0, 0, 0], []))
-            i = len(tree) - 1
-        s = tree[i]
-        tree[i] = (s[0], s[1] + n, s[2], s[3] + [(IMG, n, [0, 0, 0], [(IMG, n, [0, 0, 0], "")])])
-    return sorted(tree, key=lambda s: -s[1]), sum(p[1] for p in pics)
-
-
-def img_note(k):
-    return (f'<p class="lead">{bi(f"{k} ਸਵਾਲ ਪੇਪਰ ਦੀ PDF ਵਿੱਚ ਤਸਵੀਰ ਵਜੋਂ ਹਨ। ਉਹ ਆਪਣੇ ਵਿਸ਼ੇ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਹਨ, ਪਰ ਚੈਪਟਰ ਅਤੇ ਮੁਸ਼ਕਲ ਪੱਧਰ ਵਿੱਚ ਨਹੀਂ।", f"{k} questions are printed as pictures in the paper PDF. They count in their subject, but not in the chapters or the difficulty.")}</p>'
-            if k else "")
-
-
 def chapters(data):
     """[(subject, sub, chapter, n, emh, qs)], busiest first."""
     rows = [(s[0], g[0], c[0], c[1], c[2], c[3])
-            for s in data["tree"] for g in s[3] for c in g[3] if c[0] != IMG]
+            for s in data["tree"] for g in s[3] for c in g[3]]
     return sorted(rows, key=lambda r: -r[3])
 
 
@@ -410,7 +381,7 @@ def sections(part, who, suffix="", h=2, noted=True, paper=None):
     top += f'<div class="tk">{"".join(takeaways(data, who) + own_findings(part))}</div>'
     add("findings", ("ਮੁੱਖ ਨਤੀਜੇ", "Key findings"),
         ("ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ ਪੇਪਰ", "The paper at a glance"), top, h=h)
-    bars = subject_bars(data["tree"]) + img_note(data["img"])
+    bars = subject_bars(data["tree"])
     if data["rated"]:
         body = split(data["emh"]) + legend(data["emh"])
         bars = body + f'<h{h + 1} class="sub">{bi("ਵਿਸ਼ਾ-ਵਾਰ ਸਵਾਲ", "Questions by subject")}</h{h + 1}>' + bars
@@ -526,8 +497,7 @@ def compare(cols, h, suffix):
         for i in range(len(cols))) + "</tr>" for s in order)
     out.append(sec(f"subjects{suffix}", ("ਵਿਸ਼ਾ-ਵਾਰ", "By subject"),
                    ("ਹਰ ਪੇਪਰ ਵਿੱਚ ਕਿਸ ਵਿਸ਼ੇ ਦੇ ਕਿੰਨੇ ਸਵਾਲ", "Questions per subject in each paper"),
-                   f'<div class="tw"><table><tr><th>{bi("ਵਿਸ਼ਾ", "Subject")}</th>{head}</tr>{rows}</table></div>'
-                   + img_note(sum(c["data"].get("img", 0) for c in cols)), h=h))
+                   f'<div class="tw"><table><tr><th>{bi("ਵਿਸ਼ਾ", "Subject")}</th>{head}</tr>{rows}</table></div>', h=h))
     if rated:
         lv = "".join(f'<div class="dgc"><h{h + 1}>{escape(a)}</h{h + 1}>{split(c["data"]["emh"])}{legend(c["data"]["emh"])}</div>'
                      for a, c in zip(labels, cols))
