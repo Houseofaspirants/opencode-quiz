@@ -163,6 +163,10 @@ def _papers(slug):
             name = page["hub"][n] if n < len(page["hub"]) else None
             part["name"] = _pair(name[0]) if name else part["h1"]
             part["about"] = _pair(name[1]) if name else ("", "")
+            img = (T.parse(part) or {}).get("img", 0)
+            if img:     # the old pages rated the pictures "medium" unread
+                part["facts"] = [(str(_num([f], "Medium") - img), f[1]) if f[1][1] == "Medium" else f
+                                 for f in part["facts"]]
             parts.append(part)
         page["parts"] = parts
         page["year"] = (re.search(r"20\d\d", d.name) or ["0"])[0]
@@ -568,14 +572,14 @@ def qualifying():
         "crumbs": [("Punjabi Qualifying Paper", path)],
         "h1": ("PSSSB ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਇੰਗ ਪੇਪਰ: ਪਿਛਲੇ ਸਾਲਾਂ ਦੇ ਸਵਾਲਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ",
                "PSSSB Punjabi qualifying paper: previous year questions analysed"),
-        "lead": (f"{span} ਦੇ {k} ਇਮਤਿਹਾਨਾਂ ਦਾ ਪੇਪਰ 1 (ਭਾਗ A) ਇੱਕੋ ਥਾਂ: {n} ਸਵਾਲ ਕਿਹੜੇ ਚੈਪਟਰਾਂ ਤੋਂ ਆਏ ਅਤੇ ਕਿਹੜੇ ਚੈਪਟਰ ਹਰ ਵਾਰ ਆਉਂਦੇ ਹਨ।",
-                 f"Paper 1 (Part A) of {k} exams from {span} in one place: which chapters the {n} questions came from, and which chapters come every time."),
+        "lead": (f"{span} ਦੇ {k} ਪੇਪਰਾਂ ਦਾ ਭਾਗ A (ਪੰਜਾਬੀ) ਇੱਕੋ ਥਾਂ: {n} ਸਵਾਲ ਕਿਹੜੇ ਚੈਪਟਰਾਂ ਤੋਂ ਆਏ ਅਤੇ ਕਿਹੜੇ ਚੈਪਟਰ ਹਰ ਵਾਰ ਆਉਂਦੇ ਹਨ।",
+                 f"Part A (Punjabi) of {k} papers from {span} in one place: which chapters the {n} questions came from, and which chapters come every time."),
         "facts": [(str(k), ("ਪੇਪਰ", "Papers")), (str(n), ("ਸਵਾਲ", "Questions")),
                   ("50%", ("ਪਾਸ ਹੋਣ ਲਈ", "To qualify")), (span, ("ਸਾਲ", "Years"))],
         "date": max(r[4] for r in got), "nav": _nav(path, links), "html": html,
         "tail": "", "test": False,
         "description": _desc(
-            f"PSSSB Punjabi qualifying paper (Part A): {n} previous year questions from {k} exams, "
+            f"PSSSB Punjabi qualifying paper (Part A): {n} previous year questions from {k} papers, "
             f"counted chapter by chapter.", EXTRAS),
     }, exam
 

@@ -129,18 +129,47 @@ def parse(part):
                 tree[-1][3].append((name, n, emh, []))
             else:
                 tree[-1][3][-1][3].append((name, n, emh, qs[1] if qs else ""))
+        tree, img = _images(tree)
         total = [sum(s[2][i] for s in tree) for i in range(3)]
-        got = {"n": sum(s[1] for s in tree), "emh": total,
-               "rated": sum(total) == sum(s[1] for s in tree), "tree": tree}
+        got = {"n": sum(s[1] for s in tree), "emh": total, "img": img,
+               "rated": sum(total) + img == sum(s[1] for s in tree), "tree": tree}
         break
     part["_parsed"] = got
     return got
 
 
+# Questions a police response sheet prints as a picture: their section is known,
+# their chapter and level were never read. They count in the subject's total and
+# nowhere else, so no subject seems to grow only because its text was readable.
+IMG = ("ਤਸਵੀਰ ਵਾਲੇ ਸਵਾਲ (ਚੈਪਟਰ ਨਹੀਂ ਗਿਣਿਆ)", "Picture questions (chapter not counted)")
+IMG_SUBJECT = {"GK": ("ਜਨਰਲ ਅਵੇਅਰਨੈਸ", "General Awareness"),
+               "Punjabi": ("ਪੰਜਾਬੀ ਭਾਸ਼ਾ", "Punjabi Language"),
+               "Quant": ("ਕੁਆਂਟੀਟੇਟਿਵ ਐਪਟੀਚਿਊਡ", "Quantitative Aptitude")}
+
+
+def _images(tree):
+    pics = [c for s in tree if s[0][1].startswith("Image-based") for g in s[3] for c in g[3]]
+    tree = [s for s in tree if not s[0][1].startswith("Image-based")]
+    for name, n, _, _ in pics:
+        to = IMG_SUBJECT[name[1].split(" ")[0]]
+        i = next((i for i, s in enumerate(tree) if s[0][1] == to[1]), None)
+        if i is None:
+            tree.append((to, 0, [0, 0, 0], []))
+            i = len(tree) - 1
+        s = tree[i]
+        tree[i] = (s[0], s[1] + n, s[2], s[3] + [(IMG, n, [0, 0, 0], [(IMG, n, [0, 0, 0], "")])])
+    return sorted(tree, key=lambda s: -s[1]), sum(p[1] for p in pics)
+
+
+def img_note(k):
+    return (f'<p class="lead">{bi(f"{k} ਸਵਾਲ ਪੇਪਰ ਦੀ PDF ਵਿੱਚ ਤਸਵੀਰ ਵਜੋਂ ਹਨ। ਉਹ ਆਪਣੇ ਵਿਸ਼ੇ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਹਨ, ਪਰ ਚੈਪਟਰ ਅਤੇ ਮੁਸ਼ਕਲ ਪੱਧਰ ਵਿੱਚ ਨਹੀਂ।", f"{k} questions are printed as pictures in the paper PDF. They count in their subject, but not in the chapters or the difficulty.")}</p>'
+            if k else "")
+
+
 def chapters(data):
     """[(subject, sub, chapter, n, emh, qs)], busiest first."""
     rows = [(s[0], g[0], c[0], c[1], c[2], c[3])
-            for s in data["tree"] for g in s[3] for c in g[3]]
+            for s in data["tree"] for g in s[3] for c in g[3] if c[0] != IMG]
     return sorted(rows, key=lambda r: -r[3])
 
 
@@ -381,7 +410,7 @@ def sections(part, who, suffix="", h=2, noted=True, paper=None):
     top += f'<div class="tk">{"".join(takeaways(data, who) + own_findings(part))}</div>'
     add("findings", ("ਮੁੱਖ ਨਤੀਜੇ", "Key findings"),
         ("ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ ਪੇਪਰ", "The paper at a glance"), top, h=h)
-    bars = subject_bars(data["tree"])
+    bars = subject_bars(data["tree"]) + img_note(data["img"])
     if data["rated"]:
         body = split(data["emh"]) + legend(data["emh"])
         bars = body + f'<h{h + 1} class="sub">{bi("ਵਿਸ਼ਾ-ਵਾਰ ਸਵਾਲ", "Questions by subject")}</h{h + 1}>' + bars
@@ -483,7 +512,7 @@ def compare(cols, h, suffix):
                       f"The three biggest chapters overall:|{lst([c for c, _ in top], 1, 3)}."))
     rated = all(c["data"]["rated"] for c in cols)
     if rated:
-        hd = [c["data"]["emh"][2] * 100 / k for c, k in zip(cols, n)]
+        hd = [c["data"]["emh"][2] * 100 / (sum(c["data"]["emh"]) or 1) for c in cols]
         cards.append(card(" → ".join(f"{x:.0f}%" for x in hd),
                           "ਔਖੇ ਸਵਾਲਾਂ ਦਾ ਹਿੱਸਾ:|" + ", ".join(f"{a}: {c['data']['emh'][2]}" for a, c in zip(labels, cols)) + " (ਸਾਡੀ ਰੇਟਿੰਗ)।",
                           "Share of hard questions:|" + ", ".join(f"{a}: {c['data']['emh'][2]}" for a, c in zip(labels, cols)) + " (our rating)."))
@@ -497,7 +526,8 @@ def compare(cols, h, suffix):
         for i in range(len(cols))) + "</tr>" for s in order)
     out.append(sec(f"subjects{suffix}", ("ਵਿਸ਼ਾ-ਵਾਰ", "By subject"),
                    ("ਹਰ ਪੇਪਰ ਵਿੱਚ ਕਿਸ ਵਿਸ਼ੇ ਦੇ ਕਿੰਨੇ ਸਵਾਲ", "Questions per subject in each paper"),
-                   f'<div class="tw"><table><tr><th>{bi("ਵਿਸ਼ਾ", "Subject")}</th>{head}</tr>{rows}</table></div>', h=h))
+                   f'<div class="tw"><table><tr><th>{bi("ਵਿਸ਼ਾ", "Subject")}</th>{head}</tr>{rows}</table></div>'
+                   + img_note(sum(c["data"].get("img", 0) for c in cols)), h=h))
     if rated:
         lv = "".join(f'<div class="dgc"><h{h + 1}>{escape(a)}</h{h + 1}>{split(c["data"]["emh"])}{legend(c["data"]["emh"])}</div>'
                      for a, c in zip(labels, cols))
@@ -599,6 +629,19 @@ def merge(datas):
     return {"n": n, "emh": emh, "rated": sum(emh) == n, "tree": tree}
 
 
+def _by_year(html):
+    """compare() speaks of papers; here each column is a year of papers."""
+    for a, b in (("ਚੈਪਟਰ ਹਰ ਪੇਪਰ ਵਿੱਚ ਆਏ", "ਚੈਪਟਰ ਹਰ ਸਾਲ ਆਏ"), ("chapters came in every paper", "chapters came every year"),
+                 ("ਹਰ ਪੇਪਰ ਵਿੱਚ ਕਿਸ ਵਿਸ਼ੇ", "ਹਰ ਸਾਲ ਕਿਸ ਵਿਸ਼ੇ"), ("subject in each paper", "subject in each year"),
+                 ("ਕਿਹੜਾ ਚੈਪਟਰ ਕਿਸ ਪੇਪਰ ਵਿੱਚ ਆਇਆ", "ਕਿਹੜਾ ਚੈਪਟਰ ਕਿਸ ਸਾਲ ਆਇਆ"), ("came in which paper", "came in which year"),
+                 ("ਸੰਤਰੀ: ਹਰ ਪੇਪਰ ਵਿੱਚ ਆਇਆ। ਨੀਲਾ: ਕੁਝ ਪੇਪਰਾਂ ਵਿੱਚ", "ਸੰਤਰੀ: ਹਰ ਸਾਲ ਆਇਆ। ਨੀਲਾ: ਕੁਝ ਸਾਲਾਂ ਵਿੱਚ"),
+                 ("came in every paper. Blue: in some papers", "came every year. Blue: in some years"),
+                 ("ਇੱਕ ਪੇਪਰ ਛੱਡ ਕੇ ਹਰ ਵਾਰ ਆਏ", "ਇੱਕ ਸਾਲ ਛੱਡ ਕੇ ਹਰ ਸਾਲ ਆਏ"), ("missed only one paper", "missed only one year"),
+                 ("ਇੱਕ ਹੀ ਪੇਪਰ ਵਿੱਚ ਆਏ", "ਇੱਕ ਹੀ ਸਾਲ ਆਏ"), ("came in only one paper", "came in only one year")):
+        html = html.replace(a, b)
+    return html
+
+
 QUALIFY_URL = "/pyq/psssb-punjabi-qualifying-paper"
 
 
@@ -637,7 +680,7 @@ def qualifying_page(found):
         cols = [{"year": y, "label": y, "data": merge(ds)} for y, ds in years.items()]
         out.append(f'<div class="pya-part"><div class="pya-part-head"><h2>{bi("ਸਾਲ-ਵਾਰ ਰੁਝਾਨ", "The trend by year")}</h2>'
                    f'<p>{bi(", ".join(f"{y}: {len(ds)} ਪੇਪਰ" for y, ds in years.items()), ", ".join(f"{y}: {len(ds)} paper{chr(115) if len(ds) > 1 else str()}" for y, ds in years.items()))}</p></div>'
-                   + compare(cols, 3, "-year") + "</div>")
+                   + _by_year(compare(cols, 3, "-year")) + "</div>")
     out.append(sec("papers", ("ਸਾਰੇ ਪੇਪਰ", "All papers"),
                    ("ਹਰ ਇਮਤਿਹਾਨ ਦਾ ਕੁਆਲੀਫਾਇੰਗ ਪੇਪਰ", "Each exam’s qualifying paper"), f'<div class="pya-cards">{cards}</div>'))
     return "\n".join(out), data
