@@ -39,6 +39,9 @@ Free-text facts take a `_pa` twin (`post_pa`, `qualification_pa`, `pay_pa`,
 6. **The page stays after the last date.** Never delete it: update it with the
    admit card, answer key and result as the board publishes them. Next year's
    notification is a new page.
+7. **Only what Punjab candidates can apply for.** A recruitment limited to
+   another state's or UT's domiciles is not published. The owner is told that
+   Punjab candidates cannot fill the form.
 
 ## Template (English file)
 
