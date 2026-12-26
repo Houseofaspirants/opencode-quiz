@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "A High-Level Language is:",
+    "options": [
+      "Machine dependent and closer to hardware",
+      "Written only in binary digits",
+      "Directly understood by the CPU",
+      "Machine independent and closer to human language"
+    ],
+    "answer": 3,
+    "explanation": "A High-Level Language is a machine-independent language that is closer to human language.",
+    "tags": [
+      "Programming Language",
+      "High-Level Language"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "Programs written in a high-level language are called:",
+    "options": [
+      "Source Code",
+      "Object Code",
+      "Machine Code",
+      "Firmware"
+    ],
+    "answer": 0,
+    "explanation": "Programs written in high-level language are called Source Code.",
+    "tags": [
+      "Programming Language",
+      "High-Level Language"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "Which translator converts the entire program at once?",
+    "options": [
+      "Compiler",
+      "Interpreter",
+      "Assembler",
+      "Loader"
+    ],
+    "answer": 0,
+    "explanation": "A Compiler converts the entire program at once; an Interpreter converts line by line.",
+    "tags": [
+      "Programming Language",
+      "Translators"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "An Interpreter converts a high-level program:",
+    "options": [
+      "Entire program at once",
+      "Line by line",
+      "Only assembly language code",
+      "Only into flowcharts"
+    ],
+    "answer": 1,
+    "explanation": "An Interpreter converts a program line by line.",
+    "tags": [
+      "Programming Language",
+      "Translators"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "Which of the following is an advantage of high-level languages?",
+    "options": [
+      "Portable",
+      "Fastest execution speed",
+      "No translator required",
+      "Machine dependent"
+    ],
+    "answer": 0,
+    "explanation": "Advantages of high-level languages: easy coding, easy debugging, portable and faster program development.",
+    "tags": [
+      "Programming Language",
+      "High-Level Language"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "FORTRAN stands for:",
+    "options": [
+      "FORmat TRANslation",
+      "FORward TRANsfer",
+      "FORmula TRANslation",
+      "FORmal TRANslator"
+    ],
+    "answer": 2,
+    "explanation": "FORTRAN = FORmula TRANslation.",
+    "tags": [
+      "Programming Language",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "FORTRAN was developed by:",
+    "options": [
+      "Dennis Ritchie",
+      "John Backus",
+      "Bjarne Stroustrup",
+      "Fritz Pfleumer"
+    ],
+    "answer": 1,
+    "explanation": "FORTRAN was developed by John Backus.",
+    "tags": [
+      "Programming Language",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "FORTRAN was developed for the IBM 704 in the year:",
+    "options": [
+      "1972",
+      "1951",
+      "1982",
+      "1956"
+    ],
+    "answer": 3,
+    "explanation": "FORTRAN was developed by John Backus for the IBM 704 in 1956.",
+    "tags": [
+      "Programming Language",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "Which was the first widely used High-Level Programming Language?",
+    "options": [
+      "FORTRAN",
+      "COBOL",
+      "C",
+      "C++"
+    ],
+    "answer": 0,
+    "explanation": "FORTRAN was the first widely used high-level programming language.",
+    "tags": [
+      "Programming Language",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ALGOL stands for:",
+    "options": [
+      "ALGebraic Oriented Language",
+      "ALGOrithmic Language",
+      "ALGOrithm Logic",
+      "Advanced Logical Language"
+    ],
+    "answer": 1,
+    "explanation": "ALGOL = ALGOrithmic Language, used for scientific and mathematical applications.",
+    "tags": [
+      "Programming Language",
+      "ALGOL"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "Which language, used for scientific and mathematical applications, influenced many modern programming languages?",
+    "options": [
+      "COBOL",
+      "Shell",
+      "BCD",
+      "ALGOL"
+    ],
+    "answer": 3,
+    "explanation": "ALGOL is used for scientific/mathematical applications and influenced many modern languages.",
+    "tags": [
+      "Programming Language",
+      "ALGOL"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "COBOL is mainly used for:",
+    "options": [
+      "Scientific and engineering calculations",
+      "Business and commercial applications",
+      "Developing the UNIX operating system",
+      "Web server command language"
+    ],
+    "answer": 1,
+    "explanation": "COBOL is used for business and commercial applications such as banking and payroll systems.",
+    "tags": [
+      "Programming Language",
+      "COBOL"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "COBOL stands for:",
+    "options": [
+      "COmputer Business Oriented Language",
+      "COmmon Banking Oriented Language",
+      "COmmercial Business Operating Language",
+      "COmmon Business Oriented Language"
+    ],
+    "answer": 3,
+    "explanation": "COBOL = COmmon Business Oriented Language.",
+    "tags": [
+      "Programming Language",
+      "COBOL"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C Language was developed by:",
+    "options": [
+      "John Backus",
+      "Dennis Ritchie",
+      "Bjarne Stroustrup",
+      "Fritz Pfleumer"
+    ],
+    "answer": 1,
+    "explanation": "C Language was developed by Dennis Ritchie in 1972.",
+    "tags": [
+      "Programming Language",
+      "C Language"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "C Language was developed at:",
+    "options": [
+      "IBM",
+      "Bell Laboratories",
+      "ANSI",
+      "Philips"
+    ],
+    "answer": 1,
+    "explanation": "C Language was developed by Dennis Ritchie in 1972 at Bell Labs.",
+    "tags": [
+      "Programming Language",
+      "C Language"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "C Language was developed for the purpose of:",
+    "options": [
+      "Business and payroll applications",
+      "Scientific calculations on IBM 704",
+      "Designing flowcharts",
+      "Development of the UNIX Operating System"
+    ],
+    "answer": 3,
+    "explanation": "The purpose of C Language was the development of the UNIX Operating System.",
+    "tags": [
+      "Programming Language",
+      "C Language"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C++ was developed by:",
+    "options": [
+      "Bjarne Stroustrup",
+      "Dennis Ritchie",
+      "John Backus",
+      "Fritz Pfleumer"
+    ],
+    "answer": 0,
+    "explanation": "C++ was developed by Bjarne Stroustrup; it is an Object-Oriented Programming Language.",
+    "tags": [
+      "Programming Language",
+      "C++"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C++ is often called a ________ language because it supports both low-level and high-level features.",
+    "options": [
+      "Machine-Level",
+      "Assembly-Level",
+      "Middle-Level",
+      "Scripting-Level"
+    ],
+    "answer": 2,
+    "explanation": "C++ is often called a Middle-Level Language as it supports both low-level and high-level features.",
+    "tags": [
+      "Programming Language",
+      "C++"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "Shell is a command language used with which operating system?",
+    "options": [
+      "MS-DOS",
+      "Windows",
+      "UNIX",
+      "Android"
+    ],
+    "answer": 2,
+    "explanation": "Shell is a command language used with the UNIX operating system.",
+    "tags": [
+      "Programming Language",
+      "Shell"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "In BCD (Binary Coded Decimal), each decimal digit is represented using:",
+    "options": [
+      "7 bits",
+      "8 bits",
+      "2 bits",
+      "4 bits"
+    ],
+    "answer": 3,
+    "explanation": "BCD uses 4 bits for each decimal digit.",
+    "tags": [
+      "Programming Language",
+      "BCD"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "What is the BCD representation of the decimal number 59?",
+    "options": [
+      "0101 1000",
+      "0110 1001",
+      "0011 1011",
+      "0101 1001"
+    ],
+    "answer": 3,
+    "explanation": "In BCD, 5 = 0101 and 9 = 1001, so 59 = 0101 1001.",
+    "tags": [
+      "Programming Language",
+      "BCD"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "Original ASCII (7-bit) can represent how many characters?",
+    "options": [
+      "256",
+      "64",
+      "128",
+      "512"
+    ],
+    "answer": 2,
+    "explanation": "ASCII = 7-bit code = 128 characters.",
+    "tags": [
+      "Programming Language",
+      "ASCII Code"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "What is the ASCII value of the capital letter 'A'?",
+    "options": [
+      "65",
+      "97",
+      "48",
+      "66"
+    ],
+    "answer": 0,
+    "explanation": "ASCII values: A = 65, B = 66, a = 97, 0 = 48.",
+    "tags": [
+      "Programming Language",
+      "ASCII Code"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "EBCDIC, an 8-bit code, can represent how many characters?",
+    "options": [
+      "128",
+      "512",
+      "256",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "EBCDIC uses 8 bits and represents 256 characters; mainly used on IBM mainframes.",
+    "tags": [
+      "Programming Language",
+      "EBCDIC"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "As per the ASCII vs EBCDIC comparison, ASCII was developed by:",
+    "options": [
+      "IBM",
+      "Bell Laboratories",
+      "ANSI",
+      "Sony"
+    ],
+    "answer": 2,
+    "explanation": "ASCII was developed by ANSI, whereas EBCDIC was developed by IBM.",
+    "tags": [
+      "Programming Language",
+      "ASCII vs EBCDIC"
+    ]
+  }
+]

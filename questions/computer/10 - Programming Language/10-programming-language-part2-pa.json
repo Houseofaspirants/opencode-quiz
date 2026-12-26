@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+      "ਮਸ਼ੀਨ ਉੱਤੇ ਨਿਰਭਰ ਅਤੇ ਹਾਰਡਵੇਅਰ ਦੇ ਨੇੜੇ",
+      "ਸਿਰਫ਼ ਬਾਈਨਰੀ ਅੰਕਾਂ ਵਿੱਚ ਲਿਖੀ",
+      "CPU ਦੁਆਰਾ ਸਿੱਧੀ ਸਮਝੀ ਜਾਂਦੀ",
+      "ਮਸ਼ੀਨ ਤੋਂ ਸੁਤੰਤਰ ਅਤੇ ਮਨੁੱਖੀ ਭਾਸ਼ਾ ਦੇ ਨੇੜੇ"
+    ],
+    "answer": 3,
+    "explanation": "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ ਮਸ਼ੀਨ ਤੋਂ ਸੁਤੰਤਰ ਹੁੰਦੀ ਹੈ ਅਤੇ ਮਨੁੱਖੀ ਭਾਸ਼ਾ ਦੇ ਨੇੜੇ ਹੁੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੇ ਪ੍ਰੋਗਰਾਮਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      "ਸੋਰਸ ਕੋਡ",
+      "ਆਬਜੈਕਟ ਕੋਡ",
+      "ਮਸ਼ੀਨ ਕੋਡ",
+      "ਫਰਮਵੇਅਰ"
+    ],
+    "answer": 0,
+    "explanation": "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੇ ਪ੍ਰੋਗਰਾਮਾਂ ਨੂੰ ਸੋਰਸ ਕੋਡ ਕਹਿੰਦੇ ਹਨ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ਕਿਹੜਾ ਟ੍ਰਾਂਸਲੇਟਰ ਪੂਰੇ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਇੱਕੋ ਵਾਰ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+    "options": [
+      "ਕੰਪਾਈਲਰ",
+      "ਇੰਟਰਪ੍ਰੈਟਰ",
+      "ਅਸੈਂਬਲਰ",
+      "ਲੋਡਰ"
+    ],
+    "answer": 0,
+    "explanation": "ਕੰਪਾਈਲਰ ਪੂਰੇ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਇੱਕੋ ਵਾਰ ਵਿੱਚ ਬਦਲਦਾ ਹੈ; ਇੰਟਰਪ੍ਰੈਟਰ ਲਾਈਨ-ਦਰ-ਲਾਈਨ ਬਦਲਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ਟ੍ਰਾਂਸਲੇਟਰ"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "ਇੰਟਰਪ੍ਰੈਟਰ ਹਾਈ-ਲੈਵਲ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+    "options": [
+      "ਪੂਰਾ ਪ੍ਰੋਗਰਾਮ ਇੱਕੋ ਵਾਰ ਵਿੱਚ",
+      "ਲਾਈਨ-ਦਰ-ਲਾਈਨ",
+      "ਸਿਰਫ਼ ਅਸੈਂਬਲੀ ਭਾਸ਼ਾ ਕੋਡ",
+      "ਸਿਰਫ਼ ਫਲੋਚਾਰਟ ਵਿੱਚ"
+    ],
+    "answer": 1,
+    "explanation": "ਇੰਟਰਪ੍ਰੈਟਰ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਲਾਈਨ-ਦਰ-ਲਾਈਨ ਬਦਲਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ਟ੍ਰਾਂਸਲੇਟਰ"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾਵਾਂ ਦਾ ਫਾਇਦਾ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      "ਪੋਰਟੇਬਲ",
+      "ਸਭ ਤੋਂ ਤੇਜ਼ ਚੱਲਣ ਦੀ ਗਤੀ",
+      "ਟ੍ਰਾਂਸਲੇਟਰ ਦੀ ਲੋੜ ਨਹੀਂ",
+      "ਮਸ਼ੀਨ ਉੱਤੇ ਨਿਰਭਰ"
+    ],
+    "answer": 0,
+    "explanation": "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾਵਾਂ ਦੇ ਫਾਇਦੇ: ਆਸਾਨ ਕੋਡਿੰਗ, ਆਸਾਨ ਡੀਬੱਗਿੰਗ, ਪੋਰਟੇਬਲ ਅਤੇ ਤੇਜ਼ ਪ੍ਰੋਗਰਾਮ ਵਿਕਾਸ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ਹਾਈ-ਲੈਵਲ ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "FORTRAN ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "FORmat TRANslation",
+      "FORward TRANsfer",
+      "FORmula TRANslation",
+      "FORmal TRANslator"
+    ],
+    "answer": 2,
+    "explanation": "FORTRAN = FORmula TRANslation.",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "FORTRAN ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤੀ ਸੀ?",
+    "options": [
+      "ਡੈਨਿਸ ਰਿਚੀ (Dennis Ritchie)",
+      "ਜਾਨ ਬੈਕਸ (John Backus)",
+      "ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟ੍ਰਪ (Bjarne Stroustrup)",
+      "ਫ੍ਰਿਟਜ਼ ਫਲਿਊਮਰ (Fritz Pfleumer)"
+    ],
+    "answer": 1,
+    "explanation": "FORTRAN ਨੂੰ ਜਾਨ ਬੈਕਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "FORTRAN ਨੂੰ IBM 704 ਲਈ ਕਿਸ ਸਾਲ ਵਿਕਸਿਤ ਕੀਤਾ ਗਿਆ ਸੀ?",
+    "options": [
+      "1972",
+      "1951",
+      "1982",
+      "1956"
+    ],
+    "answer": 3,
+    "explanation": "FORTRAN ਨੂੰ ਜਾਨ ਬੈਕਸ ਨੇ 1956 ਵਿੱਚ IBM 704 ਲਈ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "ਪਹਿਲੀ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਹਾਈ-ਲੈਵਲ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ ਕਿਹੜੀ ਸੀ?",
+    "options": [
+      "FORTRAN",
+      "COBOL",
+      "C",
+      "C++"
+    ],
+    "answer": 0,
+    "explanation": "FORTRAN ਪਹਿਲੀ ਵਿਆਪਕ ਤੌਰ 'ਤੇ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਹਾਈ-ਲੈਵਲ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "FORTRAN"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ALGOL ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "ALGebraic Oriented Language",
+      "ALGOrithmic Language",
+      "ALGOrithm Logic",
+      "Advanced Logical Language"
+    ],
+    "answer": 1,
+    "explanation": "ALGOL = ALGOrithmic Language, ਜੋ ਵਿਗਿਆਨਕ ਅਤੇ ਗਣਿਤਕ ਕਾਰਜਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ALGOL"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "ਵਿਗਿਆਨਕ ਅਤੇ ਗਣਿਤਕ ਕਾਰਜਾਂ ਲਈ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਕਿਹੜੀ ਭਾਸ਼ਾ ਨੇ ਕਈ ਆਧੁਨਿਕ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕੀਤਾ?",
+    "options": [
+      "COBOL",
+      "Shell",
+      "BCD",
+      "ALGOL"
+    ],
+    "answer": 3,
+    "explanation": "ALGOL ਵਿਗਿਆਨਕ/ਗਣਿਤਕ ਕਾਰਜਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਇਸਨੇ ਕਈ ਆਧੁਨਿਕ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕੀਤਾ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ALGOL"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "COBOL ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      "ਵਿਗਿਆਨਕ ਅਤੇ ਇੰਜੀਨੀਅਰਿੰਗ ਗਣਨਾਵਾਂ ਲਈ",
+      "ਵਪਾਰਕ ਅਤੇ ਕਮਰਸ਼ੀਅਲ ਐਪਲੀਕੇਸ਼ਨਾਂ ਲਈ",
+      "UNIX ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਵਿਕਸਿਤ ਕਰਨ ਲਈ",
+      "ਵੈੱਬ ਸਰਵਰ ਕਮਾਂਡ ਭਾਸ਼ਾ ਵਜੋਂ"
+    ],
+    "answer": 1,
+    "explanation": "COBOL ਵਪਾਰਕ ਅਤੇ ਕਮਰਸ਼ੀਅਲ ਐਪਲੀਕੇਸ਼ਨਾਂ, ਜਿਵੇਂ ਬੈਂਕਿੰਗ ਅਤੇ ਪੇਰੋਲ ਸਿਸਟਮਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "COBOL"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "COBOL ਦਾ ਪੂਰਾ ਨਾਮ ਕੀ ਹੈ?",
+    "options": [
+      "COmputer Business Oriented Language",
+      "COmmon Banking Oriented Language",
+      "COmmercial Business Operating Language",
+      "COmmon Business Oriented Language"
+    ],
+    "answer": 3,
+    "explanation": "COBOL = COmmon Business Oriented Language.",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "COBOL"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C ਭਾਸ਼ਾ ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤੀ ਸੀ?",
+    "options": [
+      "ਜਾਨ ਬੈਕਸ (John Backus)",
+      "ਡੈਨਿਸ ਰਿਚੀ (Dennis Ritchie)",
+      "ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟ੍ਰਪ (Bjarne Stroustrup)",
+      "ਫ੍ਰਿਟਜ਼ ਫਲਿਊਮਰ (Fritz Pfleumer)"
+    ],
+    "answer": 1,
+    "explanation": "C ਭਾਸ਼ਾ ਨੂੰ ਡੈਨਿਸ ਰਿਚੀ ਨੇ 1972 ਵਿੱਚ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "C ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "C ਭਾਸ਼ਾ ਕਿੱਥੇ ਵਿਕਸਿਤ ਕੀਤੀ ਗਈ ਸੀ?",
+    "options": [
+      "IBM",
+      "ਬੈੱਲ ਲੈਬੋਰੇਟਰੀਜ਼ (Bell Laboratories)",
+      "ANSI",
+      "ਫਿਲਿਪਸ (Philips)"
+    ],
+    "answer": 1,
+    "explanation": "C ਭਾਸ਼ਾ ਨੂੰ ਡੈਨਿਸ ਰਿਚੀ ਨੇ 1972 ਵਿੱਚ ਬੈੱਲ ਲੈਬਜ਼ ਵਿੱਚ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "C ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "C ਭਾਸ਼ਾ ਕਿਸ ਉਦੇਸ਼ ਲਈ ਵਿਕਸਿਤ ਕੀਤੀ ਗਈ ਸੀ?",
+    "options": [
+      "ਵਪਾਰਕ ਅਤੇ ਪੇਰੋਲ ਐਪਲੀਕੇਸ਼ਨਾਂ ਲਈ",
+      "IBM 704 ਉੱਤੇ ਵਿਗਿਆਨਕ ਗਣਨਾਵਾਂ ਲਈ",
+      "ਫਲੋਚਾਰਟ ਡਿਜ਼ਾਈਨ ਕਰਨ ਲਈ",
+      "UNIX ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦੇ ਵਿਕਾਸ ਲਈ"
+    ],
+    "answer": 3,
+    "explanation": "C ਭਾਸ਼ਾ ਦਾ ਉਦੇਸ਼ UNIX ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦਾ ਵਿਕਾਸ ਕਰਨਾ ਸੀ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "C ਭਾਸ਼ਾ"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C++ ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤੀ ਸੀ?",
+    "options": [
+      "ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟ੍ਰਪ (Bjarne Stroustrup)",
+      "ਡੈਨਿਸ ਰਿਚੀ (Dennis Ritchie)",
+      "ਜਾਨ ਬੈਕਸ (John Backus)",
+      "ਫ੍ਰਿਟਜ਼ ਫਲਿਊਮਰ (Fritz Pfleumer)"
+    ],
+    "answer": 0,
+    "explanation": "C++ ਨੂੰ ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟ੍ਰਪ ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ; ਇਹ ਇੱਕ ਆਬਜੈਕਟ-ਓਰੀਐਂਟਿਡ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "C++"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "C++ ਨੂੰ ਅਕਸਰ ________ ਭਾਸ਼ਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਲੋ-ਲੈਵਲ ਅਤੇ ਹਾਈ-ਲੈਵਲ ਦੋਵੇਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਸਮਰਥਨ ਦਿੰਦੀ ਹੈ।",
+    "options": [
+      "ਮਸ਼ੀਨ-ਲੈਵਲ",
+      "ਅਸੈਂਬਲੀ-ਲੈਵਲ",
+      "ਮਿਡਲ-ਲੈਵਲ",
+      "ਸਕ੍ਰਿਪਟਿੰਗ-ਲੈਵਲ"
+    ],
+    "answer": 2,
+    "explanation": "C++ ਨੂੰ ਮਿਡਲ-ਲੈਵਲ ਭਾਸ਼ਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਲੋ-ਲੈਵਲ ਅਤੇ ਹਾਈ-ਲੈਵਲ ਦੋਵੇਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦਿੰਦੀ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "C++"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "Shell ਕਿਸ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨਾਲ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਕਮਾਂਡ ਭਾਸ਼ਾ ਹੈ?",
+    "options": [
+      "MS-DOS",
+      "Windows",
+      "UNIX",
+      "Android"
+    ],
+    "answer": 2,
+    "explanation": "Shell, UNIX ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨਾਲ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਕਮਾਂਡ ਭਾਸ਼ਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "Shell"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Easy",
+    "question": "BCD (Binary Coded Decimal) ਵਿੱਚ ਹਰੇਕ ਦਸ਼ਮਲਵ ਅੰਕ ਨੂੰ ਕਿੰਨੇ ਬਿੱਟਾਂ ਨਾਲ ਦਰਸਾਇਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      "7 ਬਿੱਟ",
+      "8 ਬਿੱਟ",
+      "2 ਬਿੱਟ",
+      "4 ਬਿੱਟ"
+    ],
+    "answer": 3,
+    "explanation": "BCD ਵਿੱਚ ਹਰੇਕ ਦਸ਼ਮਲਵ ਅੰਕ ਲਈ 4 ਬਿੱਟ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "BCD"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 59 ਦੀ BCD ਪ੍ਰਤੀਨਿਧਤਾ ਕੀ ਹੈ?",
+    "options": [
+      "0101 1000",
+      "0110 1001",
+      "0011 1011",
+      "0101 1001"
+    ],
+    "answer": 3,
+    "explanation": "BCD ਵਿੱਚ 5 = 0101 ਅਤੇ 9 = 1001, ਇਸ ਲਈ 59 = 0101 1001।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "BCD"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ਮੂਲ ASCII (7-ਬਿੱਟ) ਕਿੰਨੇ ਅੱਖਰਾਂ (characters) ਨੂੰ ਦਰਸਾ ਸਕਦਾ ਹੈ?",
+    "options": [
+      "256",
+      "64",
+      "128",
+      "512"
+    ],
+    "answer": 2,
+    "explanation": "ASCII = 7-ਬਿੱਟ ਕੋਡ = 128 ਅੱਖਰ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ASCII ਕੋਡ"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Hard",
+    "question": "ਵੱਡੇ ਅੱਖਰ 'A' ਦੀ ASCII ਵੈਲਿਊ ਕੀ ਹੈ?",
+    "options": [
+      "65",
+      "97",
+      "48",
+      "66"
+    ],
+    "answer": 0,
+    "explanation": "ASCII ਵੈਲਿਊਆਂ: A = 65, B = 66, a = 97, 0 = 48।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ASCII ਕੋਡ"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "EBCDIC, ਜੋ 8-ਬਿੱਟ ਕੋਡ ਹੈ, ਕਿੰਨੇ ਅੱਖਰਾਂ ਨੂੰ ਦਰਸਾ ਸਕਦਾ ਹੈ?",
+    "options": [
+      "128",
+      "512",
+      "256",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "EBCDIC 8 ਬਿੱਟ ਵਰਤਦਾ ਹੈ ਅਤੇ 256 ਅੱਖਰ ਦਰਸਾਉਂਦਾ ਹੈ; ਇਹ ਮੁੱਖ ਤੌਰ 'ਤੇ IBM ਮੇਨਫ੍ਰੇਮਾਂ ਉੱਤੇ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "EBCDIC"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 2",
+    "difficulty": "Medium",
+    "question": "ASCII ਬਨਾਮ EBCDIC ਤੁਲਨਾ ਅਨੁਸਾਰ ASCII ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ?",
+    "options": [
+      "IBM",
+      "ਬੈੱਲ ਲੈਬੋਰੇਟਰੀਜ਼",
+      "ANSI",
+      "ਸੋਨੀ (Sony)"
+    ],
+    "answer": 2,
+    "explanation": "ASCII ਨੂੰ ANSI ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਸੀ, ਜਦਕਿ EBCDIC ਨੂੰ IBM ਨੇ।",
+    "tags": [
+      "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ",
+      "ASCII ਬਨਾਮ EBCDIC"
+    ]
+  }
+]

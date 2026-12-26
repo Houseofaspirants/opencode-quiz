@@ -4454,6 +4454,50 @@
       }
     },
     {
+      "id": "10-programming-language-part1",
+      "subject": "computer",
+      "category": "10-programming-language",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Programming Language - Part 1",
+        "pa": "Programming Language - Part 1"
+      },
+      "variants": {
+        "en": "questions/computer/10 - Programming Language/10-programming-language-part1-en.json",
+        "pa": "questions/computer/10 - Programming Language/10-programming-language-part1-pa.json"
+      }
+    },
+    {
+      "id": "10-programming-language-part2",
+      "subject": "computer",
+      "category": "10-programming-language",
+      "availableLanguages": [
+        "en",
+        "pa"
+      ],
+      "count": 25,
+      "counts": {
+        "en": 25,
+        "pa": 25
+      },
+      "titles": {
+        "en": "Programming Language - Part 2",
+        "pa": "Programming Language - Part 2"
+      },
+      "variants": {
+        "en": "questions/computer/10 - Programming Language/10-programming-language-part2-en.json",
+        "pa": "questions/computer/10 - Programming Language/10-programming-language-part2-pa.json"
+      }
+    },
+    {
       "id": "09B-secondary-memory-part1",
       "subject": "computer",
       "category": "09b-secondary-memory",

@@ -2168,16 +2168,16 @@
       "color": "#8b5cf6",
       "description": "MS Office, Internet, Networking, OS, AI Basics and Cyber Security.",
       "order": 6,
-      "count": 22,
-      "newest": "2026-12-22",
-      "totalSize": 74955899,
+      "count": 24,
+      "newest": "2026-12-27",
+      "totalSize": 81782673,
       "languages": [
         {
           "id": "pa",
           "name": "Punjabi",
           "native": "ਪੰਜਾਬੀ",
           "flag": "🇵🇺",
-          "count": 11,
+          "count": 12,
           "chapters": [
             {
               "id": "01 - ਫੰਡਾਮੈਂਟਲਜ਼ ਆਫ ਕੰਪਿਊਟਰਸ (Computer Basics)",
@@ -2299,6 +2299,17 @@
                 }
               ],
               "pages": 17
+            },
+            {
+              "id": "10 - ਪ੍ਰੋਗ੍ਰਾਮਿੰਗ ਭਾਸ਼ਾ (Programming Language)",
+              "name": "ਅਧਿਆਇ 10: ਪ੍ਰੋਗ੍ਰਾਮਿੰਗ ਭਾਸ਼ਾ (Programming Language)",
+              "parts": [
+                {
+                  "file": "material-computer-programming-language-notes-punjabi.html",
+                  "n": 1
+                }
+              ],
+              "pages": 12
             }
           ]
         },
@@ -2307,7 +2318,7 @@
           "name": "English",
           "native": "English",
           "flag": "🇬🇧",
-          "count": 11,
+          "count": 12,
           "chapters": [
             {
               "id": "01 - Fundamentals of Computers",
@@ -2429,14 +2440,25 @@
                 }
               ],
               "pages": 14
+            },
+            {
+              "id": "10 - Programming Language",
+              "name": "Chapter 10: Programming Language",
+              "parts": [
+                {
+                  "file": "material-computer-programming-language-notes-english.html",
+                  "n": 1
+                }
+              ],
+              "pages": 11
             }
           ]
         }
       ],
-      "chapters": 22,
+      "chapters": 24,
       "counts": {
-        "en": 11,
-        "pa": 11
+        "en": 12,
+        "pa": 12
       },
       "pages": {
         "en": "study-computer.html",
@@ -3651,6 +3673,6 @@
       "page": "study-gk.html"
     }
   ],
-  "total": 139,
+  "total": 141,
   "generatedBy": "scripts/study_material.py"
 }

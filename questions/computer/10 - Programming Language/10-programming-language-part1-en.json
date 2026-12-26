@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "A Flowchart is:",
+    "options": [
+      "A pictorial representation of an algorithm",
+      "A hardware circuit diagram",
+      "A list of programming keywords",
+      "The binary code of a program"
+    ],
+    "answer": 0,
+    "explanation": "A Flowchart is the pictorial (diagrammatic) representation of an algorithm or program.",
+    "tags": [
+      "Programming Language",
+      "Flowchart"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "A step-by-step set of instructions used to solve a problem is called:",
+    "options": [
+      "Algorithm",
+      "Syntax",
+      "Mnemonic",
+      "Firmware"
+    ],
+    "answer": 0,
+    "explanation": "An Algorithm is a step-by-step set of instructions used to solve a problem.",
+    "tags": [
+      "Programming Language",
+      "Algorithm"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "DFD stands for:",
+    "options": [
+      "Data File Design",
+      "Dynamic Flow Diagram",
+      "Data Format Description",
+      "Data Flow Diagram"
+    ],
+    "answer": 3,
+    "explanation": "DFD = Data Flow Diagram, which shows how data moves through a system.",
+    "tags": [
+      "Programming Language",
+      "DFD"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which statement about DFD and Flowchart is correct?",
+    "options": [
+      "DFD shows program logic, whereas Flowchart shows movement of data",
+      "Both DFD and Flowchart show hardware connections",
+      "DFD and Flowchart are written in binary code",
+      "DFD shows movement of data, whereas Flowchart shows program logic"
+    ],
+    "answer": 3,
+    "explanation": "DFD shows movement of data, whereas a Flowchart shows program logic.",
+    "tags": [
+      "Programming Language",
+      "DFD"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Pseudocode is also known as:",
+    "options": [
+      "DFD",
+      "BCD",
+      "PDL",
+      "LBA"
+    ],
+    "answer": 2,
+    "explanation": "Pseudocode is also known as PDL (Program Design Language).",
+    "tags": [
+      "Programming Language",
+      "Pseudocode"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Hard",
+    "question": "PDL stands for:",
+    "options": [
+      "Program Data Logic",
+      "Procedure Design Language",
+      "Program Development Layer",
+      "Program Design Language"
+    ],
+    "answer": 3,
+    "explanation": "PDL = Program Design Language, another name for Pseudocode.",
+    "tags": [
+      "Programming Language",
+      "Pseudocode"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Pseudocode is an informal way of writing program logic using:",
+    "options": [
+      "Binary digits 0 and 1",
+      "Simple English-like statements",
+      "Mnemonic codes only",
+      "Graphical symbols only"
+    ],
+    "answer": 1,
+    "explanation": "Pseudocode = program logic written in simple English-like statements.",
+    "tags": [
+      "Programming Language",
+      "Pseudocode"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "The set of rules that define how statements are written in a programming language is called:",
+    "options": [
+      "Algorithm",
+      "Opcode",
+      "Syntax",
+      "Mnemonic"
+    ],
+    "answer": 2,
+    "explanation": "Syntax refers to the set of rules that define how statements are written in a programming language.",
+    "tags": [
+      "Programming Language",
+      "Syntax"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Programming languages are mainly classified into:",
+    "options": [
+      "Low-Level and High-Level languages",
+      "Machine and Assembly languages only",
+      "Compiled and Interpreted languages",
+      "Scientific and Business languages"
+    ],
+    "answer": 0,
+    "explanation": "Programming languages are mainly classified into Low-Level and High-Level languages.",
+    "tags": [
+      "Programming Language",
+      "Types of Programming Languages"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which is a characteristic of low-level languages?",
+    "options": [
+      "Machine dependent",
+      "Machine independent",
+      "Closer to human language",
+      "Easy for humans to understand"
+    ],
+    "answer": 0,
+    "explanation": "Low-level languages are closer to hardware, machine dependent and faster in execution.",
+    "tags": [
+      "Programming Language",
+      "Low-Level Language"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Which is the lowest-level programming language?",
+    "options": [
+      "Assembly Language",
+      "Machine Language",
+      "C Language",
+      "FORTRAN"
+    ],
+    "answer": 1,
+    "explanation": "Machine Language is the lowest-level programming language.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Machine Language is also known as:",
+    "options": [
+      "Source Code",
+      "Object Code",
+      "Pseudocode",
+      "Mnemonic Code"
+    ],
+    "answer": 1,
+    "explanation": "Machine Language is also known as Machine Code or Object Code.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Machine Language consists only of:",
+    "options": [
+      "Decimal digits (0 to 9)",
+      "English-like words",
+      "Binary digits (0 and 1)",
+      "Mnemonic codes"
+    ],
+    "answer": 2,
+    "explanation": "Machine Language consists only of binary digits (0 and 1).",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which language does NOT require any translator?",
+    "options": [
+      "Assembly Language",
+      "C Language",
+      "Machine Language",
+      "COBOL"
+    ],
+    "answer": 2,
+    "explanation": "Machine Language is directly understood by the CPU, so no translator is required.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 15,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Hard",
+    "question": "In a machine language instruction, the component that specifies the operation to be performed is the:",
+    "options": [
+      "Operand",
+      "Mnemonic",
+      "Syntax",
+      "Opcode"
+    ],
+    "answer": 3,
+    "explanation": "Opcode = operation to be performed; Operand = data on which the operation is performed.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 16,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is an example of a machine language instruction?",
+    "options": [
+      "ADD",
+      "printf(\"Hello\");",
+      "10110010",
+      "sum = num1 + num2"
+    ],
+    "answer": 2,
+    "explanation": "Machine language uses only 0s and 1s, e.g. 10110010.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 17,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which of the following is a disadvantage of machine language?",
+    "options": [
+      "Requires an assembler",
+      "Slowest execution speed",
+      "Difficult to debug",
+      "Machine independent"
+    ],
+    "answer": 2,
+    "explanation": "Disadvantages of machine language: difficult to learn, difficult to debug, error-prone and machine dependent.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 18,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Assembly Language uses ________ instead of binary numbers.",
+    "options": [
+      "Decimal numbers",
+      "Mnemonic codes",
+      "English sentences",
+      "Flowchart symbols"
+    ],
+    "answer": 1,
+    "explanation": "Assembly Language uses mnemonic codes and symbolic addresses instead of binary numbers.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  },
+  {
+    "id": 19,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Programs written in Assembly Language are translated into Machine Language using a/an:",
+    "options": [
+      "Compiler",
+      "Assembler",
+      "Interpreter",
+      "Debugger"
+    ],
+    "answer": 1,
+    "explanation": "An Assembler converts Assembly Language into Machine Language.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  },
+  {
+    "id": 20,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "In Assembly Language, the mnemonic SUB stands for:",
+    "options": [
+      "Substitution",
+      "Subroutine",
+      "Subscript",
+      "Subtraction"
+    ],
+    "answer": 3,
+    "explanation": "Mnemonics: ADD = Addition, SUB = Subtraction, MUL = Multiplication, MOV = Move Data.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  },
+  {
+    "id": 21,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Hard",
+    "question": "Along with mnemonic codes, Assembly Language uses ________ instead of binary numbers.",
+    "options": [
+      "Symbolic addresses",
+      "Physical addresses",
+      "IP addresses",
+      "Decimal addresses"
+    ],
+    "answer": 0,
+    "explanation": "Assembly Language uses mnemonic codes and symbolic addresses instead of binary numbers.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  },
+  {
+    "id": 22,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Medium",
+    "question": "Which is an advantage of Assembly Language over Machine Language?",
+    "options": [
+      "No translator is required",
+      "Machine independent",
+      "Faster execution than machine language",
+      "Easier to remember and debug"
+    ],
+    "answer": 3,
+    "explanation": "Advantages of Assembly Language: easier than machine language, easier to remember, easier debugging.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  },
+  {
+    "id": 23,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Which language has the fastest execution speed?",
+    "options": [
+      "Assembly Language",
+      "High-Level Language",
+      "Machine Language",
+      "Pseudocode"
+    ],
+    "answer": 2,
+    "explanation": "Machine Language has the fastest execution speed.",
+    "tags": [
+      "Programming Language",
+      "Machine Language"
+    ]
+  },
+  {
+    "id": 24,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Hard",
+    "question": "Which programming languages are machine dependent?",
+    "options": [
+      "Assembly Language and High-Level Language",
+      "Machine Language and Assembly Language",
+      "Machine Language and High-Level Language",
+      "Only High-Level Language"
+    ],
+    "answer": 1,
+    "explanation": "Machine dependency: Machine Language – Yes, Assembly Language – Yes, High-Level Language – No.",
+    "tags": [
+      "Programming Language",
+      "Language Comparison"
+    ]
+  },
+  {
+    "id": 25,
+    "subject": "Computer",
+    "topic": "Programming Language - Part 1",
+    "difficulty": "Easy",
+    "question": "Assembly Language was developed to overcome the difficulties of:",
+    "options": [
+      "Machine Language",
+      "High-Level Language",
+      "Pseudocode",
+      "Flowcharts"
+    ],
+    "answer": 0,
+    "explanation": "Assembly Language was developed to overcome the difficulties of Machine Language.",
+    "tags": [
+      "Programming Language",
+      "Assembly Language"
+    ]
+  }
+]

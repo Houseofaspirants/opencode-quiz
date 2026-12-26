@@ -3,10 +3,10 @@
   "generatedAt": "2026-12-24T19:27:28.460Z",
   "stats": {
     "subjects": 7,
-    "categories": 75,
-    "topics": 232,
-    "quizzes": 232,
-    "questions": 5515,
+    "categories": 76,
+    "topics": 234,
+    "quizzes": 234,
+    "questions": 5565,
     "studentsPracticed": 12500
   },
   "site": {
@@ -12405,6 +12405,66 @@
           "landing": "/quiz-computer-09a-primary-memory-part2"
         },
         {
+          "id": "10-programming-language-part1",
+          "name": "Programming Language - Part 1",
+          "description": "",
+          "file": "questions/computer/10 - Programming Language/10-programming-language-part1-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798315344604,
+          "category": "10-programming-language",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/10 - Programming Language/10-programming-language-part1-en.json",
+            "pa": "questions/computer/10 - Programming Language/10-programming-language-part1-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Programming Language - Part 1",
+            "pa": "Programming Language - Part 1"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-10-programming-language-part1"
+        },
+        {
+          "id": "10-programming-language-part2",
+          "name": "Programming Language - Part 2",
+          "description": "",
+          "file": "questions/computer/10 - Programming Language/10-programming-language-part2-en.json",
+          "count": 25,
+          "empty": false,
+          "available": true,
+          "timeLimit": 0,
+          "updatedAt": 1798315344604,
+          "category": "10-programming-language",
+          "language": "en",
+          "variants": {
+            "en": "questions/computer/10 - Programming Language/10-programming-language-part2-en.json",
+            "pa": "questions/computer/10 - Programming Language/10-programming-language-part2-pa.json"
+          },
+          "availableLanguages": [
+            "en",
+            "pa"
+          ],
+          "titles": {
+            "en": "Programming Language - Part 2",
+            "pa": "Programming Language - Part 2"
+          },
+          "counts": {
+            "en": 25,
+            "pa": 25
+          },
+          "landing": "/quiz-computer-10-programming-language-part2"
+        },
+        {
           "id": "09B-secondary-memory-part1",
           "name": "Secondary Memory - Part 1",
           "description": "",
@@ -13194,6 +13254,75 @@
             }
           ],
           "landing": "/category-computer-09b-secondary-memory"
+        },
+        {
+          "id": "10-programming-language",
+          "name": "10   Programming Language",
+          "folder": "10 - Programming Language",
+          "icon": "📁",
+          "topics": [
+            {
+              "id": "10-programming-language-part1",
+              "name": "Programming Language - Part 1",
+              "description": "",
+              "file": "questions/computer/10 - Programming Language/10-programming-language-part1-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798315344604,
+              "category": "10-programming-language",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/10 - Programming Language/10-programming-language-part1-en.json",
+                "pa": "questions/computer/10 - Programming Language/10-programming-language-part1-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Programming Language - Part 1",
+                "pa": "Programming Language - Part 1"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-10-programming-language-part1"
+            },
+            {
+              "id": "10-programming-language-part2",
+              "name": "Programming Language - Part 2",
+              "description": "",
+              "file": "questions/computer/10 - Programming Language/10-programming-language-part2-en.json",
+              "count": 25,
+              "empty": false,
+              "available": true,
+              "timeLimit": 0,
+              "updatedAt": 1798315344604,
+              "category": "10-programming-language",
+              "language": "en",
+              "variants": {
+                "en": "questions/computer/10 - Programming Language/10-programming-language-part2-en.json",
+                "pa": "questions/computer/10 - Programming Language/10-programming-language-part2-pa.json"
+              },
+              "availableLanguages": [
+                "en",
+                "pa"
+              ],
+              "titles": {
+                "en": "Programming Language - Part 2",
+                "pa": "Programming Language - Part 2"
+              },
+              "counts": {
+                "en": 25,
+                "pa": 25
+              },
+              "landing": "/quiz-computer-10-programming-language-part2"
+            }
+          ],
+          "landing": "/category-computer-10-programming-language"
         }
       ],
       "landing": "/subject-computer"
@@ -14534,6 +14663,14 @@
     "questions/computer/09B - Secondary Memory/09B-secondary-memory-part2-en.json": [
       "af2ef21f97ef164a",
       1797961168340
+    ],
+    "questions/computer/10 - Programming Language/10-programming-language-part1-en.json": [
+      "35864f837fde0eec",
+      1798315344604
+    ],
+    "questions/computer/10 - Programming Language/10-programming-language-part2-en.json": [
+      "c0a9d3aba0b97c00",
+      1798315344604
     ],
     "questions/current-affairs/august/current-affairs-august-2026-part1-punjab-national-states-en.json": [
       "cae96f986328f5c4",

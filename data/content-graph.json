@@ -20,10 +20,10 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1081,
-  "edges": 8432,
+  "nodes": 1086,
+  "edges": 8442,
   "silos": 35,
-  "clusters": 290,
+  "clusters": 293,
   "pillars": 0
  },
  "nodes": [
@@ -5013,6 +5013,54 @@
    "type": "study-material",
    "template": "",
    "title": "ਅਧਿਆਇ 9A: ਮੁੱਖ ਮੈਮੋਰੀ (Primary Memory)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-computer-programming-language-notes-english",
+   "url": "/material-computer-programming-language-notes-english",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-programming-language-notes-english.html",
+   "url": "/material-computer-programming-language-notes-english.html",
+   "type": "study-material",
+   "template": "",
+   "title": "Chapter 10: Programming Language (English)",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": "study.html"
+  },
+  {
+   "id": "material-computer-programming-language-notes-punjabi",
+   "url": "/material-computer-programming-language-notes-punjabi",
+   "type": "document",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "material-computer-programming-language-notes-punjabi.html",
+   "url": "/material-computer-programming-language-notes-punjabi.html",
+   "type": "study-material",
+   "template": "",
+   "title": "ਪ੍ਰੋਗ੍ਰਾਮਿੰਗ ਭਾਸ਼ਾ (Programming Language)",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -13440,6 +13488,18 @@
   {
    "id": "quiz-computer-09b-secondary-memory-part1.html",
    "url": "/quiz-computer-09b-secondary-memory-part1.html",
+   "type": "quiz",
+   "template": "",
+   "title": "",
+   "lang": "en",
+   "subjects": [],
+   "exams": [],
+   "tags": [],
+   "hub": ""
+  },
+  {
+   "id": "quiz-computer-10-programming-language-part1.html",
+   "url": "/quiz-computer-10-programming-language-part1.html",
    "type": "quiz",
    "template": "",
    "title": "",
@@ -33949,7 +34009,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-input-devices-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -33973,13 +34033,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34057,7 +34111,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-input-devices-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34081,13 +34135,7 @@
   },
   {
    "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-fundamentals-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34171,13 +34219,13 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34189,13 +34237,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34279,13 +34321,13 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34297,13 +34339,7 @@
   },
   {
    "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-input-devices-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34393,13 +34429,13 @@
   },
   {
    "from": "material-computer-memory-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-memory-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34411,13 +34447,7 @@
   },
   {
    "from": "material-computer-memory-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-memory-notes-english.html",
-   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34507,13 +34537,13 @@
   },
   {
    "from": "material-computer-memory-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-memory-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34525,13 +34555,7 @@
   },
   {
    "from": "material-computer-memory-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-memory-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34615,13 +34639,13 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34633,13 +34657,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-output-devices-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34723,13 +34741,13 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34741,13 +34759,7 @@
   },
   {
    "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-output-devices-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34843,13 +34855,13 @@
   },
   {
    "from": "material-computer-primary-memory-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-primary-memory-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34861,13 +34873,7 @@
   },
   {
    "from": "material-computer-primary-memory-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-primary-memory-notes-english.html",
-   "to": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -34963,13 +34969,13 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -34981,13 +34987,199 @@
   },
   {
    "from": "material-computer-primary-memory-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-programming-language-notes-english",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "quiz-computer-10-programming-language-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-fundamentals-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-generations-of-computer-notes-english.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-english.html",
    "to": "material-computer-memory-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
-   "from": "material-computer-primary-memory-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "from": "material-computer-programming-language-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "ca-current-affairs-november-2026-punjabi.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "exams/upsc-cse.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "pa/study-computer.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "quiz-computer-10-programming-language-part1.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "study.html",
+   "rel": "contextual",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "index.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "mock.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "quiz.html",
+   "rel": "practice-quiz",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-fundamentals-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-generations-of-computer-notes-punjabi.html",
+   "rel": "related-pdf",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-memory-notes-english.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-memory-notes-punjabi.html",
+   "rel": "related-study-material",
+   "weight": 1
+  },
+  {
+   "from": "material-computer-programming-language-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35059,13 +35251,13 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-secondary-memory-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35077,13 +35269,7 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-secondary-memory-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35155,13 +35341,13 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-secondary-memory-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35173,13 +35359,7 @@
   },
   {
    "from": "material-computer-secondary-memory-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-secondary-memory-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35269,13 +35449,13 @@
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35287,13 +35467,7 @@
   },
   {
    "from": "material-computer-software-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-software-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35383,13 +35557,13 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35401,13 +35575,7 @@
   },
   {
    "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-software-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35491,13 +35659,13 @@
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35509,13 +35677,7 @@
   },
   {
    "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35599,13 +35761,13 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35617,13 +35779,7 @@
   },
   {
    "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-computer-system-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35707,13 +35863,13 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-evolution-of-computers-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-generations-of-computer-notes-english.html",
+   "to": "material-evolution-of-computers-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35725,13 +35881,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -35815,13 +35965,13 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-evolution-of-computers-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-generations-of-computer-notes-punjabi.html",
+   "to": "material-evolution-of-computers-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -35833,13 +35983,7 @@
   },
   {
    "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-cpu-central-processing-unit-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -37639,7 +37783,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-input-devices-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -37657,13 +37801,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -37747,7 +37885,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-input-devices-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -37765,13 +37903,7 @@
   },
   {
    "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-evolution-of-computers-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -38083,7 +38215,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-input-devices-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -38101,13 +38233,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-english.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -38191,7 +38317,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-input-devices-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-pdf",
    "weight": 1
   },
@@ -38209,13 +38335,7 @@
   },
   {
    "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-memory-notes-punjabi.html",
-   "rel": "related-study-material",
-   "weight": 1
-  },
-  {
-   "from": "material-generations-of-computer-notes-punjabi.html",
-   "to": "material-computer-primary-memory-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -42631,13 +42751,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-indian-national-congress-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-english.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -42721,13 +42841,13 @@
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-english.html",
+   "to": "material-computer-programming-language-notes-english.html",
    "rel": "related-study-material",
    "weight": 1
   },
   {
    "from": "material-punjab-economy-agriculture-notes-punjabi.html",
-   "to": "material-indian-national-congress-notes-punjabi.html",
+   "to": "material-computer-programming-language-notes-punjabi.html",
    "rel": "related-study-material",
    "weight": 1
   },
@@ -66210,6 +66330,7 @@
     "category-computer-09-computer-memory.html",
     "category-computer-09a-primary-memory.html",
     "category-computer-09b-secondary-memory.html",
+    "category-computer-10-programming-language.html",
     "topic-computer-01-fundamentals-of-computers-part1.html",
     "topic-computer-01-fundamentals-of-computers-part2.html",
     "topic-computer-02-evolution-of-computers-part1.html",
@@ -66228,7 +66349,9 @@
     "topic-computer-09a-primary-memory-part1.html",
     "topic-computer-09a-primary-memory-part2.html",
     "topic-computer-09b-secondary-memory-part1.html",
-    "topic-computer-09b-secondary-memory-part2.html"
+    "topic-computer-09b-secondary-memory-part2.html",
+    "topic-computer-10-programming-language-part1.html",
+    "topic-computer-10-programming-language-part2.html"
    ],
    "leaves": [
     "exams/chandigarh-police-constable.html",
