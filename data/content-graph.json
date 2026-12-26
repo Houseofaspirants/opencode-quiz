@@ -20,8 +20,8 @@
   "collection": 1
  },
  "counts": {
-  "nodes": 1086,
-  "edges": 8493,
+  "nodes": 1081,
+  "edges": 8432,
   "silos": 35,
   "clusters": 290,
   "pillars": 0
@@ -11128,30 +11128,6 @@
    "hub": "recruitment.html"
   },
   {
-   "id": "pa/recruit-jkssb-sub-inspector-2026",
-   "url": "/pa/recruit-jkssb-sub-inspector-2026",
-   "type": "page",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "url": "/pa/recruit-jkssb-sub-inspector-2026.html",
-   "type": "recruitment",
-   "template": "recruitment-notification",
-   "title": "JKSSB ਸਬ ਇੰਸਪੈਕਟਰ 2026: J&K ਪੁਲਿਸ ਵਿੱਚ 274 ਪੋਸਟਾਂ",
-   "lang": "pa",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": "recruitment.html"
-  },
-  {
    "id": "pa/recruit-pspcl-clerk-2026",
    "url": "/pa/recruit-pspcl-clerk-2026",
    "type": "page",
@@ -14794,30 +14770,6 @@
    "hub": "recruitment.html"
   },
   {
-   "id": "recruit-jkssb-sub-inspector-2026",
-   "url": "/recruit-jkssb-sub-inspector-2026",
-   "type": "document",
-   "template": "",
-   "title": "",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": ""
-  },
-  {
-   "id": "recruit-jkssb-sub-inspector-2026.html",
-   "url": "/recruit-jkssb-sub-inspector-2026.html",
-   "type": "recruitment",
-   "template": "recruitment-notification",
-   "title": "JKSSB Sub Inspector 2026: 274 Posts in J&K Police",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": "recruitment.html"
-  },
-  {
    "id": "recruit-pspcl-clerk-2026",
    "url": "/recruit-pspcl-clerk-2026",
    "type": "document",
@@ -14979,18 +14931,6 @@
    "type": "page",
    "template": "",
    "title": "Central Government Jobs 2026-27: Open Recruitments",
-   "lang": "en",
-   "subjects": [],
-   "exams": [],
-   "tags": [],
-   "hub": "recruitment.html"
-  },
-  {
-   "id": "recruitment/other-states/index.html",
-   "url": "/recruitment/other-states/index.html",
-   "type": "page",
-   "template": "",
-   "title": "Other States Government Jobs 2026-27: Open Recruitments",
    "lang": "en",
    "subjects": [],
    "exams": [],
@@ -61621,13 +61561,13 @@
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -61670,12 +61610,6 @@
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
    "to": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61741,13 +61675,13 @@
   },
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -61861,13 +61795,13 @@
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-cupb-non-teaching-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -61916,12 +61850,6 @@
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "material-punjabi-grammar-shudh-ashudh-correct-usage-notes.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -61993,13 +61921,13 @@
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62107,7 +62035,7 @@
   },
   {
    "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62119,126 +62047,6 @@
   },
   {
    "from": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "study.html",
-   "rel": "section-study-material",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruitment.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-computer.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-english.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-gk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-quant.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-reasoning.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-crpf-paramedical-staff-2027.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-sebi-grade-a-officer-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-jkssb-sub-inspector-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -62347,13 +62155,13 @@
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-pspcl-clerk-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62461,13 +62269,13 @@
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62569,13 +62377,13 @@
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-pstcl-apprentice-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62618,12 +62426,6 @@
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
    "to": "pa/recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -62689,13 +62491,13 @@
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62809,13 +62611,13 @@
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-crpf-paramedical-staff-2027.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -62929,13 +62731,13 @@
   },
   {
    "from": "pa/recruit-sebi-grade-a-officer-2026.html",
-   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "pa/recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "pa/recruit-sebi-grade-a-officer-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
+   "to": "pa/recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -64585,12 +64387,6 @@
   },
   {
    "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
    "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "related-recruitment",
    "weight": 1
@@ -64628,12 +64424,6 @@
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
    "to": "recruit-crpf-paramedical-staff-2027",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-crpf-paramedical-staff-2027.html",
-   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -64693,13 +64483,13 @@
   },
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
-   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-crpf-paramedical-staff-2027.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -64808,12 +64598,6 @@
   {
    "from": "recruit-cupb-non-teaching-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-cupb-non-teaching-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -64933,12 +64717,6 @@
   },
   {
    "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "related-recruitment",
    "weight": 1
@@ -65035,7 +64813,7 @@
   },
   {
    "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65047,114 +64825,6 @@
   },
   {
    "from": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "to": "study.html",
-   "rel": "section-study-material",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "ca-current-affairs-november-2026-punjabi.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "exams/upsc-cse.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "pyq-psssb-forest-guard-lab-attendant-combined-paper.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-jkssb-sub-inspector-2026",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruitment.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-computer.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-english.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-gk.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-quant.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "subject-reasoning.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-bank-of-maharashtra-generalist-officer-2026-27.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-crpf-paramedical-staff-2027.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-cupb-non-teaching-2026-27.html",
-   "rel": "related-pdf",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
-   "to": "recruit-sebi-grade-a-officer-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-jkssb-sub-inspector-2026.html",
    "to": "study.html",
    "rel": "section-study-material",
    "weight": 1
@@ -65263,12 +64933,6 @@
   },
   {
    "from": "recruit-pspcl-clerk-2026.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-pspcl-clerk-2026.html",
    "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "related-recruitment",
    "weight": 1
@@ -65371,12 +65035,6 @@
   },
   {
    "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-pspcl-lineman-apprentice-2026-27.html",
    "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "related-recruitment",
    "weight": 1
@@ -65462,12 +65120,6 @@
   {
    "from": "recruit-pstcl-apprentice-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-pstcl-apprentice-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65570,12 +65222,6 @@
   {
    "from": "recruit-sainik-school-kapurthala-2026-27.html",
    "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-sainik-school-kapurthala-2026-27.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65689,12 +65335,6 @@
   },
   {
    "from": "recruit-sbs-nagar-court-stenographer-2026.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "related-recruitment",
-   "weight": 1
-  },
-  {
-   "from": "recruit-sbs-nagar-court-stenographer-2026.html",
    "to": "recruit-sebi-grade-a-officer-2026.html",
    "rel": "related-recruitment",
    "weight": 1
@@ -65785,13 +65425,13 @@
   },
   {
    "from": "recruit-sebi-grade-a-officer-2026.html",
-   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
+   "to": "recruit-gndu-clerk-security-guard-faculty-2026-27.html",
    "rel": "related-recruitment",
    "weight": 1
   },
   {
    "from": "recruit-sebi-grade-a-officer-2026.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
+   "to": "recruit-indian-navy-ssc-officer-jan-2028.html",
    "rel": "related-recruitment",
    "weight": 1
   },
@@ -65929,12 +65569,6 @@
   },
   {
    "from": "recruitment.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment.html",
    "to": "pa/recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
@@ -66001,12 +65635,6 @@
   },
   {
    "from": "recruitment.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment.html",
    "to": "recruit-pspcl-clerk-2026.html",
    "rel": "contextual",
    "weight": 1
@@ -66044,12 +65672,6 @@
   {
    "from": "recruitment.html",
    "to": "recruitment/central/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment.html",
-   "to": "recruitment/other-states/index.html",
    "rel": "contextual",
    "weight": 1
   },
@@ -66145,48 +65767,6 @@
   },
   {
    "from": "recruitment/central/index.html",
-   "to": "recruitment/other-states/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/central/index.html",
-   "to": "recruitment/punjab/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
-   "to": "index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
-   "to": "pa/recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
-   "to": "recruit-jkssb-sub-inspector-2026.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
-   "to": "recruitment.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
-   "to": "recruitment/central/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/other-states/index.html",
    "to": "recruitment/punjab/index.html",
    "rel": "contextual",
    "weight": 1
@@ -66272,12 +65852,6 @@
   {
    "from": "recruitment/punjab/index.html",
    "to": "recruitment/central/index.html",
-   "rel": "contextual",
-   "weight": 1
-  },
-  {
-   "from": "recruitment/punjab/index.html",
-   "to": "recruitment/other-states/index.html",
    "rel": "contextual",
    "weight": 1
   },
